@@ -1,0 +1,2015 @@
+{
+  "version": "v5_manual_first",
+  "new_confirmed_fact": "자동화가 하나도 없음: 사용자 확인",
+  "configuration": "서로 다른 롤 세트 3개 순차 통과",
+  "basis": "v4의 124항목 검토를 보존하고 수기 운영상 기록 시점과 초기 범위를 조정. 이번에 74편을 새로 전수 검토한 것은 아님.",
+  "priority_meaning": "실무 도입 순서, 통계적 변수 중요도 아님",
+  "scope": "최종 두께·외관·조건 재현성",
+  "normal_trial_entry_count": 6,
+  "count_excludes": [
+    "재료·조건·측정법·날짜·담당자 머리말 등록",
+    "이상·미측정 메모",
+    "조건부 사진·추가 측정"
+  ],
+  "v4_audit_sha256": "327207f4f9b2dcb1e4c72201c89070dec3f9791cde9558e1ff7fc59dc7004bed",
+  "groups": [
+    {
+      "section": "재료·측정법",
+      "priority": 1,
+      "frequency": "최초 등록·변경 시",
+      "fields": [
+        "material_batch_id",
+        "feedstock_id",
+        "component_lot",
+        "component_actual_mass",
+        "mixture_basis",
+        "mixing_history",
+        "preforming_history",
+        "foil_spec",
+        "stage_layer_stack",
+        "storage_events",
+        "measurement_method",
+        "position_md",
+        "position_td",
+        "postpress_event_times"
+      ],
+      "method": "배치별 기존 제조 기록 + 재료 번호, 측정법 번호로 연결; 배합/로트/앞공정은 다시 옮겨 쓰지 않음",
+      "audit_links": [
+        {
+          "field_id": "material_batch_id",
+          "label": "함께 만든 재료 묶음 번호",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": []
+        },
+        {
+          "field_id": "feedstock_id",
+          "label": "투입 시트 또는 롤 번호",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": []
+        },
+        {
+          "field_id": "component_lot",
+          "label": "재료별 생산번호",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": []
+        },
+        {
+          "field_id": "component_actual_mass",
+          "label": "실제로 넣은 재료별 무게",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                13
+              ],
+              "actual_use": "NCM/LPSCl/C65/PTFE 배합과 첨가 순서, 압출 온도·속도·토크·투입량을 실제 제조 조건으로 사용했다.",
+              "limitation": "황화물 건식 양극 직접 사례이나 Si–Gr+SE 음극과 3세트 직렬 장치의 검증은 아니다. 압출 온도 변화 때 속도도 바뀌어 온도 단독 효과가 아니다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3
+              ],
+              "actual_use": "NMC와 LPSCl 배합, 재료 공급사·입도 분포, 바인더 함량, 혼합 순서·시간·속도, 사전 섬유화 시간·온도를 실제 제조에 사용했다.",
+              "limitation": "황화물 건식 양극·SE막 직접 사례. 3롤의 두 구간 구조이며 사용자 3세트 장비와 다르다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "mixture_basis",
+          "label": "배합 비율의 계산 기준",
+          "v4_disposition": "master",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                13
+              ],
+              "actual_use": "NCM/LPSCl/C65/PTFE 배합과 첨가 순서, 압출 온도·속도·토크·투입량을 실제 제조 조건으로 사용했다.",
+              "limitation": "황화물 건식 양극 직접 사례이나 Si–Gr+SE 음극과 3세트 직렬 장치의 검증은 아니다. 압출 온도 변화 때 속도도 바뀌어 온도 단독 효과가 아니다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3
+              ],
+              "actual_use": "NMC와 LPSCl 배합, 재료 공급사·입도 분포, 바인더 함량, 혼합 순서·시간·속도, 사전 섬유화 시간·온도를 실제 제조에 사용했다.",
+              "limitation": "황화물 건식 양극·SE막 직접 사례. 3롤의 두 구간 구조이며 사용자 3세트 장비와 다르다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "mixing_history",
+          "label": "섞은 순서와 실제 작업 조건",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                13
+              ],
+              "actual_use": "NCM/LPSCl/C65/PTFE 배합과 첨가 순서, 압출 온도·속도·토크·투입량을 실제 제조 조건으로 사용했다.",
+              "limitation": "황화물 건식 양극 직접 사례이나 Si–Gr+SE 음극과 3세트 직렬 장치의 검증은 아니다. 압출 온도 변화 때 속도도 바뀌어 온도 단독 효과가 아니다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3
+              ],
+              "actual_use": "NMC와 LPSCl 배합, 재료 공급사·입도 분포, 바인더 함량, 혼합 순서·시간·속도, 사전 섬유화 시간·온도를 실제 제조에 사용했다.",
+              "limitation": "황화물 건식 양극·SE막 직접 사례. 3롤의 두 구간 구조이며 사용자 3세트 장비와 다르다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "preforming_history",
+          "label": "앞 공정의 막 만들기·예압 이력",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3
+              ],
+              "actual_use": "NMC와 LPSCl 배합, 재료 공급사·입도 분포, 바인더 함량, 혼합 순서·시간·속도, 사전 섬유화 시간·온도를 실제 제조에 사용했다.",
+              "limitation": "황화물 건식 양극·SE막 직접 사례. 3롤의 두 구간 구조이며 사용자 3세트 장비와 다르다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                12,
+                13
+              ],
+              "actual_use": "원재료 건조 조건, 제조 분위기, 완성 시트의 진공 건조·글러브박스 보관, 드라이룸 총 노출 시간을 실제 제조 조건으로 명시했다.",
+              "limitation": "분 단위 개봉·밀봉 이벤트 로그를 효과 검증한 논문은 아니다. 기재된 제한 시간을 사용자 허용 기준으로 전용하지 않는다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "foil_spec",
+          "label": "집전체·캐리어 정보",
+          "v4_disposition": "master",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "양극 접합에 사용하는 알루미늄 집전체의 제품과 두께를 실험 조건으로 명시했다.",
+              "limitation": "사용자 집전체·프라이머·캐리어와 같다는 뜻은 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                13
+              ],
+              "actual_use": "NCM/LPSCl/C65/PTFE 배합과 첨가 순서, 압출 온도·속도·토크·투입량을 실제 제조 조건으로 사용했다.",
+              "limitation": "황화물 건식 양극 직접 사례이나 Si–Gr+SE 음극과 3세트 직렬 장치의 검증은 아니다. 압출 온도 변화 때 속도도 바뀌어 온도 단독 효과가 아니다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "stage_layer_stack",
+          "label": "각 세트에 들어가는 층 구성",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "양극 접합에 사용하는 알루미늄 집전체의 제품과 두께를 실험 조건으로 명시했다.",
+              "limitation": "사용자 집전체·프라이머·캐리어와 같다는 뜻은 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                13
+              ],
+              "actual_use": "NCM/LPSCl/C65/PTFE 배합과 첨가 순서, 압출 온도·속도·토크·투입량을 실제 제조 조건으로 사용했다.",
+              "limitation": "황화물 건식 양극 직접 사례이나 Si–Gr+SE 음극과 3세트 직렬 장치의 검증은 아니다. 압출 온도 변화 때 속도도 바뀌어 온도 단독 효과가 아니다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "storage_events",
+          "label": "개봉·밀봉·보관 기록",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                12,
+                13
+              ],
+              "actual_use": "원재료 건조 조건, 제조 분위기, 완성 시트의 진공 건조·글러브박스 보관, 드라이룸 총 노출 시간을 실제 제조 조건으로 명시했다.",
+              "limitation": "분 단위 개봉·밀봉 이벤트 로그를 효과 검증한 논문은 아니다. 기재된 제한 시간을 사용자 허용 기준으로 전용하지 않는다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "measurement_method",
+          "label": "두께 측정 조건",
+          "v4_disposition": "master",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P005",
+              "pdf_pages": [
+                2,
+                3
+              ],
+              "actual_use": "초기·압연 후 전극 두께와 면적당 무게를 측정하고 집전체 두께를 공제하여 코팅 밀도·공극률을 계산했다.",
+              "limitation": "PVDF/NMC 액계 전극 사례이다. 집전체 비압축 가정과 두께 오차를 언급하며 황화물 다층 구조에 그대로 쓸 수 없다.",
+              "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+              "doi": "10.1002/ente.202101033",
+              "paper_url": "https://d-nb.info/1251156231/34",
+              "source_sha256": "fdc991f900785ed60607ff149b474f8830430cef27882093eabc11830ca197a5",
+              "pdf_repository_path": "../../../pdfs/2022_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium_Ion_Battery_C_ente_202101033.pdf"
+            },
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "동일 전극의 압연 전후 두께·길이와 압연 힘을 측정하고 압축률·길이 증가율·힘/폭을 계산했다.",
+              "limitation": "액계 NMC 양극·흑연 음극이다. 황화물 건식이나 3세트 연속 운전의 중간 측정을 검증하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "position_md",
+          "label": "진행 방향 위치",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "집전체의 구간 표식과 스캐너를 이용하여 장비 데이터와 구간별 채취 시편을 연결했다.",
+              "limitation": "단일 압연기의 연속 전극 연구이다. 사용자 3세트의 시간지연·신장·미끄럼 보정은 별도 구현이 필요하다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "position_td",
+          "label": "폭 방향 위치",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "동일한 구간 표식에서 폭 방향의 서로 다른 세 위치를 정해 두께 등 오프라인 평가를 시행했다.",
+              "limitation": "3점 측정은 해당 논문 방법이다. 사용자 시트 크기·폭에 맞춰 위치와 점수를 정해야 한다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "postpress_event_times",
+          "label": "최종 압연 뒤 측정·보관·조립 시각",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                12,
+                13
+              ],
+              "actual_use": "원재료 건조 조건, 제조 분위기, 완성 시트의 진공 건조·글러브박스 보관, 드라이룸 총 노출 시간을 실제 제조 조건으로 명시했다.",
+              "limitation": "분 단위 개봉·밀봉 이벤트 로그를 효과 검증한 논문은 아니다. 기재된 제한 시간을 사용자 허용 기준으로 전용하지 않는다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P047",
+              "pdf_pages": [
+                2,
+                8,
+                9
+              ],
+              "actual_use": "압연 후 장력이 걸린 정지 상태에서 3D 형상을 측정하고 절단 전 보관 시간도 표로 기록했다.",
+              "limitation": "두께 지연 회복의 정량 모델이 아니며 저장 시간과 형상 관계는 추가 연구가 필요하다고 명시한다.",
+              "title": "Influence of Electrode Corrugation after Calendering on the Geometry of Single Electrode Sheets in Battery Cell Production",
+              "doi": "10.1002/ente.202200870",
+              "paper_url": "https://d-nb.info/1279124849/34",
+              "source_sha256": "6159992aeac510bbedad401138550af3c5d7d9db39b3d1a91478b60fbec7007d",
+              "pdf_repository_path": "../../../pdfs/2023_Influence_of_Electrode_Corrugation_after_Calendering_on_the_Geometry_of_Single_Electr_ente_202200870.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "세트별 설정",
+      "priority": 1,
+      "frequency": "조건 변경 시",
+      "fields": [
+        "process_route",
+        "stage_id",
+        "sequence_no",
+        "control_mode",
+        "gap_set_left",
+        "gap_set_right",
+        "force_target",
+        "hydraulic_pressure_target",
+        "rpm_set_upper",
+        "rpm_set_lower",
+        "surface_speed_set_upper",
+        "surface_speed_set_lower",
+        "roll_temp_set_upper",
+        "roll_temp_set_lower",
+        "setting_change_log"
+      ],
+      "method": "실제로 제어하는 항목만 원 단위로 기록; 독립/공통/비가열을 구분; 식별 가능한 설정 사진 대체 허용",
+      "audit_links": [
+        {
+          "field_id": "process_route",
+          "label": "투입·적층 방식",
+          "v4_disposition": "master",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3
+              ],
+              "actual_use": "NMC와 LPSCl 배합, 재료 공급사·입도 분포, 바인더 함량, 혼합 순서·시간·속도, 사전 섬유화 시간·온도를 실제 제조에 사용했다.",
+              "limitation": "황화물 건식 양극·SE막 직접 사례. 3롤의 두 구간 구조이며 사용자 3세트 장비와 다르다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                13
+              ],
+              "actual_use": "NCM/LPSCl/C65/PTFE 배합과 첨가 순서, 압출 온도·속도·토크·투입량을 실제 제조 조건으로 사용했다.",
+              "limitation": "황화물 건식 양극 직접 사례이나 Si–Gr+SE 음극과 3세트 직렬 장치의 검증은 아니다. 압출 온도 변화 때 속도도 바뀌어 온도 단독 효과가 아니다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "stage_id",
+          "label": "롤 세트 번호",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": []
+        },
+        {
+          "field_id": "sequence_no",
+          "label": "실제 통과 순서",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": []
+        },
+        {
+          "field_id": "control_mode",
+          "label": "간격·힘 중 무엇을 제어하는지",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                13
+              ],
+              "actual_use": "황화물 건식 성막을 힘 제어 모드로 운전해 선하중을 유지하고 접합은 별도 통과로 수행했다.",
+              "limitation": "단일 성막 구간과 별도 접합이며 사용자 3세트 직렬 장치의 제어 방식은 확인되지 않았다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "gap_set_left",
+          "label": "왼쪽 롤 간격 설정",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "황화물 SE막·양극의 롤 간격과 전단비를 변경하고 성막 가능 영역·면적당 무게 등을 비교했다.",
+              "limitation": "2롤 배치·3롤 연속의 성막/접합 구간이다. 좌우 독립 설정이나 3세트 최적값을 검증한 것이 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "gap_set_right",
+          "label": "오른쪽 롤 간격 설정",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "황화물 SE막·양극의 롤 간격과 전단비를 변경하고 성막 가능 영역·면적당 무게 등을 비교했다.",
+              "limitation": "2롤 배치·3롤 연속의 성막/접합 구간이다. 좌우 독립 설정이나 3세트 최적값을 검증한 것이 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "force_target",
+          "label": "누르는 힘 목표 또는 한도",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                2,
+                3,
+                13
+              ],
+              "actual_use": "힘/막 폭으로 정의한 선하중을 변경인자로 사용하고 힘 제어 모드로 성막했다.",
+              "limitation": "선하중의 효과 근거이며 센서 원신호·좌우 합산 방식과 사용자 장비의 힘 교정은 별도 확인이 필요하다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "목표 힘과 실제 도달한 힘이 다른 구간을 구분하고 실제 힘을 재료 구간에 연결했다.",
+              "limitation": "목표와 실제를 별도 보존할 근거이다. 하나의 단계 변경 실험으로 3세트 전이 구간의 모든 효과를 증명하지 않는다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "hydraulic_pressure_target",
+          "label": "유압 목표",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "황화물 건식 성막 조건으로 정상 힘과 유압을 각각 별개 단위로 보고했다.",
+              "limitation": "유압은 이 실험에서 고정 조건이다. 접촉 압력이나 독립적인 인과 효과로 볼 수 없고 연속 유압 계측을 확인한 것은 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "rpm_set_upper",
+          "label": "위 롤 회전수 설정",
+          "v4_disposition": "conditional",
+          "evidence_class": "unverified",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "두 롤의 표면 속도로 정의한 전단비를 바꾸어 성막·면적당 무게를 조사했다. 원래 속도 단위는 m/min이다.",
+              "limitation": "회전수 rpm이나 재료의 독립 실측 이동 속도와 같은 값이 아니다. 두 롤 속도와 논문 전단비 정의를 보존해야 한다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "rpm_set_lower",
+          "label": "아래 롤 회전수 설정",
+          "v4_disposition": "conditional",
+          "evidence_class": "unverified",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "두 롤의 표면 속도로 정의한 전단비를 바꾸어 성막·면적당 무게를 조사했다. 원래 속도 단위는 m/min이다.",
+              "limitation": "회전수 rpm이나 재료의 독립 실측 이동 속도와 같은 값이 아니다. 두 롤 속도와 논문 전단비 정의를 보존해야 한다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "surface_speed_set_upper",
+          "label": "위 롤 표면 속도 설정",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "두 롤의 표면 속도로 정의한 전단비를 바꾸어 성막·면적당 무게를 조사했다. 원래 속도 단위는 m/min이다.",
+              "limitation": "회전수 rpm이나 재료의 독립 실측 이동 속도와 같은 값이 아니다. 두 롤 속도와 논문 전단비 정의를 보존해야 한다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "surface_speed_set_lower",
+          "label": "아래 롤 표면 속도 설정",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "두 롤의 표면 속도로 정의한 전단비를 바꾸어 성막·면적당 무게를 조사했다. 원래 속도 단위는 m/min이다.",
+              "limitation": "회전수 rpm이나 재료의 독립 실측 이동 속도와 같은 값이 아니다. 두 롤 속도와 논문 전단비 정의를 보존해야 한다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "roll_temp_set_upper",
+          "label": "위 롤 온도 설정",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                4,
+                13
+              ],
+              "actual_use": "황화물 건식 양극의 압연 온도와 선하중을 변화시켜 구조·성능을 비교했다.",
+              "limitation": "각 위·아래 롤 표면의 독립 실제 온도 계측 방법은 여기서 확인되지 않았다. 3세트 적용값은 별도 검증해야 한다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "roll_temp_set_lower",
+          "label": "아래 롤 온도 설정",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                4,
+                13
+              ],
+              "actual_use": "황화물 건식 양극의 압연 온도와 선하중을 변화시켜 구조·성능을 비교했다.",
+              "limitation": "각 위·아래 롤 표면의 독립 실제 온도 계측 방법은 여기서 확인되지 않았다. 3세트 적용값은 별도 검증해야 한다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "setting_change_log",
+          "label": "실제 설정 변경과 적용 구간",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "목표 힘과 실제 도달한 힘이 다른 구간을 구분하고 실제 힘을 재료 구간에 연결했다.",
+              "limitation": "목표와 실제를 별도 보존할 근거이다. 하나의 단계 변경 실험으로 3세트 전이 구간의 모든 효과를 증명하지 않는다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            },
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "집전체의 구간 표식과 스캐너를 이용하여 장비 데이터와 구간별 채취 시편을 연결했다.",
+              "limitation": "단일 압연기의 연속 전극 연구이다. 사용자 3세트의 시간지연·신장·미끄럼 보정은 별도 구현이 필요하다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "시험별 결과·진행",
+      "priority": 1,
+      "frequency": "매 시험 6칸 + 이상/미측정 때 메모",
+      "fields": [
+        "sample_id",
+        "thickness_after_stage",
+        "defect_photo",
+        "stops_and_alarms",
+        "operating_state",
+        "selection_failure",
+        "interstage_exposure",
+        "lateral_position",
+        "execution_order"
+      ],
+      "method": "같은 재료·조건·방법 블록 머리말 1회, 최종 두께 3점 원값과 외관·진행 상태. 사진은 이상 있을 때. 중간 두께는 여기에 포함하지 않음",
+      "audit_links": [
+        {
+          "field_id": "sample_id",
+          "label": "잘라낸 샘플 번호",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": []
+        },
+        {
+          "field_id": "thickness_after_stage",
+          "label": "각 단계 뒤 두께",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "반복 펀칭한 전극의 두께와 질량을 측정해 활물질 로딩·코팅 두께·공극률을 계산하고 전단 비율·NMC 함량별로 비교했다.",
+              "limitation": "완성 전극의 샘플 측정이며 사용자 라인의 각 중간 지점에 센서가 있다는 근거는 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            },
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "동일 전극의 압연 전후 두께·길이와 압연 힘을 측정하고 압축률·길이 증가율·힘/폭을 계산했다.",
+              "limitation": "액계 NMC 양극·흑연 음극이다. 황화물 건식이나 3세트 연속 운전의 중간 측정을 검증하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "defect_photo",
+          "label": "주름·찢김·박리·가루 떨어짐",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P064",
+              "pdf_pages": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "actual_use": "문헌·9명 전문가·파일럿 운전 경험으로 주름·균열·박리 등 결함과 측정법을 분류했다.",
+              "limitation": "체계적 분류의 근거이다. 모든 결함의 발생률·성능 영향이나 사용자 등급 체계가 실험 검증됐다는 뜻은 아니다.",
+              "title": "Classification of Calendering-Induced Electrode Defects and Their Influence on Subsequent Processes of Lithium-Ion Battery Production",
+              "doi": "10.1002/ente.201900026",
+              "paper_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/ente.201900026",
+              "source_sha256": "2e6d65a0b7a050dc43874e67e537acde62fd4cd7e669281b5695507a434b24e2",
+              "pdf_repository_path": "../../../pdfs/P064_10.1002_ente.201900026.pdf"
+            },
+            {
+              "paper_id": "P047",
+              "pdf_pages": [
+                2,
+                8,
+                9
+              ],
+              "actual_use": "압연 후 장력이 걸린 정지 상태에서 3D 형상을 측정하고 절단 전 보관 시간도 표로 기록했다.",
+              "limitation": "두께 지연 회복의 정량 모델이 아니며 저장 시간과 형상 관계는 추가 연구가 필요하다고 명시한다.",
+              "title": "Influence of Electrode Corrugation after Calendering on the Geometry of Single Electrode Sheets in Battery Cell Production",
+              "doi": "10.1002/ente.202200870",
+              "paper_url": "https://d-nb.info/1279124849/34",
+              "source_sha256": "6159992aeac510bbedad401138550af3c5d7d9db39b3d1a91478b60fbec7007d",
+              "pdf_repository_path": "../../../pdfs/2023_Influence_of_Electrode_Corrugation_after_Calendering_on_the_Geometry_of_Single_Electr_ente_202200870.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "stops_and_alarms",
+          "label": "정지·재시작·알람·막힘",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "성막 불가능 조건을 과도한 구동 토크에 따른 torque break 정지로 표시했다.",
+              "limitation": "정지 현상 보고이며 토크·전류의 연속 측정값과 품질 예측 유용성을 검증한 것은 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "operating_state",
+          "label": "정상·변경 직후·정지 구간",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "목표 힘과 실제 도달한 힘이 다른 구간을 구분하고 실제 힘을 재료 구간에 연결했다.",
+              "limitation": "목표와 실제를 별도 보존할 근거이다. 하나의 단계 변경 실험으로 3세트 전이 구간의 모든 효과를 증명하지 않는다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            },
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "성막 불가능 조건을 과도한 구동 토크에 따른 torque break 정지로 표시했다.",
+              "limitation": "정지 현상 보고이며 토크·전류의 연속 측정값과 품질 예측 유용성을 검증한 것은 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "selection_failure",
+          "label": "선별·제외·실패 이유",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": [
+            {
+              "paper_id": "P033",
+              "pdf_pages": [
+                2,
+                3
+              ],
+              "actual_use": "초기 시편이 약해 인장 곡선을 얻지 못한 경우를 밝히고 측정 가능한 그룹을 구분했다.",
+              "limitation": "실패 공개의 사례이다. 현장 제외 코드·평가 선정 규칙 자체는 연구 관리 설계이다.",
+              "title": "Construction and verification of simulation model for multi-roll rolling of dry electrode composite powder",
+              "doi": "10.1016/j.est.2024.113106",
+              "paper_url": "https://www.sciencedirect.com/science/article/abs/pii/S2352152X24026926",
+              "source_sha256": "055f6c81b37fd55b65fd9009eb98dec3c79997a6766f1218ad26d1a4bc33d9d8",
+              "pdf_repository_path": "../../../pdfs/P033_10.1016_j.est.2024.113106.pdf"
+            },
+            {
+              "paper_id": "P062",
+              "pdf_pages": [
+                3
+              ],
+              "actual_use": "환경 노점과 재료 수분을 별개로 다루고 칼피셔 반복 측정에서 잘못 측정된 사례를 명시했다.",
+              "limitation": "액계 NCM/PVDF의 흡착 연구이며 황화물 수분 민감도의 한계값을 제시하지 않는다.",
+              "title": "Increased Moisture Uptake of NCM622 Cathodes after Calendering due to Particle Breakage",
+              "doi": "10.1149/1945-7111/ac24bb",
+              "paper_url": "https://publikationen.bibliothek.kit.edu/1000138418/128030620",
+              "source_sha256": "2d9d7be7e9b4ce51e4b8ff6ab37260132792151390cf7a3099ddaca1aad1742f",
+              "pdf_repository_path": "../../../pdfs/P062_2021_Increased_Moisture_Uptake_of_NCM622_Cathodes_after_Calendering_due_to_Particle_Breakage.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "interstage_exposure",
+          "label": "단계 사이 공기 노출·보관",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                12,
+                13
+              ],
+              "actual_use": "황화물 건식 전극의 드라이룸 노점, 건조·보관 조건과 전체 노출 시간을 보고했다.",
+              "limitation": "고정 공정 경계 조건이며 허용 노점·시간의 일반 기준을 검증한 것은 아니다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "lateral_position",
+          "label": "좌우 치우침·앞뒷면·진행 방향",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "동일한 구간 표식에서 폭 방향의 서로 다른 세 위치를 정해 두께 등 오프라인 평가를 시행했다.",
+              "limitation": "3점 측정은 해당 논문 방법이다. 사용자 시트 크기·폭에 맞춰 위치와 점수를 정해야 한다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "execution_order",
+          "label": "운전 순서·작업 방법",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": [
+            {
+              "paper_id": "P009",
+              "pdf_pages": [
+                2,
+                8,
+                9
+              ],
+              "actual_use": "온도·속도·가압의 여러 계획 조건에 대한 특성값을 모아 ANCOVA와 군집 분석을 수행했다.",
+              "limitation": "액계 NMC111/PVDF 연구이다. 실행 순서·무작위 배치나 추천 조건 버전 관리의 구체 설계까지 검증한 것은 아니다.",
+              "title": "Calendering of Li(Ni0.33Mn0.33Co0.33)O2-Based Cathodes: Analyzing the Link Between Process Parameters and Electrode Properties by Advanced Statistics",
+              "doi": "10.1002/batt.202000324",
+              "paper_url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/batt.202000324",
+              "source_sha256": "85d0c429d1894ebe8b63e4ed0053137c6e8d4a90066d74bd579f39cb199eb33c",
+              "pdf_repository_path": "../../../pdfs/P009_10.1002_batt.202000324.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "대표 조건·시작 확인",
+      "priority": 2,
+      "frequency": "작업 시작·재료 변경·별도 대표 조건",
+      "fields": [
+        "incoming_thickness",
+        "incoming_width",
+        "ambient",
+        "force_channel",
+        "roll_temp_actual_upper",
+        "roll_temp_actual_lower",
+        "rpm_actual_upper",
+        "rpm_actual_lower"
+      ],
+      "method": "투입 전 대표 두께/폭과 배치·구간, 화면에 있는 환경 표시값과 시각, 필요한 실측 화면 한 번. 없는 센서를 가정하지 않음",
+      "audit_links": [
+        {
+          "field_id": "incoming_thickness",
+          "label": "투입 전 위치별 두께",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P005",
+              "pdf_pages": [
+                2,
+                3
+              ],
+              "actual_use": "초기·압연 후 전극 두께와 면적당 무게를 측정하고 집전체 두께를 공제하여 코팅 밀도·공극률을 계산했다.",
+              "limitation": "PVDF/NMC 액계 전극 사례이다. 집전체 비압축 가정과 두께 오차를 언급하며 황화물 다층 구조에 그대로 쓸 수 없다.",
+              "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+              "doi": "10.1002/ente.202101033",
+              "paper_url": "https://d-nb.info/1251156231/34",
+              "source_sha256": "fdc991f900785ed60607ff149b474f8830430cef27882093eabc11830ca197a5",
+              "pdf_repository_path": "../../../pdfs/2022_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium_Ion_Battery_C_ente_202101033.pdf"
+            },
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "동일 전극의 압연 전후 두께·길이와 압연 힘을 측정하고 압축률·길이 증가율·힘/폭을 계산했다.",
+              "limitation": "액계 NMC 양극·흑연 음극이다. 황화물 건식이나 3세트 연속 운전의 중간 측정을 검증하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "incoming_width",
+          "label": "실제로 눌리는 전극 폭",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "동일 전극의 압연 전후 두께·길이와 압연 힘을 측정하고 압축률·길이 증가율·힘/폭을 계산했다.",
+              "limitation": "액계 NMC 양극·흑연 음극이다. 황화물 건식이나 3세트 연속 운전의 중간 측정을 검증하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                2,
+                3,
+                13
+              ],
+              "actual_use": "롤 힘/코팅 폭으로 정의한 선하중을 독립 공정 조건으로 바꾸어 구조·셀 결과를 비교했다.",
+              "limitation": "롤 힘·폭 정의가 맞아야 계산 가능하다. 유압·접촉 압력과 같지 않으며 현장 실제 힘 신호 존재는 미확인이다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "ambient",
+          "label": "장소별 온도·노점·분위기",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "분말 준비와 건식 성막은 질소/노점이 관리된 공간, 셀 조립은 Ar/H2O/O2 조건을 구분해 보고했다.",
+              "limitation": "고정 환경 조건이다. 외부 노점으로 실제 재료 수분량을 대체할 수 없고 논문 수치를 사용자 기준으로 지정할 수 없다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                12,
+                13
+              ],
+              "actual_use": "황화물 건식 전극의 드라이룸 노점, 건조·보관 조건과 전체 노출 시간을 보고했다.",
+              "limitation": "고정 공정 경계 조건이며 허용 노점·시간의 일반 기준을 검증한 것은 아니다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "force_channel",
+          "label": "센서에서 측정한 누르는 힘",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                2,
+                3,
+                13
+              ],
+              "actual_use": "힘/막 폭으로 정의한 선하중을 변경인자로 사용하고 힘 제어 모드로 성막했다.",
+              "limitation": "선하중의 효과 근거이며 센서 원신호·좌우 합산 방식과 사용자 장비의 힘 교정은 별도 확인이 필요하다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "동적 신호 장치로 압연 힘의 시계열을 수집하고 안정 구간 평균 및 폭으로 나눈 값을 압축률 모델에 사용했다.",
+              "limitation": "논문이 pressure라고 부르지만 F는 힘, F/폭은 선하중이다. 액계 전극이므로 황화물 건식 조건으로 숫자를 이전하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "roll_temp_actual_upper",
+          "label": "위 롤 표면 실제 온도",
+          "v4_disposition": "conditional",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                2,
+                5,
+                7
+              ],
+              "actual_use": "위 롤 가열 및 위·아래 가열 장비를 구분하고 롤 표면 온도를 실험 조건으로 바꾸어 힘·압축률·길이 변화를 비교했다.",
+              "limitation": "액계 전극 연구이다. 이 본문에서 표면 온도 센서 위치·교정·실제 시계열을 확인하지 못했으므로 사용자 표면 온도 실측 가능성을 보증하지 않는다. p5 서술에 방향 혼선이 있어 효과 크기/방향의 수치 전용은 하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                4,
+                13
+              ],
+              "actual_use": "황화물 건식 양극의 압연 온도와 선하중을 변화시켜 구조·성능을 비교했다.",
+              "limitation": "각 위·아래 롤 표면의 독립 실제 온도 계측 방법은 여기서 확인되지 않았다. 3세트 적용값은 별도 검증해야 한다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "roll_temp_actual_lower",
+          "label": "아래 롤 표면 실제 온도",
+          "v4_disposition": "conditional",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                2,
+                5,
+                7
+              ],
+              "actual_use": "위 롤 가열 및 위·아래 가열 장비를 구분하고 롤 표면 온도를 실험 조건으로 바꾸어 힘·압축률·길이 변화를 비교했다.",
+              "limitation": "액계 전극 연구이다. 이 본문에서 표면 온도 센서 위치·교정·실제 시계열을 확인하지 못했으므로 사용자 표면 온도 실측 가능성을 보증하지 않는다. p5 서술에 방향 혼선이 있어 효과 크기/방향의 수치 전용은 하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                4,
+                13
+              ],
+              "actual_use": "황화물 건식 양극의 압연 온도와 선하중을 변화시켜 구조·성능을 비교했다.",
+              "limitation": "각 위·아래 롤 표면의 독립 실제 온도 계측 방법은 여기서 확인되지 않았다. 3세트 적용값은 별도 검증해야 한다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "rpm_actual_upper",
+          "label": "위 롤 실제 회전수",
+          "v4_disposition": "conditional",
+          "evidence_class": "unverified",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "두 롤의 표면 속도로 정의한 전단비를 바꾸어 성막·면적당 무게를 조사했다. 원래 속도 단위는 m/min이다.",
+              "limitation": "회전수 rpm이나 재료의 독립 실측 이동 속도와 같은 값이 아니다. 두 롤 속도와 논문 전단비 정의를 보존해야 한다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "rpm_actual_lower",
+          "label": "아래 롤 실제 회전수",
+          "v4_disposition": "conditional",
+          "evidence_class": "unverified",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "두 롤의 표면 속도로 정의한 전단비를 바꾸어 성막·면적당 무게를 조사했다. 원래 속도 단위는 m/min이다.",
+              "limitation": "회전수 rpm이나 재료의 독립 실측 이동 속도와 같은 값이 아니다. 두 롤 속도와 논문 전단비 정의를 보존해야 한다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "확장 평가",
+      "priority": 2,
+      "frequency": "해당 분석/평가를 실제 수행할 때",
+      "fields": [
+        "incoming_mass",
+        "incoming_area",
+        "sample_mass_after",
+        "density_porosity",
+        "recovery_elongation",
+        "thickness_before_stage",
+        "thickness_later",
+        "electronic_conductivity",
+        "ionic_transport",
+        "cell_build",
+        "stack_pressure",
+        "test_protocol",
+        "cell_raw_curves",
+        "normalization_basis"
+      ],
+      "method": "밀도/공극률·압축·세트기여·기능평가 목적에 맞는 원자료를 추가. 시험을 선택하면 관련 통제조건도 함께 기록",
+      "audit_links": [
+        {
+          "field_id": "incoming_mass",
+          "label": "투입 전 샘플 무게",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P005",
+              "pdf_pages": [
+                2,
+                3
+              ],
+              "actual_use": "초기·압연 후 전극 두께와 면적당 무게를 측정하고 집전체 두께를 공제하여 코팅 밀도·공극률을 계산했다.",
+              "limitation": "PVDF/NMC 액계 전극 사례이다. 집전체 비압축 가정과 두께 오차를 언급하며 황화물 다층 구조에 그대로 쓸 수 없다.",
+              "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+              "doi": "10.1002/ente.202101033",
+              "paper_url": "https://d-nb.info/1251156231/34",
+              "source_sha256": "fdc991f900785ed60607ff149b474f8830430cef27882093eabc11830ca197a5",
+              "pdf_repository_path": "../../../pdfs/2022_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium_Ion_Battery_C_ente_202101033.pdf"
+            },
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "반복 펀칭한 전극의 두께와 질량을 측정해 활물질 로딩·코팅 두께·공극률을 계산하고 전단 비율·NMC 함량별로 비교했다.",
+              "limitation": "완성 전극의 샘플 측정이며 사용자 라인의 각 중간 지점에 센서가 있다는 근거는 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "incoming_area",
+          "label": "무게를 잰 샘플의 넓이",
+          "v4_disposition": "core",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "반복 펀칭한 전극의 두께와 질량을 측정해 활물질 로딩·코팅 두께·공극률을 계산하고 전단 비율·NMC 함량별로 비교했다.",
+              "limitation": "완성 전극의 샘플 측정이며 사용자 라인의 각 중간 지점에 센서가 있다는 근거는 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            },
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "동일 전극의 압연 전후 두께·길이와 압연 힘을 측정하고 압축률·길이 증가율·힘/폭을 계산했다.",
+              "limitation": "액계 NMC 양극·흑연 음극이다. 황화물 건식이나 3세트 연속 운전의 중간 측정을 검증하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "sample_mass_after",
+          "label": "압연 뒤 샘플 무게",
+          "v4_disposition": "core",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "반복 펀칭한 전극의 두께와 질량을 측정해 활물질 로딩·코팅 두께·공극률을 계산하고 전단 비율·NMC 함량별로 비교했다.",
+              "limitation": "완성 전극의 샘플 측정이며 사용자 라인의 각 중간 지점에 센서가 있다는 근거는 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                10
+              ],
+              "actual_use": "전극 질량과 두께에 기반한 공극률을 사용하고 무게 불균일·두께 오차에 따른 공극률 불확실성을 명시했다. SE 부피 비율과 이온 이동 지표를 비교했다.",
+              "limitation": "밀도·공극률만으로 CAM–SE 접촉이나 이온 이동을 대표하지 않는다. 출처가 다른 질량·면적·두께를 섞지 않는다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "density_porosity",
+          "label": "전극 밀도·빈 공간 비율",
+          "v4_disposition": "derived",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "반복 펀칭한 전극의 두께와 질량을 측정해 활물질 로딩·코팅 두께·공극률을 계산하고 전단 비율·NMC 함량별로 비교했다.",
+              "limitation": "완성 전극의 샘플 측정이며 사용자 라인의 각 중간 지점에 센서가 있다는 근거는 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            },
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                3,
+                10
+              ],
+              "actual_use": "전극 질량과 두께에 기반한 공극률을 사용하고 무게 불균일·두께 오차에 따른 공극률 불확실성을 명시했다. SE 부피 비율과 이온 이동 지표를 비교했다.",
+              "limitation": "밀도·공극률만으로 CAM–SE 접촉이나 이온 이동을 대표하지 않는다. 출처가 다른 질량·면적·두께를 섞지 않는다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P005",
+              "pdf_pages": [
+                2,
+                3
+              ],
+              "actual_use": "초기·압연 후 전극 두께와 면적당 무게를 측정하고 집전체 두께를 공제하여 코팅 밀도·공극률을 계산했다.",
+              "limitation": "PVDF/NMC 액계 전극 사례이다. 집전체 비압축 가정과 두께 오차를 언급하며 황화물 다층 구조에 그대로 쓸 수 없다.",
+              "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+              "doi": "10.1002/ente.202101033",
+              "paper_url": "https://d-nb.info/1251156231/34",
+              "source_sha256": "fdc991f900785ed60607ff149b474f8830430cef27882093eabc11830ca197a5",
+              "pdf_repository_path": "../../../pdfs/2022_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium_Ion_Battery_C_ente_202101033.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "recovery_elongation",
+          "label": "두께 회복·길이 늘어남",
+          "v4_disposition": "derived",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P005",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "별도의 직접 롤 간격 센서와 압연 직후 전극 두께로 빠른 탄성 회복을 추정했다.",
+              "limitation": "접촉부 롤 변형 때문에 직접 간격=하중 중 전극 두께 가정도 완벽하지 않다. 지연 후 회복이나 설정 간격 기반 계산과 다르다.",
+              "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+              "doi": "10.1002/ente.202101033",
+              "paper_url": "https://d-nb.info/1251156231/34",
+              "source_sha256": "fdc991f900785ed60607ff149b474f8830430cef27882093eabc11830ca197a5",
+              "pdf_repository_path": "../../../pdfs/2022_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium_Ion_Battery_C_ente_202101033.pdf"
+            },
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "동일 전극의 압연 전후 두께·길이와 압연 힘을 측정하고 압축률·길이 증가율·힘/폭을 계산했다.",
+              "limitation": "액계 NMC 양극·흑연 음극이다. 황화물 건식이나 3세트 연속 운전의 중간 측정을 검증하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "thickness_before_stage",
+          "label": "각 세트 직전 실제 두께",
+          "v4_disposition": "conditional",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P039",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "동일 전극의 압연 전후 두께·길이와 압연 힘을 측정하고 압축률·길이 증가율·힘/폭을 계산했다.",
+              "limitation": "액계 NMC 양극·흑연 음극이다. 황화물 건식이나 3세트 연속 운전의 중간 측정을 검증하지 않는다.",
+              "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+              "doi": "10.1016/j.est.2024.111521",
+              "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+              "source_sha256": "b25d6fc52c46def3ddffcec0f48c134218a67dfc5368c54184f3175fac1ed8c1",
+              "pdf_repository_path": "../../../pdfs/P039_10.1016_j.est.2024.111521.pdf"
+            },
+            {
+              "paper_id": "P005",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "별도의 직접 롤 간격 센서와 압연 직후 전극 두께로 빠른 탄성 회복을 추정했다.",
+              "limitation": "접촉부 롤 변형 때문에 직접 간격=하중 중 전극 두께 가정도 완벽하지 않다. 지연 후 회복이나 설정 간격 기반 계산과 다르다.",
+              "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+              "doi": "10.1002/ente.202101033",
+              "paper_url": "https://d-nb.info/1251156231/34",
+              "source_sha256": "fdc991f900785ed60607ff149b474f8830430cef27882093eabc11830ca197a5",
+              "pdf_repository_path": "../../../pdfs/2022_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium_Ion_Battery_C_ente_202101033.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "thickness_later",
+          "label": "정해진 시간이 지난 뒤 두께",
+          "v4_disposition": "conditional",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P005",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "별도의 직접 롤 간격 센서와 압연 직후 전극 두께로 빠른 탄성 회복을 추정했다.",
+              "limitation": "접촉부 롤 변형 때문에 직접 간격=하중 중 전극 두께 가정도 완벽하지 않다. 지연 후 회복이나 설정 간격 기반 계산과 다르다.",
+              "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+              "doi": "10.1002/ente.202101033",
+              "paper_url": "https://d-nb.info/1251156231/34",
+              "source_sha256": "fdc991f900785ed60607ff149b474f8830430cef27882093eabc11830ca197a5",
+              "pdf_repository_path": "../../../pdfs/2022_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium_Ion_Battery_C_ente_202101033.pdf"
+            },
+            {
+              "paper_id": "P047",
+              "pdf_pages": [
+                2,
+                8,
+                9
+              ],
+              "actual_use": "압연 후 장력이 걸린 정지 상태에서 3D 형상을 측정하고 절단 전 보관 시간도 표로 기록했다.",
+              "limitation": "두께 지연 회복의 정량 모델이 아니며 저장 시간과 형상 관계는 추가 연구가 필요하다고 명시한다.",
+              "title": "Influence of Electrode Corrugation after Calendering on the Geometry of Single Electrode Sheets in Battery Cell Production",
+              "doi": "10.1002/ente.202200870",
+              "paper_url": "https://d-nb.info/1279124849/34",
+              "source_sha256": "6159992aeac510bbedad401138550af3c5d7d9db39b3d1a91478b60fbec7007d",
+              "pdf_repository_path": "../../../pdfs/2023_Influence_of_Electrode_Corrugation_after_Calendering_on_the_Geometry_of_Single_Electr_ente_202200870.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "electronic_conductivity",
+          "label": "전자 전도 특성",
+          "v4_disposition": "research",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                14
+              ],
+              "actual_use": "가압한 steel/cathode/steel 셀에 DC 전압을 인가해 전자 저항과 유효 전자 전도도를 구했다. 접촉 문제 때문에 시험 압력을 조정했다.",
+              "limitation": "별도 후가압한 시편과 특정 접촉 조건의 측정이다. 압연 직후 시트의 무가압 전도도나 단순 4탐침 결과와 동일하지 않다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "ionic_transport",
+          "label": "이온 이동 특성",
+          "v4_disposition": "research",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                14
+              ],
+              "actual_use": "전자 차단 대칭 셀의 EIS를 TLM으로 적합해 이온 저항·유효 이온 전도도를 구하고 데이터 유효성을 점검했다.",
+              "limitation": "후가압·전극 구조·계면 기여·모델 가정에 좌우된다. 단일 EIS 저항을 곧바로 순수 이온 저항으로 해석할 수 없다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "cell_build",
+          "label": "셀 구성과 조립 이력",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ],
+              "actual_use": "양극·SE막·InLi 전극을 따로/함께 후가압한 셀을 정해진 구속압·온도·전압 범위·충방전 방법으로 평가하고 NCM 무게 기준 용량을 비교했다.",
+              "limitation": "후가압·InLi 상대전극·고정 시험 조건이 포함된 결과이다. Si–Gr+SE 풀셀과 롤 단독 성능 효과로 일반화할 수 없다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P138",
+              "pdf_pages": [
+                9,
+                10
+              ],
+              "actual_use": "황화물 전고체 셀 조립 가압과 시험 중 구속압을 구분하고 초기 충전 온도 경로를 바꾸어 후속 저온 성능을 비교했다.",
+              "limitation": "Ag–C 무음극·습식 시트 사례로 사용자 Si–Gr 건식 음극·압연 변수의 직접 검증이 아니다.",
+              "title": "Low-temperature operation of Ag–C based anodeless all-solid-state pouch cells",
+              "doi": "10.1038/s41467-026-79291-1",
+              "paper_url": "https://doi.org/10.1038/s41467-026-79291-1",
+              "source_sha256": "be6d43b984db5004f74d76afbf33165eb4ecff8b139e74f2f0e8be3928d9d0f0",
+              "pdf_repository_path": "../../../pdfs/P138_10.1038_s41467-026-79291-1.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "stack_pressure",
+          "label": "셀 시험 중 누르는 힘·압력",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ],
+              "actual_use": "양극·SE막·InLi 전극을 따로/함께 후가압한 셀을 정해진 구속압·온도·전압 범위·충방전 방법으로 평가하고 NCM 무게 기준 용량을 비교했다.",
+              "limitation": "후가압·InLi 상대전극·고정 시험 조건이 포함된 결과이다. Si–Gr+SE 풀셀과 롤 단독 성능 효과로 일반화할 수 없다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P138",
+              "pdf_pages": [
+                9,
+                10
+              ],
+              "actual_use": "황화물 전고체 셀 조립 가압과 시험 중 구속압을 구분하고 초기 충전 온도 경로를 바꾸어 후속 저온 성능을 비교했다.",
+              "limitation": "Ag–C 무음극·습식 시트 사례로 사용자 Si–Gr 건식 음극·압연 변수의 직접 검증이 아니다.",
+              "title": "Low-temperature operation of Ag–C based anodeless all-solid-state pouch cells",
+              "doi": "10.1038/s41467-026-79291-1",
+              "paper_url": "https://doi.org/10.1038/s41467-026-79291-1",
+              "source_sha256": "be6d43b984db5004f74d76afbf33165eb4ecff8b139e74f2f0e8be3928d9d0f0",
+              "pdf_repository_path": "../../../pdfs/P138_10.1038_s41467-026-79291-1.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "test_protocol",
+          "label": "셀 평가 방법",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ],
+              "actual_use": "양극·SE막·InLi 전극을 따로/함께 후가압한 셀을 정해진 구속압·온도·전압 범위·충방전 방법으로 평가하고 NCM 무게 기준 용량을 비교했다.",
+              "limitation": "후가압·InLi 상대전극·고정 시험 조건이 포함된 결과이다. Si–Gr+SE 풀셀과 롤 단독 성능 효과로 일반화할 수 없다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P138",
+              "pdf_pages": [
+                9,
+                10
+              ],
+              "actual_use": "황화물 전고체 셀 조립 가압과 시험 중 구속압을 구분하고 초기 충전 온도 경로를 바꾸어 후속 저온 성능을 비교했다.",
+              "limitation": "Ag–C 무음극·습식 시트 사례로 사용자 Si–Gr 건식 음극·압연 변수의 직접 검증이 아니다.",
+              "title": "Low-temperature operation of Ag–C based anodeless all-solid-state pouch cells",
+              "doi": "10.1038/s41467-026-79291-1",
+              "paper_url": "https://doi.org/10.1038/s41467-026-79291-1",
+              "source_sha256": "be6d43b984db5004f74d76afbf33165eb4ecff8b139e74f2f0e8be3928d9d0f0",
+              "pdf_repository_path": "../../../pdfs/P138_10.1038_s41467-026-79291-1.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "cell_raw_curves",
+          "label": "용량·저항의 원래 시험 기록",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ],
+              "actual_use": "양극·SE막·InLi 전극을 따로/함께 후가압한 셀을 정해진 구속압·온도·전압 범위·충방전 방법으로 평가하고 NCM 무게 기준 용량을 비교했다.",
+              "limitation": "후가압·InLi 상대전극·고정 시험 조건이 포함된 결과이다. Si–Gr+SE 풀셀과 롤 단독 성능 효과로 일반화할 수 없다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "normalization_basis",
+          "label": "성능을 나눠 계산한 기준",
+          "v4_disposition": "conditional",
+          "evidence_class": "direct",
+          "source_anchors": [
+            {
+              "paper_id": "P017",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ],
+              "actual_use": "양극·SE막·InLi 전극을 따로/함께 후가압한 셀을 정해진 구속압·온도·전압 범위·충방전 방법으로 평가하고 NCM 무게 기준 용량을 비교했다.",
+              "limitation": "후가압·InLi 상대전극·고정 시험 조건이 포함된 결과이다. Si–Gr+SE 풀셀과 롤 단독 성능 효과로 일반화할 수 없다.",
+              "title": "Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries",
+              "doi": "10.1002/aenm.202506443",
+              "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+              "source_sha256": "15cf808c47bd6fef526aa4ed5bf56300e93ca6ae6dadb8c06c53fd487a4edb0b",
+              "pdf_repository_path": "../../../pdfs/P017_10.1002_aenm.202506443.pdf"
+            },
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "반복 펀칭한 전극의 두께와 질량을 측정해 활물질 로딩·코팅 두께·공극률을 계산하고 전단 비율·NMC 함량별로 비교했다.",
+              "limitation": "완성 전극의 샘플 측정이며 사용자 라인의 각 중간 지점에 센서가 있다는 근거는 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "연속 신호",
+      "priority": 3,
+      "frequency": "자동 수집 필요성 확인 뒤",
+      "fields": [
+        "sensor_map",
+        "log_config",
+        "encoder_mark",
+        "coordinate_transform",
+        "entry_exit_times",
+        "drive_torque",
+        "drive_current"
+      ],
+      "method": "현재 매 시험 수기 기록에서 제외. 장비 화면/파일 저장 가능성은 최초 점검으로 별도 관리",
+      "audit_links": [
+        {
+          "field_id": "sensor_map",
+          "label": "센서 위치와 신호 정의",
+          "v4_disposition": "master",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "설정된 속도·장력·롤 온도를 연속 저장하고 인라인 센서와 오프라인 결과를 재료 구간 표식으로 연결했다.",
+              "limitation": "기록 시스템 사용 근거이다. 모든 표시값이 독립 센서 실측값이라는 뜻은 아니다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            },
+            {
+              "paper_id": "P005",
+              "pdf_pages": [
+                2,
+                3,
+                4
+              ],
+              "actual_use": "롤 양 끝에 위·아래 위치 센서 4개를 추가하여 직접 롤 간격과 제어기 간접 간격을 비교하고 즉시 두께 회복을 계산했다.",
+              "limitation": "특수 계측을 추가한 액계 NMC622 실험이다. 센서 간격도 접촉부 롤 탄성 변형 때문에 하중 중 전극 두께와 완전히 같지 않다.",
+              "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+              "doi": "10.1002/ente.202101033",
+              "paper_url": "https://d-nb.info/1251156231/34",
+              "source_sha256": "fdc991f900785ed60607ff149b474f8830430cef27882093eabc11830ca197a5",
+              "pdf_repository_path": "../../../pdfs/2022_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium_Ion_Battery_C_ente_202101033.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "log_config",
+          "label": "장비 기록 주기와 시간 설정",
+          "v4_disposition": "master",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "설정된 속도·장력·롤 온도를 연속 저장하고 인라인 센서와 오프라인 결과를 재료 구간 표식으로 연결했다.",
+              "limitation": "기록 시스템 사용 근거이다. 모든 표시값이 독립 센서 실측값이라는 뜻은 아니다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "encoder_mark",
+          "label": "엔코더와 기준 표시",
+          "v4_disposition": "conditional",
+          "evidence_class": "transfer",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "집전체의 구간 표식과 스캐너를 이용하여 장비 데이터와 구간별 채취 시편을 연결했다.",
+              "limitation": "단일 압연기의 연속 전극 연구이다. 사용자 3세트의 시간지연·신장·미끄럼 보정은 별도 구현이 필요하다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "coordinate_transform",
+          "label": "세트 사이 좌표 연결 방법",
+          "v4_disposition": "master",
+          "evidence_class": "design_only",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "집전체의 구간 표식과 스캐너를 이용하여 장비 데이터와 구간별 채취 시편을 연결했다.",
+              "limitation": "단일 압연기의 연속 전극 연구이다. 사용자 3세트의 시간지연·신장·미끄럼 보정은 별도 구현이 필요하다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "entry_exit_times",
+          "label": "각 세트 진입·이탈 시각",
+          "v4_disposition": "core",
+          "evidence_class": "design_only",
+          "source_anchors": [
+            {
+              "paper_id": "P003",
+              "pdf_pages": [
+                3,
+                4
+              ],
+              "actual_use": "집전체의 구간 표식과 스캐너를 이용하여 장비 데이터와 구간별 채취 시편을 연결했다.",
+              "limitation": "단일 압연기의 연속 전극 연구이다. 사용자 3세트의 시간지연·신장·미끄럼 보정은 별도 구현이 필요하다.",
+              "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+              "doi": "10.1002/batt.202500133",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content",
+              "source_sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+              "pdf_repository_path": "../../../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "drive_torque",
+          "label": "구동 토크",
+          "v4_disposition": "conditional",
+          "evidence_class": "unverified",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "성막 불가능 조건을 과도한 구동 토크에 따른 torque break 정지로 표시했다.",
+              "limitation": "정지 현상 보고이며 토크·전류의 연속 측정값과 품질 예측 유용성을 검증한 것은 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        },
+        {
+          "field_id": "drive_current",
+          "label": "구동 전류",
+          "v4_disposition": "conditional",
+          "evidence_class": "unverified",
+          "source_anchors": [
+            {
+              "paper_id": "P025",
+              "pdf_pages": [
+                4
+              ],
+              "actual_use": "성막 불가능 조건을 과도한 구동 토크에 따른 torque break 정지로 표시했다.",
+              "limitation": "정지 현상 보고이며 토크·전류의 연속 측정값과 품질 예측 유용성을 검증한 것은 아니다.",
+              "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+              "doi": "10.1016/j.est.2025.118172",
+              "paper_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content",
+              "source_sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+              "pdf_repository_path": "../../../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unlisted_fields": "삭제/무효 판정이 아니라 v4 상세 설계에 유지; 수기 시작표에는 강제하지 않음",
+  "independent_review_changes": [
+    "중요도와 기록 빈도 분리",
+    "정상 시험 반복 입력만 6칸이라고 한정",
+    "재료 번호를 제조 배치·원래 시트/롤에 연결",
+    "두께3점은 독립 반복시험이 아님",
+    "정상 상태를 설정 검증·성능 합격으로 해석하지 않음",
+    "대표 투입 두께로 개별 압축률을 계산하지 않음",
+    "관찰한 세트를 발생 세트로 단정하지 않음",
+    "환경 무로그를 일정 환경으로 가정하지 않음",
+    "기존 조건 덮어쓰기 대신 새 조건 번호"
+  ]
+}

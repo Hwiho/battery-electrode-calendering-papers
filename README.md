@@ -10,14 +10,16 @@
 
 ## 최신 Rollpress AX / DX 연구 결과
 
-**서로 다른 롤 세트 3개**를 기준으로, 기존 124개 기록 항목의 문헌 사용·실험 기록 가능성·분석 활용을 다시 검토하고 **Swiss + Carbon 형식의 목차·실제 기록표**로 정리했습니다.
+**자동화가 없는 현재 상황**에 맞춰 섹션별 우선순위와 수기 시작 양식을 v5로 개정했습니다. 장비는 서로 다른 롤 세트 3개를 순서대로 통과합니다.
 
-- [최신 v4 검토 결과와 사용 안내](research/2026-12-01/rollpress-dx-swiss-carbon-v4/README.md)
-- [회의용 PDF · 10쪽](research/2026-12-01/rollpress-dx-swiss-carbon-v4/Rollpress_DX_SwissCarbon_v4.pdf) · [실제 입력용 엑셀](research/2026-12-01/rollpress-dx-swiss-carbon-v4/Rollpress_DX_SwissCarbon_v4.xlsx)
-- [124항목별 근거·기록 방법·실제 쓰임](research/2026-12-01/rollpress-dx-swiss-carbon-v4/PARAMETER_AUDIT_v4.txt)
+- [최신 v5 · 수기 기록과 우선순위](research/2026-12-01/rollpress-dx-manual-v5/README.md)
+- [회의용 PDF · 6쪽](research/2026-12-01/rollpress-dx-manual-v5/Rollpress_DX_Manual_v5.pdf) · [수기 입력 엑셀 · 5시트](research/2026-12-01/rollpress-dx-manual-v5/Rollpress_DX_Manual_v5.xlsx)
+- [보존된 v4 · 124항목별 문헌 근거](research/2026-12-01/rollpress-dx-swiss-carbon-v4/PARAMETER_AUDIT_v4.txt)
 - [전체 연구 기록과 이전 버전](research/2026-12-01/README.md)
 
-직접 근거 35 / 전이 근거 40 / 기록 설계 37 / 이번 미확인 12개입니다. 문헌에서 사용한 사실과 현재 장비에서 기록 가능·사용 중인지는 구분합니다. 실제 신호·실험 데이터가 없어 현장 사용 여부와 변수 중요도는 아직 미확인입니다. 보유 74편의 기존 변수 중심 검토를 재사용하고 관련 원문을 재대조했으며, 모든 도표·수치 전수 검증을 뜻하지 않습니다. 이전 v2·v3와 원본 PDF는 보존했습니다.
+재료·조건·측정법은 최초/변경 시 한 번 등록하고, 같은 조건의 정상 시험은 시편 번호·두께 3점·외관/진행 상태의 반복 입력 6칸으로 시작합니다. 사전 등록과 이상 메모는 별도입니다. 3점과 우선순위는 수기 운영 제안이며 검증된 필수 표준·통계적 변수 중요도가 아닙니다. 기존 5쪽의 자동 신호/파일 표는 최초 장비 확인으로 옮겼습니다.
+
+기존 74편의 변수 중심 검토와 v4의 124항목 근거는 보존했습니다. 이번 개정은 수기 운영 범위 조정이며 새 원문 전수 검토가 아닙니다. 실제 센서·표시값·작성시간·예측 중요도는 아직 확인이 필요합니다.
 
 ## 이용 방법
 
