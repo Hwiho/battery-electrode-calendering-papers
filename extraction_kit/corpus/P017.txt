@@ -1,0 +1,1704 @@
+[PDF PAGE 1]
+Advanced Energy Materials
+www.advenergymat.de
+RESEARCH ARTICLE
+Impact of Extrusion and Direct Calendering on Dry-Coated
+Cathodes for Sulfidic All-Solid-State Batteries
+Michael Wolf1,2 Benjamin vom Hau2 Rebecca Wilhelm3 Matti M. Kaye2 Aaron Stoeckle2
+Johannes Kriegler2 Florian Schmidt2 Stefan Stojcevic2 Korbinian Huber2 Simon Lux1,4
+1
+Institute of Business Administration At the Department of Chemistry and Pharmacy, University of Münster, Münster, Germany 2BMW Group, München,
+Germany 3Technical University of Munich, TUM School of Natural Sciences, Department of Chemistry and Catalysis Research Center, Chair of Technical
+Electrochemistry, Garching, Germany 4Fraunhofer Research Institution For Battery Cell Production (FFB), Münster, Germany
+Correspondence: Simon Lux (simon.lux@ffb.fraunhofer.de)
+Received: 13 November 2025 Revised: 19 December 2025 Accepted: 8 January 2026
+Keywords: all-solid-state battery | cathode | extruder | calender | solvent-free | symmetric cell | argyrodite Li6PS5Cl
+ABSTRACT
+This study presents a novel dry-coating process for the scalable production of sulfidic ASSB cathodes within a dry room
+environment. Composite powders, consisting of 82.0 wt% NCM85 and 0.5 wt% PTFE, are mixed and fibrillated using a twin￾screw extruder. Dry-coated cathode films are manufactured using a two-roll calender through a single high-shear calendering
+step. The study explores the impact of processing parameters on the morphology of electrodes and cell performance. Furthermore,
+the findings are compared to a slurry reference. Increasing the process temperature and reducing the line load enhances PTFE
+fibrillation and mitigates CAM particle cracking. These adjustments improve electrode homogeneity, density, and CAM–SE
+interface contact. The improvements are attributed to the deformation of LPSCl particles under shear stress, especially at higher
+temperatures. XPS analysis reveals temperature-driven degradation of LPSCl, forming Li2S. Despite lower electronic conductivity,
+dry-coated cathodes exhibit superior ionic conductivity compared to the slurry reference. Single-layer pouch cells with dry￾coated cathodes demonstrate enhanced initial capacity, ICE, and discharge rate capability. Optimal performance is achieved
+with electrodes produced with high extrusion temperature (100◦C), medium calender temperature (60◦C), and low line load
+(50 N mm−1
+).
+1 Introduction
+To counteract the worldwide temperature-rise due to anthro￾pogenic green-house gas emissions, a global aspiration is needed
+to pursue decarbonization in all sectors, including energy, food
+industry and transport. A transition to battery electric vehicles
+(BEVs) is envisioned to reduce these CO2 emissions. While BEVs
+already reached a market share of over 20% in the European
+Union in 2023 [1], the current lithium-ion battery (LIB) technol￾ogy faces several challenges such as high cost, limited lifetime
+and insufficient energy density as well as a high carbon footprint
+during production [2–4].
+All-solid-state batteries (ASSB) that promise to enable lithium
+metal anodes could significantly improve the gravimetric and
+volumetric energy densities [5]. Instead of a porous separator
+filled with liquid electrolyte, ASSBs use a separator made of
+solid electrolyte (SE) to electrically separate the half-cells while
+maintaining their ionic connection. SEs are typically divided
+into three major material classes: polymers, oxides, and sulfides
+[5]. The latter promises the highest ionic conductivities at room
+temperature and good interfacial contact due to its ductility
+[6], potentially avoiding the high-temperature sintering that is
+necessary for oxides [5]. Although sulfidic SEs have a narrow
+electrochemical stability window typically between 1.7 and 2.3 V
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly
+cited.
+© 2026 The Author(s). Advanced Energy Materials published by Wiley-VCH GmbH
+Advanced Energy Materials, 2026; 16:e06443
+https://doi.org/10.1002/aenm.202506443
+1 of 18
+
+[PDF PAGE 2]
+vs. Li/Li+ [7], the chlorine-based argyrodite Li6PS5Cl (LPSCl)
+has become a promising candidate for commercial applications,
+amongst other factors, due to its cost-effective precursors (Li2S,
+P2S5, LiCl) [5].
+Conventional wet-chemical electrode production typically
+involves toxic solvents and high energy demand for solvent
+drying and recovery [8, 9] Moreover, losses in ionic conductivity
+are observed when exposing sulfidic SEs to solvents, such as
+toluene or isobutyl isobutyrate during slurry coating [10, 11].
+Thus, the development of solvent-free processes aims to establish
+a more efficient and sustainable battery production while also
+enhancing the ASSB properties. Since Maxwell Technologies
+patented their dry battery electrode fabrication process [12–14]
+the patent landscape on dry coating techniques has grown
+substantially [15–18]. Particularly, the approach based on direct
+calendering seems promising [19], as Tesla has demonstrated
+its successful scalability [20]. In contrast to conventional LIB
+electrodes, the Maxwell process utilizes polytetrafluoroethylene
+(PTFE) as a binder that forms a fibril network under shear stress
+applied during mixing and calendering [21, 22]. An improved
+cell performance based on high electrode loadings, low binder
+contents, and a reduced ionic tortuosity compared to slurry
+coating were demonstrated [9, 22, 23].
+Therefore, dry coating and sulfidic ASSBs are a compelling
+match, since solvent-induced SE degradation is omitted. It has
+been demonstrated that LPSCl-based ASSBs can be produced
+in dry room atmosphere while maintaining their high ionic
+conductivity, despite the potential degradation formation of H2S
+[24, 25] Moreover, low binder shares and a reduced coverage of
+CAM and SE particles by insulating polymer binders due to the
+point-to-point contacts of PTFE fibrils can lower the interfacial
+impedance [9, 26]. Especially for composite cathodes, the ionic
+conductivity has been described as the main bottleneck for cell
+performance [10, 27]. Tan et al. and Lee et al. emphasize that
+the high shear forces applied during dry coating are particularly
+beneficial due to the ductile deformation of the SE, which enables
+lower porosities and a well contacted CAM-SE interface [26, 28].
+That can pave the way for high areal capacities (≥6 mAh cm−2)
+while maintaining a good rate capability of ASSB cells [9, 28–
+30]. Recent developments demonstrate successful dry processing
+of sulfidic solid-state battery electrodes and separators [31–35].
+Currently, solvent-free ASSB manufacturing is being researched
+not only with lab-scale equipment [29, 36, 27], but also by
+established cell manufacturers such as LG Energy Solution [37],
+Samsung SDI [38], Factorial Energy [39], and Sakuu [40].
+This work demonstrates a scalable dry coating process of cathodes
+for sulfidic ASSBs via continuous extruder mixing and direct
+calendering. Based on dry cathodes with a high CAM share
+of 82.0 wt% and a low binder share of 0.5 wt% PTFE, the
+influence of temperature during mixing and calendering as well
+as different calendering line loads (LL) (force over coating width)
+on the microstructure and cell performance were systematically
+investigated. Moreover, the calender shear rate (ratio of asym￾metric roller speeds) was manipulated to achieve a constant
+areal capacity of 3.2 mAh cm−2. This electrode loading was
+selected as a balance between high-power and high-energy cell
+designs. To detect process-property relationships, the electrodes
+were analyzed thoroughly. The electrode microstructure was
+characterized by top-view and cross-sectional scanning electron
+microscope (SEM) imaging, coupled with energy-dispersive x￾ray spectroscopy (EDX). Furthermore, the electronic (σel) and
+ionic (σion) conductivities of each electrode configuration were
+determined by symmetric ion-blocking and electron-blocking cell
+setups, respectively. In addition, an ionic tortuosity factor was
+derived based on the ratio of pristine LPSCl conductivity and
+the cathode conductivity, considering the porosity of individual
+cathode samples. X-ray photoelectron spectroscopy (XPS) is used
+to monitor surface-related changes in the composition of CAM
+and SE after various productions steps. The findings on cathode
+conductivity and morphology were electrochemically evaluated
+by fabricating and testing single-layer pouch cells with InLi
+anodes. All properties are compared to a state-of-the art slurry
+reference throughout the work.
+2 Results and Discussion
+The following discussion examines how dry‑processing param￾eters affect morphology, microstructure, and electrochemical
+performance, and compares the results with a solvent‑processed
+reference cathode. For the sake of comparison, the disparity of
+dry and slurry coatings in binder type (PTFE; PIB) and fraction
+(0.5 wt%; 4.0 wt%) and possible implications are elaborated. In
+literature, solvent-based coatings of sulfidic composite cathodes
+often use a binder content of 5 wt% [41–43]. The binder share
+depends on several factors. In slurry coatings the dissolved
+binder coats the surface of CAM and SE particles, compared
+to point-to-point contacts of PTFE fibrils in the dry coating
+[26, 44]. According to Lu et al., fibrillated PTFE offers a 10–20
+times higher specific surface area than surface coating binder,
+which increases binding capability and thus reduces the binder
+required in dry processing [9]. Typically, when small particles
+are used in related studies for sulfide-based slurry coatings such
+binder fractions are applied as a compromise between mechanical
+robustness to handle the sheets and high ionic conductivities
+[45]. In this study, using small CAM (D50 = 3.8 μm) and SE
+particle sizes, a mechanically intact sheet was achieved with a
+binder fraction of 4.0 wt%. Control groups with lower binder
+contents (i.e. 0.5–3.0 wt% PIB) could not be manufactured due
+to insufficient mechanical robustness and handling limitations.
+To address comparability, the composite materials, the CAM:SE
+ratio, and the electrode loading were kept constant for both
+coating techniques.
+2.1 Electrode Manufacturing and Morphology
+The dry-coated cathodes, with an areal capacity of 3.2 mAh cm−2,
+are fabricated by an extruder-based mixing and calender-based
+coating process. The process temperatures and calender line load
+were varied to investigate their impact on the electrode mor￾phology and electrochemical performance. Table 1 summarizes
+the variations in parameters applied to different configurations
+of dry-processed electrodes. The standard dry process param￾eters were adapted from previous studies on manufacturing
+dry-processed lithium-ion battery electrodes.
+Initially, all components are uniformly blended in a planetary
+mixer (s. Figure 1a). SE and conductive additive (CA) are first
+2 of 18 Advanced Energy Materials, 2026
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 3]
+TABLE 1 Overview of process parameter variations for dry coating of cathodes. The varied parameters compared to the baseline process are marked
+in bold.
+Process Parameter Abbreviation
+Extruder
+Temperature [◦C]
+Calender Line Load
+[N mm−1]
+Calender Temperature
+[◦C]
+Standard Dry-Coating
+Process
+Baseline 100 100 60
+Extruder Temperature Extr40 40 100 60
+Extr60 60 100 60
+Calender Line Load (LL) LowLL 100 50 60
+HighLL 100 188 60
+Calender Temperature Cal40 100 100 40
+Cal100 100 100 100
+added to the CAM and mixed with high intensity to ensure
+their deagglomeration (s. Figure 1d). 0.5 wt% PTFE binder is
+added last and mixed at moderate conditions to ensure an
+even distribution without initiating fibrillation. The next step
+is extruder mixing, where temperature-driven effects on PTFE
+fibrillation and possible SE degradation are assessed by testing
+different temperatures.
+Because literature on dry processing of sulfidic composite cath￾odes is limited, parameters were mostly derived from LIB
+dry‑coating studies. This seems reasonable since those conditions
+support PTFE fibrillation. Although PTFE fibrillation in electrode
+composites was demonstrated at a wide temperature range 25–
+210◦C, this does not guarantee proper electrode films [44, 46].
+In this temperature region PTFE undergoes crystalline phase
+transformations that favor fibrillation [47]. The most promising
+results were achieved between 80–120◦C[23, 44, 46, 48, 49].
+Likely because it is closer to the α-relaxation, or glass-transition
+temperature, of PTFE, which also promotes fibrillation [47, 46].
+However, sulfidic ASSB cathodes contain moisture sensitive
+SE, which can deteriorate quicker in dry room atmosphere at
+elevated temperatures [25]. In this regard, lower dry processing
+temperatures are preferred. Due to limitations in powder shear
+behavior, the target electrode loading was not achievable at room
+temperature. With that in mind, 40◦C and 100◦C were selected
+as the lower and upper temperature limit, respectively. In the
+extruder, high shear forces combined with elevated temperatures
+facilitate the formation of cohesive powder granules (s. Figure 1b).
+Figure 1e displays the microstructure, where PTFE fibrils are
+interwoven throughout the composite particles. The extruder
+must supply enough mechanical and thermal energy to form a
+consistent fibril network [44]. The screw configuration consists
+of a sequence of conveying and kneading elements. The latter
+generate strong shear forces acting on the powder. The intensity
+of the kneading elements can be adjusted by varying their number
+and displacement angle (30◦, 60◦, 90◦)[50, 51]. While keeping the
+feed rate and screw configuration constant, the screw speed has
+been adjusted upon temperature variations to maintain a constant
+torque level. This process window is very narrow because low
+speeds cause screw clogging, while high speeds reduce torque,
+hindering effective kneading and fibrillation. For low extruder
+temperatures (Extr40), a screw speed of 220 rpm was needed,
+whereas only 170 rpm were required at higher temperatures
+(Extr100). While we observed an increase in screw speed at a
+constant torque, Huber et al. reported an increase in torque at
+constant screw speed when lowering the extrusion temperature
+from 210◦C to 25◦C for dry-coated LIB cathodes. Both effects lead
+to a higher specific mechanical energy input into the powder [44].
+The reduction of the screw speed at higher temperatures indicates
+an improved shear behavior of the composite powder. Elevated
+temperatures ease the shearing of polymer binders and lower
+particle–particle friction [21, 52, 53]. In fact, the low extruder tem￾perature of 40◦C led to unfibrillated PTFE agglomerates and NCM
+particle cracking (s. Figure S1). Thus, even when combined with
+soft SE material that normally reduces mechanical stress on hard
+materials, CAM particle cracking can occur. This is attributed
+to the higher elasticity of LPSCl, which has a Young’s modulus
+of approximately 10–30 GPa [54], compared to 100–200 GPa of
+NCM [55]. For LIB dry battery electrodes, Huber et al. observed
+severe cracking of polycrystalline NCM particles at a similarly
+low extruder temperature of 25◦C[44]. Moreover, Embleton et al.
+highlighted that unfibrillated PTFE agglomerates, resulting from
+insufficient mixing, can increase particle cracking during calen￾dering. Enhanced PTFE fibrillation is achieved at higher extruder
+temperatures ∼ 100◦C.
+During film formation via direct calendering, asymmetric roller
+speeds generate high shear forces in the roller gap. Depending
+on the set shear rate s (Equation S4), the film thickness of the
+cathode and the desired loading can be controlled (s. Figure 1i).
+An exemplary dry-coated electrode film with the characteristic
+fibril network is shown in Figure 1c,f, respectively. After the
+calendaring process, the baseline dry-coated electrodes exhibit an
+average porosity of 20.2 ± 2.4%. It must be noted that the porosity
+calculation includes substantial error margins due to electrode
+weight inhomogeneity and thickness measurement uncertainty
+(∼2 μm). These caused a Gaussian uncertainty propagation of
+all porosities between 1.5 % and 2.5 % (excl. standard deviation).
+To study the effect of temperature variation of the calender
+rollers, the extrusion temperature was kept at 100◦C. Analogous
+to extrusion, the calender temperatures 40◦C, 60◦C, and 100◦C
+were selected to assess their effects on fibrillation and potential SE
+degradation. Calendering at a low temperature (Cal40) resulted in
+cohesive cathode films, but NCM particle cracking was observed
+in SEM imaging (s. Figure S2). Additionally, these films appeared
+qualitatively more brittle and less adhesive to the CC, compared
+Advanced Energy Materials, 2026 3 of 18
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 4]
+Extruder
+Mixing & 
+Fibrillation
+Calender
+a) b) c)
+≈10 cm
+5 μm
+f)
+5 μm
+e)
+5 μm
+k) Dry, high LL
+5 µm
+5 μm
+j) Dry, low LL
+v2 v1
+Coating
+v1 < v2
+2 μm
+d)
+g) i) h) 
+0 10 20 30 40 50
+0
+100
+200
+300
+40 °C
+60 °C
+100 °C
+0 10 20 30 40 50
+0
+100
+200
+300
+Gap [µm]
+Time [s]
+Low
+Medium
+High
+Calender Line Load
+0 10 20 30 40 50
+0
+100
+200
+300
+60 % 75 %
+70 % 90 %
+Gap [µm]
+Time [s]
+Calender Temperature
+Gap [µm]
+Time [s]
+Calender Shear Rate
+FIGURE 1 Pictures and respective SEM images of a composite powder premix (a,d), fibrillated powder granules after the twin-screw extrusion
+(b,e), and dry-coated cathode films obtained via direct calendering (c,f). The illustrations are not drawn to scale. Calender gap width variation over time
+during the formation of dry electrode films, at varying roller temperature (g), line load (h), and shear rate (i) at otherwise identical parameters. Surface
+SEM images of dry electrodes formed under lowLL (j) and highLL (k), indicating the degree of NCM particle cracking by red circles (back scattered
+electron mode). NCM particles appear as bright spheres, while SE phase and carbon-binder domain are represented by darker and shaded areas.
+to higher calendering temperatures (Cal60, Cal100). Higher
+temperatures may promote the stretching and alignment of PTFE
+fibrils, enhancing the mechanical stability of the electrode film.
+Figure 1g,h depicts the change in calender gap width over time
+during the film formation. The gap width roughly reflects the film
+thickness and indicates the ease of powder shearing, resulting
+in thinner and more uniform coatings [53]. However, the film
+formation can only be validated within a limited time frame,
+as the film length is constrained by the circumference of the
+rollers. Once the rollers start turning, it takes approximately 5 s
+from the powder entering the gap to flow steadily through the
+calender. At higher roller temperatures (Cal60, Cal100), the films
+show fewer fluctuations compared to 40◦C. Moreover, at 100◦C,
+the film becomes again thinner than at 60◦C (s. Figure 1g). This
+trend agrees with the correlation between higher temperatures
+and improved shear behavior described in literature [28, 52].
+Furthermore, the calender line load was varied to investigate
+the occurrence of potential CAM particle cracking. The range
+of line load was derived from literature and further constrained
+for the employed material system [23, 44, 48, 53]. The limits
+of 50 N mm−1 and 188 N mm−1 were chosen based on powder
+shear behavior constraints to reach the target electrode loading.
+Figure 1h shows a comparison of different calender line loads
+with a clear trend of decreasing thickness with increasing line
+4 of 18 Advanced Energy Materials, 2026
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 5]
+10 μm
+b) Slurry
+f) Slurry S-signal
+10 μm
+e) Dry S-signal
+10 μm
+Primer
+Al CC
+Primer
+Al CC
+10 μm
+c) Dry C-signal
+10 μm
+a) Dry
+20 μm
+d) Slurry C-signal
+FIGURE 2 SEM images and EDX measurements of cross-sections of baseline dry-coated cathode (a,c,e) (extruder 100◦C, medium line load,
+calender 60◦C) and slurry-coated reference (b,d,f). The depicted electrodes were compacted using a uniaxial press at 800 MPa. The carbon signal (C)
+represents the carbon-binder domain and the sulfur signal (S) in the LPSCl (SE) phase.
+load, which is intuitive. Moreover, electrodes formed at high line
+loads led to severe particle cracking in contrast to low line loads (s.
+Figure 1j,k). A large scale overview is provided in Figure S7. Low
+line loads reduce internal friction within the powder bulk and
+enhance its shear behavior, whereas high line loads increase com￾paction, potentially leading to particle cracking [53]. Cracking
+of polycrystalline NCM particles during a similar calender-based
+dry process was observed in several studies, especially at high line
+loads [23, 52].
+To gain further insights into the cathode microstructure, elec￾trode cross-sections were characterized using SEM and EDX. This
+analysis evaluated the coating homogeneity and the interfaces
+among CAM, SE, carbon-binder domain (CBD), and toward
+the CC. The findings on the baseline dry-coated cathode are
+compared to a slurry-coated reference. Both coating techniques,
+dry and slurry, show a firm connection of the coating to the
+primer layer of the CC (s. Figure 2a,b). The CBD is reflected by
+the carbon signal and describes the distribution of the CA and
+polymer binder. Carbon agglomerates are visible in the slurry
+cathode (s. Figure 2d). These agglomerates mainly consist of
+CA appearing as black clusters in Figure 2b. The SE phase is
+indicated by the sulfur signal, highlighting LPSCl agglomerates
+in the slurry-coated cathode (s. Figure 2f).
+In contrast, the dry cathode exhibits a highly homogeneous
+distribution of all phases (s. Figure 2a,c,e). The fluorine signal
+reflects the PTFE binder. PTFE agglomerates resulting from low
+extruder temperatures (Extr40) are visible in Figure S3a and agree
+with the earlier mentioned agglomerates found on the surface
+(s. Figure S1). In contrast, electrodes formed by high extruder
+temperatures (Extr100) show a uniform distribution of PTFE (s.
+Figure S3b). The deagglomeration and homogenization of the CA
+and the binder primarily occurs during mixing [23]. This process
+is crucial for maximizing binding capabilities while minimizing
+insulating properties [38, 39].
+Further differences in particle morphology become evident when
+comparing the CAM–SE interface in more detail in Figure 3.
+Although both electrodes in Figure 3a,b were compacted by
+uniaxial pressing, the dry-coated cathode shows a dense layer
+with close contact between CAM particles and the surrounding
+SE, as highlighted by the red arrows. The CAM–SE interface
+of the slurry-coated electrode appears less dense, with more
+Advanced Energy Materials, 2026 5 of 18
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 6]
+1 μm
+a) Dry 
+1 μm
+b) Slurry 
+2 μm
+d) Slurry 
+1 μm
+c) Dry 
+FIGURE 3 Cross-section and surface SEM images of the baseline dry cathode (a,c) (Extruder 100◦C, medium LL, Calender 60◦C) and slurry-coated
+reference (b, d). The depicted electrodes were compacted using a uniaxial press at 800 MPa. Dry cathode: red arrows show firm NCM (bright particles)
+coverage by LPSCl (dark areas). Slurry cathode: red arrows indicate voids between LPSCL and NCM or uncovered NCM surfaces.
+voids in between. The difference in CAM–SE interfaces can be
+better understood by examining the top-view SEM images in
+Figure 3c,d. A large scale overview is provided in Figure S8. The
+CAM particles in the slurry-coated electrode appear similar to
+the pristine material (s. Figure S6). In contrast, the surface of the
+CAM particles in the dry-coated electrode seems largely covered
+by an additional phase. It is assumed that the ductile sulfidic
+SE LPSCl plastically deforms during the high-shear dry coating
+process, coating parts of the CAM surface. This is consistent with
+the findings of Tan et al. [28]. and Lee et al. who attribute the
+plastic deformation of LPSCl to the shear stress applied during
+dry processing [26]. When comparing the electrode specifications
+in Table S1, the calculated porosities give a different impression,
+with the slurry-coated electrode showing porosities 5–10 % lower
+than those of dry-coated electrodes. However, since dry and
+slurry coatings use different binders and the calculations depend
+on material properties, a direct comparison is not practical.
+Regarding electrode density, which is independent of material
+properties, the dry-coated cathode achieves higher values.
+It can be concluded that dry processing at higher temperatures
+and a lower calender line load are beneficial for the shear
+behavior of the powder, avoiding NCM particle cracking, and
+achieving uniform PTFE fibrillation. Moreover, dry-coated cath￾odes show an improved homogeneity and a more connected
+CAM–SE interface due to the ductility of SE particles.
+2.2 Electronic and Ionic Conductivity
+The electronic conductivity of the cathodes was measured to
+characterize their short- and long-range conduction pathways.
+Figure 4a–c shows the results of the DC-polarization measure￾ments for the different dry-coated cathodes and the slurry-coated
+reference. Despite the slurry-coated cathode containing eight
+times more insulating binder, clearly surpasses the σel of all dry￾coated cathodes. Figure 2a,b shows that both dry and slurry
+coatings have close interfaces with the CC, suggesting that
+differences in contact resistance are insignificant. The carbon
+agglomerates seen in the slurry-coated cathode in Figure 2d might
+improve the long-range electronic conductivity in the cathode.
+In contrast, intense shear during dry mixing can break down
+the aggregated morphology of the CA and thereby hinder the
+development of a continuous electronic network, even when
+the carbon appears well dispersed in Figure 2c. Moreover, a
+very fine carbon distribution enlarges the contact area between
+carbon and SE, which may accelerate oxidative interfacial reac￾tions upon charging and promote the formation of poorly ion
+conducting sulfur-containing species. This could be a secondary
+effect limiting the cell performance. The reduced electronic
+conductivity (and other effects) should not be interpreted as an
+intrinsic drawback of dry coating but requires careful selection of
+carbon materials and optimized mixing conditions. Furthermore,
+it should be considered that the SE is electrically insulating,
+meaning its uniform distribution in the dry-coated electrode may
+further impede electron transport (s. Figure 2e). All dry-coated
+cathodes in Figure 4 show a similar level of electronic conduc￾tivity, mostly within the error range. In Figure 4a, increasing the
+extruder temperature leads to higher electronic conductivity. The
+value roughly doubles between 40◦C and 100◦C. The reason for
+this may be improved PTFE fibrillation, which allows enhanced
+electron transport. Lee et al. reported a similar negative impact of
+PTFE agglomerates on electronic conductivity in ASSB electrodes
+[56]. The variations in calender line load and temperature show
+6 of 18 Advanced Energy Materials, 2026
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 7]
+Slurry Dry
+100 °C
+Dry
+60 °C
+Dry
+40 °C
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+σelectronic,cathode [mS cm-1]
+Extruder Temperature
+Slurry Dry
+High
+Dry
+Medium
+Dry
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+σelectronic,cathode [mS cm-1]
+Calender Line Load
+Slurry Dry
+100 °C
+Dry
+60 °C
+Dry
+40 °C
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+σelectronic,cathode [mS cm-1]
+Calender Temperature
+a) b) c)
+FIGURE 4 Electronic conductivities of dry cathodes with the variations in extruder temperature (medium LL, Cal 60) (a), calender LL (Extr 100,
+Cal 60) (b), and calender temperature (Extr 100, medium LL) (c), all compared to the slurry reference. The measurements were conducted at 24 MPa
+stack pressure and 25◦C.
+a) c) b)
+d)
+Li+ LPSCl
+NCM
+Li flux flux + LPSCl
+PTFE agglomerate PTFE fibrils
+NCM
+Li+
+NCM
+LPSCl
+NCM cracking
+Slurry Dry
+40 °C
+Dry
+60 °C
+Dry
+100 °C
+0.00
+0.01
+0.02
+0.03
+0.04
+σionic,cathode [mS cm-1]
+Extruder Temperature
+Slurry Dry
+High
+Dry
+Medium
+Dry
+Low
+0.00
+0.01
+0.02
+0.03
+0.04
+σionic,cathode [mS cm-1]
+Calender Line Load
+Slurry Dry
+40 °C
+Dry
+60 °C
+Dry
+100 °C
+0.00
+0.01
+0.02
+0.03
+0.04
+σionic,cathode [mS cm-1]
+Calender Temperature
+flux
+FIGURE 5 Ionic conductivities measured at 12 MPa stack pressure and 25◦C of different cathode configurations: variations in extruder temperature
+(mediumLL, Cal60) (a), calender line load (Extr100, Cal60) (b), and calender temperature (Extr100, mediumLL) (c), all compared to the slurry reference.
+Schematic drawings (not to scale) of cathode microstructures (d): increase ionic tortuosity caused by PTFE agglomerates (left) and cracked CAM particles
+(right), compared to uniformly fibrillated PTFE and undamaged CAM particles (center).
+no clear trend, indicating that the calendering process do not
+significantly affect electronic conductivity (s. Figure 4b,c).
+In addition to electronic conductivity, the ionic conductivity
+of composite cathodes is a key parameter. To determine their
+ionic conductivity, a symmetric cell setup was used, featuring a
+cathode under electron-blocking conditions (s. Figure 8a). The
+modeling was performed using a transition-line model (TLM)
+as adopted from Minnmann et al. [57]. Impedance spectra with
+similar shapes to those found in the literature were observed
+(s. Figure 8b)[57, 58]. Ion diffusion in the cathode occurred at
+frequencies between 1 kHz and 1 Hz.
+Figure 5a–c shows an enhanced ionic conductivity for all dry
+cathodes compared to the slurry reference. Dry-coated cathodes
+achieve an ionic conductivity of up to 3.4×10−2 mS cm−1
+, while
+the slurry reference reaches 3.5×10−3 mS cm−1
+. In contrast, the
+dry-coated cathodes have roughly four times lower electronic
+conductivity than the slurry reference but show one magnitude
+higher ionic conductivity. The higher ionic conductivity of dry￾coated samples are likely connected to the uniform SE domain,
+the dense composite microstructure, the reduced binder content,
+and the prevention of solvent-induced LPSCl degradation due
+to dry coating. Similar to the uniform carbon distribution in
+the dry-coated cathode, a homogeneous SE distribution does
+not necessarily translate into efficient conductive pathways
+through the composite layer. Additionally, the reduced binder
+content and fibril morphology did not significantly improve the
+electronic conductivity of the dry-coated electrodes. Improved
+electrode density may also not be the primary factor, as some
+dry-coated electrodes exhibit lower density yet higher ionic
+conductivity compared to the slurry reference (s. Table S1).
+This suggests that the reduction in ionic conductivity from
+dry processing in a dry-room atmosphere may be less severe
+than the losses seen with solvent-based processing. The results
+are consistent with Emley et al., who also reported an order
+Advanced Energy Materials, 2026 7 of 18
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 8]
+of magnitude difference in ionic conductivity between dry
+and slurry coating [10]. Typically, ionic conductivity is the
+main bottleneck for the rate capability of sulfide-based ASSB
+cathodes [10, 56, 59].
+When comparing different dry cathodes, lower extruder tem￾peratures (Extr40, Extr60) result in a significant decrease in
+ionic conductivity (s. Figure 5a). One reason might be the
+PTFE agglomerates present in the electrode produced with the
+powder extruded at 40 ◦C (s. Figure S1). They can impede
+ion transport, as illustrated schematically in Figure 5d. An
+ion-pathway blocking effect of binder agglomerates has been
+reported before [56, 46, 60]. In addition, the dense packing
+of deformed SE particles, as observed in Figure 3a, might
+improve at higher temperatures (Extr100) [6]. When varying the
+calender line load, dry-coated electrodes showed a significant
+decrease in ionic conductivity with increasing line load (s.
+Figure 5b). It should be noted that the different line loads
+do not imply variations in electrode density, as all samples
+underwent the same uniaxial pressing prior to measurement.
+Calendering with high line loads caused severe cracking of
+secondary NCM particles, leading to scattered fragments as
+observed in Figure 1k. This can create additional voids, grain
+boundaries, and diffusion bottlenecks, increasing the ionic tor￾tuosity (τ), as schematically illustrated in Figure 5d. A reduction
+in ionic mobility by such microstructures was observed for
+dry-coated LIB cathodes [60]. Minnmann et al. described a
+similar mechanism in which small CAM particles can inter￾rupt ion pathways within the electrode, potentially lowering
+ionic conductivity [59]. Figure 5c shows that low temper￾atures during calendering (Cal40) also result in a reduced
+ionic conductivity compared to calendering at 60 ◦C (Cal60,
+standard settings). This reduction might also be attributed to
+fractured NCM particles (s. Figure S2). Such severe particle
+cracking was not observed at higher calender temperatures
+(Cal60, Cal100). Therefore, the decrease in ionic conductivity
+for films formed at roller temperatures of 100◦C, compared
+to the films formed at 60◦C, suggests a different underlying
+cause. Although studies have shown that sulfidic SEs can be
+stored in dry room conditions without compromising their ionic
+conductivity [24], higher temperatures might cause a hydrolysis
+(or other decomposition reactions), especially because the films
+need to be handled manually [61, 62]. During film formation
+on the roller, a relatively large surface area of the composite is
+exposed to the atmosphere. In contrast, granule formation in
+the extruder reduces the powder bulk surface area. Combined
+with a short residence time and the enclosed extruder barrel,
+this may help preserve ionic conductivity even at higher mixing
+temperatures.
+It can be concluded that the parameters of the dry process have an
+insignificant impact on electronic conductivity compared to the
+higher values observed in the slurry reference. The opposite trend
+was observed for ionic conductivity. The dry-coated electrode
+achieved the highest ionic conductivity under conditions of
+high extruder temperature, low line load, and medium calender
+temperature. While uniform PTFE fibrillation, a dense SE phase,
+and undamaged CAM particles are beneficial, a high calendering
+temperature of 100◦C reduces ionic conductivity.
+2.3 Surface-Related Changes of Cathodes During
+the Dry Process
+XPS analysis was used to monitor surface-related changes in
+the extruded and calendered materials to further investigate the
+CAM–SE interface and the potential degradation of SE. In the low
+binding energy (BE) scan of the pristine material in Figure 6a,
+two different Li phases on the NCM surface can be distinguished.
+These are intercalated lithium [63] at a BE of 54.0 eV, and lithium￾based surface species, at 55.2 eV. The latter comprises various
+species such as lithium carbonate and hydroxides [64], yet cannot
+be differentiated further due to their similar BE. Next to the Li 1s,
+the transition metals from the CAM can be observed in this BE
+window, and the NCM host structure appears to be fully layered
+according to the Ni 3p peak at 67 eV [63, 65]. After extrusion,
+the Ni 3p peak shape in Figure 6b,c has changed, indicating the
+formation of Ni2+ [65]. This apparent formation of an oxygen￾depleted phase is known to significantly increase impedance,
+which might explain the reduced electronic conductivity of the
+dry-coated electrodes [66].
+When comparing the same low binding energy region of extruded
+powders, there is a noticeable increase in the Li 1s signal
+in comparison to the transition metals (s. Figure 6b,c). Espe￾cially the Ni 3p is attenuated in comparison to the pristine
+NCM in Figure 6a. Here, the lithium signal mostly consists
+of LPSCl. To facilitate a semi-quantitative analysis, GL(30)
+fits are added to the transition metals to extract the areas
+of the respective core levels, without adding further physical
+meaning. Here, the Li 1s (surface + LPSCl) / Ni 3p ratio
+increases from 0.2 in the pristine state to 0.9 for Extr60,
+and to 1.2 for Extr100, indicating increased LPSCl coverage at
+higher extrusion temperatures. This could be explained due
+to the slightly lower storage modulus and higher loss mod￾ulus of LPSCl at 100◦C compared to 25◦C, as observed by
+Papakyriakou et al. [6]. Therefore, a more viscous behavior
+with the ability to undergo irreversible plastic deformation
+at higher temperatures could be assumed. When applying
+shear stress during extrusion and calendering, SE particles
+within the composite powder tend to deform more heavily
+at higher processing temperatures, covering the NCM particle
+surface. In contrast, the crystalline structure of NCM pro￾vides a higher hardness and deformation resistance [55]. The
+observations in Figure 3 corroborate the proposed coverage
+of NCM surface by LPSCl upon shearing as hypothesized by
+Lee et al. [26].
+The S 2p spectrum of pristine argyrodites mostly consists of
+LPSCl, which can be found at a BE of S 2p3/2 at 161.5 eV
+[67, 68], with trace amounts of Li2S (S 2p3/2 = 160.3 eV) [67,
+68], remaining from synthesis [69]. For extruded samples, no
+additional species can be observed, yet the amount of Li2S
+relative to LPSCl seems more pronounced for Extr100 (Figure 6e),
+compared to Extr60 in Figure 6d. This indicates a possibly
+temperature-driven LPSCl degradation [7]. To further facilitate a
+direct comparison, Figure 6f depicts the S 2p spectra normalized
+to the determined area of LPSCl 2p3/2. It becomes obvious that
+the extent of Li2S formation depends significantly on the extruder
+temperature, but the effect is further intensified for Cal100.
+8 of 18 Advanced Energy Materials, 2026
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 9]
+a) b) c)
+d) e) f)
+FIGURE 6 Low binding energy region scan of composite powder after extrusion at 60◦C (b) and 100◦C (c); surface-charge corrected to adventitious
+carbon (284.8 eV) of the pristine NCM (a). Comparing the changes of LPSCl and Li2S species of composite powders after extrusion at 60◦C (d) and 100◦C
+(e). S 2p 3/2 spectra referring to the LPSCl species at the binding energy 161.8 eV and Li2S at 160.3 eV. Different extruder and calendering temperatures
+are compared according to the S 2p 3/2 spectra normalized to LPSCl (f). The fits for the transition metals allow to obtain the total area of the respective
+core level, reducing the complex multiplet split to a one or two-component fit.
+During calendering more surface area of the composite film
+is exposed to the residual moisture in dry room atmosphere
+compared to the processing of composite powder granules in
+the enclosed extruder process zone. It must be noted that in
+related studies, it was shown that additional Li2S might get oxida￾tively decomposed, acting as an additional source for cyclable
+lithium [7, 70].
+It can be concluded that the process temperatures affect the
+NCM and LPSCl phase. Apart from the indication of oxygen￾depleted layers in the NCM after extrusion, further evidence
+for the proposed coverage of NCM surface by deformed LPSCl
+is found. Moreover, a temperature-driven degradation of LPSCl
+under Li2S formation, indicated by the trend Extr60< Extr100
+≤ Cal40< Cal100, is noticed. Especially at the high cal￾ender temperature of 100◦C, this can explain the observed
+reduced ionic conductivity. Li2S might act as ‘sacrificial addi￾tive’ and deliver additional capacity upon oxidation, which will
+be discussed in the context of electrochemistry later in this
+study.
+2.4 Tortuosity and Cell Performance
+The microstructure of electrodes can be further analyzed by
+examining the porosity, denoted as ε (Equation S2). The pres￾ence of void spaces decreases the effective volume of the ion￾conducting SE phase, represented as εSE calculated via Equation
+S1. The ionic tortuosity τ describes how the bulk ionic conduc￾tivity of the σion,SE is influenced by the microstructure of the
+composite. The tortuosity is calculated using Equation 1:
+𝝉 = 𝝈𝐢𝐨𝐧,𝐒𝐄 𝜖𝐒𝐄
+𝝈𝐢𝐨𝐧,𝐜𝐚𝐭𝐡𝐨𝐝𝐞
+(1)
+As the volume share of SE decreases, the tortuosity increases
+because ion transport becomes more hindered. The Bruggeman
+correlation, often used to model mass transport in lithium-ion
+battery (LIB) electrodes, serves as a reference in Figure 7a–c [71].
+Dry- and slurry-coated cathodes with similar SE volume fractions
+feature a tortuosity of 9.3 and 74.3, respectively (s. Figure 7a–
+c). These values are 5 and 37 times higher than the expected
+Advanced Energy Materials, 2026 9 of 18
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 10]
+20 25 30
+0
+20
+40
+60
+80
+20 25 30 20 25 30
+0 3 6 9 12 15
+0
+40
+80
+120
+160
+200
+0 3 6 9 12 15 0 3 6 9 12 15 18
+Tortuosity
+SE volume share [%]
+Slurry
+100 °C
+60 °C
+40 °C
+Bruggeman -0.5
+SE
+a) Extruder Temperature b) Calender Line Load c) Calender Temperature
+SE volume share [%]
+Slurry
+High
+Medium
+Low
+Bruggeman -0.5
+SE
+d) Extruder Temperature e) Calender Line Load f) Calender Temperature
+SE volume share [%]
+Slurry
+100 °C
+60 °C
+40 °C
+Bruggeman -0.5
+SE
+0 40 80 120 160 200
+2.8
+3.0
+3.2
+3.4
+3.6
+3.8
+4.0
+4.2
+Slurry
+40 °C
+60 °C
+100 °C
+Voltage
+Voltage [V vs. Li+/Li]
+Qspecific [mAh g-1
+NCM]
+0 40 80 120 160 200
+Slurry
+Low
+Medium
+High
+Voltage
+Qspecific [mAh g-1
+NCM]
+0 40 80 120 160 200
+Slurry
+40 °C
+60 °C
+100 °C
+Voltage
+Qspecific [mAh g-1
+NCM]
+Slurry
+40 °C
+60 °C
+Q
+100 °C
+specific,discharge [mAh g-1NCM]
+Cycle number
+C/10 C/5 C/3 C/2 1C C/10
+g) Extruder Temperature h) Calender Line Load i) Calender Temperature
+Slurry
+Low
+Medium
+High
+Cycle number
+C/10 C/5 C/3 C/2 1C C/10
+Slurry
+40 °C
+60 °C
+100 °C
+Cycle number
+C/10 C/5 C/3 C/2 1C C/10
+FIGURE 7 Tortuosity as a function of SE volume share for varying extruder temperatures (a), calender LLs (b) and calender temperatures (c),
+compared to the slurry reference. Single-layer pouch cells tested at 25◦C and 12 MPa stack pressure in a cell voltage window of 2.7 – 4.2 V vs. Li/Li+;
+voltage profiles of the initial charge (upper) and discharge (lower) cycle at 0.1 C and discharge rate tests of variations in extruder temperature (d, g),
+calender LL (e, h) and temperature (f, i), compared to the slurry reference.
+tortuosity predicted by the Bruggeman correlation, due to a more
+complex ion diffusion mechanism [72, 73]. The lower values
+for dry-coated cathodes highlight the improved effectiveness of
+ion transport [10]. Experimental data on LPSCl-based cathodes,
+which have similar porosity, SE volume fraction, and particle
+size, demonstrated a tortuosity of 33.8 (without CA and binder)
+[57]. Simulations for such systems reach values of 6. These values
+increase slightly when polymeric binders are incorporated [73].
+The trends of τ among the various dry cathodes mostly align
+with σion discussed in section 2.2 (s. in Figure 5b). In contrast
+to the increase in ionic conductivity from medium to low line
+load, the tortuosity for both line loads shown in Figure 7b is
+very similar ∼ 10. Due to its higher porosity (despite uniaxially
+pressed), the medium line load electrode has a lower SE volume
+share compared to low line load, which explains the difference
+in ionic conductivity (s. Table S2). Despite similar porosity and
+10 of 18 Advanced Energy Materials, 2026
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 11]
+SE volume fraction, the electrode calendered at high line load
+exhibits a significant increase in tortuosity. This suggests that
+there is a specific line load threshold at which NCM particle
+cracking is initiated [60]. Similar to the observations by Damnali
+et al., who identified a threshold for C65 content in dry-coated
+LIB cathodes beyond which excessive calendering stress caused
+fracturing of polycrystalline NCM particles [23].
+Single-layer pouch cells with dry- and slurry-coated cathodes
+were assembled and electrochemically tested. The aim was
+to link the variations in electrode microstructure to the cell
+performance. Table S1 presents an overview of the cell spec￾ifications, detailing the initial coulombic efficiency (ICE) and
+the calculated areal capacity. The dry-coated cathodes achieve
+an initial coulombic efficiency (ICE) ranging from 82 % to
+85 %, compared to 71 % for the slurry-coated reference. The
+reduced ICE of cells with slurry-coated cathodes may result from
+high overpotentials that cause increased current and voltage
+hotspots, leading to more unwanted oxidative side reactions.
+Additionally, the initial charge capacity with dry-coated elec￾trodes reaches up to 208 mAh g−1
+NCM, indicating that lithium
+from the CAM is well accessible. Noteworthy, typical charge
+capacities of approximately 230 mAh g−1
+NCM have been observed
+for NCM85 in liquid electrolyte systems with a cut-off voltage of
+4.3 V vs. Li/Li+. The cells with slurry-based electrodes achieved
+155 mAh g−1
+NCM. This reduced CAM utilization may originate
+from the observed agglomerates and clusters, which lead to
+disconnected CAM particles. The improved homogeneity of dry￾coated cathodes probably contributes to the high CAM utilization
+due to an effective use of CA and SE. Especially for small CAM
+particles, it is crucial to establish a homogeneous electron and
+ion conducting network to maximize the utilization of active
+material.
+When comparing the voltage profiles of the first charge and
+discharge in Figure 7d–f, the cells with dry-coated electrodes
+exhibit a much smaller hysteresis and reach the cut-off point
+at higher specific capacities. This suggests a decrease in over￾potentials at 0.1 C. Figure S5 depicts the differential capacity
+analysis (dQ/dV) of the first cycle. The reduction in overpotential
+of dry-coated electrodes compared to slurry becomes even more
+evident due to the earlier onset of anodic (charge) and cathodic
+(discharge) peaks. This indicates less kinetic limitations, possibly
+caused by an enhanced ionic tortuosity and CAM–SE interface
+area [27].
+When comparing the various dry-coated electrodes, the cath￾odes produced at higher temperatures result in cells with
+improved initial charge capacities: Extr40 (177 mAh g−1
+NCM) <
+Extr60 (193 mAh g−1
+NCM) < Extr100 (202 mAh g−1
+NCM) (s. Table
+S1). On the one hand, this trend correlates with the increase
+in Li2S formation at higher extruder temperatures observed
+by XPS measurements (s. Figure 6f), which may enhance the
+initial capacity. On the other hand, higher extruder tempera￾tures (Extr100) resulted in cells exhibiting distinct and more
+pronounced peaks in the dQ/dV profile (s. Figure S5). This is
+indicative for enhanced kinetic properties and mitigated loss
+of active material [74, 75]. This is consistent with the volt￾age profiles during formation shown in Figure 7d, where the
+baseline electrode cell (Extr100) displays a smaller hysteresis
+and lower overpotentials compared to those produced at lower
+mixing temperatures (Extr40, Extr60). The cells with electrodes
+produced at varying calender line loads show relatively small
+deviations in first charge capacity: high LL (201 mAh g−1
+NCM)
+medium LL < (202 mAh g−1
+NCM) low LL < (208 mAh g−1
+NCM) (s.
+Table S1). Similarly small differences can be observed in the
+voltage profiles (s. Figure 7e). Only the high line load elec￾trode cell shows slightly higher overpotentials during discharge,
+which may be caused by the observed tortuosity increase in
+Figure 7b. The cells with varied calendering temperature (Cal40,
+Cal60, Cal100) achieved similar initial charge capacities of 200–
+202 mAh g−1
+NCM (s. Table S1), indicating a high CAM utilization
+at 0.1 C. However, compared to the baseline electrode cell
+(Cal60), the Cal40 and Cal100 configurations show a slightly
+larger hysteresis. This increase in impedance is likely due to
+higher diffusion resistance reflected in the increased tortuosity
+(s. Figure 7c).
+An electrochemical performance evaluation at higher discharge
+rates is necessary to further verify the findings on conduc￾tivity and microstructure. Figure 7g–i presents the results of
+the discharge rate test, ranging from 0.1 C to 1 C. As the
+rate increases, cells with dry-coated electrodes exhibit pro￾gressively higher discharge capacities compared to those with
+slurry-coated electrodes. At a rate of 1C, dry-coated electrodes
+achieve discharge capacities of up to 116 mAh g−1
+NCM, while the
+slurry-coated reference achieves 39 mAh g−1
+NCM. The effect can
+be attributed to the overall enhancement in ionic conductiv￾ity, the improved CAM–SE interface, and the reduced binder
+content. At high currents, tortuous diffusion pathways cause
+local non-uniform potentials and current densities, which can
+limit cell performance [76]. In addition, Lee et al. emphasize
+that increasing the coverage of CAM by SE enhances the
+reaction sites, which shortens ion diffusion pathways within
+CAM particles, thereby maximizing their utilization at high
+rates [26]. Since dry-coated cathodes achieve an ionic conduc￾tivity more than ten times higher than slurry-coated cathodes,
+further improvements at even higher rates are anticipated if
+the limitations of the anode can be addressed [77, 78]. Fur￾thermore, the impact of electronic conductivity appears to
+be negligible compared to ionic conductivity. Comparing the
+initial and final 0.1 C cycle shows a similar loss of per￾formance for the baseline dry cell (1.9 %) and the slurry
+reference (1.5 %). However, consistent with our discussion
+on electronic conductivity in section 2.2, the finely dispersed
+carbon in dry-coated electrodes may have promoted inter￾facial SE degradation, which in turn increases performance
+losses.
+When evaluating the rate capability of cells with different dry￾coated cathodes, similar trends as tortuosity and formation are
+seen. Higher discharge capacities at 0.1 C are observed for
+cells with electrodes extruded at elevated temperatures, that is,
+Extr100 (184 mAh g−1
+NCM) > Extr60 (182 mAh g−1
+NCM) > Extr40
+(171 mAh g−1
+NCM) (s. Figure 7g). The improvement becomes
+more pronounced as the rate increases. Contrary to the results
+at 0.1 C, at 1 C, the dry-coated electrode extruded at 40◦C
+(Extr40) only achieves 24 mAh g−1
+NCM compared to the slurry￾coated cathode with 34 mAh g−1
+NCM. The fact that the ionic
+conductivity of this dry-coated electrode (Extr40) is higher than
+that of the slurry-coated electrode suggests a different limiting
+factor (s. Figure 5a). The low electronic conductivity is not
+Advanced Energy Materials, 2026 11 of 18
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 12]
+considered a bottleneck for rate capability, as it is comparable
+to that of other dry-coated electrodes (s. Figure 4). However,
+the observed PTFE agglomerates at low extruder temperature
+might not only impede Li ion diffusion through the composite
+but also increase the charge-transfer (CT) resistance at the CAM
+surface. Additionally, the relatively high electrode porosity of
+approximately 20 % likely results from increased void space
+between CAM and SE. As previously suggested, SE deformation
+and the densification of the CAM–SE interface during the high
+shear dry process improve at higher extruder temperatures.
+Therefore, mixing at low temperatures (Extr40) may lead to
+higher CT resistance. When comparing the initial and final 0.1
+C cycles, an increasing capacity fade of 6.1%, 3.9%, and 1.9%
+is observed for Extr40, Extr60, and Extr100, respectively. This
+trend highlights a greater capacity fade for cells with electrodes
+extruded at lower temperatures. The observed CAM particle
+cracking accompanied with more active surface area might lead
+to excessive CEI formation and cause more loss in performance
+[79, 80, 81, 82]. The impact of calender line load on cell rate
+capability becomes evident at higher rates and correlates with
+the ionic conductivity/tortuosity. The discharge capacities at
+1 C increase from high LL (60 mAh g−1
+NCM) to medium LL
+(94 mAh g−1
+NCM) and low LL (116 mAh g−1
+NCM) (s. Figure 7h).
+As previously mentioned, CAM particle cracking can impede
+Li ion diffusion and reduce the CAM utilization at high rates
+[83]. The LLI for low LL and medium LL with 1.9 % is slightly
+lower than 2.7 % for high LL. However, the impact of particle
+cracking causing excessive CEI formation and performance losses
+is more pronounced for varying extruder temperatures. In fact,
+cells with high LL and low calender temperature (Cal40) elec￾trode configurations exhibit similarly low discharge capacities
+at 1 C of 60 mAh g−1
+NCM and 54 mAh g−1
+NCM, respectively. These
+electrodes exhibited severe CAM particle cracking, indicating
+similar underlaying mechanisms. Despite its high initial capacity
+at 0.1 C, the dry-coated electrode produced at a high calender
+temperature (Cal100) shows declining performance at higher
+rates. It achieves 76 mAh g−1
+NCM at a rate of 1 C, which is
+significantly lower compared to the baseline (Cal60), which
+delivers 94 mAh g−1
+NCM. The degraded rate performance correlates
+with the reduced ionic conductivity. This may be due to the
+increased degradation of LPSCl, leading to the formation of
+Li2S, which has a lower intrinsic ionic conductivity [84]. The
+loss in performance is highest at 4.4% in cells with electrodes
+calendered at 40◦C, highlighting the proposed effect of acceler￾ated aging due to CAM particle cracking. In contrast, electrodes
+calendered at higher temperatures show moderate performance
+losses < 2%.
+It can be concluded that dry-coated cathodes exhibit improved
+cell performance compared to slurry reference. Lower extruder
+temperatures resulted in dry-coated electrodes with high ionic
+tortuosity, which accounts for their poor rate performance.
+The decreased initial capacity might be associated with less
+formation of Li2S. The rate capability of dry-coated electrodes
+produced under different calendering parameters aligns with the
+trends observed in tortuosity. Dry-coated cathodes formed at
+100◦C extrusion, 60◦C calendering under the low line demon￾strates the best cell performance as it combines well fibrillated
+PTFE, dense packing, improved CAM–SE interface, undam￾aged CAM particles, and possibly beneficial concentrations of
+initial Li2S.
+3 Conclusion
+A dry coating process for the scalable production of sulfidic
+ASSB cathodes in a dry room was demonstrated. The com￾posite powder was mixed and fibrillated using a twin-screw
+extruder. Dry-coated cathode films containing 82.0 wt% NCM
+and 0.5 wt% PTFE were produced through a single high-shear
+calendering step. The impact of processing on electrode mor￾phology and cell performance was investigated and compared
+to a slurry reference. Increasing the process temperature and
+reducing the line load led to improved PTFE fibrillation and
+prevented cracking of CAM particles. Furthermore, the dry￾coated electrodes demonstrated improved homogeneity, density,
+and a better CAM–SE interface. This enhancement is attributed
+to the deformation of LPSCl particles under shear stress, par￾ticularly at higher extrusion temperatures. XPS measurements
+additionally indicated the presence of oxygen-depleted layers
+in the NCM and revealed that higher processing temperatures
+cause a temperature-driven degradation of LPSCl, resulting in the
+formation of Li2S.
+Despite their lower binder content and higher homogeneity,
+the dry-coated cathodes showed lower electronic conductivity
+compared to the slurry-coated reference. In contrast, the dry￾coated cathodes exhibited significantly higher ionic conductivity.
+Unfibrillated PTFE agglomerates and CAM particle cracking are
+primarily considered to increase ionic tortuosity of dry-coated
+electrodes.
+The cells with dry-coated cathodes demonstrate an improved
+initial capacity, ICE, and discharge rate capability compared to
+the slurry reference. An optimized cell performance was found
+for dry processing at a high extrusion temperature (100◦C), a
+medium calender temperature (60◦C), and a low line load (50 N
+mm−1
+). In general, the rate capability follows the trends in ionic
+conductivity, which is thus considered as the main bottleneck.
+The long-term cycling stability of these electrodes in ASSB cells
+will be evaluated in a follow up study.
+The key findings are summarized in Table 2.
+4 Experimental Section
+All materials (except the SEs) were vacuum dried at 60◦C for at
+least 12 h using an antechamber oven (MB-VOH-150, MBraun,
+Germany). The premix, extruder and calender experiments are
+conducted in dry room atmosphere ∼ − 60◦C dew point. Wet coat￾ings and cell assembly are performed under inert gas atmosphere
+in Ar filled gloveboxes (H2O < 0.1 ppm, O2< 0.1 ppm, MBraun,
+Germany).
+4.1 Materials
+The dry and wet processed cathodes use poly-crystal
+LiNi0.85Mn0.05Co0.10O2 (NCM) (D50 = 3.8 μm, BASF, Germany)
+as CAM and LPSCl (MITSUI MINING & SMELTING CO.,
+LTD., JAPAN) as SE. Carbon black super C65 (Imerys, France)
+is incorporated as CA. The dry cathodes are based on PTFE
+(Chemours, USA) as a binder. Whereas the wet cathodes include
+12 of 18 Advanced Energy Materials, 2026
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 13]
+TABLE 2 Overview of key findings for various dry cathode configurations and comparison to slurry reference.
+Dry coating sulfidic ASSB cathodes ➢ Scalable process in dry room
+➢ Improved homogeneity and CAM–SE interface
+➢ Improved ionic conductivity and cell performance
+Dry processing Parameter Effect
+Extruder temperature 100◦C (high) ➢ Particle cracking↓
+➢ PTFE
+agglomerates↓
+➢ Porosity↓
+➢ CAM–SE
+coverage↑
+➢ Ionic conductivity↑
+➢ Ionic conductivity↑
+➢ Ionic conductivity↑
+➢ CAM utilization↑
+Calender line load (LL) 50 N mm−1 (low) ➢ Particle cracking↓ ➢ Ionic conductivity↑
+Calender temperature 60◦C (medium) ➢ Particle cracking↓
+➢ PTFE
+agglomerates↓
+➢ Porosity↓
+➢ Limited Li2S
+formation
+➢ Ionic conductivity↑
+➢ Ionic conductivity↑
+➢ Ionic conductivity↑
+➢ Ionic conductivity↑
+polyisobutylene (PIB) (Oppanol N 100, BASF, Germany) as
+binder. All cathodes are coated onto primed aluminum CC
+(ARMOR, France). The wet-coated separator consists of the
+same PIB binder but uses a different LPSCl (POSCO Jeong Kwan
+Solid Solution, South Korea) as SE. Xylene (Merck Millipore,
+Germany) and IBIB (Sigma Aldrich) are dried via molecular
+sieves (Merck Millipore, Germany) for at least 48 h. Lithium foil
+(0.50 mm, 99.9 %, Albemarle, USA) and indium foil (0.75 mm,
+99.99 %, Thermo Fisher Scientific, USA) are used as anode
+material.
+4.2 Dry Coating
+The dry-coated cathodes include 82.00 wt% NCM, 15.50 wt%
+LPSCl, 2.00 wt% C65 and 0.50 wt% PTFE binder. The weight
+ratio of NCM:LPSCl equals ∼ 5.29. For the premix, NCM, LPSCl,
+C65 and PTFE are homogenized in a planetary mixer (ARV-310P,
+THINKY, USA).
+To fibrillate the PTFE binder the premix is processed in a parallel
+twin-screw extruder (Process 11, Thermo Scientific, Germany) at
+a constant feed rate of 0.3 kg h−1 and a combined torque of both
+shafts of ∼ 1.2 Nm. The screw speed is adjusted depending on the
+powder, temperature and screw configuration. The latter varies
+with the kneading intensity, that is, the input of shear forces. The
+screws measure 11 mm in diameter and are dried at 60◦C for 24 h
+prior to use.
+The obtained granules are processed in a calender with two hor￾izontally aligned heated rollers (GK-300L, Saueressig, Germany)
+in force mode to maintain a constant line load. The fixed roller
+operated at a speed of 0.1 m min−1
+. The formed films are 100 mm
+in width and adhere to the faster rotating roller. Asymmetric
+roller speeds with a certain shear rate are used during film
+formation. In a second run, the film is laminated onto the CC
+with a reduced LL of 50 N mm−1 and equal roller speeds while
+maintaining the corresponding temperature for film formation.
+To obtain freestanding films, Al foil without primer is used to
+delaminate the film from the roller. The final electrodes have an
+areal capacity of 3.2 mAh cm−2 (175 mAh g−1
+NCM assumed). The
+final sheets are vacuum dried at 60◦C for 24 h and stored in the
+glovebox. The duration of exposure to dry room atmosphere in
+total is <1 h.
+4.3 Slurry Coating
+The slurry coated cathodes include 79.05 wt% NCM, 14.95 wt%
+LPSCl, 2 wt% C65 and 4 wt% PIB binder. For the sake of
+comparability between dry and wet cathodes, the weight ratio
+of NCM:LPSCl is kept constant at ∼ 5.29. The PIB binder is
+dissolved in a mixture of xylene and IBIB (50:50 weight ratio)
+under constant stirring. NCM, LPSCl and C65 are added to the
+binder solution and homogenized using a FlackTek 330-100 mixer
+(FlackTek, USA). The slurry is tape-casted onto the CC using
+a doctor blade (Erichsen, Germany) with a table coater (TQC
+Sheen, USA). Afterward, the sheets are dried at room temperature
+for solvent evaporation of 24 h in the glovebox, followed by an
+additional 24 h of vacuum drying at 60◦C.
+The wet coated separator contains 95.00 wt% LPSCl and 5.00 wt%
+PIB binder. Its production follows the same procedure.
+4.4 Characterization
+4.4.1 Pouch Cells and Discharge Rate Test
+InLi anodes are prepared by pressing In and Li at 73 MPa for
+10 min in a uniaxial press (54KB1600M, Maassen Spektroskopie,
+Germany). 14 mm die-cuts of the InLi alloy are used as anodes.
+The cathode is 12 mm in diameter and compacted at 800 MPa
+for 5 min. The separator is 16 mm in diameter and pressed at
+300 MPa for 5 min, resulting in 200 μm thickness, 10 % porosity,
+and an average ionic conductivity of 1.1 mS cm−1
+. Then, the
+cathode is centered on the separator and pressed with 6 t for
+5 min. The anode is also concentrically placed on the other
+Advanced Energy Materials, 2026 13 of 18
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 14]
+Zion ZSep ZInLi/Sep
+Zint
+Zel
+Measurement:
+12 MPa, 25 °C
+Ø 12 mm InLi
+Ø 14 mm Separator
+Ø 16 mm Cathode
+Ø 14 mm Separator
+Ø 12 mm InLi
+Ø 14 mm Separator
+Ø 16 mm Cathode
+Ø 14 mm Separator
+Ø 12 mm InLi
+Ø 12 mm InLi
+Ø 16 mm Cathode
+Ø 14 mm Separator
+Ø 14 mm Separator
+a)
+Cu
+Isolating tape
+Cu
+Assembly Top-view cell stack b)
+FIGURE 8 Symmetric electron-blocking cell setup based on free-standing sheets, including a top-view illustration of the assembled stack, for the
+measurements of Rion of cathodes via EIS (a), an exemplary EIS spectrum of a dry-coated cathode, including the applied equivalent circuit and TLM (b).
+side of the separator and pressed with 1.5 t for 3 min. The
+cell stack is removed from the pressing tool and connected to
+the corresponding CC tabs (Cu-Ni on the anode, Al-Al on the
+cathode). Finally, the stack is vacuum sealed (C70, Multivac,
+Germany) at an absolute pressure of 50 mbar within a pouch bag
+enclosure. The cells are put into a custom-made cell holder and
+pressurized by four springs to 12 MPa.
+The cells are tested by a potentiostat (VMP-300, BioLogic, France)
+at 25◦C with an upper and lower cut-off voltage 2.7 and 4.2 V
+vs. Li/Li+, respectively. The cells are started by two formation
+cycles with constant current (CC) charge and discharge at a
+C-rate of 0.1 C. The formation is followed by a battery capacity
+determination (BCD) cycle with 0.1 C constant current constant
+voltage (CCCV) charge and CC discharge. For the CV phase, the
+stopping criteria are a time limit of 4 h and current < 0.05 C. For
+the discharge rate test, the rates are 0.1, 0.2, 0.33, 0.5, 1, and 0.1 C,
+each repeated three times.
+4.4.2 Ionic Conductivity Measurement
+Symmetric electron-blocking InLi / separator / cathode / separa￾tor / InLi cells are assembled to determine the ionic resistance,
+Rion (s. Figure 8a). 16 mm free-standing cathodes without CC
+are compacted at 683 MPa for 5 min. 14 mm separators are
+compacted at 300 MPa for 5 min. One separator is placed
+on each side of the cathode and pressed with 525 MPa for
+5 min. 12 mm InLi die-cuts (prepared as in 4.4.1) serve as
+lithium reservoir on each side and are pressed onto the stack
+at 32 MPa for 2 min. They allow relatively high pressures
+without metal creep [85] and avoid potential low frequency
+polarizations such as degradation processes that can occur
+simultaneously to Li-ion diffusion in the cathode [10, 27, 86].
+Then, the cells are further assembled as in 4.4.1. Note that
+the contact areas between anodes and cathode with CC are
+covered by isolating tape to prevent a short-circuit. Potentiostatic
+electrochemical impedance spectroscopy (PEIS) measurements
+are recorded from 7 MHz to 10 mHz with a 10 mV sinu￾soidal perturbation voltage. An exemplary impedance spectrum
+shown as Nyquist plot is depicted in Figure 8b. Based on the
+approach from Minnmann et al. and Siroma et al., resistance
+contributions of ion and electron conduction as well as inter￾face resistances within the composite cathode are described
+via a T-type (open-open) transmission-line-model (TLM) [57,
+87]. Ionic Zion and electronic Zel impedances are defined as
+in series connected resistors. Despite the assumption of non￾faradaic behavior (blocking conditions), charge transport across
+the different phases in the composite is described by Zint based
+on constant-phase elements (CPE) connected in parallel [57].
+The polymer binder causes current constriction, that is ionic
+current bottlenecks between bulk and charge-transfer processes,
+that leads to an additional semi-circle in the high-frequency
+range [88]. The effect is modelled by an R-C element [10]. Values
+for Rion are obtained by fitting via the RelaxIS 3 software (rhd
+Instruments, Germany). The effective ionic conductivity was
+calculated according to Equation S5. After performing EIS validity
+tests using the Kramers-Kronig analysis (determining the extent
+of linearity, causality, stability and finiteness) tool in RelaxIS,
+it can be assumed that most data are valid impedance [89].
+Deviations in the high frequency range are observed for some
+measurements. Therefore, data points with a deviation between
+the mathematical value of the Kramers-Kronig formula and the
+relative data magnitude greater than 5% are excluded from the
+fit.
+4.4.3 Electronic Conductivity Measurement
+Symmetric ion-blocking steel / cathode / steel cells are assembled
+to determine the electronic resistance Rel. 12 mm cathodes are
+compacted as described in 4.4.1. The cathode is pressurized in
+a PEEK cylinder in between steel pistons (CompreDrive, rhd
+Instruments, Germany). In preliminary results, elevated error
+margins were observed for the electronic conductivity measure￾ment via direct current (DC) polarization, which were probably
+caused by contacting issues between the cathode and the steel
+pistons. Therefore, the external pressure was increased from 12
+to 24 MPa. The pressure for all measurements in this work were
+conducted at 24 MPa. This aligns well with the measurement
+routine reported by Emley et al. [10]. However, the thickness
+measurement uncertainty (∼2 μm) also contributes directly to
+the conductivity error (σ ∝ 1/thickness). For the DC polarization
+technique, voltages of 25, 35, 45, 55, and 65 mV are applied for
+5 min each. Flat current plateaus at each potential over time
+are observed, which are characteristic for ion-blocking conditions
+(s. Figure S4b)[10]. The resulting currents are measured. Rel
+equals the slope of the voltage vs. current curve according to
+Ohm’s law (s Figure S4c). The effective electronic conductivity
+was calculated according to Equation S5. It must be noted that the
+contributions of the CC and the primer layer to the resistance are
+neglected.
+14 of 18 Advanced Energy Materials, 2026
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 15]
+4.4.4 Scanning Electron Microscopy, Energy
+Dispersive X-ray Spectroscopy, and Cross-Section Polishing
+SEM images are recorded with an acceleration voltage of 5 kV, a
+beam current of 200 pA, and 8.5 mm working distance (Gemini
+450, Zeiss, Germany). In addition, samples are analyzed via EDX
+to determine their elemental composition and distribution. To
+improve the signal intensity, the voltage and current are increased
+to 20 kV and 1 nA, respectively. Cross-sections of electrodes are
+prepared by argon ion beam milling with an acceleration voltage
+of 6 kV for 3 h (Ion Beam Cross Section Polisher CP, JEOL,
+USA).
+4.4.5 X-ray Photoelectron Spectroscopy
+For XPS, samples are mounted conductively by either pressing
+powders into dents or glueing electrodes using copper tape onto
+a stainless-steel stub in an argon-filled glovebox (O2<1 ppm,
+H2O < 1 ppm, MBraun, Germany). Samples are then transferred
+without exposure to atmosphere in a custom-made inert transfer
+holder (Kratos, UK) into the XPS (Axis Supra, Kratos, UK).
+Data collection is performed at a pressure p ≤ 10−8 torr using
+a monochromatized Al Kα source (1486.6 eV) and active charge
+neutralization with a filament current of 0.45 A, a filament bias of
+1 V and a charge balance at 5 V. For surface-charge neutralization,
+C 1s spectra are recorded for each sample in the binding energy
+(BE) of 305–272 eV, with a step size of 0.1 eV, 400 ms dwell time
+and 2 sweeps. The S 2p core level is collected in the range of
+175–150 eV, in 0.2 eV increments, 1500 s dwell time and a total
+of 3 sweeps. The low BE region is collected from 85 to 45 eV,
+in 0.1 eV steps, 800 ms dwell time and 3 sweeps. In addition
+to that, survey scans, Cl 2p, P 2p, and Ni 2p are collected (data
+not shown). After spectra collection, the BE is corrected using
+the adventitious carbon signal at 284.8 eV. Fitting is performed
+in CasaXPS (Version 2.3.24, UK) using a Gaussian-Lorentzian fit
+function (GL(30), 30 % Lorentzian) after subtraction of a Shirley
+background [90].
+Acknowledgements
+This work was funded by the BMW Group and its “ProMotion” program.
+Furthermore, the authors wish to thank the German Federal Ministry
+for Economic Affairs and Climate Action and the Bavarian Ministry of
+Economic Affairs, Regional Development and Energy for funding this
+work in the BMW project “IPCEI EuBatIn (16BZF205).” We appreciate
+Hosseini Milad for SEM/EDX measurements.
+Open access funding enabled and organized by Projekt DEAL.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Data Availability Statement
+The data that support the findings of this study are available in the
+supplementary material of this article.
+References
+1. European Environment Agency, “European Parliament,” 2024,
+https://www.europarl.europa.eu/topics/de/article/20190313STO31218/
+co2-emissionen-von-pkw-zahlen-und-fakten-infografik.
+2. S. Abdul Qadir, F. Ahmad, A. Mohsin A B Al-Wahedi, A. Iqbal, and
+A. Ali, “Navigating the Complex Realities of Electric Vehicle Adoption:
+A Comprehensive Study of Government Strategies, Policies, and Incen￾tives,” Energy Strategy Reviews 53 (2024): 101379, https://doi.org/10.1016/j.
+esr.2024.101379.
+3. Z.-Y. She, What Are the Barriers to Widespread Adoption of Battery
+Electric Vehicles? A Survey of Public Perception in Tianjin (Transport Policy,
+2017).
+4. T. Placke, R. Kloepsch, S. Dühnen, and M. Winter, “Lithium Ion,
+Lithium Metal, and Alternative Rechargeable Battery Technologies: The
+Odyssey for High Energy Density,” Journal of Solid State Electrochemistry
+21 (2017): 1939–1964, https://doi.org/10.1007/s10008-017-3610-7.
+5. T. Schmaltz, W. Tim, W. Lukas, and N. Christoph, “A Roadmap
+for Solid-State Batteries,” Advanced Energy Materials 43 (2023):
+13.
+6. M. Papakyriakou, M. Lu, Y. Liu, et al., “Mechanical Behavior of Inor￾ganic Lithium-conducting Solid Electrolytes,” Journal of Power Sources
+516 (2021): 230672, https://doi.org/10.1016/j.jpowsour.2021.230672.
+7. D. H. S. Tan, E. A. Wu, H. Nguyen, et al., “Elucidating Reversible
+Electrochemical Redox of Li6PS5Cl Solid Electrolyte,” ACS Energy Letters
+4 (2019): 2418–2427, https://doi.org/10.1021/acsenergylett.9b01693.
+8. Y. Liu, R. Zhang, J. Wang, and Y. Wang, “Current and Future Lithium￾Ion Battery Manufacturing,” Iscience 24 (2021): 102332, https://doi.org/10.
+1016/j.isci.2021.102332.
+9. Y. Lu, C.-Z. Zhao, H. Yuan, J.-K. Hu, J.-Q. Huang, and Q. Zhang,
+“Dry Electrode Technology, the Rising Star in Solid-State Battery Indus￾trialization,” Matter 5 (2022): 876–898, https://doi.org/10.1016/j.matt.
+2022.01.011.
+10. B. Emley, C. Wu, L. Zhao, et al., “Impact of Fabrication Methods on
+Binder Distribution and Charge Transport in Composite Cathodes of All￾Solid-State Batteries,” Materials Futures 2 (2023): 045102, https://doi.org/
+10.1088/2752-5724/acefe6.
+11. J. Ruhl, L. M. Riegger, M. Ghidiu, and W. G. Zeier, “Impact of Solvent
+Treatment of the Superionic Argyrodite Li 6 PS 5 Cl on Solid-State Battery
+Performance,” Advanced Energy and Sustainability Research 2 (2021),
+https://doi.org/10.1002/aesr.202000077.
+12. B. Zou, L. Zhong, P. Mitchell, and X. Xi, “Dry-particle packaging
+systems and methods of making same,” USA Patent US20060137158A1
+(2006).
+13. P. Mitchell, L. Zhong, and X. Xi, “Recyclable dry particle based adhe￾sive electrode and methods of making same,” USA Patent US7342770B2
+(2008).
+14. P. Mitchell, X. Xi, L. Zhong, and B. Zou, “Dry-particle based adhesive
+and dry film and methods of making same,” USA Patent US9525168B2
+(2015).
+15. Y. Zhang, S. Lu, Z. Wang, and V. Volkov, “Recent Technology Devel￾opment in Solvent-Free Electrode Fabrication for Lithium-Ion Batteries,”
+Renewable and Sustainable Energy Reviews 183 (2023): 113515.
+16. Y. Li, Y. Wu, Z. Wang, and J. Xu, “Progress in Solvent-Free Dry-Film
+Technology for Batteries and Supercapacitors,” Materials Today 55 (2022):
+92–109.
+17. D. Griessl and K. Huber, “Process for Solvent-Free Electrode Produc￾tion and Electrode,” (2023), Patent WO2023179969A1, 14 02.
+18. M. Wagner and K. Huber, “Method for Generating a Recyclate from
+Dry Coating Material, Recyclate, Method for Solvent-Free Electrode
+Production and Electrode,” (2023), Patent WO2023232381A1, 07 12.
+Advanced Energy Materials, 2026 15 of 18
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 16]
+19. F. Degen and O. Krätzig, “Future in Battery Production: An Exten￾sive Benchmarking of Novel Production Technologies as Guidance for
+Decision Making in Engineering,” in IEEE Transactions on Engineering
+Management (IEEE, 2022).
+20. K. Clemens, “EE Power,” 2024, https://eepower.com/news/
+cancelation-looms-as-tesla-pushes-4680d-dry-coating/#:~:text=More%
+20than%20100%20million%204680,per%20year%20targets%20for%
+202025.
+21. A. Zhang, J. Chai, C. Yang, J. Zhao, G. Zhao, and G. Wang, “Fibrosis
+Mechanism, Crystallization Behavior and Mechanical Properties of In￾Situ Fibrillary PTFE Reinforced PP Composites,” Materials & Design 211
+(2021): 110157, https://doi.org/10.1016/j.matdes.2021.110157.
+22. B. Schumm and S. Kaskel, “Dry Battery Electrode Processing, What’s
+next?,” Next Energy 1 (2023): 100009.
+23. S. Z. Damnali, K. Mazloumi, B. Tekin, T. Woehrle, A. Hoffmann,
+and M. Hoelzle, “Effect of Carbon Black Properties on Dry Elec￾trode Processing of Cathodes for Lithium-ion Batteries,” Journal of
+Power Sources 646 (2025): 237243, https://doi.org/10.1016/j.jpowsour.2025.
+237243.
+24. T. Chen, M. A. T. Marple, and D. H. S. Tan, “Investigating Dry
+Room Compatibility of Sulfide Solid-State Electrolytes for Scalable
+Manufacturing,” Journal of Materials Chemistry A 10 (2022): 1–20.
+25. T. Scharmann, C. Özcelikman, D. M. Nguyen, et al., “Atmospheric
+Influences on Li6PS5Cl Separators and the Resulting Ionic Conductivity
+for All-Solid-State Batteries,” Journal of The Electrochemical Society 171
+(2024): 080513, https://doi.org/10.1149/1945-7111/ad68a8.
+26. D. Lee, Y. Shim, Y. Kim, and G. Kwon, “Shear Force Effect of the Dry
+Process on Cathode Contact Coverage in All-Solid-State Batteries,” Nature
+Communications 15 (2024): 4763.
+27. P. Minnmann, J. Schubert, S. Kremer, et al., “Editors′ Choice—
+Visualizing the Impact of the Composite Cathode Microstructure and
+Porosity on Solid-State Battery Performance,” Journal of The Electrochem￾ical Society 171 (2024): 060514, https://doi.org/10.1149/1945-7111/ad510e.
+28. D. H. S. Tan, Y. S. Meng, and J. Jang, “Scaling up High-Energy-Density
+Sulfidic Solid-State Batteries: A Lab-to-Pilot Perspective,” Joule 6 (2022):
+1755–1769, https://doi.org/10.1016/j.joule.2022.07.002.
+29. F. Hippauf, B. Schumm, S. Doerfler, et al., “Overcoming Binder
+Limitations of Sheet-Type Solid-State Cathodes Using a Solvent-Free Dry￾Film Approach,” Energy Storage Materials 21 (2019): 390–398, https://doi.
+org/10.1016/j.ensm.2019.05.033.
+30. D. J. Lee, J. Jihyun, L. Jung-Pil, and W. Junlin, “Physio￾Electrochemically Durable Dry-Processed Solid-State Electrolyte Films
+for All-Solid-State Batteries,” Advanced Functional Materials 38 (2023):
+2301341.
+31. F. Frankenberg, C. A. Heck, M. Kissel, and M. A. Lange, “Tailoring
+Composite Microstructure through Milling for Dry-Processed Sulfide￾Based Solid-State Battery Cathodes,” Nano Micro Small 21, no. 41 (2025):
+07279.
+32. A. Dupuy, S. Cangaz, M. Rosner, et al., “Scalable Cathode Electrode
+and Sulfidic Separator Manufacturing by DRYtraecR Process for Solid￾State Batteries,” Journal of Energy Storage 134, (2025): 118172, https://doi.
+org/10.1016/j.est.2025.118172.
+33. D. J. Lee, Y. Jeon, J.-P. Lee, and L. Zhang, “Robust Interface and
+Reduced Operation Pressure Enabled by Co-Rolling Dry-Process for
+Stable All-Solid-State Batteries,” Nature Communications 16 (2025): 4200.
+34. S. Yoon, S. H. Kang, J. Choi, and J. Y. Kim, “Regulating Entanglement
+Networks of Fibrillatable Binders for Sub-20-μm Thick, Robust, Dry￾Processed Solid Electrolyte Membranes in All-Solid-State Batteries,”
+Nano Micro Small 21, no. 13 (2025): 2407882.
+35. M. Rosner, S. Cangaz, F. Hippauf, et al., “Analysis of the Electrochem￾ical Stability of Sulfide Solid Electrolyte Dry Films for Improved Dry￾Processed Solid-State Batteries,” Advanced Functional Materials (2025),
+18517, https://doi.org/10.1002/adfm.202518517.
+36. D. Shin, J. S. Nam, C. T. Linh Nguyen, et al., “Design of Densified
+Nickel-Rich Layered Composite Cathode via the Dry-Film Process for
+Sulfide-Based Solid-State Batteries,” Journal of Materials Chemistry A 10
+(2022): 23222–23231, https://doi.org/10.1039/D2TA05021H.
+37. Battery Inside LG Energy Solution, “Innovative Dry Electrode Process
+Enhancing Manufacturing Efficiency by Eliminating the Drying Step,”
+2025, [Accessed 2025], https://inside.lgensol.com/en/2025/02/game￾changer-battery-innovative-dry-electrode-process-enhancing￾manufacturing-efficiency-by-eliminating-the-drying-step/.
+38. Y.-G. Lee, S. Fujiki, C. Jung, and N. Suzuki, “High-Energy Long￾Cycling All-Solid-State Lithium Metal Batteries Enabled by Silver–
+Carbon Composite Anodes,” Nature Energy 5 (2020): 299–308.
+39. B. Derek, “Factorial Unveils 40Ah All-Solid-State Battery Cells
+With Dry Coating Process,” 2024, https://www.businesswire.com/news/
+home/20241212482983/en/Factorial-Unveils-40Ah-All-Solid-State￾Battery-Cells-with-Dry-Coating-Process.
+40. P. Hollywood, “Sakuu Announces Successful 3D Printing of Fully
+Functional High-Performance Patterned Batteries,” 2023, https://www.
+sakuu.com/news/sakuu-announces-successful-3d-printing-of-fully-fu.
+41. C. Singer, L. Kopp, M. Aruqaj, and R. Daub, “Drying Process of Sulfide￾Based All-Solid-State Battery Components—Investigation on Adhesion
+Strength and Microstructural Changes,” Energy Technology 11, no. 6
+(2023): 2300098, https://doi.org/10.1002/ente.202300098.
+42. M. Alabdali, F. M. Zanotto, and B. Notredame, “Experimental and
+Computational Analysis of Slurry-Based Manufacturing of Solid-State
+Battery Composite Cathode,” Batteries & Supercaps 8, no. 2 (2025):
+202400709.
+43. T. Ates, M. Keller, J. Kulisch, T. Adermann, and S. Passerini, “Develop￾ment of an All-Solid-State Lithium Battery By Slurry-Coating Procedures
+Using a Sulfidic Electrolyte,” Energy Storage Materials 17 (2019): 204–210,
+https://doi.org/10.1016/j.ensm.2018.11.011.
+44. K. Huber, S. Stojcevic, Y.-C. Hsieh, et al., “Dry Battery Electrode
+Production Enabled by a Scalable, Continuous Powder Mixing,” Journal
+of Energy Storage 124 (2025): 116850, https://doi.org/10.1016/j.est.2025.
+116850.
+45. C. Sedlmeier, T. Kutsch, R. Schuster, et al., “From Powder to
+Sheets: A Comparative Electrolyte Study for Slurry-Based Processed Solid
+Electrolyte/Binder-Sheets as Separators in All-Solid-State Batteries,”
+Journal of The Electrochemical Society 169 (2022): 070508, https://doi.org/
+10.1149/1945-7111/ac7e76.
+46. J. Kim, K. Park, M. Kim, and H. Lee, “10 mAh Cm2 Cathode by Roll￾to-Roll Process for Low Cost and High Energy Density Li-Ion Batteries,”
+Advanced Energy Materials 14 (2024): 2303455.
+47. E. N. Brown, P. J. Rae, and E. B. Orler, “The Effect of Crystallinity
+on the Fracture of Polytetrafluoroethylene (PTFE),” Materials Science and
+Engineering 26, no. 8 (2006): 1338–1343.
+48. S. Z. Damnali, B. Villard, M. Leeb, et al., “Impact of Carbon Black
+Distribution on Dry Coating and PTFE-fibrillation in Cathodes for
+Lithium-Ion Batteries,” Journal of Power Sources 663 (2026): 238924,
+https://doi.org/10.1016/j.jpowsour.2025.238924.
+49. E. Quérel, V. Dolder, C. Hänsel, and P. R. Stoessel, “Industrial Dry
+Coating of NMC Battery Electrodes Enabled by Continuous Extrusion
+Mixing,” ChemRxiv (2025): 1–22.
+50. Thermo Fisher Scientific Inc., “16 mm Screw Elements Portfolio,”
+2013, [Accessed October 04, 2025], https://assets.thermofisher.com/TFS￾Assets/CAD/Specification-Sheets/PP016-e-16-mm-Screw-elements.pdf.
+51. A. Völp and D. Leister, “Benefits of Solvent-reduced Twin-screw
+Compounding for Cost-efficient, Eco-friendly, and High-performing
+Lithium-ion Batteries,” Thermo Fisher Scientific Inc., 2024,
+[Accessed October 04, 2025], https://assets.thermofisher.com/TFS￾Assets/CAD/Application-Notes/LR96-benefits-of-solvent-reduced￾twin-screw-compounding.pdf.
+16 of 18 Advanced Energy Materials, 2026
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 17]
+52. A. Gyulai, “Dry Manufacturing of Lithium-ion Battery Cathodes by
+Direct Powder Compaction in a Two-Roll Calender,” (University Thesis,
+Karlsruher Institut für Technologie (KIT), 2023).
+53. A. Gyulai, W. Bauer, and H. Ehrenberg, “Dry Electrode Manufacturing
+in a Calender: The Role of Powder Premixing for Electrode Quality and
+Electrochemical Performance,” ACS Applied Energy Materials 6 (2023):
+5122–5134, https://doi.org/10.1021/acsaem.2c03755.
+54. G. Pustorino, H. Jagad, W. Li, et al., “Mechanical and
+Electronic Properties of Bulk and Surface Li6PS5Cl Argyrodite:
+First-Principles Insights on Li-Filament Resistance,” Chemistry
+of Materials 37, no. 1 (2025): 313–321, https://doi.org/10.1021/acs.
+chemmater.4c02577.
+55. J. C. Stallard, L. Wheatcroft, S. G. Booth, et al., “Mechanical Properties
+of Cathode Materials for Lithium-Ion Batteries,” Joule 6, no. 5 (2022): 984–
+1007, https://doi.org/10.1016/j.joule.2022.04.001.
+56. K. Lee, Y. Jo, J. Seok Nam, H. Yu, and Y.-J. Kim, “Dry-Film Technology
+Employing Cryo-Pulverized Polytetrafluoroethylene Binder for All-Solid￾State Batteries,” Chemical Engineering Journal 487 (2024): 150221, https://
+doi.org/10.1016/j.cej.2024.150221.
+57. P. Minnmann, L. Quillman, S. Burkhardt, F. H. Richter, and J.
+Janek, “Editors′ Choice—Quantifying the Impact of Charge Transport
+Bottlenecks in Composite Cathodes of All-Solid-State Batteries,” Journal
+of The Electrochemical Society 168 (2021): 040537, https://doi.org/10.1149/
+1945-7111/abf8d7.
+58. E. Schlautmann, A. Weiß, O. Maus, and L. Ketter, “Impact of
+the Solid Electrolyte Particle Size Distribution in Sulfide-Based Solid￾State Battery Composites,” Advanced Energy Materials 13, no. 41 (2023):
+2302309.
+59. P. Minnmann, F. Strauss, A. Bielefeld, et al., “Designing Cathodes
+and Cathode Active Materials for Solid-State Batteries,” Advanced
+Energy Materials 12, no. 35 (2022), https://doi.org/10.1002/aenm.
+202201425.
+60. G. Matthews, B. Meyer, C. Doerrer, and J. Ramírez-González, “Impact
+of Binder Content on Particle Fracture and Microstructure of Solvent-Free
+Electrodes for Li-Ion Batteries,” Journal of Materials Chemistry A 24, no.
+13 (2025): 18283–18291.
+61. H. Tsukasaki, H. Sano, K. Igarashi, A. Wakui, T. Yaguchi, and S. Mori,
+“Deterioration Process of Argyrodite Solid Electrolytes During Exposure
+to Humidity-controlled Air,” Journal of Power Sources 524 (2022): 231085,
+https://doi.org/10.1016/j.jpowsour.2022.231085.
+62. H. Sano, Y. Morino, A. Yabuki, and S. Sato, “AC Impedance Analysis
+of the Degeneration and Recovery of Argyrodite Sulfide-Based Solid
+Electrolytes Under Dry-Room-Simulated Condition,” Electrochemistry 90,
+no. 3 (2022): 037012.
+63. S. Oswald, R. Wilhelm, T. Kratky, et al., “Effect of Washing on Nickel￾rich NCMs: Methodology to Quantify the Lithium/Proton-exchange
+Kinetics, the Inserted Protons, and the Structural Changes,” Journal of
+Materials Chemistry A 12, no. 12 (2024): 25140–25164, https://doi.org/10.
+1039/D4TA03319A.
+64. A. C. Kozen, A. J. Pearse, C.-F. Lin, and M. A. Schroeder, “Atomic
+Layer Deposition and in Situ Characterization of Ultraclean Lithium
+Oxide and Lithium Hydroxide,” The Journal of Physical Chemistry C 118,
+no. 48 (2014): 27749–27753.
+65. A. N. Mansour, “Characterization of LiNiO2 by XPS,” Surface Science
+Spectra 3, no. 3 (1994): 279–286, https://doi.org/10.1116/1.1247757.
+66. F. Friedrich, B. Strehle, A. T. S. Freiberg, et al., “Editors’ Choice—
+Capacity Fading Mechanisms of NCM-811 Cathodes in Lithium-Ion
+Batteries Studied by X-ray Diffraction and Other Diagnostics,” Journal of
+The Electrochemical Society 166 (2019): A3760–A3774, https://doi.org/10.
+1149/2.0821915jes.
+67. K.-J. Lee, Y.-W. Byeon, H.-J. Lee, et al., “Revealing Crack-healing
+Mechanism of NCM Composite Cathode for Sustainable Cyclability of
+Sulfide-Based Solid-State Batteries,” Energy Storage Materials 57, no. 57
+(2023): 326–333, https://doi.org/10.1016/j.ensm.2023.01.012.
+68. J. Auvergniot, A. Cassel, D. Foix, V. Viallet, V. Seznec, and R.
+Dedryvère, “Redox Activity of Argyrodite Li6PS5Cl Electrolyte in All￾Solid-State Li-Ion Battery: An XPS Study,” Solid State Ionics 300 (2017):
+78–85, https://doi.org/10.1016/j.ssi.2016.11.029.
+69. C. Yu, L. van Eijck, S. Ganapathy, and M. Wagemaker, “Synthesis,
+Structure and Electrochemical Performance of the Argyrodite Li 6 PS 5
+Cl Solid Electrolyte for Li-Ion Solid State Batteries,” Electrochimica Acta
+215, no. 215 (2016): 93–99, https://doi.org/10.1016/j.electacta.2016.08.081.
+70. R. Koerver, F. Walther, I. Aygün, et al., “Redox-Active Cathode
+Interphases in Solid-State Batteries,” Journal of Materials Chemistry A 5
+(2017): 22750–22760, https://doi.org/10.1039/C7TA07641J.
+71. J. Landesfeind, J. Hattendorff, A. Ehrl, W. A. Wall, and H. A. Gasteiger,
+“Tortuosity Determination of Battery Electrodes and Separators by
+Impedance Spectroscopy,” Journal of The Electrochemical Society 163
+(2016): A1373–A1387, https://doi.org/10.1149/2.1141607jes.
+72. K. Otani, T. Muta, T. Furuta, T. Miyuki, T. Kaburagi, and G. Inoue,
+“Ionic Conductivity Prediction Model for Composite Electrodes and
+Quantification of Ionic Conductivity Reduction Factors in Sulfide-Based
+All-Solid-State Batteries,” Journal of Energy Storage 58 (2023): 106279,
+https://doi.org/10.1016/j.est.2022.106279.
+73. A. Bielefeld, D. A. Weber, and J. Janek, “Modeling Effective Ionic
+Conductivity and Binder Influence in Composite Cathodes for All-Solid￾State Batteries,” ACS Applied Materials & Interfaces 12, no. 11 (2020):
+12821–12833, https://doi.org/10.1021/acsami.9b22788.
+74. V. Meunier, M. L. D. Souza, M. Morcrette, and A. Grimaud, “Design of
+Workflows for Crosstalk Detection and Lifetime Deviation Onset in Li-Ion
+Batteries,” Joule 7 (2023): 42–56.
+75. F. Amalraj Susai, D. Kovacheva, T. Kravchuk, and Y. Kauffmann,
+“Studies of Nickel-Rich LiNi0.85Co0.10Mn0.05O2 Cathode Materials
+Doped With Molybdenum Ions for Lithium-Ion Batteries,” Materials
+(Basel) 14, no. 8 (2021): 2070.
+76. K. Lu, S. Lu, C. Mish, Y.-T. Chen, and S. Feng, “Tailored Cathode
+Composite Microstructure Enables Long Cycle Life at Low Pressure for
+All-Solid-State Batteries,” ACS Energy Letters 10 (2025): 966–974.
+77. P. Vadhva, J. Hu, M. J. Johnson, and R. Stocker, “Electrochemical
+Impedance Spectroscopy for all-Solid-State Batteries: Theory, Methods
+and Future Outlook,” Beyond Lithium-Ion Batteries 8, no. 11 (2021):
+1930–1947.
+78. J. Aspinall, Y. Chart, H. Guo, P. Shrestha, M. Burton, and M. Pasta,
+“Effect of Microstructure on the Cycling Behavior of Li–In Alloy Anodes
+for Solid-State Batteries,”ACS Energy Letters 9 (2024): 578–585, https://doi.
+org/10.1021/acsenergylett.3c02274.
+79. T.-T. Zuo, F. Walther, S. Ahmed, et al., “Formation of an Artificial
+Cathode–Electrolyte Interphase to Suppress Interfacial Degradation of
+Ni-Rich Cathode Active Material With Sulfide Electrolytes for Solid-State
+Batteries,” ACS Energy Letters 8 (2023): 1322–1329, https://doi.org/10.1021/
+acsenergylett.2c02835.
+80. R. Ruess, S. Schweidler, H. Hemmelmann, et al., “Influence of NCM
+Particle Cracking on Kinetics of Lithium-Ion Batteries With Liquid or
+Solid Electrolyte,” Journal of The Electrochemical Society 167 (2020):
+100532, https://doi.org/10.1149/1945-7111/ab9a2c.
+81. F. Walther, R. Koerver, T. Fuchs, et al., “Visualization of the Interfacial
+Decomposition of Composite Cathodes in Argyrodite-Based All-Solid￾State Batteries Using Time-of-Flight Secondary-Ion Mass Spectrometry,”
+Chemistry of Materials 31, no. 10 (2019): 3745–3755, https://doi.org/10.1021/
+acs.chemmater.9b00770.
+82. F. Walther, S. Randau, Y. Schneider, et al., “Influence of Carbon
+Additives on the Decomposition Pathways in Cathodes of Lithium
+Thiophosphate-Based All-Solid-State Batteries,” Chemistry of Materi￾als 32, no. 14 (2020): 6123–6136, https://doi.org/10.1021/acs.chemmater.
+0c01825.
+83. T. Shi, Q. Tu, Y. Tian, and Y. Xiao, “High Active Material Loading
+in All-Solid-State Battery Electrode via Particle Size Optimization,”
+Advanced Energy Materials 10, no. 1 (2019): 1902881.
+Advanced Energy Materials, 2026 17 of 18
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 18]
+84. J. Auvergniot, A. Cassel, J.-B. Ledeuil, V. Viallet, V. Seznec, and R.
+Dedryvère, “Interface Stability of Argyrodite Li6PS5Cl Toward LiCoO2,
+LiNi1/3Co1/3Mn1/3O2, and LiMn2O4 in Bulk All-Solid-State Batteries,”
+Chemistry of Materials 29, no. 29 (2017): 3883–3890, https://doi.org/10.
+1021/acs.chemmater.6b04990.
+85. C. Sedlmeier, R. Schuster, C. Schramm, and H. A. Gasteiger, “A Micro￾Reference Electrode for Electrode-Resolved Impedance and Potential
+Measurements in All-Solid-State Battery Pouch Cells and Its Application
+to the Study of Indium-Lithium Anodes,” Journal of The Electrochemical
+Society 170 (2023): 030536, https://doi.org/10.1149/1945-7111/acc699.
+86. P. Vadhva, J. Hu, M. J. Johnson, et al., “Electrochemical Impedance
+Spectroscopy for All-Solid-State Batteries: Theory, Methods and Future
+Outlook,” ChemElectroChem 8 (2021): 1930–1947, https://doi.org/10.1002/
+celc.202100108.
+87. Z. Siroma, N. Fujiwara, S.-I. Yamazaki, and M. Asahi, “Mathematical
+Solutions of Comprehensive Variations of a Transmission-line Model of
+the Theoretical Impedance of Porous electrodes,” Electrochimica Act 160
+(2015): 313–322.
+88. J. K. Eckhardt, P. J. Klar, J. Janek, and C. Heiliger, “Interplay of
+Dynamic Constriction and Interface Morphology Between Reversible
+Metal Anode and Solid Electrolyte in Solid State Batteries,” ACS Applied
+Materials & Interfaces 14, no. 31 (2022): 35545–35554, https://doi.org/10.
+1021/acsami.2c07077.
+89. A. C. Lazanas and M. I. Prodromidis, “Electrochemical Impedance
+Spectroscopy─A Tutorial,” ACS Measurement Science Au 3, no. 3 (2023):
+162–193, https://doi.org/10.1021/acsmeasuresciau.2c00070.
+90. N. Fairley, V. Fernandez, M. Richard-Plouet, and C. Guillot-Deudon,
+“Systematic and Collaborative Approach to Problem Solving Using X-ray
+Photoelectron Spectroscopy,” Applied Surface Science Advances 5 (2021):
+100112.
+Supporting Information
+Additional supporting information can be found online in the Supporting
+Information section.
+Supporting File: aenm70647-sup-0001-SuppMat.docx.
+18 of 18 Advanced Energy Materials, 2026
+ 16146840, 2026, 11, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202506443 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

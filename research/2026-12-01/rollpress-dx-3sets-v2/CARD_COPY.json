@@ -1,0 +1,98 @@
+[
+  {
+    "card": 1,
+    "section": "3개 롤 세트를 위한 기록 기준",
+    "title": "세 번 누르는 동안, / 무엇을 기록할까",
+    "body": "\n<p class=\"lead\">1차 → 2차 → 3차.<br>최종 두께 한 개로는 설명할 수 없는 변화가 있습니다.</p>\n<svg class=\"graphic\" style=\"margin-top:48px;height:390px\" viewBox=\"0 0 936 390\" role=\"img\" aria-label=\"서로 다른 롤 세트 3개를 차례로 통과하는 구조의 개념도\">\n<path d=\"M5 188 H929\" class=\"ga\"/><path d=\"M914 177 L930 188 L914 199\" class=\"ga\"/>\n<g class=\"gl\"><circle cx=\"145\" cy=\"105\" r=\"75\"/><circle cx=\"145\" cy=\"271\" r=\"75\"/><circle cx=\"468\" cy=\"105\" r=\"75\"/><circle cx=\"468\" cy=\"271\" r=\"75\"/><circle cx=\"791\" cy=\"105\" r=\"75\"/><circle cx=\"791\" cy=\"271\" r=\"75\"/></g>\n<g fill=\"currentColor\"><circle cx=\"145\" cy=\"105\" r=\"5\"/><circle cx=\"145\" cy=\"271\" r=\"5\"/><circle cx=\"468\" cy=\"105\" r=\"5\"/><circle cx=\"468\" cy=\"271\" r=\"5\"/><circle cx=\"791\" cy=\"105\" r=\"5\"/><circle cx=\"791\" cy=\"271\" r=\"5\"/></g>\n<text x=\"110\" y=\"116\" font-size=\"30\" font-weight=\"700\">1차</text><text x=\"433\" y=\"116\" font-size=\"30\" font-weight=\"700\">2차</text><text x=\"756\" y=\"116\" font-size=\"30\" font-weight=\"700\">3차</text>\n<text x=\"258\" y=\"241\" font-size=\"23\">이동 구간</text><text x=\"581\" y=\"241\" font-size=\"23\">이동 구간</text><text x=\"0\" y=\"384\" font-size=\"22\">서로 다른 롤 세트 3개 · 실제 롤 배치와 이송 방식은 설비에 맞춰 등록</text>\n</svg>",
+    "takeaway": "<b>각 세트의 조건, 그 사이의 상태,<br>마지막 품질을 연결해서 남깁니다.</b>",
+    "source": "사용자 설명 반영: 롤 세트 3개 / 운전 범위와 계측 위치는 현장 확인"
+  },
+  {
+    "card": 2,
+    "section": "세트별 설정과 실제 값",
+    "title": "1·2·3차를 / 따로 남긴다",
+    "body": "\n<table class=\"tab\"><thead><tr><th>기록 항목</th><th class=\"stagecell\">1차</th><th class=\"stagecell\">2차</th><th class=\"stagecell\">3차</th></tr></thead><tbody>\n<tr><td class=\"rowlabel\">롤 간격</td><td colspan=\"3\">좌우 설정값 / 실제 측정값</td></tr><tr><td class=\"rowlabel\">누르는 힘</td><td colspan=\"3\">어느 위치에서 측정한 힘인지 함께</td></tr><tr><td class=\"rowlabel\">롤 온도</td><td colspan=\"3\">위·아래 설정 / 표면 실제 온도</td></tr><tr><td class=\"rowlabel\">롤 속도</td><td colspan=\"3\">위·아래 회전수 / 롤 지름</td></tr><tr><td class=\"rowlabel\">재료 이동 속도</td><td colspan=\"3\">롤 표면 속도와 구분해 기록</td></tr><tr><td class=\"rowlabel\">제어 방식</td><td colspan=\"3\">간격 제어인지, 힘 제어인지</td></tr></tbody></table>\n<p class=\"small\" style=\"margin-top:26px\">같은 항목을 세트별로 저장합니다.<br>세트들이 하나의 제어값을 공유하면 그 관계도 남깁니다.</p>",
+    "takeaway": "센서가 없는 값은 <b>‘미측정’</b>.<br>설정값을 실제 측정값으로 복사하지 않습니다.",
+    "source": "관련 근거 P002·P003·P005·P016·P033 / 3세트 기록 구조는 설계 제안"
+  },
+  {
+    "card": 3,
+    "section": "세트 사이에서 달라지는 것",
+    "title": "롤 사이의 시간도 / 공정 조건이다",
+    "body": "\n<div class=\"ruled\"><div class=\"r\"><h3>걸린 시간</h3><p>이전 세트를 나온 때 → 다음 세트에 들어간 때<span class=\"aside\">이동 거리, 대기·정지·재시작도 함께</span></p></div><div class=\"r\"><h3>재료 온도</h3><p>다음 세트에 들어가기 직전의 실제 온도<span class=\"aside\">롤 온도 설정값으로 대신하지 않기</span></p></div><div class=\"r\"><h3>당기는 힘</h3><p>세트 사이 재료에 걸리는 힘<span class=\"aside\">연속 이송에서 해당 센서가 있을 때</span></p></div><div class=\"r\"><h3>노출·정렬</h3><p>공기 노출, 좌우 치우침, 방향·앞뒷면<span class=\"aside\">시트를 옮기거나 쌓아 두는 경우도 기록</span></p></div></div>",
+    "takeaway": "같은 재료가 다음 세트에 도착했을 때의<br><b>상태와 이력</b>을 남깁니다.",
+    "source": "온도·변형 관련 P007·P020·P039 / 세트 사이 기록 방식은 설계 제안"
+  },
+  {
+    "card": 4,
+    "section": "함께 달라질 수 있는 조건",
+    "title": "처음 재료가 다르면 / 같은 설정도 다르다",
+    "body": "\n<div class=\"ruled\"><div class=\"r\"><h3>배합 정보</h3><p>재료 종류·생산번호<br>실제로 넣은 재료별 무게</p></div><div class=\"r\"><h3>제조 이력</h3><p>섞은 순서·시간·속도·온도<br>막 만들기·건조·앞선 압연 이력</p></div><div class=\"r\"><h3>초기 상태</h3><p>위치별 두께, 일정 넓이당 전극 무게<br>폭·집전체 두께·초기 결함</p></div><div class=\"r\"><h3>노출·보관</h3><p>개봉·보관·공기 노출 시간<br>온도·노점, 필요 시 재료 수분 측정</p></div></div>",
+    "takeaway": "지금 고정한 조건도<br><b>실제 값과 당시 작업 기준</b>을 보존합니다.",
+    "source": "재료·앞 공정 관련 P011·P012·P015·P017·P025·P062"
+  },
+  {
+    "card": 5,
+    "section": "중간 결과를 재는 방법",
+    "title": "두께는 / 시간과 함께 기록한다",
+    "body": "\n<div class=\"timeaxis\"><svg class=\"graphic\" viewBox=\"0 0 936 230\" role=\"img\" aria-label=\"투입 전과 각 단계 뒤의 두께를 연결하고 측정까지 걸린 시간을 함께 남기는 개념도\">\n<path d=\"M43 72 H893\" class=\"gl\"/><g fill=\"currentColor\"><circle cx=\"43\" cy=\"72\" r=\"7\"/><circle cx=\"326\" cy=\"72\" r=\"7\"/><circle cx=\"609\" cy=\"72\" r=\"7\"/><circle cx=\"893\" cy=\"72\" r=\"7\"/></g>\n<text x=\"0\" y=\"132\" font-size=\"28\">투입 전</text><text x=\"273\" y=\"132\" font-size=\"28\">1차 뒤</text><text x=\"555\" y=\"132\" font-size=\"28\">2차 뒤</text><text x=\"839\" y=\"132\" font-size=\"28\">3차 뒤</text>\n<text x=\"0\" y=\"203\" font-size=\"25\">같은 위치의 두께 · 측정 시각 · 압연 종료 후 경과 시간</text>\n</svg></div>\n<div class=\"timing-row\"><strong>자동 측정</strong><p>중간 센서가 있으면 위치와 시간을 연결.</p></div><div class=\"timing-row\"><strong>샘플 측정</strong><p>센서가 없으면 정해 둔 대표 샘플로 확인.<br>측정 위치·누르는 힘·방법을 함께 기록.</p></div><div class=\"timing-row\"><strong>두께 회복</strong><p>앞 단계 뒤와 다음 단계 직전의 두께를 구분.</p></div>",
+    "takeaway": "재려고 멈춘 시험은 별도 표시합니다.<br><b>멈춤 자체가 온도와 대기 시간을 바꿉니다.</b>",
+    "source": "관련 근거 P005·P039 / 중간 계측 가능 여부·검사 주기는 현장 확인"
+  },
+  {
+    "card": 6,
+    "section": "품질과 셀 성능",
+    "title": "잘 눌린 전극인가, / 셀에서도 좋은가",
+    "body": "\n<div class=\"columns\" style=\"margin-top:46px\"><div><div class=\"tag\">전극에서 볼 것</div><h3 class=\"minihead\">두께와 밀도<br>그다음까지</h3><p>주름 · 찢김 · 떨어짐<br>길이·폭 변화 · 가루 손실<br>집전체에 붙어 있는 힘</p><p class=\"small\" style=\"margin-top:25px\">대표 샘플에서<br>입자 손상·접촉 상태,<br>전자·이온 이동 특성을 확인.</p></div><div><div class=\"tag\">셀에서 맞출 것</div><h3 class=\"minihead\">시험 조건을<br>같이 남기기</h3><p>조립 재료 · 추가 가압<br>시험 중 누르는 힘<br>온도 · 충방전 방법</p><p class=\"small\" style=\"margin-top:25px\">용량·저항의 원래 기록과<br>무게·넓이·부피 중 무엇으로<br>나눠 계산했는지도 보존.</p></div></div>",
+    "takeaway": "높은 밀도만으로 성공을 정하지 않습니다.<br><b>결함·손실·셀 성능을 함께 봅니다.</b>",
+    "source": "물성·성능 관련 P014·P017·P030·P046·P064·P068·P138"
+  },
+  {
+    "card": 7,
+    "section": "장비 숫자의 의미",
+    "title": "숫자를 모으기 전에 / 뜻부터 맞춘다",
+    "body": "\n<div class=\"ruled\"><div class=\"r\"><h3>누르는 힘</h3><p>세트별 센서가 측정한 힘<span class=\"aside\">N 또는 kN · 합계인지 좌우 각각인지 확인</span></p></div><div class=\"r\"><h3>폭당 힘</h3><p>정의가 확인된 총힘 ÷ 실제 압연 폭<span class=\"aside\">N/mm · 계산에 사용한 폭을 함께 저장</span></p></div><div class=\"r\"><h3>유압</h3><p>유압 장치에서 측정한 압력<span class=\"aside\">bar · 전극 접촉면의 압력과 다른 값</span></p></div><div class=\"r\"><h3>상태·교정</h3><p>센서 위치·영점·교정·롤 마모<br>직전 간격·예열·세정·정지 이력</p></div></div>",
+    "takeaway": "공용 센서 한 개의 값을<br><b>1·2·3차 힘으로 똑같이 채우지 않습니다.</b>",
+    "source": "힘·갭 계측 관련 P002·P003·P005 / 센서 정의 확인 필요"
+  },
+  {
+    "card": 8,
+    "section": "데이터가 이어지는 구조",
+    "title": "같은 재료를 / 끝까지 따라간다",
+    "body": "\n<svg class=\"graphic\" style=\"margin-top:45px;height:230px\" viewBox=\"0 0 936 230\" role=\"img\" aria-label=\"재료 묶음에서 시트 롤, 세 단계, 샘플, 셀까지 연결번호를 유지\">\n<path d=\"M4 73 H930\" class=\"gl\"/><text x=\"0\" y=\"45\" font-size=\"28\" font-weight=\"650\">재료 묶음</text><text x=\"235\" y=\"45\" font-size=\"28\" font-weight=\"650\">시트·롤</text><text x=\"515\" y=\"45\" font-size=\"28\" font-weight=\"650\">샘플</text><text x=\"835\" y=\"45\" font-size=\"28\" font-weight=\"650\">셀</text><g fill=\"currentColor\"><circle cx=\"70\" cy=\"73\" r=\"7\"/><circle cx=\"285\" cy=\"73\" r=\"7\"/><circle cx=\"555\" cy=\"73\" r=\"7\"/><circle cx=\"860\" cy=\"73\" r=\"7\"/></g><path d=\"M285 73 V146 H645\" class=\"ga\"/><text x=\"315\" y=\"193\" font-size=\"30\">1차 → 2차 → 3차</text><text x=\"0\" y=\"225\" font-size=\"23\">잘라낸 샘플과 반복 셀은 원래 재료 번호에 연결</text>\n</svg><div class=\"recordline\"><div><b>연결 번호</b><small>어느 재료·세트·샘플인가</small></div><div><b>위치</b><small>어느 길이·폭 구간인가</small></div><div><b>시간</b><small>같은 재료가 언제 지나갔나</small></div></div>\n<p style=\"margin-top:30px\">같은 시각이 같은 재료를 뜻하지는 않습니다.<br>기준 표시·실제 이동 위치·센서 지연을 맞춥니다.</p>",
+    "takeaway": "좋은 결과뿐 아니라<br><b>제외·불량·조립 실패와 이유</b>도 연결합니다.",
+    "source": "위치 추적 관련 P003·P047·P064 / 연결 구조는 설계 제안"
+  },
+  {
+    "card": 9,
+    "section": "수집 부담을 줄이는 기준",
+    "title": "모두 손으로 / 기록할 필요는 없다",
+    "body": "\n<div class=\"triplet\"><div><span class=\"n\">1</span><h3>한 번 등록</h3><p>설비·롤·센서·교정<br>작업 기준·재료 성적서</p><p style=\"margin-top:24px\">바뀔 때만 새 버전.<br>매번 다시 입력하지 않기.</p></div><div><span class=\"n\">2</span><h3>자동 저장</h3><p>세트별 설정·실제 신호<br>시간·정지·알람 기록</p><p style=\"margin-top:24px\">평균만 남기지 않고<br>장비의 원래 기록 보존.</p></div><div><span class=\"n\">3</span><h3>정해서 측정</h3><p>중간 두께·사진<br>접착·구조·전도 특성</p><p style=\"margin-top:24px\">대표·이상 조건 중심.<br>선정 이유와 방법 기록.</p></div></div>\n<div style=\"margin-top:43px;padding-top:23px;border-top:1px solid var(--line)\"><p class=\"small\"><b>해당할 때만 추가</b><br>분말부터 막을 만들면 분말 공급량과 공급 상태.<br>연속 이송이면 당기는 힘과 절단 위치.</p></div>",
+    "takeaway": "없는 센서는 없는 대로 표시하고,<br><b>다시 얻기 어려운 정보부터 확보합니다.</b>",
+    "source": "기록 운영 제안 / 모든 항목 전수 측정을 뜻하지 않음"
+  },
+  {
+    "card": 10,
+    "section": "반대 관점으로 다시 검토",
+    "title": "비판을 받고 / 이렇게 고쳤다",
+    "body": "\n<div class=\"critique\"><div class=\"r\"><div class=\"question\"><small>의문 01</small>같은 시각의 로그면<br>같은 재료인가?</div><div class=\"fix\"><small>수정</small>재료 구간·실제 이동 위치와<br>세트별 시간 차이를 연결.</div></div><div class=\"r\"><div class=\"question\"><small>의문 02</small>중간 두께를 재다가<br>공정을 바꾸지 않나?</div><div class=\"fix\"><small>수정</small>멈춰서 재는 시험을 구분하고<br>정지·대기 시간을 함께 저장.</div></div><div class=\"r\"><div class=\"question\"><small>의문 03</small>1차 뒤 두께가 곧<br>2차 투입 두께인가?</div><div class=\"fix\"><small>수정</small>단계 직전 실측과 추정을 분리.<br>이동 중 회복·온도 변화 고려.</div></div><div class=\"r\"><div class=\"question\"><small>의문 04</small>다른 전지의 결과를<br>그대로 써도 되나?</div><div class=\"fix\"><small>수정</small>소재·공정 차이를 표시하고<br>최적 수치의 직접 적용을 제외.</div></div></div>",
+    "takeaway": "비판과 반영 여부는<br><b>별도 검토 기록으로 남겼습니다.</b>",
+    "source": "독립 비판 14건의 수정 내용 / 상세 검토 기록 첨부"
+  },
+  {
+    "card": 11,
+    "section": "실험과 모델을 확인하는 방법",
+    "title": "세 단계의 효과를 / 구분해서 확인한다",
+    "body": "\n<div class=\"ruled\"><div class=\"r\"><h3>조건 비교</h3><p>승인된 범위 안에서 세트별 조건을 비교.<br>세 단을 항상 같이 바꾸면 원인 분리가 어려움.</p></div><div class=\"r\"><h3>재료 차이</h3><p>같은 재료 묶음 안에서 조건을 비교하고<br>기준 조건을 반복해 시간 변화를 확인.</p></div><div class=\"r\"><h3>모델 입력</h3><p>압연 전 추천에는 그때 알 수 있는 값만.<br>압연 뒤 측정값은 이후 예측에 사용.</p></div><div class=\"r\"><h3>성능 확인</h3><p>같은 시트·롤의 반복 샘플은 묶고,<br>다른 제조 묶음·이후 날짜로 예측을 평가.</p></div></div>",
+    "takeaway": "처음에는 적은 변수로 비교하고,<br><b>근거가 생기면 모델을 넓힙니다.</b>",
+    "source": "실험 설계 관련 P004·P009·P053(OCR 문맥)·P065 / 검증 방식은 설계 제안"
+  },
+  {
+    "card": 12,
+    "section": "이번 검토의 범위",
+    "title": "논문 근거와 / 현장 확인을 나눴다",
+    "body": "\n<div style=\"margin-top:32px\"><div class=\"evidence-count\"><b>74</b><span>보유 PDF<br>기록 변수 관련 내용을 논문별로 재점검</span></div><div class=\"evidence-count\"><b>64</b><span>원문 미보유<br>목록 정보만 확인 · 본문 근거로 사용하지 않음</span></div></div>\n<div class=\"review-note\"><p><b>다단·반복 압연</b>　P016 · P027 · P033 · P039 · P040<br><b>건식 공정</b>　P015　/　<b>황화물 전고체</b>　P017 · P025<br><b>계측·결함·추적</b>　P003 · P005 · P064</p><p class=\"small\" style=\"margin-top:26px\">74편의 모든 도표·수치를 검증했다는 뜻은 아닙니다.<br>논문별 확인 위치·적용 한계·미확인 항목을 함께 남겼습니다.</p></div>",
+    "takeaway": "다음은 설비의 신호 목록과 대조해<br><b>항목별 수집 위치·방법·담당을 정하는 일.</b>",
+    "source": "전체 목록 138편 / 변수 중심 본문 검토와 정밀 수치 검수는 구분"
+  }
+]

@@ -1,0 +1,1165 @@
+[PDF PAGE 1]
+Journal of Power Sources 614 (2024) 235063
+Available online 17 July 2024
+0378-7753/© 2024 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+Investigation of calendaring parameters on the microstructure of graphite
+anodes within lithium-ion batteries: Insights from ultrasonic testing
+Erdogan Guk *
+, Mona Faraji Niri , Timothy A. Vincent, Geanina Apachitei , Calum Briggs,
+Begum Gulsoy , Sheng Chao , Zhen Guo , Jonathan E.H. Sansom , James Marco
+Warwick Manufacturing Group, University of Warwick, CV4 7AL, Coventry, UK
+HIGHLIGHTS
+• Acoustic/Ultrasonic sensor-based diagnostics of battery manufacturing.
+• Microstructural alterations of Graphite anode (LIBs) during calendaring process.
+• Analysing the Impact of calendaring parameters on electrode microstructure.
+• Developing Machine Learning model for digital battery manufacturing.
+ARTICLE INFO
+Keywords:
+Lithium-ion batteries
+Cell instrumentation
+Ultrasonic/acoustic sensing
+Battery manufacturing
+Digitalisation in battery manufacturing
+ABSTRACT
+The study explores the application of ultrasonic testing to analyse the impact of the calendaring process on the
+microstructure of graphite anodes within a lithium-ion battery. It examines the correlation between calendaring
+parameters such as roll gap and line speed, and their impacts on ultrasonic signal characteristics.
+Our study reveals that different sample thicknesses responded differently to the calendaring process. Specif￾ically, the amplitude of the first peak increased for thinner samples (<45 μm) post-calendaring, indicating
+improved material uniformity, whereas thicker samples (>50 μm) demonstrated increase in Time of Flight with
+reduced attenuation in acoustic signal. Notably, thinner electrodes (45 μm) exhibit a substantial density increase
+from 0.95 to 1.6 gr/cm3
+, surpassing the density gain in thicker electrodes (100 μm) which rise from 1.0 to 1.3 gr/
+cm3 under identical calendaring conditions.
+This initial study confirms that a clear correlation exists between the properties of the acoustic waveform and
+variations in the calendaring process parameters. These results will form the basis of a future study investigating
+the possible in-line sensing, process control and quality assessment of electrode manufacture. The data obtained
+from this study’s characterisation process has the potential to underpin a data-driven model to predict calen￾daring performance using machine-learning methods.
+1. Introduction
+1.1. Background and motivation
+With the recent evolution in energy production and transportation,
+rechargeable lithium-ion batteries (LIBs) have emerged as a key tech￾nology in transition towards sustainable practices by contributing to the
+reduction of greenhouse gas emissions [1–3]. As potential rivals to in￾ternal combustion engines (ICEs), especially with the anticipated
+decrease in prices [4], LIBs are deemed to offer superior performance,
+safety, reliability, and reusability. However, the optimisation of LIBs
+faces several challenges that crosscut both the manufacturing process
+and operational use, alongside broader concerns such as the environ￾mental impact of their manufacture and recycling [5]. To address these
+complex issues, a more detailed exploration of the manufacturing pro￾cess via sophisticated and adaptable diagnostic methods become para￾mount [6].
+Micro and nano indentation techniques are widely applied to assess
+the mechanical properties of lithium-ion battery electrodes, including
+hardness and elastic deformability. A grid indentation approach mea￾sures the Young’s modulus and hardness of both active material (AM)
+* Corresponding author.
+E-mail address: Erdogan.Guk@warwick.ac.uk (E. Guk).
+Contents lists available at ScienceDirect
+Journal of Power Sources
+journal homepage: www.elsevier.com/locate/jpowsour
+https://doi.org/10.1016/j.jpowsour.2024.235063
+Received 4 June 2024; Received in revised form 3 July 2024; Accepted 12 July 2024
+
+[PDF PAGE 2]
+Journal of Power Sources 614 (2024) 235063
+2
+particles and the carbon binder domain (CBD) phase [7]. Adhesion
+properties are evaluated using peel tests, pull-off tests, and surfa￾ce/interfacial cutting analyses. These techniques help characterize the
+coating adhesion strength and understand the dynamic mechanical
+response of the porous CBD phase. With recent advancement in tech￾nology, X-ray nano-computed tomography is performed for in-situ in￾vestigations of particle movement during compression [8]. On the other
+hand, discrete element method (DEM) simulation [9] is considered as
+one of the most promising among others including Hertz model, the
+Johnson-Kendall-Roberts (JKR) and parallel bond model [10]. It has
+been highlighted from the recent development that the mechanical
+behaviour of electrode during calendaring is complex thus, further
+experimental research/technique and computational simulations are
+crucial for optimising electrode microstructure design and
+manufacturing processes [10].
+Integrating diagnostic technologies directly into the manufacturing
+process has the potential to offer a complementary and equally crucial
+perspective. Such an approach promises to improve battery production
+by enabling offline or real-time process monitoring and control, thus
+facilitating the early detection of potential defects and variations that
+could detrimentally impact battery performance and lifespan. The
+advent of ultrasonic testing (UT) represents a promising avenue in this
+regard, offering a non-destructive, cost-effective, and continuous
+monitoring capability. By focusing on critical aspects such as thickness
+measurement, coating uniformity, and material structures during key
+manufacturing stages, such as electrode coating, drying and calen￾daring, UT has the potential to significantly enhance quality control and
+ensure the production of more reliable and efficient electrodes. There is
+a considerable number of studies carried out to utilise the UT methods
+for battery technology but in most cases, the UT is employed after cell is
+manufactured for complete battery evaluation with only a limited
+number of studies available investigating the potential of UT as a
+diagnostic method during the manufacturing process.
+Physical sensors, as another NDT method, such as thermistors [11],
+thermocouples [12,13], and pressure sensors [12] are mostly applied to
+provide in-situ monitoring directly from the cell surface, offering more
+sensitive and realistic data with improved resolution. X-Ray tomography
+and its extended variations are another mostly used NDT methods [8]
+for electrode and cell level analysis. However, integrating sensors inside
+cells poses significant engineering challenges due to structural and
+safety considerations [14].
+The aim of this study is to explore the applications of the UT to
+investigate the impact of the calendaring process on the microstructure
+of the graphite anodes within LIB. The novelty of this study lies in the
+application of UT as an NDT evaluation method for LIB electrodes,
+enabling a more detailed and in-situ analysis. This approach allows for
+the real-time monitoring of microstructural changes during the
+manufacturing process, providing unique insights into the changes in
+material properties which eventually results in improving quality con￾trol measures. The contribution of this work is the identification of
+correlations between calendaring parameters such as roll gap and line
+speed, and their impact on ultrasonic signal characteristics, which can
+provide information for the future process control or model develop￾ment for the digital manufacturing of electrodes. Potential users for this
+technology are R&D scale battery manufacturers and, eventually, giga￾factories. This study utilises data from a designed experiment (DoE)
+conducted on a pilot-scale Warwick Manufacturing Group (WMG) pilot
+-line where electrodes with the thicknesses ranging from 45 μm to 150
+μm are acoustically examined.
+This paper is structured as follows. Section 2 a comprehensive
+literature review for the pertinent works using UT for battery monitoring
+during operation is provided below. Sections 3 describes the experi￾mental method employed. Results are presented in Section 4, with
+further work and conclusions presented in Sections 5 and 6 respectively.
+2. Literature survey
+Ultrasonic testing is becoming a becoming increasing employed to
+advance lithium-ion battery diagnostics, offering a non-destructive
+approach that affords critical insights into the materials and processes
+that underpin battery functionality. These methodologies enhance the
+detection and understanding of structural and electrochemical phe￾nomena, significantly contributing to the optimisation and reliability of
+battery technologies and manufacturing processes [15]. The exploration
+of UT in LIB research can be divided into two principal categories:
+full-test operations and manufacturing process implications. In full-test
+operations, UT is extensively used to support crucial diagnostics such
+as state of charge (SOC) and state of health (SOH) estimation.
+Conversely, the application of UT within the manufacturing realm so far,
+particularly for electrode processing, underscores its role in refining
+production techniques.
+2.1. UT in operational diagnostics
+One of the initial studies by Ohzuku et al. identified particle cracking
+during electrical cycling using passive acoustic spectroscopy (also called
+Acoustic Emission) in a Li/MnO2 cell [16,17]. This technique was also
+applied by Villevieille et al. [18] to monitor morphological changes in a
+Li/NiSB2 cells and identify the growth of the solid electrolyte interphase
+(SEI) during the first cycle, and by Rhodes et al. [19] who investigated Si
+electrodes in cells. Sood et al. first reported a drop in through-cell
+acoustic transmission with cycling associated with potential cell swel￾ling/gas formation [20]. This demonstrated the feasibility of using
+pulse-echo acoustic techniques. Following this, Hsieh et al. [21] con￾ducted research for operando monitoring of a LIB throughout multiple
+cycles using transmission ultrasonic time of flight (ToF) techniques,
+which identified changes in both the reflected and transmitted acoustic
+profiles associated with the lithiation/delithiation process in the elec￾trodes at low cycling C-rates. Researchers in Ref. [22] have further
+advanced these studies, focusing on spatially resolved acoustic mea￾surements and high C-rate operation, including the development of a
+method for quantifying the electrochemical stiffness [23].
+Michael et al. [24] and Pham et al. [25] (see Table 1 for testing
+details) introduced correlative electrochemical-acoustic ToF spectros￾copy as a characterization technique for LIBs. This approach involved
+combining electrochemical measurements, acoustic ToF spectroscopy,
+and ultrasound testing (UT) techniques. Their work highlighted that
+Polycrystalline – lithium nickel manganese cobalt oxide cathode,
+LiNi0.6Mn0.2Co0.2O2, (PC-NMC811) electrodes with larger particles have
+a lower packing density and higher porosity [26] while the Single
+crystalline – lithium nickel manganese cobalt oxide cathode material
+(SC-NMC811) electrodes had smaller particles with smaller interstitial
+Terms and abbreviations
+SOC state of charge
+SOH state of health
+LIB lithium-ion batteries
+ToF Time of flight
+ICE Internal combustion engine
+UT Ultrasonic testing
+CT X-ray computed tomography
+DC Direct current
+CC Constant current
+CV Constant voltage
+NMC Nickel manganese cobalt
+DoE Desing of Experiment
+SEI Solid electrolyte interface
+WMG Warwick Manufacturing Group
+E. Guk et al.
+
+[PDF PAGE 3]
+Journal of Power Sources 614 (2024) 235063
+3
+distances between them [26]. They found that these differences in
+particle morphology, density, and Young’s modulus between the
+SC-NMC811 and PC-NMC811 samples caused electrodes to have
+different acoustic behaviour [27]. The temporally resolved structural
+changes contributing to the onset of degradation and failure have been
+identified using EA-ToF spectroscopy (Energy-Resolved Time-of-Flight
+Spectroscopy) which was also confirmed by images obtained from
+in-situ X-ray imaging and ex-situ X-ray CT (computed tomography).
+The capability of UT to detect the variations in electrode morphology
+during charging and discharging within pouch cells has been widely
+reported ([28–30]). Researchers have investigated how the acoustic ToF
+signal is influenced by electrochemical stiffness, SOC, and electrode
+degradation. Robinson et al. [28], observed via examining individual
+spectra where they found that there is a decrease in the acoustic ToF
+signal during the constant current charging phase, indicating an
+expansion in the electrode and/or an increase in velocity through the
+electrode layer. Their results also highlighted the similarity in spectra
+across different temperature ranges, suggesting that temperature effects
+are not the cause of these changes. In is known that electrochemical
+stiffness, which measures the change In Young’s modulus due to elec￾trochemical processes, generates stresses during lithiation and deli￾thiation of the electrodes. It was found that there is no direct correlation
+between SOC and ToF as the magnitude of the acoustic ToF increases
+during discharge. The non-linear relationship between SOC and ToF was
+also highlighted by other researchers [29]. Their findings supported by
+Hsieh et al. [30], carried out one of the earliest studies to diagnose the
+SOC and SOH in addition to the physical changes through battery layers
+via the use of UT methods with a purpose-based acoustic model which
+manipulate the acoustic signal for source identification.
+In recent studies, researchers [31–33] (details given in Table 1)
+applied machine learning to uncover data-patterns, and correlations in
+acoustic signals, detect non-linear relationships, and extract insights
+from additional insights from acoustic data. Galiounas et al. [34], for
+instance, focused on utilizing machine learning techniques for the
+assessment of LIB SOC and SOH based on measured ultrasonic signals.
+They collected ultrasonic signals from the batteries using an experi￾mental set-up comprising high-frequency ultrasonic transducers and
+signal acquisition modules. The experimental set-up allowed for precise
+control of various experimental parameters, including repetition fre￾quency, gain settings, time gate settings, and signal averaging. The re￾searchers carefully selected these parameters to optimize the quality of
+the acquired ultrasonic signals due to the complexity of correlating the
+UT signal with SoH and SoC data.
+2.2. UT in manufacturing process
+Zhang et al. [2,35] (Table 1 gives details about the study [2]) con￾ducted a study into the drying process of LIB electrodes using in-situ
+ultrasound acoustic measurements. The researchers utilised UT oper￾ating at a frequency of 5 MHz to measure the velocity of ultrasound
+waves propagating through the electrodes. The electrodes (anode and
+cathode) were placed in a thermal chamber with precise temperature
+and humidity control to ensure accurate measurements. Ultrasound
+signals from the transducer were captured regularly throughout the
+drying process. The decrease in ultrasound velocity during the drying
+process indicated the evaporation of the solvent and the densification of
+the electrode. More recent findings [36], extended the investigation of
+the drying process of LIB electrodes using more frequent ultrasound
+acoustic measurements. In this study, ultrasound transducers were
+employed at 1 MHz to monitor the acoustic impedance and attenuation
+of the electrodes. Their results indicate a correlation between acoustic
+signal attenuations (intensity and ToF evolutions) and coating thickness,
+providing insights into the physical evolution of the electrode coating
+and the current collector to coating interface.
+Compared to the usage of UT in operational diagnostics there is a
+limited number of studies focusing on the application of UT to electrode
+manufacturing. This may be attributed to the complexity of imple￾menting such diagnostic techniques within a production environment.
+Table 1 provides a concise summary of the ultrasonic testing applica￾tions discussed within this literature review and highlights keys ele￾ments of the research.
+2.3. Theory
+It is beyond the scope of this article to explain in detail the theo￾retical underpinnings of acoustic measurements applied to complex
+material structures such as LIB electrodes. Information is provided in
+several academic texts [37–39] and will not be repeated due to space
+limit.
+The time of flight (ToF, sec) is a function of material sound velocity c
+(m/s) and travelling path L where sound velocity in a material depends
+on its Young’s modules E (N/m2
+) and density ρ (kg/m3
+) (as the rela￾tionship between them is given in Eq. (1)) [24].
+ToF = L
+/
+c where c =
+̅̅̅
+E
+ρ
+√
+(1)
+Acoustic ToF methods are required to exhibit considerable and
+consistent changes in signal between unimpaired and defective areas in
+the sample under testing (SUT) for a pre-set experimental condition.
+These changes are influenced by multiple factors, such as the mechan￾ical features and inner structure of the battery electrodes and become
+further complex under the electrochemical loading. During calendaring,
+the electrodes are pressed to different thicknesses. This leads to signif￾icant changes in their density and porosity [36]. The speed of sound (c,
+in Eq. (2)) is impacted by electrode properties such as Young’s modulus
+(E), density (ρ), and Poisson ratio (υ) [34,40,41]. These are related to the
+bulk and shear moduli (K and G, respectively) through Eq. (3) and Eq.
+(4)). Therefore, the sensitivity of the speed of sound (c) in a material is
+affected by the properties of the constituent materials, and the internal
+morphology of the electrode which can vary during the calendaring
+process.
+c =
+̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+K + 4
+3G
+ρ
+√
+(2)
+Table 1
+Overview of ultrasonic testing (UT) applications in lithium-ion battery research.
+UT Technique Research Focus Cell/Material
+Specification
+Key Contributions Reference
+Passive Acoustic Particle Cracking Detection Li/MnO2 Cell Initial exploration into acoustic diagnostics [16,17]
+Pulse-Echo Techniques Operando Monitoring, Electrochemical
+Stiffness
+Various LIBs Advanced understanding of cell operation [28–30]
+Ultrasound Acoustic Measurements Electrode Drying Process N/A Insights into material densification [2,35]
+Electrochemical-Acoustic ToF
+Spectroscopy
+Structural Integrity Assessment PC-NMC811, SC￾NMC811
+Combination of electrochemical and acoustic analysis [24,25]
+Machine Learning & Acoustic Data SoC and SoH Estimations Various LIBs Application of machine learning for acoustic data
+interpretation
+[31–34]
+E. Guk et al.
+
+[PDF PAGE 4]
+Journal of Power Sources 614 (2024) 235063
+4
+K = E
+3(1 − 2v) (3)
+G = E
+2(1 + v) (4)
+3. Method – experimental details
+3.1. Materials – preparation of active layers
+The anode formulation utilised in this work (also summarised in
+Table 2) consists of 95.25 % active material-graphite (S360-E3 graphite
+from BTR), 1 % conductive additive C45 (from Imerys), and binders
+comprising 1.5 % carboxymethyl cellulose (BVH8 CMC from Ashland)
+and 2.25 % styrene-butadiene rubber (BM-451B SBR from Zeon). The
+materials are added in several stages: dry mixing (graphite, C45, CMC),
+the addition of deionised water in the kneading stage and later in the
+dilution stage, and then SBR addition taking the final solids content to
+51 % [42].
+The aqueous slurry is first coated onto 10-μm thick Cu foil using the
+Erichsen Coat Master 510 equipment. The coating speed is fixed at 6
+mm/s with 4 different applicator gaps of 50 μm, 100 μm, 125 μm, 150
+μm, and 200 μm were applied, targeting different mass loadings of anode
+material. The coatings are dried at 60 ◦C first on a hot plate until visibly
+dry, then further within an oven (Binder GmbH, Germany) for 12 h to
+remove any residual moisture.
+The calendaring experiment was performed on discs with 10 cm2
+area cut from the dry coated foils. For each sample, the thicknesses were
+measured in 3 points (see Fig. 2-a, b, and c), before and after calen￾daring, using a Mitutoyo digital thickness gauge. The density (g/cm3
+) is
+calculated using the formula below for disc mass and thickness (Eq. (5)).
+Density
+⎛
+⎜⎝
+g
+cm3
+)
+=
+coat weight ( g
+cm2
+)
+Thickness of the coated layer (cm) (5)
+The discs are calendared between two stainless steel shims with a
+total thickness of 500 μm. This setup allows for a greater degree of
+compaction by using gaps below 500 μm when compared to passing the
+coating on its own through the rolls at 0 μm gap. The anodes are
+calendared at room temperature using IMC (Innovative Machine Corp.)
+equipment with 20 cm diameter rolls. The pressure applied to the
+electrode during the process is determined by the value of the roll gap set
+by the operator. The levels (roll gaps) chosen for the experiment were
+defined as: low (480 μm), medium (500 μm) and high (520 μm) and kept
+consistent with varying thicknesses.
+3.2. Experimental design
+The critical manufacturing factors considered for this study were line
+speed (m/min), Roll Gap (um) and the uncalendared electrode thickness
+(um). To capture the data that are representative of the variation in the
+calendared electrodes in the most efficient manner, a structured Design
+of Experiments (DoEs) approach has been taken here. This not only re￾duces the number of experiments required for data generation but also
+makes the interpretation of the results clearer. Here calendaring speed
+was defined as two levels (High and Low), while the Roll Gap was
+defined with three levels of interest Low, Medium, and High. All the
+combinations with the uncalendared electrode are summarised in Fig. 1.
+Additional repeat runs are considered to address the uncertainty in the
+measurements and the inherent variability between manufactured
+samples. This led to 30 independent experiments (or 30 independent
+samples with 5 different thickness groups from different applicator
+range (see Table 2 for details)) with the pre- and post-calendared
+acoustic signals and the post-calendared thickness to be recorded. The
+pre-and post-calendared densities are calculated based on the thickness
+and electrode dimensions. The complete experimental readings are
+provided in the appendix for completeness.
+3.3. Sample preparation, testing setup, and insight into signal
+characteristics
+This section details the procedure of handling and preparing coated
+electrode samples for subsequent testing. It focuses on measuring and
+cutting the samples to dimensions suitable for ultrasonic testing and
+calendaring. A suitable test rig is vital to ensure consistent sample
+handling and accurate UT measurement, this has been approached by
+designing a comprehensive setup.
+As illustrated in Fig. 2-a, the testing process of evaluating the
+graphite anodes during the calendaring process begins with precise
+sample preparations. Due to the limitations arising from the dimensions
+of the test rig and the ultrasonic probe diameter (9 mm in dia.), a 3D￾printed apparatus with holes which are identical to the probe aids in
+consistently marking electrodes (current collector side) to locate the
+probe to a known location before and after calendaring. This process
+ensures standardised measurements across all samples (Fig. 2-b). Before
+the calendaring process, pre-calendaring measurements are made,
+recording the weight and thickness of each electrode to establish a
+baseline or reference condition for each sample (Fig. 2-c). Post￾calendaring measurements, (weight and thickness) are again recorded
+to assess the impact of calendaring process on the electrode’s physical
+attributes.
+Ultrasonic measurements are taken from the marked area on each
+sample (overall 30 samples are tested, see appendix for the sampling
+details), both before and after calendaring, utilizing an EPOCH 650 UT
+system and a microdot 10 MHz probe (Olympus Evident UK Branch, UK)
+(Fig. 2-d, 2-f). This data collection is optimised through a serial
+connection to a computer, with a bespoke script (written in Python)
+Table 2
+Summary of anode manufacturing parameters and test conditions.
+Parameter Details
+Material Composition Graphite (95.25 %), C45 (1 %), CMC (1.5 %), SBR (2.25 %)
+Mixing and Coating
+Process
+Initial dry mix, followed by staged water additions, SBR
+added last. Coating on 10-μm Cu foil, coating speed: 6 mm/
+s.
+Applicator Ranges 50 μm, 100 μm, 125 μm, 150 μm, 200 μm
+Drying Conditions Initial at 60 ◦C on the hot plate, followed by 12 h in the oven
+Roll Gaps low (480 μm), medium (500 μm), high (520 μm) Fig. 1. The Design matrix, summary of the key factors across the space.
+E. Guk et al.
+
+[PDF PAGE 5]
+Journal of Power Sources 614 (2024) 235063
+5
+Fig. 2. Testing protocol for graphite anode (a): the precision cutting of electrode samples to a standardized area of 10 cm2
+, facilitated by a 3D-printed marking
+apparatus for acoustic probe placement (b). Initial physical parameters, including weight and thickness, are measured before and after the calendaring process (c). A
+UT probe integrated rig system captures acoustic readings at these stages for each sample (d, f), with data collection managed by a Python script via a serial
+connection (e). Acoustic waveforms captured from electrode during ultrasonic testing, segmented by the probe, electrode, and Perspex layers (g, h, l).
+E. Guk et al.
+
+[PDF PAGE 6]
+Journal of Power Sources 614 (2024) 235063
+6
+ensuring the efficient capture and logging of data. For comprehensive
+analysis, six acoustic readings are gathered per sample (three pre- and
+three post-calendaring), culminating in a total of 180 readings across all
+30 samples. The six acoustic parameters include: signal amplitude and
+the corresponding signal travel time (ToF). Experimental data is post￾processed, in which the format is converted from text to ASCII and the
+acoustic readings are correlating with the corresponding physical pa￾rameters from the samplesto render the dataset suitable for visualisation
+and the application machine learning methods for more detailed anal￾ysis and model creation.
+The ultrasonic waveform signatures obtained from different config￾urations of layers/boundaries including the reflection from the probe
+itself (pink shaded area, Fig. 2-g), reflections from probe + current
+collector + Perspex (pink + orange shaded area, Fig. 2-h) and probe +
+current collector with graphite coated current collector and Perspex
+(pink + green area, Fig. 2-l). The reflected signal at the back at around
+7.5 μs is the back wall echo where it is reflected from the bottom of
+Perspex. The pink-shaded peaks originate from the probe’s internal
+structure are consistent regardless of additional layers. The peaks within
+the orange and green area signify the transition of the signal from the
+probe through the Perspex, where the number of peaks can vary
+depending on the presence of a current collector with the active layer
+and its discontinuities. Notably, the grey area highlights the crucial
+back-wall echo which refers to the reflection of the ultrasonic waves
+from the far side or back surface of the material being inspected [43],
+influenced by the air backing and modified by the inclusion of electrode
+materials and a current collector, which is of particular interest due to its
+diagnostic value and less overlapping signal. The back-wall echo shows a
+delay in peak start and reduced amplitude with each added layer and
+offers valuable insights into the material properties and can be used to
+detect anomalies with varying electrode properties that occur during the
+calendaring process. During this study, the back-wall echo is the focus of
+the analysis due to the clarity of the signal and the minimisation of
+misleading information from the complex interactions between multiple
+signal reflections. A similar approach has been employed in comparable
+studies that investigate material and full LIB properties such as [44]. A
+detailed analysis for the repeatability of the process across for samples is
+given in Appendix, Figure A. 1 and Table A2.
+4. Results and discussions
+4.1. Acoustic readings of graphite anode
+Fig. 3 illustrate a series of comparative ultrasonic signal (back-wall
+echo only) characteristics for all 30 samples before (a) and after (b)
+calendaring process. The variation in the reflected back-wall echo
+waveform across varying test conditions (defined by the DoE in Fig. 1) is
+obvious in the figure. These graphs (Fig. 3-a and -b) reveal notable
+trends in signal amplitude and ToF, particularly highlighting the effect
+of material compression induced density change (see Fig. 3-c) due to
+calendaring. As seen in Fig. 3-a, the amplitude of the signal and the ToF
+increases with an increase of sample thicknesses. The increase in
+amplitude is due to higher density of the samples, conversely, the in￾creases in ToF is due to increased signal path length. These observations
+are comprehensively consistent with those reported in Ref. [45].
+The increase in density (as seen in Fig. 3-c) with growing thicknesses
+of the pre-coated samples can be attributed to the relationship between
+the coat weight and local density and the effectiveness of the drying
+process with different thickness of layers. A detailed description is
+provided in Reynold’s work [46], but is summarised as mostly thicker
+samples denser due to more active material in per unit area. It is also
+highlighted that density is also impacted from slurry density, drying
+process, coat weight, microstructural and rheological properties have
+impact on density (which are consistent identical in this study for all the
+samples). This can be the reason for discrepancies in the amplitude of
+first peaks and subsequent echoes. A delay in the first peaks and the
+attenuation of waveforms within the ultrasonic pulse offer an insight
+into the internal structure and consistency of the material layers,
+reflecting changes in density, stiffness, and damping properties [20,47,
+48]. When these samples are calendared, their densities are increased
+due to compression. It is worth noting that the densities of the thinner
+samples increased more significantly (relative to their initial value) than
+those of the thicker ones, despite the roll gap aspect ratio remaining
+constant across different experimental runs. This can be due to the
+compression efficiency of the calendaring process being higher when the
+material thickness is initially lower. The calendaring process, with the
+equipment employed, might more effectively compact the material at
+lower thicknesses, leading to a significant reduction in porosity and a
+corresponding increase in density [49,50]. There are no clear changes
+observed in the ToF of calendared thin samples (Fig. 3-b) with increased
+densities compared to the thicker samples as they experience a delay in
+ToF. This may be due to the impact of Young’s modules together with
+density on the material acoustic speed and correlation with varying path
+lengths [44]. The amplitude of the denser materials shows an increasing
+trend due to more homogeneous material structure with reduced
+porosity because of compaction. This may lead to more efficient trans￾mission of ultrasonic waves [49,50]. The impact of calendaring on
+acoustic waves will be further discussed in the next section.
+4.2. Ultrasonic signal reflections of varying electrode thickness
+The UT results obtained from grouped electrode thicknesses before
+the calendaring process presented in Fig. 4-a, b. The amplitude of the
+average peaks of the waveforms increases with the increase in electrode
+thickness from 50 μm to 90 μm where the amplitude of the acoustic
+signals rises from around 286 a.u to 325 a.u, respectively. There is
+however no notable difference in the amplitude of the peaks from 90 μm
+to 150 μm (Fig. 4-b). More interestingly, the amplitude of the initial
+peaks is similar, circa 300 a.u for all samples with different thicknesses.
+This shows that the amplitude change may not be directly due to
+thicknesses but rather due to the interaction of the wave with the ma￾terial boundaries and the internal structures of the material. A thicker
+sample may have more pronounced boundaries or layered structures
+causing stronger reflections with the increase in thicknesses which may
+result in inconsistency in the waveforms. This observation is supported
+within the discussion presented in Ref. [51]. Thus, the occurrence of
+incomplete sinusoidal (Fig. 4-b) waveforms can be attributed to bonding
+quality between the layers, current collector and active layer, active
+layer to facing Perspex buffer layer. The thicker electrode active layer
+may contain microcracks during the drying process [49,52] which will
+eventually cause poor bonding between the layers and result in an
+incomplete sinusoidal waveform [47].
+Another significant observation is the delay in the arrival of initial
+peaks or ToF (visible from Fig. 4- a and b) in thicker electrode samples
+(see appendix for samples with testing conditions). This delay is
+attributable to the longer travel path (the relationship between the
+speed of sound and the travelling path) required for the ultrasonic waves
+to traverse through the material [38,53,54]. This offers useful insights
+into the electrode’s density and homogeneity under well-controlled
+experimental conditions.
+Fig. 5 illustrate the changes in reflected waveform from pre- and
+post-calendaring of graphite anodes with three different thicknesses
+under constant calendaring conditions (Roll Gap: medium, calendaring
+speed: low, at room temperature) for the selected samples (see the Ap￾pendix for samples’ details). The Figure legends show the sample names
+with their thicknesses before (Bf0) and after (Af0) calendaring. In the
+time-domain graphs (Fig. 5-a, b, c), the structural changes caused by the
+calendaring process are manifested as a delay in initial peak response of
+the acoustic signal with a small increase in the signal amplitude.
+Conversely, for thinner sample as seen in Fig. 5-a, this delay is minimal
+while the amplitude is higher due to greater increase in density, sug￾gesting that the calendaring process has a subtler impact on the
+E. Guk et al.
+
+[PDF PAGE 7]
+Journal of Power Sources 614 (2024) 235063
+7
+Fig. 3. Ultrasonic signal response of graphite anode layers before and after calendaring. this figure presents the amplitude and time of flight (ToF) across different
+material thicknesses (30 samples) before (a) and after (b) calendaring. scatter plot below illustrates the density variations with thickness, revealing the calendaring
+process’s effect on material compaction and uniformity. The changes of the densities with calendaring (c).
+E. Guk et al.
+
+[PDF PAGE 8]
+Journal of Power Sources 614 (2024) 235063
+8
+Fig. 4. Ultrasonic signal analysis across electrode thicknesses (a: heatmap, b: corresponding line graph). Displayed are variations in amplitude and waveform
+patterns with varying electrode thickness before calendaring.
+Fig. 5. Integrated time-domain and frequency-domain acoustic analysis of electrode materials pre- and post-calendaring (a, b, c). The right panel displays the
+frequency-domain response with notable shifts in peak amplitude towards lower frequencies correlating with calendared electrodes (d, e, f). The right panel presents
+the time-domain response, illustrating delays in peak signal response as a function of electrode thickness after calendaring.
+E. Guk et al.
+
+[PDF PAGE 9]
+Journal of Power Sources 614 (2024) 235063
+9
+material’s acoustic response. Besides, as the electrode thickness in￾creases, the time-domain graph shows a more pronounced delay in the
+peaks (Fig. 5-b, and -c). This delay is indicative of the changes in the
+speed of sound within the material, which decreases as the material
+becomes denser and less porous due to calendaring [44,55–57]. In the
+samples shown, the densities of the electrode were almost equal (1
+gr/cm3
+) before calendaring and increased the most for the thinner
+electrode (31 μm) to 1.5 (gr/cm3
+) and 1.3 (gr/cm3
+) and 1.2 (gr/cm3
+) for
+the following samples with the resulted thickness of 86 μm and 99 μm
+respectively after-calendaring.
+In the frequency domain analysis (to observe the resonant fre￾quencies’ variation with calendaring) shown in Fig. 5-d, e, f, the domi￾nating frequencies’ (which are 2 MHz and 7–8 MHz for S20 (two
+dominant frequencies), 2–3 MHz for S16 and S19) normalised amplitude
+is higher for the thicker electrodes for both pre- and post-calendared
+samples. It is indicated that a shift in peak amplitude towards lower
+frequencies with decreased electrode thickness after calendaring, re￾flects the changes in the material’s mechanical properties. This is
+because the calendaring process compacts the electrode material, which
+in turn modifies its density and elastic modulus, leading to a variation in
+its natural resonant frequencies. The changes in the normalised ampli￾tude for the dominating frequencies, on the other hand, vary slightly.
+The correspondence between the frequency shift towards lower fre￾quencies and the delay in the time-domain peak after calendaring pro￾vides a direct correlation between the acoustic sensor data and the
+physical alterations in the electrode structure. The shift in the dominant
+frequencies is ignorable for the thinner samples due to already compact
+structure compared to thicker samples.
+4.3. Ultrasonic reflections of varying calendaring parameters
+Fig. 6-a, b presents a comparative analysis of the reflected time
+domain waveforms and Fig. 6-c, d illustrates the corresponding fre￾quency domain for electrode samples under different processing con￾ditions. Fig. 6-a indicates the baseline acoustic response of non￾calendared electrodes (referred as Bf0 in legends with sample ID,
+check appendix for more details for sample IDs). While Fig. 6-b reveals
+the alterations in waveforms with post-calendaring (referred as Af0 in
+legends) where different roll gap applied during calendaring (applied
+pressure: The higher the roll gap the less the pressure applied or vice￾verse). The legends of the graphs show the sample code with its initial
+and post calendared thicknesses together with the applied roll gap
+(Fig. 6-b).
+In the presented UT from Fig. 6-a, b, two crucial parameters emerge
+as dominant factors influencing the Time of Flight (ToF) of the acoustic
+signal: Young’s modulus and the thickness of the electrodes. Despite the
+expectation that denser electrodes would exhibit a longer ToF due to the
+inverse relationship between density and the speed of sounds, our ob￾servations contravene this assumption for thinner samples (<50 μm).
+The denser electrodes show a reduced ToF start peaking earlier, which
+suggests that alterations in Young’s modulus and the electrode thickness
+exert a more substantial impact on acoustic wave propagation. Similar
+results were also investigated in a study reported in Refs. [58,59]. It
+appears that the increased stiffness associated with the higher density, as
+reflected by changes in Young’s modulus, facilitates a more rapid
+transmission of acoustic waves, thereby decreasing the ToF and
+increasing the signal amplitude. Concurrently, a thicker electrode
+resulting from a higher roll gap and consequently less calendaring
+pressure demonstrates a more pronounced delay in signal propagation.
+Fig. 6. Acoustic Response Variability due to Calendaring Conditions. The top panel displays acoustic readings for non-calendared electrodes (a, c), while the bottom
+panel shows the effect of different calendaring roll gaps on time-domain signals (b, d), revealing the impact of material thickness and stiffness on acoustic wave
+propagation in calendared electrodes.
+E. Guk et al.
+
+[PDF PAGE 10]
+Journal of Power Sources 614 (2024) 235063
+10
+Fig. 7. Ultrasonic signal amplitudes and corresponding electrode densities before and after calendaring. Signal profiles for S16 (high speed) and S18 (high speed)
+versus S22 (low speed) under medium roll gap (a). Density comparison showing minimal change across varying speeds (b).
+E. Guk et al.
+
+[PDF PAGE 11]
+Journal of Power Sources 614 (2024) 235063
+11
+This is consistent with the understanding that an increase in material
+thickness extends the acoustic pathway, which inherently leads to a
+delay in signal detection. Thus, while density is a factor, it is the inter￾play between the material’s Young’s modulus and its thickness that
+predominantly dictates the ToF in our study, underscoring the complex
+nature of acoustic wave behaviour in calendared electrodes.
+In analysing the FFT response (Fig. 6-c, d), we observe two dominant
+frequencies for each sample, around 1.5 MHz and between 8 and 9 MHz,
+for both pre- and post-calendaring process. The components of those
+frequencies are almost the same for all samples and measured as 0.5 for
+the 1.5 MHz peak and 1 for the 8–9 MHz peak (the discrepancy of sample
+S17 (See Appendix for sample details) is reflected in both time domain
+and frequency domain analysis) before calendaring. With calendaring at
+different pressure levels, the components of the dominating frequencies
+are altered differently for each sample, due to variation in mechanical
+properties of the samples [60]. Such as the normalised amplitude is
+measured as 2.5, 1.6, and 1 for S9, S17 and S20, and S11 respectively.
+This finding aligns well with the observations (Fig. 6-a, b) obtained with
+time domain analysis highlighting a more pronounced material reso￾nance post-calendaring with varying roll gaps. In other frequency peaks
+specifically for the post-calendaring process, the peak frequencies reflect
+the calendaring conditions effectively. Consistently, the second domi￾nating frequency peak is shifted to slightly lower values 5–6 MHz for the
+S11 high roll gap (less dense) around 8 MHz for S17 and S20 with me￾dium roll gap and stayed unchanged around 9 MHz for the low roll gap
+(denser) with the average amplitude around 2 (moved from 1 for the
+measurement before calendaring).
+In observing the trends exhibited by the frequency analysis, it implies
+that the calendaring process correlates with a shift toward lower reso￾nant frequencies across the densities of the samples where the lower￾density samples shift more. This phenomenon may be attributed to the
+reduced stiffness and density resulting from lower calendaring pres￾sures, which may lead to a decrease in the propagation speed of sound
+waves within the electrode material, thus affecting the resonant
+frequency.
+The absence of noticeable shifts in lower frequency peaks, despite the
+trend of lower resonant frequencies in less dense materials due to
+calendaring, can be attributed to the nature of acoustic wave interaction
+with the material’s structure. Lower frequency waves, with their longer
+wavelengths, are generally less affected by microstructural changes
+induced by calendaring, such as alterations in porosity or grain
+boundaries. These waves tend to propagate through the bulk material,
+bridging over small-scale variations, whereas higher frequency waves,
+sensitive to finer structural details, reflect the calendaring process’s
+impact more markedly. This can be the reason for observing the shifts in
+higher frequency peaks with varying calendaring processes compared to
+the shifts observed with lower frequency peaks.
+Fig. 7 illustrates the investigation into the effects of calendaring
+speed on electrode properties and its detectability via UT. When
+examining the impact of calendaring speed on the material properties,
+the samples are processed under a constant roll gap. Our findings sug￾gest that variations in calendaring speed—classified into high-speed (2
+m\min) and low-speed (1 m\min) categories—exhibit minimal or no
+influence on the resulting material characteristics. For instance, samples
+S16 and S18 with before-calendaring thicknesses of 109.3 μm and 110
+μm, respectively, with corresponding almost the same densities as seen
+in the embedded graph within Fig. 7-a processed at a medium roll gap
+and high calendaring speed to be used as reference characteristics of the
+reflected signal. As the calendaring parameters including roll gap and
+calendaring speed are set to be the same for both samples, the variation
+in signal is minimal and resulted from changes in thicknesses. There is a
+clear delay between pre- and post-calendared samples due to increased
+density as discussed earlier. In comparison, shown in Fig. 7-b, sample
+S22 was calendared at a low speed, and the medium roll gap maintained
+a similar density of 0.96 g/cm3 before calendaring, and 1.24 g/cm3 after
+the process. The relatively small change in density for sample S22
+compared to S16, despite the variation in speed, suggests that within the
+operational range of this study, the calendaring speed does not signifi￾cantly influence material compaction as measured by density.
+Correlating these density measurements with the ultrasonic signal
+profiles further substantiates this observation. It is visible that there is a
+small variation in terms of ToF for the peaks of S18 (calendaring speed:
+high) and S22 (calendaring speed: low) to the reference reflection of
+S16. However, these acoustic measurements, when analysed in
+conjunction with the minimal density variation, indicate that the
+calendaring speed does not markedly affect the acoustic properties of the
+material.
+The effects of calendaring parameters on electrode materials, our
+study defines distinct influences from roll gap adjustments. This is due to
+the roll gap’s significant effect on material coat weight and density
+which is effectively detected via UT because of altered acoustic prop￾erties of the materials. A smaller roll gap, indicative of higher pressure,
+correlates to increased material density and a corresponding shift in the
+ultrasonic signal’s amplitude, suggesting alterations in microstructure
+such as stiffness and porosity.
+Conversely, variations in calendaring speed show a limited effect on
+these material characteristics. Despite processing samples under the
+same roll gap conditions, changes in speed from high to low did not
+result in significant differences in either the density or the acoustic
+signal profile. This suggests that within the tested speed range, the
+mechanical consolidation of the electrode material is primarily gov￾erned by the applied pressure rather than the speed of calendaring.
+Thinner samples show enhanced material uniformity, while thicker
+samples show delayed ToF due to internal structure and acoustic
+impedance changes. The calendaring process’s efficiency is higher for
+thinner materials, leading to increased density post-calendaring
+compared to thicker samples. Variations in calendaring parameters,
+such as roll gap and speed, affect material density and mechanical
+properties. However, within the range of experiments undertaken, speed
+has a limited impact.
+4.4. Predictability of the calendared electrodes thickness by machine
+learning
+At this section, as the schematic of the process is given in Fig. 8, it is
+investigated if by having pre- and post-calendared acoustic measure￾ments plus a measure of the roll gap, speed and pre-calendared elec￾trodes, the characteristics of post-calendared electrodes can be
+predicted. While the configuration of the model could be customised in
+terms of the combinations of the key factors as its inputs, without the
+loss of generality, here the following input and outputs are used to prove
+the concept.
+For an initial study, prediction based on a Catboost model is used
+which is a transformation model that preserves the time dependency of
+the inputs from the acoustic sensors. Catboost is an ensemble model with
+a combination of decision trees developed based on different portions of
+the data. It is a suitable technique for small and medium-sized datasets.
+The model’s hyperparameters include a number of trees, learning rate
+and tree depth, which all are selected based on the grid search approach
+here. The model has been realised in Python 3. Additional explanation
+E. Guk et al.
+
+[PDF PAGE 12]
+Journal of Power Sources 614 (2024) 235063
+12
+on the structure and theory underpinning the model is provided in
+Ref. [61]. For validation, a cross-validation approach is preferred here.
+In this approach, the experiments are divided into 5 portions and at each
+iteration 4 of those are consumed for training and one is left for vali￾dations then the folds are shuffled, and this ensured that each experi￾ment has been included in the test process at least once. Based on the
+model, the model can capture 75.9 ± 0.0926 % of the variation in the
+dataset. Also, the thickness can be predicted with a mean absolute error
+(MAE) of 2.9972 ± 9.8645(um) and a root means squared error (RMSE)
+of 12.6814 ± 4.0135(um). This shows the potentials of the acoustics
+measurements for characterisation of the electrodes with an acceptable
+accuracy.
+5. Future works
+Expanding upon the knowledge acquired from our ongoing study of
+the UT of graphite anode electrodes during the calendaring process, our
+further research will focus three main areas defined below.
+1. Cathode Material Analysis: As composite materials, cathode ma￾terials offer a unique chance to investigate further how their
+manufacture may impact their response to ultrasonic waves
+throughout the calendaring process. Via ultrasonic testing, this study
+seeks to identify the complex behaviours of cathode materials and
+enhance our understanding of the relationship between material
+attributes and production processes.
+2. Machine Learning Analysis: Our initial results, highlight a clear
+corelation between changes in the electrode microstructure and the
+acoustic signature obtained. Initial work has demonstrated that these
+datasets may be used to effectively train a machine learning model to
+predict the post-calendared electrode performance. Further work
+will include exploring different machine learning techniques, their
+application to different material samples (i.e. cathodes) and the
+integration of both data-driven and physically informed models to
+assess electrode manufacturing stages and electrode properties. A
+comprehensive correlation analysis and modelling activity is still
+under development at the moment. The first phase of the work as
+reported in the present manuscript was focused on the experimental
+considerations and the best practices of the techniques for the elec￾trode manufacturing industry. The second phase will focus on
+expanding the case studies, the dataset size and combinations of
+cathode and anode material and quantifying the measurements with
+the electrode characteristics by ANOVA, Machine learning modelling
+and dependency analysis.
+3. Acoustic Sensor Integration for Battery Scale-up: Further
+research will be undertaken to determine how scalable acoustic
+sensor technology can be applied for volume-scale battery manu￾facture. We will look at the viability of employing ultrasonic testing
+to industrial level facilities and the transferability of our pilot-scale
+sensing, manufacturing, and predictive models.
+The sources of the limitations in our study can be categorised as the
+limitations from the measurement jig, ultrasonic device itself, and bat￾tery manufacturing. The limitation from the jig is minimised by
+manufacturing the jig metal parts, and precise alignment. The ultrasonic
+device’s resolution limitations might not capture finer details of the
+electrode microstructure, potentially overlooking critical variations.
+Author assumed it is not a significant issue as we still effectively detect
+the changes on electrode during calendaring. Additionally, the battery
+manufacturing process assumes consistent material properties and ideal
+conditions, which may not reflect the complexities of large-scale
+production.
+Fig. 8. the schematic view of the Machine learning model with the model’s prediction performance for post-calendared electrodes.
+E. Guk et al.
+
+[PDF PAGE 13]
+Journal of Power Sources 614 (2024) 235063
+13
+6. Conclusion
+This study investigated the capability of ultrasonic testing as a non￾destructive method for application within battery manufacturing lines.
+Here the specific focus was on the evaluation of the impact of the
+calendaring process parameters on the pre-coated graphite anode ma￾terial used in LIBs, with a specific emphasis on the functions of roll gap
+and calendaring speed. The study, guided by a structured DoE, sys￾tematically examines the impact of varying calendaring conditions on
+the graphite anode across samples of different thicknesses.
+The research highlights how electrode thickness and calendaring
+parameters affect acoustic signal characteristics, providing insight about
+material behaviour during manufacturing. Before calendaring, changes
+in electrode thickness were reflected in the back-wall echo of the
+acoustic signal, where increased thickness resulted in longer ToF and
+larger signal magnitude due to greater material porosity.
+Post-calendaring, the samples exhibited changes in back echo pulses
+across various thicknesses, though the trends did not uniformly align
+with those observed in pre-calendared samples. Typically, ToF length￾ened with calendaring with greater magnitude while the amplitude of
+the signal remained largely unchanged. The observed decay time of the
+signal was also reduced compared to that in pre-calendared samples.
+This study demonstrates how roll gap and speed alter material
+properties like density, stiffness, and internal damping which is the loss
+of acoustic energy due to changes in the material’s internal structure.
+These phenomena are as evidenced by changes in ultrasonic signal
+amplitude and ToF. Notably, high roll gaps (less compression) led to
+longer ToF, while the impact of calendaring speed was detected to be
+minimal, suggesting a limited effect on electrode microstructure.
+This study emphasizes the opportunity of integrating UT into battery
+production and quality inspection to evaluate the effects of calendaring
+on electrode thickness. By analysing ultrasonic signals and potentially
+employing machine learning or data-driven models, it will be possible to
+enhance manufacturing precision and automate process adjustments.
+This approach significantly contributes to developing more reliable and
+efficient batteries, essential for advancing quality control and fostering
+innovation in battery manufacturing.
+CRediT authorship contribution statement
+Erdogan Guk: Writing – review & editing, Writing – original draft,
+Methodology, Investigation, Formal analysis, Data curation, Conceptu￾alization. Mona Faraji Niri: Writing – review & editing, Investigation,
+Formal analysis, Data curation. Timothy A. Vincent: Methodology,
+Investigation, Data curation, Conceptualization. Geanina Apachitei:
+Writing – review & editing, Resources, Methodology. Calum Briggs:
+Methodology, Data curation. Begum Gulsoy: Methodology, Formal
+analysis. Sheng Chao: Methodology, Formal analysis. Zhen Guo:
+Formal analysis. Jonathan E.H. Sansom: Resources, Investigation.
+James Marco: Writing – review & editing, Supervision, Project
+administration, Investigation, Conceptualization.
+Declaration of competing interest
+The authors declare that they have no known competing financial
+interests or personal relationships that could have appeared to influence
+the work reported in this paper.
+Data availability
+The core data for the work has been submitted as supplementary file
+and will be accessible anyone interested.
+Acknowledgments
+This research was undertaken as part of the NEXTRODE project –
+second phase, funded by the Faraday Institution, UK. [Grant Number:
+FIRG015].
+The authors would like to thank the Battery Scale Up group at WMG
+for support.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi.org/10.1016/j.jpowsour.2024.235063.
+Appendix
+1. Data with corresponding physical parameters
+Table A. 1, below, shows the samples’ acoustic IDs with corresponding physical measurements. The Af and Bf after sample numbers (such as
+S1_ave_Bf) refers to timing of the acoustic reading whether it has obtained after or before calendaring process, respectively. The acoustic readings were
+averaged which is where the mean of three different readings from the same sample (repeated for all the samples) were taken. Same statistical means
+were taken for all measured corresponding values together with the acoustic readings to maintain consistency between the data. The areas where the
+measurements taken were marked with the location’s markers (See Fig. 2 in main text for details about the setup) which helps to maintain the
+consistency and minimise human error in the obtained readings.
+E. Guk et al.
+
+[PDF PAGE 14]
+Journal of Power Sources 614 (2024) 235063
+14
+Table A.1
+Samples’ acoustic reading IDs with corresponding averaged measurement before and after calendaring
+Sample ID Roll Gap Calendaring Speed Measured Thickness Before Cal_Ave Measured Thickness After Cal_Ave Density After Density Before
+S1_ave_Af low high 45.0 29.3 1.6 0.9
+S1_ave_Bf low high 45.0 29.3 1.6 0.9
+S10_ave_Af low high 93.0 63.0 1.4 0.9
+S10_ave_Bf low high 93.0 63.0 1.4 0.9
+S11_ave_Af low high 89.7 61.7 1.5 1.0
+S11_ave_Bf low high 89.7 61.7 1.5 1.0
+S12_ave_Af low high 164.0 127.7 1.3 1.0
+S12_ave_Bf low high 164.0 127.7 1.3 1.0
+S13_ave_Af high low 151.3 138.3 1.1 1.0
+S13_ave_Bf high low 151.3 138.3 1.1 1.0
+S14_ave_Af high low 149.0 134.0 1.1 1.0
+S14_ave_Bf high low 149.0 134.0 1.1 1.0
+S15_ave_Af low low 92.7 64.7 1.4 0.9
+S15_ave_Bf low low 92.7 64.7 1.4 0.9
+S16_ave_Af high low 91.0 80.0 1.1 1.0
+S16_ave_Bf high low 91.0 80.0 1.1 1.0
+S17_ave_Af low low 46.3 30.3 1.6 0.9
+S17_ave_Bf low low 46.3 30.3 1.6 0.9
+S18_ave_Af low low 124.7 89.0 1.4 1.0
+S18_ave_Bf low low 124.7 89.0 1.4 1.0
+S19_ave_Af low low 151.0 120.0 1.3 1.0
+S19_ave_Bf low low 151.0 120.0 1.3 1.0
+S2_ave_Af medium low 105.7 79.3 1.3 1.0
+S2_ave_Bf medium low 105.7 79.3 1.3 1.0
+S20_ave_Af medium low 104.7 83.3 1.3 1.0
+S20_ave_Bf medium low 104.7 83.3 1.3 1.0
+S21_ave_Af medium low 170.7 148.7 1.1 1.0
+S21_ave_Bf medium low 170.7 148.7 1.1 1.0
+S22_ave_Af medium low 44.0 30.3 1.6 0.9
+S22_ave_Bf medium low 44.0 30.3 1.6 0.9
+S23_ave_Af medium low 107.7 85.7 1.2 1.0
+S23_ave_Bf medium low 107.7 85.7 1.2 1.0
+S24_ave_Af medium high 119.0 95.7 1.3 1.0
+S24_ave_Bf medium high 119.0 95.7 1.3 1.0
+S25_ave_Af medium high 44.3 30.7 1.6 1.0
+S25_ave_Bf medium high 44.3 30.7 1.6 1.0
+S26_ave_Af high low 107.7 94.0 1.1 1.0
+S26_ave_Bf high low 107.7 94.0 1.1 1.0
+S27_ave_Af medium high 121.3 98.7 1.2 1.0
+S27_ave_Bf medium high 121.3 98.7 1.2 1.0
+S28_ave_Af medium high 110.0 86.7 1.3 1.0
+S28_ave_Bf medium high 110.0 86.7 1.3 1.0
+S29_ave_Af medium high 45.0 30.0 1.6 0.9
+S29_ave_Bf medium high 45.0 30.0 1.6 0.9
+S3_ave_Af medium high 109.3 85.7 1.3 1.0
+S3_ave_Bf medium high 109.3 85.7 1.3 1.0
+S30_ave_Af high high 111.0 97.3 1.1 1.0
+S30_ave_Bf high high 111.0 97.3 1.1 1.0
+S4_ave_Af high high 150.3 136.0 1.1 1.0
+S4_ave_Bf high high 150.3 136.0 1.1 1.0
+S5_ave_Af high high 91.7 81.3 1.1 1.0
+S5_ave_Bf high high 91.7 81.3 1.1 1.0
+S6_ave_Af high high 151.7 137.0 1.1 1.0
+S6_ave_Bf high high 151.7 137.0 1.1 1.0
+S7_ave_Af high high 45.0 33.7 1.3 0.9
+S7_ave_Bf high high 45.0 33.7 1.3 0.9
+S8_ave_Af low high 150.7 119.3 1.3 1.0
+S8_ave_Bf low high 150.7 119.3 1.3 1.0
+S9_ave_Af high low 46.0 34.0 1.3 0.9
+S9_ave_Bf high low 46.0 34.0 1.3 0.9
+2. Repeatability Analysis of the readings
+E. Guk et al.
+
+[PDF PAGE 15]
+Journal of Power Sources 614 (2024) 235063
+15
+Fig. A.1. Histograms of ultrasonic readings for the top 10 samples. Each subplot represents a single sample, with the distributions of three readings overlaid. The
+close alignment and narrow distributions of the histograms demonstrate the consistency and reliability of the test results for these samples.
+E. Guk et al.
+
+[PDF PAGE 16]
+Journal of Power Sources 614 (2024) 235063
+16
+To evaluate the repeatability of ultrasonic test results before and after calendaring, a detailed statistical analysis was conducted on randomly
+selected samples (16–21). For each sample (the details of the operations were discussed in the main text section 3.3), we analysed three readings taken
+before and after calendaring. The histograms of the readings were plotted (as shown Figure A. 2), and the statistical summaries were calculated and
+shown in Table A2 below, including the mean, standard deviation, and coefficient of variation (CV) (the ratio of the standard deviation to the mean,
+mostly expressed as a percentage).
+The results exhibit high repeatability, with minimal differences between the readings before and after calendaring. For example, Sample 16
+showed a mean value of 256.005 with a standard deviation of 0.005 before calendaring across the three different readings, and a mean value of
+255.995 with a standard deviation of 0.004 after calendaring. The coefficient of variation for all samples remained very low (around 0.002–0.004 %),
+indicating consistent measurements with minimal variability.
+Despite the findings demonstrate that the ultrasonic test results are reliable and repeatable, both before and after the calendaring process, the
+repeatability of this teststill not independent form the uniformity of the coated electrode. Thus, it is expected that the repeatability can reduce with the
+increase in the thickness due to likelihood of having non uniform coating. However, this reduction mostly stay in the acceptable range as there is not
+extreme variation expected in electrode thickness from our industrial scale BSU coater. The consistency of the readings suggests a strong foundation
+for further analysis of the relationship between ultrasonic characteristics and manufacturing parameters.
+Table A.2
+Statistical summary of samples before and after calendaring
+Sample Mean Before Std Dev Before CV Before (%) Mean After Std Dev After CV After (%)
+16 256.005 0.005 0.002 255.995 0.004 0.002
+17 256.010 0.006 0.002 255.990 0.005 0.002
+18 256.015 0.007 0.003 255.985 0.006 0.002
+19 256.020 0.008 0.003 255.980 0.007 0.003
+20 256.025 0.009 0.004 255.975 0.008 0.003
+21 256.030 0.010 0.004 255.970 0.009 0.004
+References
+[1] Z. Lu, et al., A comprehensive experimental study on temperature-dependent
+performance of lithium-ion battery, Appl. Therm. Eng. 158 (Jul. 2019) 113800,
+https://doi.org/10.1016/J.APPLTHERMALENG.2019.113800.
+[2] Y.S. Zhang, et al., A Review of Lithium-Ion Battery Electrode Drying: Mechanisms
+and Metrology, 2021, https://doi.org/10.1002/aenm.202102233.
+[3] N. Nitta, F. Wu, J.T. Lee, G. Yushin, Li-ion battery materials: present and future,
+Mater. Today 18 (5) (Jun. 2015) 252–264, https://doi.org/10.1016/J.
+MATTOD.2014.10.040.
+[4] M.S. Ziegler, J. Song, J.E. Trancik, Determinants of lithium-ion battery technology
+cost decline, Energy Environ. Sci. 14 (12) (2021), https://doi.org/10.1039/
+d1ee01313k.
+[5] L. Peiseler, V. Wood, T.S. Schmidt, Reducing the carbon footprint of lithium-ion
+batteries, what’s next? Next Energy 1 (2) (2023) https://doi.org/10.1016/j.
+nxener.2023.100017.
+[6] Y. Yu, E. Vergori, F. Maddar, Y. Guo, D. Greenwood, J. Marco, Real-time
+monitoring of internal structural deformation and thermal events in lithium-ion
+cell via embedded distributed optical fibre, J. Power Sources 521 (Feb) (2022),
+https://doi.org/10.1016/J.JPOWSOUR.2021.230957.
+[7] E.N. Primo, M. Chouchane, M. Touzin, P. Vazquez, A.A. Franco, Understanding the
+calendering processability of Li(Ni0.33Mn0.33Co0.33)O2-based cathodes,
+J. Power Sources 488 (Mar. 2021), https://doi.org/10.1016/j.
+jpowsour.2020.229361.
+[8] S.R. Daemi, et al., 4D visualisation of: in situ nano-compression of Li-ion cathode
+materials to mimic early stage calendering, Mater. Horiz. 6 (3) (Mar. 2019)
+612–617, https://doi.org/10.1039/c8mh01533c.
+[9] A.C. Ngandjong, et al., Investigating electrode calendering and its impact on
+electrochemical performance by means of a new discrete element method model:
+towards a digital twin of Li-Ion battery manufacturing, J. Power Sources 485 (Feb)
+(2021), https://doi.org/10.1016/j.jpowsour.2020.229320.
+[10] P.S. Grant, et al., Roadmap on Li-ion battery manufacturing research, JPhys Energy
+4 (4) (Oct. 2022), https://doi.org/10.1088/2515-7655/ac8e30.
+[11] T.A. Vincent, et al., A compatibility study of protective coatings for temperature
+sensor integration into sodium-ion battery cells, JPhys Energy 6 (2) (2024),
+https://doi.org/10.1088/2515-7655/ad1e38.
+[12] B. Gulsoy, T.A. Vincent, C. Briggs, J.E.H. Sansom, J. Marco, In-situ measurement of
+internal gas pressure within cylindrical lithium-ion cells, J. Power Sources 570
+(Jun. 2023) 233064, https://doi.org/10.1016/J.JPOWSOUR.2023.233064.
+[13] E. Guk, V. Venkatesan, Y. Sayan, L. Jackson, J.S. Kim, Spring based connection of
+external wires to a thin film temperature sensor integrated inside a solid oxide fuel
+cell, Sci. Rep. 9 (1) (2019), https://doi.org/10.1038/s41598-019-39518-2.
+[14] R.R. Richardson, P.T. Ireland, D.A. Howey, Battery internal temperature estimation
+by combined impedance and surface temperature measurement, J. Power Sources
+265 (Nov. 2014) 254–261, https://doi.org/10.1016/j.jpowsour.2014.04.129.
+[15] D. Williams, R. Copley, P. Bugryniec, R. Dwyer-Joyce, S. Brown, A review of
+ultrasonic monitoring: assessing current approaches to Li-ion battery monitoring
+and their relevance to thermal runaway, J. Power Sources 590 (2024), https://doi.
+org/10.1016/j.jpowsour.2023.233777.
+[16] T. Ohzuku, H. Tomura, K. Sawai, Monitoring of particle fracture by acoustic
+emission during charge and discharge of Li/MnO2 cells, J. Electrochem. Soc. 144
+(10) (1997) 3496–3500, https://doi.org/10.1149/1.1838039.
+[17] J.O. Majasan, et al., Recent advances in acoustic diagnostics for electrochemical
+power systems, JPhys Energy 3 (3) (2021), https://doi.org/10.1088/2515-7655/
+abfb4a.
+[18] C. Villevieille, M. Boinet, L. Monconduit, Direct Evidence of Morphological
+Changes in Conversion Type Electrodes in Li-Ion Battery by Acoustic Emission,
+2010, https://doi.org/10.1016/j.elecom.2010.07.014.
+[19] S. Kalnaus, K. Rhodes, C. Daniel, A study of lithium ion intercalation induced
+fracture of silicon particles used as anode material in Li-ion battery, J. Power
+Sources 196 (19) (Oct. 2011) 8116–8124, https://doi.org/10.1016/J.
+JPOWSOUR.2011.05.049.
+[20] B. Sood, M. Osterman, M. Pecht, Health monitoring of lithium-ion batteries, in:
+2013 IEEE Symposium on Product Compliance Engineering (ISPCE), 2013, pp. 1–6,
+https://doi.org/10.1109/ISPCE.2013.6664165 [Online]. Available:. (Accessed 2
+July 2023).
+[21] A.G. Hsieh, et al., Electrochemical-acoustic time of flight: in operando correlation
+of physical dynamics with battery charge and health, Energy Environ. Sci. 8 (5)
+(May 2015) 1569–1577, https://doi.org/10.1039/c5ee00111k.
+[22] J.B. Robinson, M. Maier, G. Alster, T. Compton, D.J.L. Brett, P.R. Shearing,
+Spatially resolved ultrasound diagnostics of Li-ion battery electrodes, Phys. Chem.
+Chem. Phys. 21 (12) (Mar. 2019) 6354–6361, https://doi.org/10.1039/
+C8CP07098A.
+[23] H. Tavassol, E.M.C. Jones, N.R. Sottos, A.A. Gewirth, Electrochemical stiffness in
+lithium-ion batteries, Nat. Mater. 15 (11) (2016), https://doi.org/10.1038/
+nmat4708.
+[24] H. Michael, et al., Correlative electrochemical acoustic time-of-flight spectroscopy
+and X-ray imaging to monitor the performance of single-crystal and polycrystalline
+NMC811/Gr lithium-ion batteries, J. Power Sources 542 (Sep. 2022), https://doi.
+org/10.1016/j.jpowsour.2022.231775.
+[25] M.T.M. Pham, et al., Correlative acoustic time-of-flight spectroscopy and X-ray
+imaging to investigate gas-induced delamination in lithium-ion pouch cells during
+thermal runaway, J. Power Sources 470 (2020) 228039, https://doi.org/10.1016/
+j.jpowsour.2020.228039.
+[26] J. Kocimski et al., “Modelling Ultrasonic Wave Propagation in a Multilayered
+Medium for Resistance Spot Welding”, doi: 10.1109/ULTSYM.2009.0391.
+[27] J.B. Robinson, et al., Identifying defects in Li-ion cells using ultrasound acoustic
+measurements, J. Electrochem. Soc. 167 (12) (Jan. 2020) 120530, https://doi.org/
+10.1149/1945-7111/abb174.
+[28] J.B. Robinson, M. Pham, M.D.R. Kok, T.M.M. Heenan, D.J.L. Brett, P.R. Shearing,
+Examining the cycling behaviour of Li-ion batteries using ultrasonic time-of-flight
+measurements, J. Power Sources 444 (Dec. 2019) 227318, https://doi.org/
+10.1016/J.JPOWSOUR.2019.227318.
+[29] H. Sun, N. Muralidharan, R. Amin, V. Rathod, P. Ramuhalli, I. Belharouak,
+Ultrasonic nondestructive diagnosis of lithium-ion batteries with multiple
+frequencies, J. Power Sources 549 (Nov) (2022), https://doi.org/10.1016/j.
+jpowsour.2022.232091.
+E. Guk et al.
+
+[PDF PAGE 17]
+Journal of Power Sources 614 (2024) 235063
+17
+[30] A.G. Hsieh, et al., Electrochemical-acoustic time of flight: in operando correlation
+of physical dynamics with battery charge and health, Energy Environ. Sci. 8 (2015)
+1569, https://doi.org/10.1039/c5ee00111k.
+[31] E. Galiounas, T.G. Tranter, R.E. Owen, J.B. Robinson, P.R. Shearing, D.J.L. Brett,
+Battery state-of-charge estimation using machine learning analysis of ultrasonic
+signatures, Energy and AI 10 (Nov. 2022), https://doi.org/10.1016/j.
+egyai.2022.100188.
+[32] G. Davies, et al., State of charge and state of health estimation using
+electrochemical acoustic time of flight analysis, J. Electrochem. Soc. 164 (12)
+(2017) A2746–A2755, https://doi.org/10.1149/2.1411712jes.
+[33] P. Ladpli, F. Kopsaftopoulos, F.K. Chang, Estimating state of charge and health of
+lithium-ion batteries with guided waves using built-in piezoelectric sensors/
+actuators, J. Power Sources 384 (Apr. 2018) 342–354, https://doi.org/10.1016/J.
+JPOWSOUR.2018.02.056.
+[34] E. Galiounas, T.G. Tranter, R.E. Owen, J.B. Robinson, P.R. Shearing, D.J.L. Brett,
+Battery state-of-charge estimation using machine learning analysis of ultrasonic
+signatures, Energy and AI 10 (Nov. 2022), https://doi.org/10.1016/j.
+egyai.2022.100188.
+[35] Y.S. Zhang, et al., In situ ultrasound acoustic measurement of the lithium-ion
+battery electrode drying process, ACS Appl. Mater. Interfaces 13 (30) (Aug. 2021)
+36605–36620, https://doi.org/10.1021/acsami.1c10472.
+[36] Y.S. Zhang, et al., Effective ultrasound acoustic measurement to monitor the
+lithium-ion battery electrode drying process with various coating thicknesses, ACS
+Appl. Mater. Interfaces 14 (1) (Jan. 2022) 2092–2101, https://doi.org/10.1021/
+acsami.1c22150.
+[37] J.O. Majasan, et al., Recent advances in acoustic diagnostics for electrochemical
+power systems, in: JPhys Energy, vol. 3, IOP Publishing Ltd, Jul. 01, 2021, https://
+doi.org/10.1088/2515-7655/abfb4a, 3.
+[38] J.B. Robinson, et al., Identifying defects in Li-ion cells using ultrasound acoustic
+measurements, J. Electrochem. Soc. 167 (12) (Jan. 2020) 120530, https://doi.org/
+10.1149/1945-7111/abb174.
+[39] (PDF) Review of high resolution time of flight estimation techniques for ultrasonic
+signals.” Accessed: July. 12, 2023. [Online]. Available: https://www.researchgate.
+net/publication/260264798_Review_of_high_resolution_time_of_flight_estimati
+on_techniques_for_ultrasonic_signals.
+[40] E. Galiounas, T.G. Tranter, R.E. Owen, J.B. Robinson, P.R. Shearing, D.J.L. Brett,
+Battery state-of-charge estimation using machine learning analysis of ultrasonic
+signatures, Energy and AI 10 (Nov. 2022), https://doi.org/10.1016/j.
+egyai.2022.100188.
+[41] Z. Huang, et al., Precise state-of-charge mapping via deep learning on ultrasonic
+transmission signals for lithium-ion batteries, ACS Appl. Mater. Interfaces 15
+(2022) 8223, https://doi.org/10.1021/ACSAMI.2C22210/ASSET/IMAGES/
+LARGE/AM2C22210_0005.JPEG.
+[42] M.F. Niri, et al., Quantifying key factors for optimised manufacturing of Li-ion
+battery anode and cathode via artificial intelligence, Energy and AI 7 (2022),
+https://doi.org/10.1016/j.egyai.2021.100129.
+[43] R.J. Copley, R.S. Dwyer-Joyce, Prediction of the internal structure of a lithium-ion
+battery using a single ultrasound wave response, J. Energy Storage 72 (2023),
+https://doi.org/10.1016/j.est.2023.108778.
+[44] R.E. Owen, et al., Operando ultrasonic monitoring of lithium-ion battery
+temperature and behaviour at different cycling rates and under drive cycle
+conditions, J. Electrochem. Soc. 169 (4) (Apr. 2022) 040563, https://doi.org/
+10.1149/1945-7111/AC6833.
+[45] J.O. Majasan, et al., Recent advances in acoustic diagnostics for electrochemical
+power systems, in: JPhys Energy, vol. 3, IOP Publishing Ltd, Jul. 01, 2021, https://
+doi.org/10.1088/2515-7655/abfb4a, 3.
+[46] C.D. Reynolds, P.R. Slater, S.D. Hare, M.J.H. Simmons, E. Kendrick, A review of
+metrology in lithium-ion electrode coating processes, Mater. Des. 209 (Nov. 2021)
+109971, https://doi.org/10.1016/J.MATDES.2021.109971.
+[47] P.J. Highmore, Ultrasonic non-destructive testing of multi-layered media [Online].
+Available: https://hdl.handle.net/2134/33011, 1973. (Accessed 21 February
+2024).
+[48] Y. He, et al., An overview of acoustic emission inspection and monitoring
+technology in the key components of renewable energy systems, in: Mechanical
+Systems and Signal Processing, vol. 148, Academic Press, Feb. 01, 2021, https://
+doi.org/10.1016/j.ymssp.2020.107146.
+[49] Impact of the Calendering Process on the Interfacial Structure and the Related
+Electrochemical Performance of Secondary Lithium-Ion Batteries”, doi: 10.1149/
+05026.0059ecst.
+[50] K. Hofmann, A.D. Hegde, X. Liu-Theato, R. Gordon, A. Smith, N. Willenbacher,
+Effect of mechanical properties on processing behavior and electrochemical
+performance of aqueous processed graphite anodes for lithium-ion batteries,
+J. Power Sources 593 (Feb. 2024) 233996, https://doi.org/10.1016/J.
+JPOWSOUR.2023.233996.
+[51] Thesis-1973-Highmore”.
+[52] M.F. Niri, C. Reynolds, L. Aa, R. Ramírez, E. Kendrick, J. Marco, Systematic
+Analysis of the Impact of Slurry Coating on Manufacture of Li-Ion Battery
+Electrodes via Explainable Machine Learning, 2022, https://doi.org/10.1016/j.
+ensm.2022.06.036.
+[53] Y.S. Zhang, et al., Effective ultrasound acoustic measurement to monitor the
+lithium-ion battery electrode drying process with various coating thicknesses, ACS
+Appl. Mater. Interfaces 14 (1) (Jan. 2022) 2092–2101, https://doi.org/10.1021/
+acsami.1c22150.
+[54] Y.S. Zhang, et al., In situ ultrasound acoustic measurement of the lithium-ion
+battery electrode drying process, ACS Appl. Mater. Interfaces 13 (30) (Aug. 2021)
+36605–36620, https://doi.org/10.1021/acsami.1c10472.
+[55] J.O. Majasan, et al., Identifying Defects in Li-Ion Cells Using UltrasoundAcoustic
+Measurements, 2020, https://doi.org/10.1149/1945-7111/abb174.
+[56] Y.S. Zhang, et al., In situ ultrasound acoustic measurement of the lithium-ion
+battery electrode drying process, ACS Appl. Mater. Interfaces 13 (30) (Aug. 2021)
+36605–36620, https://doi.org/10.1021/acsami.1c10472.
+[57] J.B. Robinson, M. Maier, G. Alster, T. Compton, D.J.L. Brett, P.R. Shearing,
+Spatially resolved ultrasound diagnostics of Li-ion battery electrodes, Phys. Chem.
+Chem. Phys. 21 (12) (Mar. 2019) 6354–6361, https://doi.org/10.1039/
+C8CP07098A.
+[58] H. Michael, et al., Correlative electrochemical acoustic time-of-flight spectroscopy
+and X-ray imaging to monitor the performance of single-crystal and polycrystalline
+NMC811/Gr lithium-ion batteries, J. Power Sources 542 (Sep. 2022), https://doi.
+org/10.1016/j.jpowsour.2022.231775.
+[59] J.O. Majasan, et al., Recent advances in acoustic diagnostics for electrochemical
+power systems, in: JPhys Energy, vol. 3, IOP Publishing Ltd, Jul. 01, 2021, https://
+doi.org/10.1088/2515-7655/abfb4a, 3.
+[60] J. Hakkila, A. Lien, and T. Sakamoto, “Studies on material evaluation of metals by
+ultrasonic spectrum method you may also like swift observations of GAMMA-RAY
+burst pulse shapes: grb pulse spectral evolution clarified,” Jpn. J. Appl. Phys.
+[61] K. Hancock, J. T. Hancock, and T. M. Khoshgoftaar, “CatBoost for Big Data: an
+Interdisciplinary Review.” [Online]. Available: https://www.csie.ntu.edu.tw/.
+E. Guk et al.

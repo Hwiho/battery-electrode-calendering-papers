@@ -1,0 +1,881 @@
+[PDF PAGE 1]
+Highly densified NCM-cathodes for high energy Li-ion batteries:
+Microstructural evolution during densification and its influence
+on the performance of the electrodes
+Denny Schmidta,
+*, Marc Kamlahb
+, Volker Knoblauchc
+aRobert Bosch Battery Systems GmbH, Kruppstraße 20, 70469, Stuttgart, Germany bKarlsruhe Institute of Technology, Institute of Applied Material (IAM), Hermann-von-Helmholtz-Platz 1, 76344, Eggenstein-Leopoldshafen, Germany c
+Aalen University, Materials Research Institute (IMFAA), Beethovenstraße 1, 73430, Aalen, Germany,
+A R T I C L E I N F O
+Article history:
+Received 17 December 2017
+Received in revised form 6 March 2018
+Accepted 10 March 2018
+Available online 24 March 2018
+Keywords:
+Li-ion batteries
+NCM cathodes
+Densification
+Microstructure
+Electrochemical performance
+A B S T R A C T
+For positive electrodes in Lithium ion batteries LiNi1/3Co1/3Mn1/3O2 (NCM) is widely used as an active
+material. The performance of the electrodes in different applications is mainly influenced through the
+electrode manufacturing process. This work aims to contribute to a better understanding of the relation
+between microstructure development caused by the densification of the electrodes and its influence on
+electrochemical behaviour as well as ageing. Therefore, NCM-based cathodes were compacted in several
+interstages down to a porosity of 18%. By detailed microscopic analyses and Hg porosimetry we provide
+important insights concerning the electrodes microstructure, its evolution during densification and the
+correlation to the electrochemical performance. In doing so it will become obvious that major
+microstructural changes take place when electrodes are compacted to porosities below 22–25% which
+goes along with a significant decline of the capacity and energy density at current rates of 2C and more.
+However, at current rates below 1C the highest energy density is observed for cathodes with even lower
+porosities. Additionally, the microscopic analyses provide important information about how this
+problem can be tackled.
+© 2018 Elsevier Ltd. All rights reserved.
+1. Introduction
+Lithium ion batteries (LIB) are indisputably omnipresent in
+consumer electronics since their introduction into the market at
+the beginning of the 1990s. During the last decades, the field of
+application is continuously expanding in mobile and stationary
+energy storage. The requirement profile is demanding and
+primarily aims on higher energy and power densities, better
+lifetime, safety and lower costs [1,2]. Various kinds of active
+materials are discussed with increasing intensity in literature
+regarding their influence on electrochemical capability. A special
+focus is on varying the active material morphology, particle size,
+surface modification as well as composition of the active mass. In
+this respect, we refer to the review articles [3–8].
+Whereas the equilibrium cell voltage is solely defined by the
+active materials the non-equilibrium electrochemical perfor￾mance is essentially determined by the microstructure of the
+electrodes – which is adjusted during electrode manufacturing, in
+detail by slurry fabrication, coating, drying and calendering [9–
+11]. Calendering as the last step of electrode manufacturing
+decreases electrodes porosity and thickness. Thus, it strongly
+affects volumetric properties, such as capacity density and,
+accordingly, energy as well as power density [12–15]. Lithium ion
+battery electrodes are composed of different components and
+phases (active material, conductive additives, binder and pores
+filled with electrolyte) to offer, roughly summarized, good
+electrical and ionic conductivity equally. Ion transport within
+and between the electrodes during operation requires a pore
+network [16]. On the other hand, compaction of the electrode
+increases the electrical conductivity within the electrodes and
+between electrode and current collector, respectively [17,18]. As a
+consequence, electric and ionic conductivity change inversely to
+each other under increasing electrode densification [19]. While
+electric conductivity increases by moderate compaction, because
+of an improved formation of electric conductive pathways, ionic
+conductivity decreases due to progressively sealed percolation
+paths especially at the transition from moderate to high
+compaction (porosity  25%). Generally, the (de-)lithiation pro￾cess within the highly densified active material is inhibited by
+* Corresponding author.
+E-mail addresses: denny.schmidt@de.bosch.com (D. Schmidt),
+marc.kamlah@kit.edu (M. Kamlah), volker.knoblauch@hs-aalen.de (V. Knoblauch).
+https://doi.org/10.1016/j.est.2018.03.002
+2352-152X/© 2018 Elsevier Ltd. All rights reserved.
+Journal of Energy Storage 17 (2018) 213–223
+Contents lists available at ScienceDirect
+Journal of Energy Storage
+journal homepage: www.elsevier.com/locate/est
+
+[PDF PAGE 2]
+lowered wetting of the electrode surface with electrolyte and
+reduced ionic conductivity [20].
+In order to increase the energy density of battery cells and thus
+the driving range of electrical cars, cell manufacturers strive –
+among other approaches – to increase the density of the electrodes
+by highly compacting them. However, it is necessary to find the
+right balance between high compaction rates to ensure a high
+(theoretical) energy density and a high ionic conductivity,
+respectively a fully developed pore network, which is indispens￾able when the cells are operated with higher current rates (C￾rates). To do so, a deep understanding of microstructural evolution
+during densification and its correlation with the electrochemical
+performance is needed. Even though continuative results are
+published on the compaction of electrodes and their correspond￾ing electrochemical performance [8,14–16,21–24], there are only a
+very few papers that present results for highly densified cathodes
+[25,26]. Moreover, microstructural analyses are often restricted to
+the overall porosity derived from the electrodes density limiting
+the interpretation of the electrochemical data.
+2. Experimental
+LiNi1/3Co1/3Mn1/3O2 (NCM111, hereafter named NCM) cathode
+active material and carbon-based conductive additives were mixed
+in an N-Methyl-2-pyrrolidone (NMP)-solved polyvinylidene fluo￾ride (PVdF)-binder by mechanical dissolver mixing up to 2000 rpm
+for approx. 4 h. Subsequently, an aluminium current collector (foil
+with a thickness of 15 mm) was coated one-sided with slurry using
+the doctor blade method (slot size: 275mm). The electrodes were
+finally dried in a fume hood at room temperature. Cathode active
+mass was composed of 92 wt% NCM active material, 4 wt% binder
+and 4 wt% additives, respectively. To prepare the electrodes for
+compaction and microstructural as well as electrochemical
+investigations circular samples with a diameter of 10 mm were
+cut by a precision die cutter (Nogami). To be able to uniformly and
+highly densify the electrodes in a reproducible way [26], the
+samples were compacted by uniaxial compressive loading in a load
+frame. To do so, we used a surface polished and ball bearing
+mounted pressing tool (diameter: 20 mm each side) in a universal
+testing machine (RSA 100; Schenk). Different uniaxial compaction
+loads of 100, 200, 300, 400, 500, 750 and 1000 MPa measured by an
+integrated load cell were applied in quasi-static mode. The overall
+resulting porosity e was calculated by the ratio of the bulk density
+rB of the active mass and the skeleton density rS. The skeleton
+density was determined by analysing the individual components
+with a He-pycnometer (AccuPyc 1330; Micromeritics), while the
+bulk density was calculated out of the given active mass weight
+and the sample volume including porosity, determined by sample
+diameter and the film thickness at the respective compaction load.
+Microstructural characterisation was carried out by a scanning
+electron microscope (SEM Gemini 1525; Zeiss) on the surface as
+well as in cross section view. For this purpose, the samples were
+vertically embedded in an epoxy-resin (Epofix; Struers) and the
+surface was grinded and polished with 9, 3, 1 and 0.25mm￾diamond suspension (Tegramin 30; Struers). Beside porosity, the
+phase fraction of NCM – which represents the amount of NCM
+particles in the active mass – was determined as an additional
+parameter to describe the densification. This was done by means of
+Quantitative Microstructural Analysis as described in Ref. [27]
+using light microscopic images (AxioPlan2; Zeiss). Additionally,
+focus ion beam (FIB) preparation and SEM-analyses (Ga-FIB/SEM
+crossbeam 540; Zeiss) were carried out starting from a platinic
+surface in order to gain a better understanding of the microstruc￾tural evolution especially for high compaction rates. Porosity, pore
+sizes and pore size distribution were determined by Hg
+porosimetry (Pascal 140–440; Porotec) with a total scan pressure
+up to 400 MPa. [28] provides an overview about the prospects of
+mercury intrusion to characterise the electrode microstructure
+with focus on pores and pore network properties. The tortuosity t,
+calculated according to Ref. [29], describes the degree of curling of
+transport paths inside porous materials and characterizes indi￾rectly the physical transport processes of Lithium ions within the
+pore network of the active mass.
+To evaluate the electrochemical performance of the differently
+compacted cathodes separately and to largely eliminate side
+effects from anodes, half-cell tests were performed firstly. Before
+assembling the cells in an Argon filled glovebox (Sylatech), the
+electrodes were dried at 80C for at least 8 h in a vacuum oven
+(Heraeus). The one-side coated cathodes were assembled in 2-
+electrode-Swagelok-configuration vs. Lithium (diameter 11 mm,
+thickness: 0.75 mm; AlfaAesar). A glass fibre separator (GF/C;
+Whatman, diameter: 12 mm; thickness: 0.26 mm) was used and
+the electrolyte was 1 mol LiPF6 at 3:7 EC/EMC with additives
+(300ml per test cell). The test cells were analysed with a
+potentiostat (CTS-Lab; BaSyTec) in a climate chamber (T-40/200/
+Li; CTS) at 20 C. The charging mode consisted of a galvanostatic
+(constant current, CC) part up to 4.3 V and a potentiostatic
+(constant voltage, CV) part [30]. The discharge mode was
+galvanostatic down to 2.6 V. The current rate (C-rate) in the
+galvanostatic regime was the same for the charge and discharge
+step. The electrochemical performance (e.g. specific capacity and
+capacity density) of the cathodes was determined by the cycling
+protocol listed in Table 1. The loading level (defined as the weight
+of the active material per unit area) and the capacity per unit area
+of the different compacted cathodes was constant. Reproducibility
+was ensured by testing of at least five test cells with equally
+defined parameters. The maximum standard deviation was in the
+range of 2.5% in all cases and hence, is not plotted in the diagrams
+in order not to overload them. Weight related parameters
+(gravimetric) were based on the NCM active material weight,
+exclusive binder, additives and current collector foil. On the other
+hand, the sample volume to calculate the volumetric parameters
+were determined by the active mass volume which includes the
+volume of the active material, binder, additives and pores, however
+excluding the collector foil. To calculate the energy and power
+densities, we used the different discharge capacities and illustrated
+the results according to Ragone (Energy [Wh] vs. Power [W]) [32].
+Full-cell performance and accelerated ageing behaviour of the
+differently compacted cathodes were determined using graphite
+anodes with a copper foil as current collector (diameter: 11 mm to
+ensure an overlap of the anode versus the cathode) in 3-electrode￾Swagelok-configuration with Lithium as reference electrode. The
+anode parameters were kept constant with a loading level of
+7.86 mg/cm2 (respectively 2.87 mAh/cm2 based on the theoretical
+capacity of graphite of 372 mAh/g [2]; the ratio of the negative and
+positive electrode (n/p) was 1.16) and a porosity of 30%. The cycle
+protocol for the full-cell tests was composed of the following steps:
+2  C/5, 50  2C and finally 2 x C/5 between 4.2 and 2.5 V. With this
+kind of accelerated ageing tests, we intended to get first insights in
+the ageing behaviour of full-cells and the effect of densification,
+respectively ionic and electronic transport. The number of 50
+cycles at 2C was chosen as a compromise between a significant
+loading of the cells and an acceptable duration of the experiments.
+Table 1
+Cycle protocol for half-cell configuration: NCM vs. Lithium (Li/Li+
+).
+Cycle step 1 2 3 4 5 6 7 8 9
+C-rate C/20 C/10 C/5 C/2 1C 2C 3C 5C C/5
+Cut-off current
+in CV step
+C/30 C/20 C/20 C/10 C/5 C/5 C/5 C/5 C/20
+Cycle counts 2 2 2 2 2 2 2 2 2
+214 D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223
+
+[PDF PAGE 3]
+The charging mode again consisted of a constant current part and a
+constant voltage part subsequently. Discharging was done in
+constant current mode only. Ageing of Lithium ion batteries is an
+interplay of various mechanisms [1,33,42,43]. The state of health
+(SoH) was used to describe ageing of the cells. It was calculated as
+the ratio of the discharge capacity of the aged cells (last C/5-cycle
+after cycling at 2C) and the discharge capacity of the pristine cell
+(second C/5-cycle after first formation cycle). In addition, the
+electrical work done during the fifty 2C cycles as well as the anode
+potential (graphite vs. Li/Li+
+) was evaluated. To get a better
+understanding of the ageing that was observed, crystallographic
+changes of the NCM due to electrochemical cycling were
+determined via X-ray diffraction (Sun XRD 3003 fast in-situ;
+Seifert). To do so, we compared the quasi pristine state after two C/
+5 cycles with aged cathodes that passed through the whole cycling
+protocol. In Bragg-Brentano configuration, the range between 15
+and 90 with a step time of 3/s (Meteor 1D detector; Seifert) was
+analysed with a Cobalt source (wavelength = 1.79021 Å) and the
+lattice parameter of the NCM (PDF: 00-056-0147) were evaluated
+by Rietveld analysis with the RayfleX software. For all post-mortem
+investigations, we used cathodes with a comparable lithiation
+state (SoC) and thus, all cells were immediately opened after the
+second (for pristine cathodes) or last (electrochemical aged after
+fifty 2C cycles; respectively the 54th cycle) C/5-discharging step
+which stopped at 3.0 V.
+3. Results and discussion
+3.1. Microstructure analyses
+The coated and dried cathodes possess an active mass coating
+thickness of 79.8mm corresponding to a loading level of 15.4 mg/
+cm2
+; the capacity per unit area is 2.46 mAh/cm2 (based on the
+theoretical capacity of NCM: 160 Ah/kg [31]), which is constant for
+all samples. Hence, during densification the active mass layer
+thickness and the corresponding porosity are interdependent. The
+skeleton density of the active mass is 4.18 g/cm3 (components:
+NCM111: 4.55 g/cm3
+; PVdF: 1.77 g/cm3
+, conductive additives:
+2.26 g/cm3
+), while the bulk density is 2.11 g/cm3 in uncompacted
+conditions which corresponds to an average porosity of 49.5%.
+Table 2 reports the active mass thickness, the porosities deter￾mined by volumetric calculation and by Hg porosimetry for
+different compaction rates up to 1000 MPa and the phase fraction
+of the active material which was determined microscopically
+according to Ref. [27]. Fig. 1 visualises these relationships.
+As it has to be expected, layer thickness and porosity decrease
+with increasing pressure whereas NCM phase fraction increases.
+With a rising densification the percentage of the phase fraction
+increases up to approx. 68% whereas the porosity goes down to
+below 20%. The displayed correlation of porosity vs. compaction
+load shows the relation of an exponential model described in Ref.
+[26]. However, it has to be noted that the amount of NCM active
+material in Ref. [26] is different (NCM: 86 wt%; binder: 6 wt%;
+conductive additives: 8 wt%) from our active mass composition. In
+all cases, the porosity analysed by Hg porosimetry agrees very well
+with the volumetrically calculated porosity.
+In the remainder of the paper, cathodes with porosities > 25%
+are classified as moderately compacted. Samples with a porosity
+ 25% are described as highly compacted. Finally, densification to
+18% porosity is declared as most highly compacted. Fig. 2 shows
+SEM-images from top and cross sections view of differently
+compacted cathodes.
+The NCM particles generally are of spherical shape with a
+diameter between several microns up to 15 mm and infrequently
+above. The value of the mean particle size d50 of the NCM powder is
+approx. 7mm. The uncompacted cathode possesses a distinct
+surface roughness and numerous equally distributed entries to an
+extensive and highly branched pore network inside the active
+mass, as marked exemplary by circles in Fig. 2. The initially rough
+surface of uncompacted cathodes gets progressively flattened with
+increasing compaction rates. On the other hand, down to porosities
+of 25% (respectively 300 MPa compaction pressure) the number of
+pathways with a diameter of several microns at the surface, i.e.
+‘access points’ to the pore network, decreases only slightly. With
+further increasing compaction pressure (400 MPa and above) the
+densification flattens out. At the same time, between 25 and 20%
+Table 2
+Compaction pressure, active mass layer thickness and related porosities (determined volumetrically and analysed by Hg porosimetry) and phase fraction of the NCM active
+material (determined by microscopic cross section analysis).
+Compaction pressure [MPa] 0 100 200 300 400 500 750 1000
+Thickness [mm] 79.8 61.0 57.2 53.7 51.9 51.0 49.8 49.1
+Thickness reduction [%] 0 30.8 39.5 48.6 53.8 56.5 60.2 62.5
+Porosity – volumetric [%] 49.5 34.6 30.0 25.4 22.9 21.5 19.6 18.4
+Porosity – Hg porosimetry [%] 48.7 35.4 30.7 25.3 – – – 18.9
+Phase fraction NCM [%] 41.6 54.2 58.1 61.9 63.9 65.1 66.7 67.7
+Fig. 1. NCM-based active mass layer thickness, active material phase fraction and related porosities  volumetrically determined and analysed by Hg porosimetry.
+D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223 215
+
+[PDF PAGE 4]
+porosity, most of the ‘access points’ get closed and the active
+material particles near the surface get more and more enclosed by
+the binder/additive-compound. Furthermore, already a moderate
+compaction pressure of 100 MPa causes mechanical induced
+particle cracking primarily occurring for small and medium sized
+particles. In contrast to this, NCM particles with diameters above
+10mm remain intact even at 1000 MPa. In addition, it becomes
+visible that the particles intrude into the aluminium current
+collector increasingly for compaction pressure above 200 MPa.
+Microscopy analyses in cross section view are limited to predict the
+present pore network because it is reduced to a two-dimensional
+information. Moreover, it becomes difficult to distinguish the pores
+from the binder within the active mass since the pores get filled
+with resin which is used to embed the samples for the
+metallographic preparation. Hence, Hg porosimetry was used to
+describe the pore network and its evolution during densification.
+The results, i.e. the cumulated pore volume (a) and the relative
+pore volume (b) of uncompacted (porosity: 50%) and some selected
+compacted cathodes (porosities: 35%, 30%, 25% and 18%) are
+depicted in Fig. 3.
+The cumulative pore volume, plotted in Fig. 3(a) in dependence
+of the pore diameter decreases with increasing densification from
+225 mm3
+/g in uncompacted condition to 50 mm3
+/g for most highly
+compacted cathodes with a porosity of 18%. Similarly, the
+maximum pore diameter which is defined as the pore size at
+the maximum peak of the relative pore volume, decreases with
+increasing densification from 2.2 to 0.1 mm, cf. Fig. 3(b). For
+moderately compacted cathodes (porosity in between 25% and
+35%) a more or less continuous microstructural transformation can
+be observed with increasing densification: (1) The pore volume
+decreases in general. (2) The diameter of the ‘access points’
+decreases from about 2 to approx. 1mm according to the maximum
+pore diameter obtained from the Hg porosimetry. (3) The plateau
+like zone shifts to smaller values, e.g. for a porosity of 25% the
+subjacent pores exhibit a diameter of 100–500 nm. The increasing
+relative pore volume of these pores can be ascribed to the
+reduction of pores of approx. 1–2 mm. In contrast, a substantial
+Fig. 2. SEM-analyses in top view (left column, separated in overview and detail section) and cross section view (right column) of NCM-based cathodes with different
+porosities between 50% (uncompacted) and 18% (most highly compacted). In addition, some entries at the surface to the pore network within the electrode are marked
+exemplary with white circles. The number and size of these ‘access points’ decrease with increasing densification.
+216 D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223
+
+[PDF PAGE 5]
+change becomes obvious between a porosity of 25% and 18%,
+equivalent to compaction rates of 300 and 1000 MPa, respectively.
+We assume, that substantially most of the pores with a diameter of
+approx. 1 mm which are still existent at moderate compaction
+pressures get closed during further densification, especially by the
+binder/additive-compound, cf. Fig. 2(b). Thus, the access to the
+internal pore system is heavily limited for highly densified
+cathodes. As the porosity results obtained by volumetric calcu￾lations as well as by Hg porosimetry coincide the subjacent pores
+still seem to be accessible by Hg – but at a much higher pressure
+which is related to a pore diameter below 300 nm, cf. Fig. 3(b). The
+tortuosity t which was calculated based on the determined
+porosity according to Ref. [29] is 1.679 (50% porosity), 1.830 (35%),
+1.884 (30%), 1.945 (25%) and 2.017 (18%), respectively.
+SEM-images of FIB-prepared electrodes, cf. Fig. 4, illustrate a
+distinct open porous network within uncompacted cathodes (a)
+which modifies to a highly compacted active mass coating (b).
+Note, that also the NCM-particles themselves exhibit an inner
+porosity that, however, is not significantly affected by the
+compaction. It should also be remarked that the porosity within
+the binder/additive-compound disappears increasingly and only
+some pores remain in between the NCM-particles. Moreover, one
+may recognize more or less dense layer near the surface that
+prevents electrolyte access to the subjacent pore, as similarly
+described in Refs. [22,24]. This observation is in agreement with
+the interpretation of the results of the Hg porosimetry. Besides
+that, the images indicate that normal and shear forces on NCM
+particles appreciably cause particle cracks, especially for small and
+medium sized particles with diameters up to 8 mm.
+The increasing tortuosity with decreasing porosity indicates that
+the average effective length of the ionic transport path increases
+which leads to a local increase of the ionic transport resistance.
+Simultaneously, the interface between the active material and the
+electrolyte, where the exchange of the Li-ions from the solid to the
+liquid phase and vice versa takes place, is reduced – which
+additionally contributes to a higher ionic resistance. Conversely,
+the thickness of the electrode decreases as the electrodes are
+densified. This results in a reduction of the length scale of the long
+range interactions and has an opposite effect on the ionic transport
+resistance. Moreover, we observed particle cracking for high
+compaction loads (ssee Figs. 2(d) and 4) which decreases the
+diffusion length within the solid state and thus also leads to a lower
+ionic transport resistance. These microstructural changes that are
+associated with compaction of the electrode all contribute to its
+integral ionic resistance. The electrochemical investigations which
+are presented in the following chapters do not aim to separate the
+individual effects described above. In fact, we evaluated integral
+properties such as rate capability, power and energy density of the
+differently compacted electrodes under different loading situations.
+We believe, that these data are also of great interest and practical
+relevance for electrode and cell manufacturers as well as companies
+equipping systemswithbatteries, e.g.to adjustthemicrostructure of
+cathodes according to the loading situation.
+3.2. Electrochemical cycling
+Charging of half-cells is equivalent to delithiation of the layered
+NCM structure whereas during discharging lithiation of the NCM
+active material takes place, respectively. In case of the full-cell
+configuration, the Lithium ion exchange follows the same
+directions. As described within the introduction special attention
+is paid to the volume related performance data of batteries for
+Fig. 3. Hg porosimetry on cathodes with various porosities: (a) cumulative pore volume and (b) relative pore volume as a function of pore diameter.
+Fig. 4. FIB-SEM cross section analyses of (a) uncompacted and (b) most highly compacted NCM-cathodes.
+D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223 217
+
+[PDF PAGE 6]
+automotive applications, i.e. capacity, energy and power density.
+Thus, all of the results are related to the volume of the electrode. To
+provide a most complete picture, some of them are evaluated
+mass-related, too.
+3.2.1. Half-cell performance tests
+Fig. 5 depicts the results of electrochemical analyses of the
+differently compacted NCM cathodes by use of cycle protocol listed
+in Table 1. In Fig. 5(a) the specific discharge capacities are plotted
+for various C-rates. Obviously, for a very low C-rate of C/20 which is
+assumed to be close to equilibrium, most of the cathodes reached
+160 Ah/kg – which is equal to the theoretical specific capacity of
+LiNi1/3Co1/3Mn1/3O2 [31]. Only the most highly compacted
+cathodes with a porosity of 18% do provide only 140 Ah/kg
+indicating that for such highly densified microstructures Li-ion
+diffusion is already limited even at very low C-rates. With
+increasing C-rate up to 1C, the specific capacity decreases more
+or less continuously and similarly for all cathodes and corresponds
+at 1C to 70–80% of the theoretical value (ca. 110–130 Ah/kg). A
+strong effect of the cathode porosity on the lithiation process at
+non-equilibrium conditions is determined at 2C for the first time.
+In particular, the highly densified cathodes (porosity 20% and 18%)
+lose most of their capacity. This trend continues with increasing C￾rate. At 3C, even moderately densified cathodes significantly forfeit
+their capability to intercalate the Li-ions during discharging. Note,
+that the uncompacted samples as well as cathodes with a porosity
+of 35% still exhibit about two third of the theoretical capacity.
+However, at 5C the performance drops for all cathodes indepen￾dent of their degree of compaction due to strong overvoltage
+effects and the limited rate capability of the Lithium anode. Even
+uncompacted cathodes reach only approx. 28% of the theoretical
+specific capacity of NCM and the difference between uncompacted
+and most highly compacted cathodes shrinks to approx. 30 Ah/kg.
+In contrast, at 2C and 3C this difference was up to about 65 Ah/kg.
+The evaluation of the capacity densities as a function of cathode
+porosity, cf. Fig. 5(b), offers the optimum porosity with regard to
+the highest capacity density for the C-rates between C/20 and 5C.
+Evaluating the data related to the active mass volume, two
+opposite effects that are associated with increasing compaction are
+considered: One the one hand side, the capacity of the electrodes
+decreases with increasing densification and increasing C-rate,
+when limitations of the ionic transport become dominant. One the
+other hand, the active mass volume is reduced simultaneously.
+Thus, as long as the reduction of the capacity is overcompensated
+by the volume reduction, we observe an increasing capacity
+density. Under equilibrium conditions, the relation should be along
+the linear rise as it is exhibited by the C/20-results between 50 and
+22% porosity. With an increasing C-rate over-voltage effects
+progressively overcome the equilibrium conditions. Thus, capacity
+density generally decreases with increasing C-rates as might be
+expected from the results showed in Fig. 5(a). The maximum
+capacity density of ca. 490 Ah/l is achieved with a porosity of 20%
+and a current rate of C/20. At this point the limitation of the ionic
+transport within the cathodes (which results in a decrease of the
+capacity) exceeds the volume reduction of the active mass due to
+further compaction. Thus, the ratio of capacity and volume
+decreases. This leads to a kink of the curve at 20% porosity
+whereas we could observe an almost linear rise of the capacity
+density for lower porosities. At 5C, the maximum capacity density
+decreases by a factor of 4 (ca.120 Ah/l) for cathodes with a porosity
+of 35%. It is common to all C-rates, that first during increasing
+compaction the capacity density increases to a C-rate specific
+maximum. When this C-rate specific value is passed to even higher
+compaction rates, the capacity density starts to decrease. This
+Fig. 5. (a): Specific capacity (related to mass of active material (AMat)) vs. C-rate; (b): Capacity density (related to active mass volume (AMas)) vs. cathode porosity of various
+compacted cathodes at different C-rates (C/20 up to 5C); (c): Potential of NCM vs. Li/Li+ for 30% and (d) 20% vs. specific capacity for selected C-rates; in addition, CC and CV
+percentages are listed in tables.
+218 D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223
+
+[PDF PAGE 7]
+means that initially the volume reduction caused by the
+compaction overcompensates the capacity loss due to rising
+kinetic limitations induced by decreasing porosity. At a certain
+porosity, the relation between these two competing effect changes
+and the capacity loss overcompensates the volume reduction. The
+optimum porosity with regard to a maximum capacity density
+shifts from about 20% for C/20 and C/2 to approx. 22% for 1C,
+approx. 25% for 2C and about 30–35% for higher C-rates,
+respectively. The highest compaction (18% porosity) results in a
+capacity density decrease, even at very low C-rates of C/20. This
+finding is consistent with the Hg porosity results, confirming a
+significant change of the pore distribution at highly compacted
+cathodes with porosities below 25%.
+Fig. 5(c) and (d) show the NCM potential vs. Li/Li+ at different C￾rates for cathode porosities of 30% and 20%, respectively. The ratio
+of galvanostatic (CC) and potentiostatic (CV) delithiation of NCM
+active material during charging of the half-cell decreases with
+increasing C-rate, which is quantitatively listed in the inserted
+tables. In both cases, the cathodes are almost fully delithiiated
+(with regard to the potential of 4.3 V) at quasi-equilibrium
+conditions (C/20), as a current cut-off of C/30 only yields a
+negligible contribution. Likewise for both compaction rates shown,
+the potentiostatic ratio of the charging step raises with increasing
+C-rate. Comparing the two different cathodes to each other, an
+increase of the potentiostatic ratio with increasing compaction is
+observed at the same C-rate due to the progressively limited de￾intercalation of the Lithium ions. These findings are in accordance
+to the results of the discharge characteristics discussed before. The
+overvoltage increases with increasing current density, i.e. C-rate.
+This impact is more pronounced with lower porosity.
+The corresponding Ragone plots are depicted in Fig. 6(a) and
+(b), for gravimetric and volumetric evaluation, respectively.
+Gravimetric consideration: With an increasing C-rate the specific
+energy of all differently compacted cathodes decreases in almost
+the same way as the specific capacity does, cf. Fig. 5(a). At the same
+time, the specific power (i.e. the ratio of the specific electrical
+energy done during discharging and the corresponding discharg￾ing time) increases with increasing C-rate due to the shorter
+discharge times. Apparently, the discharge time decreases to a
+greater extent than the specific energy does with increasing C-rate.
+Note, that the specific power is almost constant for a certain C￾rate, i.e. it is nearly independent of the porosity for a given C-rate.
+That means that the decline of the specific energy with rising
+densification almost exactly matches the reduction of the
+discharge time. The upper end of the scatterplot offers the
+optimum porosity for a given C-rate, which is directly related to
+the results in Fig. 5(a). Volumetric consideration: At higher C-rates
+(here:  C/2) energy and power density initially increase with
+progressing densification for a given C-rate. After reaching a
+maximum the energy density starts to decrease with further
+compaction (i.e. decreasing porosity), whereas the power density
+increases monotonously. The development of the energy density
+reflects the characteristics of the capacity density, which increases
+first with increasing densification but, depending on the C-rate,
+decreases beyond a critical compaction rate. However, the
+development of the power density is in contrast to the gravimetric
+evaluation where it is nearly independent of the porosity for a
+given C-rate. Apparently, the reduction of the discharge time
+overcompensates the decline of the energy density with rising
+densification. Note, that for low C-rates, i.e. C/20, the power
+density is nearly independent of the porosity comparable to the
+gravimetric evaluation. Again, the optimum porosity with respect
+to maximum energy density decreases with increasing C-rate, cf.
+Fig. 5(b). For given C-rates, the sections of the energy vs. power
+density curves beyond the maxima might be interpreted as Pareto￾optima, i.e. it is not possible to optimize the energy or power
+Fig. 6. Ragone plots: energy vs. power for (a) gravimetric and (b) volumetric evaluation between C/20 and 5C, (results for C/10 and C/5 are not displayed for the sake of
+clarity); (c): ideal porosity to achieve the maximum energy density for C-rates between C/20 and 5C.
+D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223 219
+
+[PDF PAGE 8]
+density without deterioration of the power or energy density,
+respectively. Thus, this diagram appears to be useful to identify the
+most suitable compaction rates for a specific C-rate. Or, in other
+words, it is possible to quantitatively determine the loss of energy
+density (due to further densification of the electrodes) which has
+to be accepted if a certain power density is required, and vice
+versa.
+Fig. 6(c) clearly shows the correlation between an ideal porosity
+(to obtain the highest energy density for a specific C-rate) and the
+corresponding C-rate. For the electrodes investigated in this work,
+an almost linear relationship was found for C-rates in between C/
+20 and 5C. Note that for very low C-rates one can observe that the
+curve starts to deviate from the linear relationship and decreases
+towards lower porosities. This observation supports the modelthat
+for very low C-rates, i.e. at equilibrium conditions, neither an
+electrical conductive binder/additive-compound nor an ionic
+conductive electrolyte would be necessary to run the cells since
+the ionic and electrical conductivity of the active material would be
+sufficiently high to ensure the ion and electron transport within
+the electrode. Thus, the maximum energy density would be
+obtained for fully densified cathodes with zero porosity. Following
+this idea, one may conclude that the ionic conductivity of the active
+material determines – beside other properties – the slope of the
+line. Keeping all other properties such as the composition of the
+active mass slurry and the particle size of the active material
+constant one would expect a lower slope with increasing ionic
+conductivity of the active material and vice versa.
+In addition, the highest energy density that is achievable
+(corresponding to the optimal porosity) is plotted in Fig. 6(c)
+(second ordinate axis, circle symbols), too. As for the optimal
+porosity we again found an almost linear relationship which seems
+to deviate for low C-rates. The additional plot of the energy density
+data shall also remind the reader that the energy density strongly
+decreases with increasing current rates even if the porosity is
+adjusted ideally.
+3.2.2. Full-cell performance tests
+Some of the half-cell performance tests discussed above were
+repeated in full-cell set-up to prove the validity and transferability
+of the results. Furthermore, accelerated ageing was investigated
+with the following protocol: 2 C/5; 50 2C and concluding 2 C/
+5. The results are summarized in Fig. 7.
+3.2.3. Comparison of capacity density of half-cell and full-cell tests for
+selected C-rates
+The results obtained in full-cell configuration, cf. Fig. 5 (a),
+generally coincide with the half-cell tests, i.e. at low compression
+levels, the capacity density increases with increasing compaction.
+After reaching a C-rate specific maximum, the capacity density
+decreases subsequently with further densification. These trends
+are comparable for the two investigated C-rates, C/5 and 2C. Also,
+the maxima of the capacity density shift to higher porosities. It is
+noticeable that the capacity densities obtained in full-cell
+configurations are in general a little lower than the half-cell
+values. We assume that this is due to the graphite anodes with a
+porosity of 30% and a layer thickness of 53mm which limit the
+lithiation and de-lithiation process compared to the Li-metal
+anode used in half-cell configuration. The cathode-side volume
+Fig. 7. (a): Capacity density at C/5 and 2C of differently densified cathodes in full-cell (FC) configuration compared to the half-cell (HC) test results; (b): State of Health (SoH)
+(as ratio of discharge capacity at C/5 after and before 50 2C-cycles) as well as sum of electrical work done during the fifty 2C-cycles of cathodes with different porosities; (c):
+modified representation of Fig. 7 (b): SoH as a function of the sum of the electrical work done during fifty 2C-cycles (trend line); (d): Potential of graphite vs. Li/Li+ (reference
+electrode) for a 2C cycle in full-cell configuration with differently densified cathodes.
+220 D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223
+
+[PDF PAGE 9]
+reduction affects the ionic transport capability in full-cells to a
+greater extent and leads to a general degradation of capacity.
+3.2.4. Ageing tests
+Test cells with cathodes with porosities in a range of 50% and
+25% exhibit nearly the same ageing irrespective of the degree of
+compaction. The state of health (SoH) after 50 2C cycles is about
+60%. Cells with a porosity below 25% show progressively less
+degradation with decreasing porosity. The SoH of cells with most
+highly compacted cathodes with a porosity of 18% is almost 90%.
+Plotting the electrical work done within the fifty 2C cycles over the
+porosity of the cathodes (i.e. sum of the performed electrical work
+during the fifty 2C discharging steps) we observe an opposite
+trend: Cells with moderately compacted cathodes perform about
+170–180 Wh. With increasing compaction (porosity < 25%) the
+electrical work done decreases to 140 Wh for cells with most
+highly compacted cathodes, cf. Fig. 7(b). These findings coincide
+with the half-cell results shown in Fig. 5(c) and (d). Cathodes with
+30% porosity offer a specific capacity of approx. 115 Ah/kg at 2C. In
+contrast, the capacity of highly compacted cathodes with a
+porosity of 20% declines to approx. 75 Ah/kg at the same C-rate.
+Fig. 7(c) visualises the correlation between electrical work done
+and the electrochemical ageing, in terms of the SoH of the cells.
+Obviously, ageing depends on the electrical work that is performed
+by the cells: The less work is done, the less the cells degrade.
+Viewing the anode potentials of full-cells with differently
+compacted cathodes and Li/Li+ as reference electrode at 2C, cf.
+Fig. 7(d), allows a first interpretation of the findings described
+above: the anode potential vs. Li/Li+ falls below 0.0 V for cells with
+cathode porosities > 22%, while the potential of cells with more
+highly compacted cathodes remains above 0.0 V. This suggests that
+moderately compacted cathodes facilitate metallic Lithium depo￾sition on the anode since they provide a lot of Lithium during
+charging. This goes along with an irreversible loss of Lithium
+corresponding to the irreversible capacity loss that was observed
+for moderately compacted cathodes [34,35]. In contrast, due to
+kinetic limitations at 2C, cathodes with lower porosity provide less
+Lithium which can be intercalated within the graphite anode.
+These findings are very relevant for the dimensioning of cells. It
+becomes obvious that it is not enough to only consider the loading
+level of the anode and the cathode balancing full-cells. In fact, the
+available capacity of both electrodes, which is strongly determined
+by the densification of the electrodes and the resulting micro￾structure as well as by the required current rate in service have to
+be taken into account adequately. To put it in other words: If only
+the densification and hence, porosity of one electrode is changed –
+without changing its loading level – it might be necessary to adjust
+the counter electrode properly to avoid undesired side effects.
+XRD-analyses confirm the irreversible Lithium loss of moder￾ately densified cathodes during cycling [36,37]. The investigations
+were carried out using pristine and aged cathodes with different
+porosities which were disassembled and prepared as described in
+chapter 2. The results are summarized in Fig. 8: 8(a) shows
+diffractograms of aged cathodes with porosities of 50%, 35% and
+18%, in 8(b) the corresponding lattice parameters of the NCM are
+depicted. In both figures, the characteristics of a pristine cathode
+after formation are shown for comparison.
+As reported in different publications [38–41], the lattice
+parameters are mainly influenced by the amount of intercalated
+Lithium within the layered NCM-structure. In particular, the c-axis
+exhibits significant elongation with decreasing Lithium amount
+and vice versa [42,43]. The most highly densified cathode in
+Fig. 8(b) with a porosity of 18% only shows a minor increase of the
+c-axis after cycling compared to the pristine sample. This
+corresponds to the anode potential shown in Fig. 7(d) which stays
+above 0.0 V during 2C-cycling and the SoH of 90%. In contrast, we
+find a significant increase of the c-axis of up to 14.36 Å for
+uncompacted and moderately compressed cathodes up to porosi￾ties of 25%. Again, this coincides with the electrochemical data in
+Fig. 7(d): The anode potential of full-cells built with those cathodes
+falls below 0.0 V, indicating Lithium-plating and thus, an
+irreversible Lithium loss.
+4. Conclusion
+NCM cathodes were differently compacted with compaction
+loads from 0 MPa to 1000 MPa. The resulting porosity of the
+cathodes was in between 50% and 18%. The evolution of the
+microstructure was investigated in parallel by microscopic
+analyses, Hg porosimetry and FIB-SEM-analyses and correlated
+with electrochemical half- and full-cell tests. With increasing
+densification, the overall pore volume decreases, and the active
+material particles get increasingly enclosed by the binder/additive￾compound. Moreover, the surface of the electrodes gets sealed, i.e.
+near-surface located pores, which act as ‘access points’ for the
+electrolyte to subjacent regions, get filled by the binder/additive
+compound. The microstructural analyses indicate a more or less
+continuous change of the pore network for moderate compaction
+(porosity  25%) but a significant change when the electrodes are
+densified to a greater extent. The impact on the electrochemical
+properties such as capacity and energy density can be summarized
+as follows: Up to 1C, the highly compacted cathodes exhibit the
+highest capacity density at approx. 20–22% porosity of the cathode
+Fig. 8. X-ray analyses of pristine (i.e. after formation) and electrochemical aged NCM-cathodes with different porosities in full-cell configuration; (a): diffractograms of
+pristine and electrochemical aged cathodes within a 2Q-range of 15–90 (illustrated: 40–85) indicate a shift of the reflexes that correspond to the a- and c-axis of the NCM;
+(b): Rietveld-analyses: Evaluation of changes in c-axis after 50 2C-cycles depending on the porosity of the cathodes.
+D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223 221
+
+[PDF PAGE 10]
+active mass. However, an even stronger densification that leads to a
+porosity of 18% results in a decline of the capacity density already
+at 1C. For higher current rates, the capacity density significantly
+decreases and the ideal porosity in terms of maximum capacity
+density shifts to higher porosities. At a current rate of 3C for
+instance, which comes close to fast charging current rates,the ideal
+porosity was found to be in the range of 30–35%. Interestingly,
+there is an almost linear correlation between the current rate and
+the ideal porosity for C-rates in between C/20 and 5C. Comparative
+performance tests with full-cells using graphite anodes reveal the
+same trends. Accelerated ageing tests with full-cells at a current
+rate of 2C and XRD post-mortem analyses lead to the following
+picture: Moderately densified cathodes provide a large amount of
+Lithium during cycling that cannot be fully intercalated by the
+graphite anode used in this study. As a consequence, the anode
+potentials fall below 0.0 V vs. Li/Li+ indicating Li-plating combined
+with an irreversible Lithium loss. The state of health of these cells
+drops to approx. 60% after 50 2C cycles. The elongation of the c-axis
+of the NCM observed post-mortem by XRD supports these findings.
+In contrast, highly densified cathodes perform significantly less
+electrical work during 50 2C-cycles and the anode potentials vs. Li/
+Li+ stays above 0.0 V. This means, less Lithium is exchanged during
+cycling, which can be intercalated in the graphite anode. Thus,
+almost no Lithium gets lost irreversibly which leads to a state of
+health of approx. 90% after cycling. Again, XRD-analyses prove the
+findings revealing almost no changes in the lattice parameters.
+Acknowledgements
+The authors would like to thank Robert Bosch Battery Systems
+GmbH for funding this work as well as Mr. Andreas Kopp, Mr.
+Christian Weisenberger and Mr. Matthias Kleinbach (Aalen
+University) for the XRD measurements, FIB/SEM-Analyses and
+phase fraction analyses, respectively.
+References
+[1] J. Garche, C.K. Dyer, P.T. Moseley, Z. Ogumi, D.A.J. Rand, B. Scrosati,
+Encyclopedia of Electrochemical Power Sources, 1st ed., Elsevier Science,
+2009 ISBN 978-0-444-52745-5.
+[2] R. Korthauer, Handbuch Lithium-Ionen-Batterien, Springer, Berlin, Heidelberg,
+2013 ISBN 978-3-642-30653-2.
+[3] M.S. Whittingham, Lithium batteries and cathode materials, Chem. Rev. 104
+(2004) 4271–4301, doi:http://dx.doi.org/10.1021/cr020731c.
+[4] T. Ohzuku, R.J. Brodd, An overview of positive-electrode materials for
+advanced lithium-ion batteries, J. Power Sources 174 (2007) 449–456, doi:
+http://dx.doi.org/10.1016/j.jpowsour.2007.06.154.
+[5] J.W. Fergus, Recent developments in cathode materials for lithium ion
+batteries, J. Power Sources 195 (2010) 939–954, doi:http://dx.doi.org/10.1016/
+j.jpowsour.2009.08.089.
+[6] B.L. Ellis, K.T. Lee, L.F. Nazar, Positive electrode materials for li-ion and Li￾batteries, Chem. Mater. 22 (2010) 691–714, doi:http://dx.doi.org/10.1021/
+cm902696j.
+[7] J. Zheng, S. Myeong, W. Cho, P. Yan, J. Xiao, C. Wang, J. Cho, J.-G. Zhang, Li- and
+Mn-rich cathode materials: challenges to commercialization, Adv. Energy
+Mater. 7 (2017)1601284, doi:http://dx.doi.org/10.1002/aenm.201601284.
+[8] C.-M. Chu, C.-Y. Liu, Y.-Y. Wang, C.-C. Wan, C.-R. Yang, On the evaluation of the
+factors influencing the rate capability of a LiCoO2|Li battery, J. Taiwan Inst.
+Chem. Eng. 43 (2012) 201–206, doi:http://dx.doi.org/10.1016/j.
+jtice.2011.10.015.
+[9] F.-Y. Su, L.-Q. Dai, X.-Q. Guo, L.-J. Xie, G.-H. Sun, C.-M. Chen, Micro-structure
+evolution and control of lithium-ion battery electrode laminate, J. Energy
+Storage 14 (2017) 82–93, doi:http://dx.doi.org/10.1016/j.est.2017.09.016.
+[10] H. Bockholt, W. Haselrieder, A. Kwade, Intensive dry and wet mixing
+influencing the structural and electrochemical properties of secondary
+lithium-ion battery cathodes, ECS Trans. 50 (26) (2013) 25–35, doi:http://dx.
+doi.org/10.1149/05026.0025ecst.
+[11] H. Bockholt, W. Haselrieder, A. Kwade, Intensive powder mixing for dry
+dispersing of carbon black and its relevance for lithium-ion battery cathodes,
+Powder Technol. 297 (2016) 266–274, doi:http://dx.doi.org/10.1016/j.
+powtec.2016.04.011.
+[12] B.G. Westphal, N. Mainusch, C. Meyer, W. Haselrieder, M. Indrikova, P. Titscher,
+H. Bockholt, W. Viöl, A. Kwade, Influence of high intensive dry mixing and
+calendering on relative electrode resistivity determined via an advanced two
+point approach, J. Energy Storage 11 (2017) 76–85, doi:http://dx.doi.org/
+10.1016/j.est.2017.02.001.
+[13] J.S. Gnanaraj, Y.S. Cohen, M.D. Levi, D. Aurbach, The effect of pressure on the
+electroanalytical response of graphite anodes and LiCoO2 cathodes for Li-ion
+batteries, J. Electroanal. Chem. 516 (2001) 89–102, doi:http://dx.doi.org/
+10.1016/S0022-0728(01)00663-5.
+[14] H. Zheng, G. Liu, X. Song, V. Battaglia, Li[Ni1/3Mn1/3Co1/3]O2-based electrodes
+for PHEV applications: an optimization, ECS Trans. 11 (32) (2008) 1–9, doi:
+http://dx.doi.org/10.1149/1.2992488.
+[15] H. Zheng, L. Tan, G. Liu, X. Song, V. Battaglia, Calendering effects on the physical
+and electrochemical properties of Li[Ni1/3Co1/3Mn1/3]O2 cathode, J. Power
+Sources 208 (2012) 52–57, doi:http://dx.doi.org/10.1016/j.
+jpowsour.2012.02.001.
+[16] Y.-H. Chen, C.-W. Wang, X. Zhang, A.M. Sastry, Porous cathode optimization for
+lithium cells: ionic and electronic conductivity, capacity, and selection of
+material, J. Power Sources 195 (2010) 2851–2862, doi:http://dx.doi.org/
+10.1016/j.jpowsour.2009.11.044.
+[17] M. Indrikova, S. Grunwald, F. Golks, A. Netz, B. Westphal, A. Kwade, The
+morphology of battery electrodes with the focus of the conductive additives
+paths, J. Electrochem. Soc. 162 (10)(2015) A2021–A2025, doi:http://dx.doi.org/
+10.1149/2.0441510jes.
+[18] H. Zheng, G. Liu, X. Song, P. Ridgway, S. Xun, V. Battaglia, Cathode performance
+as a function of inactive material and void fractions, J. Electrochem. Soc. 157
+(10) (2010) A1060–A1066, doi:http://dx.doi.org/10.1149/1.3459878.
+[19] N. Ogihara, S. Kawauchi, C. Okuda, Y. Itou, Y. Takeuchi, Y. Ukyo, Theoretical and
+experimental analysis of porous electrodes for lithium-ion batteries by
+electrochemical impedance spectroscopy using a symmetric cell, J.
+Electrochem. Soc. 159 (7) (2012) A1034–A1039, doi:http://dx.doi.org/10.1149/
+2.057207jes.
+[20] S.G. Lee, D.H. Jeon, Effect of electrode compression on the wettability of
+lithium-ion batteries, J. Power Sources 265 (2014) 363–369, doi:http://dx.doi.
+org/10.1016/j.jpowsour.2014.04.127.
+[21] M. Ebner, F. Geldmacher, F. Marone, M. Stampanoni, V. Wood, X-ray
+tomography of porous, transition metal oxide based lithium ion battery
+electrodes, Adv. Energy Mater. 3 (2013) 845–850, doi:http://dx.doi.org/
+10.1002/aenm.201200932.
+[22] H. Kang, C. Lim, T. Li, Y. Fu, B. Yan, N. Houston, V. De Andrade, F. De Carlo, L. Zhu,
+Geometric and electrochemical characteristics of LiNi1/3Mn1/3Co1/3O2
+electrode with different calendering conditions, Electrochim. Acta 232 (2017)
+431–438, doi:http://dx.doi.org/10.1016/j.electacta.2017.02.151.
+[23] C. Lim, B. Yan, H. Kang, Z. Song, W. Chao Lee, V. De Andrade, F. De Carlo, L. Yin, Y.
+Kim, L. Zhu, Analysis of geometric and electrochemical characteristics of
+lithium cobalt oxide electrode with different packing densities, J. Power
+Sources 328 (2016) 46–55, doi:http://dx.doi.org/10.1016/j.
+jpowsour.2016.07.119.
+[24] H. Bockholt, M. Indrikova, A. Netz, F. Golks, A. Kwade, The interaction of
+consecutive process steps in the manufacturing of lithium-ion battery
+electrodes with regard to structural and electrochemical properties, J. Power
+Sources 325 (2016) 140–151, doi:http://dx.doi.org/10.1016/j.
+jpowsour.2016.05.127.
+[25] K. Kitada, H. Murayama, K. Fukuda, H. Arai, Y. Uchimoto, Z. Ogumi, E.
+Matsubara, Factors determining the packing-limitation of active materials in
+the composite electrode of lithium-ion batteries, J. Power Sources 301 (2016)
+11–17, doi:http://dx.doi.org/10.1016/j.jpowsour.2015.09.105.
+[26] C. Meyer, H. Bockholt, W. Haselrieder, A. Kwade, Characterization of the
+calendering process for compaction of electrodes for lithium-ion batteries, J.
+Mater. Process. Technol. 249 (2017) 172–178, doi:http://dx.doi.org/10.1016/j.
+jmatprotec.2017.05.031.
+[27] C. Weisenberger, G. Guth, T. Bernthaler, V. Knoblauch, New quality evaluation
+approaches for lithium ion batteries using the interference layer
+metallography in combination with quantitative structural analysis, Pract.
+Metallogr. 51 (2014) 5–31, doi:http://dx.doi.org/10.3139/147.110260.
+[28] L. Froboese, P. Titscher, B. Westphal, W. Haselrieder, A. Kwade, Mercury
+intrusion for ion- and conversion-based battery electrodes – structure and
+diffusion coefficient determination, Mater. Charact. 133 (2017) 102–111, doi:
+http://dx.doi.org/10.1016/j.matchar.2017.09.002.
+[29] S.C. Carniglia, Construction of the tortuosity factor from porosimetry, J. Catal.
+102 (1986) 401–418, doi:http://dx.doi.org/10.1016/0021-9517(86)90176-4.
+[30] V. Müller, R. Kaiser, S. Poller, D. Sauerteig, Importance of the constant voltage
+charging step during lithium-ion cell formation, J.Energy Storage 15 (2018)
+256–265, doi:http://dx.doi.org/10.1016/j.est.2017.11.020.
+[31] M. Yoshio, R.J. Brodd, A. Kozawa, Lithium-Ion Batteries - Science and
+Technologies, Springer, New York, 2009 ISBN 978-0-387-34445-4.
+[32] D. Ragone, Review of battery systems for electrically powered vehicles, SAE
+Tech. Pap. (1968)680453, doi:http://dx.doi.org/10.4271/680453.
+[33] V. Agubra, J. Fergus, Lithium ion battery anode aging mechanism, Materials 6
+(2013) 1310–1325, doi:http://dx.doi.org/10.3390/ma6041310.
+[34] Z. Li, J. Huang, B.Y. Liaw, V. Metzler, J. Zhang, A review of lithium
+deposition in lithium-ion and lithium metal secondary batteries, J. Power
+Sources 254 (2014) 168–182, doi:http://dx.doi.org/10.1016/j.
+jpowsour.2013.12.099.
+[35] C. Uhlmann, J. Illig, M. Ender, R. Schuster, E. Ivers-Tiffée, In situ detection of
+lithium metal plating on graphite in experimental cells, J. Power Sources 279
+(2015) 428–438, doi:http://dx.doi.org/10.1016/j.jpowsour.2015.01.046.
+[36] Y. Koyama, I. Tanaka, H. Adachi, Y. Makimura, T. Ohzuku, Crystal and electronic
+structures of superstructural Li1-x[Co1/3Ni1/3Mn1/3]O2 (0  x  1), J. Power
+222 D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223
+
+[PDF PAGE 11]
+Sources 119–121 (2003) 644–648, doi:http://dx.doi.org/10.1016/S0378-7753
+(03)00194-0.
+[37] H. Kobayashi, Y. Arachi, S. Emura, H. Kageyama, K. Tatsumi, T. Kamiyama,
+Investigation on Lithium de-intercalation mechanism for Li1-
+yCo1/3Ni1/3Mn1/3O2, J. Power Sources 146 (2005) 640–644, doi:http://dx.doi.
+org/10.1016/j.jpowsour.2005.03.081.
+[38] I. Belharouak, Y.-K. Sun, J. Liu, K. Amine, Li(Ni1/3Co1/3Mn1/3)O2 as a suitable
+cathode for high power applications, J. Power Sources 123 (2003) 247–252,
+doi:http://dx.doi.org/10.1016/S0378-7753(03)00529-9.
+[39] M. Stanley Whittingham, Lithium batteries and cathode materials, Chem. Rev.
+104 (2004) 4271–4301, doi:http://dx.doi.org/10.1021/cr020731c.
+[40] Y. Koyaqma, N. Yabuuchi, I. Tanaka, H. Adachi, T. Ohzuku, Solid-state chemistry
+and electrochemistry of LiCo1/3Ni1/3Mn1/3O2 for advanced lithium-Ion
+batteries – I. first-principles calculation on the crystal and electronic
+structures, J. Electrochem. Soc. 151 (10) (2004) A1545–A1551, doi:http://dx.
+doi.org/10.1149/1.1784823.
+[41] N. Yabuuchi, Y. Makimura, T. Ohzuku, Solid-state chemistry and
+electrochemistry of LiCo1/3Ni1/3Mn1/3O2 for advanced lithium-ion batteries
+– III. rechargeable capacity and cycleability, J. Electrochem. Soc. 154 (4) (2007)
+A314–A321, doi:http://dx.doi.org/10.1149/1.2455585.
+[42] S. Gorse, B. Kugler, T. Samtleben, T. Waldmann, M. Wohlfahrt-Mehrens, G.
+Schneider, V. Knoblauch, An explanation of the ageing mechanism of Li-ion
+batteries by metallographic and material analysis, Pract. Metallogr. 51 (2014)
+12, doi:http://dx.doi.org/10.3139/147.110325.
+[43] I. Buchberger, S. Seidlmayer, A. Pokharel, M. Piana, J. Hattendorff, P. Kudejova,
+R. Gilles, H.A. Gasteiger, Aging analysis of Graphite/LiNi1/3Mn1/3Co1/3O2 cells
+using XRD, PGAA, and AC impedance, J. Electrochem. Soc. 162 (14) (2015)
+A2737–A2746, doi:http://dx.doi.org/10.1149/2.0721514jes.
+D. Schmidt et al. / Journal of Energy Storage 17 (2018) 213–223 223

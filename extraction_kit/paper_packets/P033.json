@@ -1,0 +1,2206 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P033",
+  "bibliography": {
+    "title": "Construction and verification of simulation model for multi-roll rolling of dry electrode composite powder",
+    "doi": "10.1016/j.est.2024.113106",
+    "year": 2024,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P033-PDF",
+      "paper_id": "P033",
+      "kind": "pdf",
+      "file": "../pdfs/P033_10.1016_j.est.2024.113106.pdf",
+      "sha256": "055f6c81b37fd55b65fd9009eb98dec3c79997a6766f1218ad26d1a4bc33d9d8",
+      "page_count": 8,
+      "version": "사용자 제공 출판사 PDF",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352152X24026926"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P033-M001",
+      "description": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P033-C001",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "SiO 90%와 PTFE 5%를 명시하지만 잔여 5% 정체는 본문에서 명확하지 않다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C002",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "분쇄·고온 전처리로 사전 섬유화 후 반복 압연하나 정확한 시간/온도는 명시되지 않는다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C003",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "1–8회 압연 SEM 비교에서 7회 이후 PTFE 섬유화 변화가 작다고 보고했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C004",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "각 필름 다섯 위치에서 5×5cm 시편을 채취하고 8×5×5=200 영상군을 분석했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C005",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "인장 시편 5×20cm, grip 거리 10cm, 50N 센서와 GB/T1040.3-2006을 사용했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C006",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "첫 3압연군은 너무 취약해 정확한 응력 곡선을 얻지 못했으며 계획 40군 중 25군만 측정했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C007",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "MPFEM에 SiO의 CZM 파괴와 PTFE 점탄성 모델을 결합했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C008",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "PTFE는 E .89GPa, ν .38, 밀도 2.20g/cm3, 반경 .50µm이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C009",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "SiO는 E 129.75GPa, ν .21, 응집강도 1010MPa, 반경 6µm이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C010",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "초기 공극률 19, 21.5, 22.5, 26.1%의 네 모델을 비교했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C011",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "3D 표면 거칠기와 Hioki RM2610 층 비저항의 압연 횟수별 추세로 모델을 검증했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C012",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "압축 중 SiO 파쇄·재배열과 PTFE 확산을 막 형성 안정성에 유리한 기전으로 해석한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C013",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "초기 공극률이 너무 낮은 모델은 공극률 진화가 불규칙했고 wave pattern 관련 성형 문제를 논의한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C014",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "파괴인성 표에는 188.64×10(N/m3/2)로만 표기되어 10의 지수가 완결되지 않는다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P033-C015",
+      "material_id": "P033-M001",
+      "stage": "electrode manufacturing",
+      "description": "검증은 기계 거동·형상·저항에 머물며 셀 용량·율특성·수명을 직접 평가하지 않는다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P033-D001",
+      "paper_id": "P033",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "SiO 90%와 PTFE 5%를 명시하지만 잔여 5% 정체는 본문에서 명확하지 않다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C001",
+      "process_stage": "electrode manufacturing",
+      "value_original": "SiO90%;PTFE5%;remaining5%unknown",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 100%로 재정규화하거나 잔여 성분을 추정하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D001",
+        "field_id": "composition_fractions",
+        "claim_ko": "SiO 90%와 PTFE 5%를 명시하지만 잔여 5% 정체는 본문에서 명확하지 않다.",
+        "pdf_page": 2,
+        "section": "2.1",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "SiO 90%와 PTFE 5%를 명시하지만 잔여 5% 정체는 본문에서 명확하지 않다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "SiO90%;PTFE5%;remaining5%unknown",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "100%로 재정규화하거나 잔여 성분을 추정하지 않는다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D002",
+      "paper_id": "P033",
+      "field_id": "fibrillation_history",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "분쇄·고온 전처리로 사전 섬유화 후 반복 압연하나 정확한 시간/온도는 명시되지 않는다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C002",
+      "process_stage": "electrode manufacturing",
+      "value_original": "grinding/high-temperature pretreatment",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D002",
+        "field_id": "fibrillation_history",
+        "claim_ko": "분쇄·고온 전처리로 사전 섬유화 후 반복 압연하나 정확한 시간/온도는 명시되지 않는다.",
+        "pdf_page": 2,
+        "section": "2.1",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "분쇄·고온 전처리로 사전 섬유화 후 반복 압연하나 정확한 시간/온도는 명시되지 않는다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "grinding/high-temperature pretreatment",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D003",
+      "paper_id": "P033",
+      "field_id": "pass_sequence",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "1–8회 압연 SEM 비교에서 7회 이후 PTFE 섬유화 변화가 작다고 보고했다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "Figure1",
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C003",
+      "process_stage": "electrode manufacturing",
+      "value_original": "1–8passes;littlechangeafter7",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D003",
+        "field_id": "pass_sequence",
+        "claim_ko": "1–8회 압연 SEM 비교에서 7회 이후 PTFE 섬유화 변화가 작다고 보고했다.",
+        "pdf_page": 2,
+        "section": "2.1",
+        "figure_table": "Figure1",
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "1–8회 압연 SEM 비교에서 7회 이후 PTFE 섬유화 변화가 작다고 보고했다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "1–8passes;littlechangeafter7",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D004",
+      "paper_id": "P033",
+      "field_id": "sample_location",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "각 필름 다섯 위치에서 5×5cm 시편을 채취하고 8×5×5=200 영상군을 분석했다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C004",
+      "process_stage": "electrode manufacturing",
+      "value_original": "5positions;5×5cm;200images",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 독립 제조 배치 200개를 뜻하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D004",
+        "field_id": "sample_location",
+        "claim_ko": "각 필름 다섯 위치에서 5×5cm 시편을 채취하고 8×5×5=200 영상군을 분석했다.",
+        "pdf_page": 2,
+        "section": "2.1",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "각 필름 다섯 위치에서 5×5cm 시편을 채취하고 8×5×5=200 영상군을 분석했다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "5positions;5×5cm;200images",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "독립 제조 배치 200개를 뜻하지 않는다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D005",
+      "paper_id": "P033",
+      "field_id": "adhesion_test",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "인장 시편 5×20cm, grip 거리 10cm, 50N 센서와 GB/T1040.3-2006을 사용했다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C005",
+      "process_stage": "electrode manufacturing",
+      "value_original": "5×20cm;10cm;50N",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 집전체 박리시험이 아닌 필름 인장시험이다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D005",
+        "field_id": "adhesion_test",
+        "claim_ko": "인장 시편 5×20cm, grip 거리 10cm, 50N 센서와 GB/T1040.3-2006을 사용했다.",
+        "pdf_page": 2,
+        "section": "2.1",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "인장 시편 5×20cm, grip 거리 10cm, 50N 센서와 GB/T1040.3-2006을 사용했다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "5×20cm;10cm;50N",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "집전체 박리시험이 아닌 필름 인장시험이다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D006",
+      "paper_id": "P033",
+      "field_id": "failure_missing",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "첫 3압연군은 너무 취약해 정확한 응력 곡선을 얻지 못했으며 계획 40군 중 25군만 측정했다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C006",
+      "process_stage": "electrode manufacturing",
+      "value_original": "40planned;25measured;first3fragile",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 실패를 0으로 채우거나 성공군만으로 운전창을 설정하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D006",
+        "field_id": "failure_missing",
+        "claim_ko": "첫 3압연군은 너무 취약해 정확한 응력 곡선을 얻지 못했으며 계획 40군 중 25군만 측정했다.",
+        "pdf_page": 3,
+        "section": "2.1",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "첫 3압연군은 너무 취약해 정확한 응력 곡선을 얻지 못했으며 계획 40군 중 25군만 측정했다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "40planned;25measured;first3fragile",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "실패를 0으로 채우거나 성공군만으로 운전창을 설정하지 않는다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D007",
+      "paper_id": "P033",
+      "field_id": "model_family",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "MPFEM에 SiO의 CZM 파괴와 PTFE 점탄성 모델을 결합했다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C007",
+      "process_stage": "electrode manufacturing",
+      "value_original": "MPFEM+CZM+viscoelastic",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D007",
+        "field_id": "model_family",
+        "claim_ko": "MPFEM에 SiO의 CZM 파괴와 PTFE 점탄성 모델을 결합했다.",
+        "pdf_page": 2,
+        "section": "2",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "MPFEM에 SiO의 CZM 파괴와 PTFE 점탄성 모델을 결합했다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "MPFEM+CZM+viscoelastic",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D008",
+      "paper_id": "P033",
+      "field_id": "model_parameters",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "PTFE는 E .89GPa, ν .38, 밀도 2.20g/cm3, 반경 .50µm이다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "",
+        "figure_table": "parameter table",
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C008",
+      "process_stage": "electrode manufacturing",
+      "value_original": "E.89;nu.38;rho2.20;r.50",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D008",
+        "field_id": "model_parameters",
+        "claim_ko": "PTFE는 E .89GPa, ν .38, 밀도 2.20g/cm3, 반경 .50µm이다.",
+        "pdf_page": 5,
+        "section": "",
+        "figure_table": "parameter table",
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "PTFE는 E .89GPa, ν .38, 밀도 2.20g/cm3, 반경 .50µm이다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "E.89;nu.38;rho2.20;r.50",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "verified",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D009",
+      "paper_id": "P033",
+      "field_id": "model_parameters",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "SiO는 E 129.75GPa, ν .21, 응집강도 1010MPa, 반경 6µm이다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "",
+        "figure_table": "parameter table",
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C009",
+      "process_stage": "electrode manufacturing",
+      "value_original": "E129.75;nu.21;strength1010;r6",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D009",
+        "field_id": "model_parameters",
+        "claim_ko": "SiO는 E 129.75GPa, ν .21, 응집강도 1010MPa, 반경 6µm이다.",
+        "pdf_page": 5,
+        "section": "",
+        "figure_table": "parameter table",
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "SiO는 E 129.75GPa, ν .21, 응집강도 1010MPa, 반경 6µm이다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "E129.75;nu.21;strength1010;r6",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "verified",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D010",
+      "paper_id": "P033",
+      "field_id": "initial_density_porosity",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "초기 공극률 19, 21.5, 22.5, 26.1%의 네 모델을 비교했다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "",
+        "figure_table": "Figure3c",
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C010",
+      "process_stage": "electrode manufacturing",
+      "value_original": "19/21.5/22.5/26.1",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D010",
+        "field_id": "initial_density_porosity",
+        "claim_ko": "초기 공극률 19, 21.5, 22.5, 26.1%의 네 모델을 비교했다.",
+        "pdf_page": 5,
+        "section": "",
+        "figure_table": "Figure3c",
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "초기 공극률 19, 21.5, 22.5, 26.1%의 네 모델을 비교했다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "19/21.5/22.5/26.1",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "verified",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D011",
+      "paper_id": "P033",
+      "field_id": "split_validation",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "3D 표면 거칠기와 Hioki RM2610 층 비저항의 압연 횟수별 추세로 모델을 검증했다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "2.2",
+        "figure_table": "Figure4",
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C011",
+      "process_stage": "electrode manufacturing",
+      "value_original": "roughness+RM2610resistivity",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 하중·갭 예측 RMSE나 독립 배치 검증 수치는 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D011",
+        "field_id": "split_validation",
+        "claim_ko": "3D 표면 거칠기와 Hioki RM2610 층 비저항의 압연 횟수별 추세로 모델을 검증했다.",
+        "pdf_page": 6,
+        "section": "2.2",
+        "figure_table": "Figure4",
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "3D 표면 거칠기와 Hioki RM2610 층 비저항의 압연 횟수별 추세로 모델을 검증했다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "roughness+RM2610resistivity",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "하중·갭 예측 RMSE나 독립 배치 검증 수치는 없다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D012",
+      "paper_id": "P033",
+      "field_id": "particle_cracking",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "압축 중 SiO 파쇄·재배열과 PTFE 확산을 막 형성 안정성에 유리한 기전으로 해석한다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "2.2",
+        "figure_table": "Figure5",
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C012",
+      "process_stage": "electrode manufacturing",
+      "value_original": "SiOfracture/rearrangement;PTFEdiffusion",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. NCM 또는 Si-Gr+SE 셀에서 파쇄가 유리하다는 근거가 아니다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D012",
+        "field_id": "particle_cracking",
+        "claim_ko": "압축 중 SiO 파쇄·재배열과 PTFE 확산을 막 형성 안정성에 유리한 기전으로 해석한다.",
+        "pdf_page": 6,
+        "section": "2.2",
+        "figure_table": "Figure5",
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "압축 중 SiO 파쇄·재배열과 PTFE 확산을 막 형성 안정성에 유리한 기전으로 해석한다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "SiOfracture/rearrangement;PTFEdiffusion",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "author_interpretation",
+        "limitations": "NCM 또는 Si-Gr+SE 셀에서 파쇄가 유리하다는 근거가 아니다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D013",
+      "paper_id": "P033",
+      "field_id": "negative_results",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "초기 공극률이 너무 낮은 모델은 공극률 진화가 불규칙했고 wave pattern 관련 성형 문제를 논의한다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "2.2",
+        "figure_table": "Figure5",
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C013",
+      "process_stage": "electrode manufacturing",
+      "value_original": "lowinitialporosity→irregularevolution",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 정확한 장비 갭·속도·온도·하중 공정창은 본문에서 재현 불가.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D013",
+        "field_id": "negative_results",
+        "claim_ko": "초기 공극률이 너무 낮은 모델은 공극률 진화가 불규칙했고 wave pattern 관련 성형 문제를 논의한다.",
+        "pdf_page": 6,
+        "section": "2.2",
+        "figure_table": "Figure5",
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "초기 공극률이 너무 낮은 모델은 공극률 진화가 불규칙했고 wave pattern 관련 성형 문제를 논의한다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "lowinitialporosity→irregularevolution",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "author_interpretation",
+        "limitations": "정확한 장비 갭·속도·온도·하중 공정창은 본문에서 재현 불가.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P033-D014",
+      "paper_id": "P033",
+      "field_id": "unresolved_question",
+      "status": "ambiguous",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "파괴인성 표에는 188.64×10(N/m3/2)로만 표기되어 10의 지수가 완결되지 않는다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "",
+        "figure_table": "parameter table",
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C014",
+      "process_stage": "electrode manufacturing",
+      "value_original": "188.64×10;N/m3/2",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 시각 검수에서도 같은 표기. 지수를 추측해 모델 입력으로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D014",
+        "field_id": "unresolved_question",
+        "claim_ko": "파괴인성 표에는 188.64×10(N/m3/2)로만 표기되어 10의 지수가 완결되지 않는다.",
+        "pdf_page": 5,
+        "section": "",
+        "figure_table": "parameter table",
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "파괴인성 표에는 188.64×10(N/m3/2)로만 표기되어 10의 지수가 완결되지 않는다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "188.64×10;N/m3/2",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "verified",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "시각 검수에서도 같은 표기. 지수를 추측해 모델 입력으로 쓰지 않는다.",
+        "ax_proposal": null,
+        "status": "ambiguous"
+      }
+    },
+    {
+      "observation_id": "P033-D015",
+      "paper_id": "P033",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "검증은 기계 거동·형상·저항에 머물며 셀 용량·율특성·수명을 직접 평가하지 않는다.",
+      "source": {
+        "source_id": "P033-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "3",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.est.2024.113106",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P033-M001",
+      "condition_id": "P033-C015",
+      "process_stage": "electrode manufacturing",
+      "value_original": "mechanical/morphology/resistivity only",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 사용자 Si-Gr+SE로 전이하려면 조성·바인더 안정성·셀 성능 별도 검증 필요.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P033",
+        "evidence_id": "P033-D015",
+        "field_id": "model_domain",
+        "claim_ko": "검증은 기계 거동·형상·저항에 머물며 셀 용량·율특성·수명을 직접 평가하지 않는다.",
+        "pdf_page": 7,
+        "section": "3",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.est.2024.113106",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "검증은 기계 거동·형상·저항에 머물며 셀 용량·율특성·수명을 직접 평가하지 않는다.",
+        "material_system": "SiO/PTFE 건식 음극 MPFEM; SE 미포함",
+        "process_stage": "electrode manufacturing",
+        "value_original": "mechanical/morphology/resistivity only",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "사용자 Si-Gr+SE로 전이하려면 조성·바인더 안정성·셀 성능 별도 검증 필요.",
+        "ax_proposal": null
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P033-AS001",
+      "paper_id": "P033",
+      "evidence_ids": [
+        "P033-D001",
+        "P033-D002",
+        "P033-D003",
+        "P033-D004",
+        "P033-D005",
+        "P033-D006",
+        "P033-D007",
+        "P033-D008",
+        "P033-D009",
+        "P033-D010",
+        "P033-D011",
+        "P033-D012",
+        "P033-D013",
+        "P033-D014",
+        "P033-D015"
+      ],
+      "ax_lanes": [
+        "AX-1"
+      ],
+      "gates": [
+        "G2",
+        "G3"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "첫 패스에서 깨지는 시편도 별도 실패/미측정 사유로 저장하고 성공 시편과 동일한 계보 ID를 유지한다.",
+      "transfer_limit": "SiO/PTFE이며 사용자 Si-Gr+SE 조성과 다르다. SE상 및 전기화학 안정성 검증이 없다. 입자 파쇄가 필름 형성에 기여했다는 해석을 NCM 파쇄나 수명 향상으로 일반화하면 안 된다. 정확한 롤 온도·속도·갭별 순서와 표준화된 모델 오차가 충분히 보고되지 않았다. 측정 불가 초기 시편을 제외한 성공 자료만 쓰면 공정창이 왜곡된다.",
+      "local_validation": "실패 시편의 두께·외관·가능한 이미지 데이터를 남기고 0 강도나 0 용량으로 대체하지 않는다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P033-AS002",
+      "paper_id": "P033",
+      "evidence_ids": [
+        "P033-D001",
+        "P033-D002",
+        "P033-D003",
+        "P033-D004",
+        "P033-D005",
+        "P033-D006",
+        "P033-D007",
+        "P033-D008",
+        "P033-D009",
+        "P033-D010",
+        "P033-D011",
+        "P033-D012",
+        "P033-D013",
+        "P033-D014",
+        "P033-D015"
+      ],
+      "ax_lanes": [
+        "AX-2",
+        "AX-3"
+      ],
+      "gates": [
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "Si-Gr 음극에서는 파쇄율·PTFE 분포·응집력과 셀 특성을 별도 연결해 가설을 검증한다.",
+      "transfer_limit": "SiO/PTFE이며 사용자 Si-Gr+SE 조성과 다르다. SE상 및 전기화학 안정성 검증이 없다. 입자 파쇄가 필름 형성에 기여했다는 해석을 NCM 파쇄나 수명 향상으로 일반화하면 안 된다. 정확한 롤 온도·속도·갭별 순서와 표준화된 모델 오차가 충분히 보고되지 않았다. 측정 불가 초기 시편을 제외한 성공 자료만 쓰면 공정창이 왜곡된다.",
+      "local_validation": "NCM 양극 지표 임계값을 공유하지 않고 음극 전용 기준·반복수로 평가한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P033-AS003",
+      "paper_id": "P033",
+      "evidence_ids": [
+        "P033-D001",
+        "P033-D002",
+        "P033-D003",
+        "P033-D004",
+        "P033-D005",
+        "P033-D006",
+        "P033-D007",
+        "P033-D008",
+        "P033-D009",
+        "P033-D010",
+        "P033-D011",
+        "P033-D012",
+        "P033-D013",
+        "P033-D014",
+        "P033-D015"
+      ],
+      "ax_lanes": [
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "MPFEM 수치를 바로 prior로 쓰지 않고 미완결 조성·계수·압연 조건 확인 항목으로 등록한다.",
+      "transfer_limit": "SiO/PTFE이며 사용자 Si-Gr+SE 조성과 다르다. SE상 및 전기화학 안정성 검증이 없다. 입자 파쇄가 필름 형성에 기여했다는 해석을 NCM 파쇄나 수명 향상으로 일반화하면 안 된다. 정확한 롤 온도·속도·갭별 순서와 표준화된 모델 오차가 충분히 보고되지 않았다. 측정 불가 초기 시편을 제외한 성공 자료만 쓰면 공정창이 왜곡된다.",
+      "local_validation": "검증 가능한 자체 계수와 압밀 곡선을 확보하기 전 모델 도입을 보류한다.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "PDF pp.1–7 주본문 전체를 읽고 p.5 재료 계수표·공극률 모델을 렌더 확인. p.8은 참고문헌. 원시 모델/데이터 미확보.",
+      "observations_added": 15,
+      "pages_with_observations": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}

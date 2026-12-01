@@ -1,0 +1,654 @@
+[PDF PAGE 1]
+Contents lists available at ScienceDirect
+Journal of Energy Storage
+journal homepage: www.elsevier.com/locate/est
+Process modeling of the electrode calendering of lithium-ion batteries
+regarding variation of cathode active materials and mass loadings
+Chris Meyera,b,⁎
+, Malte Kosfelda,b
+, Wolfgang Haselriedera,b
+, Arno Kwadea,b
+a Institute of Particle Technology, Technische Universität Braunschweig, Volkmaroder Straße 5, 38104, Braunschweig, Germany
+b Battery LabFactory Braunschweig, Technische Universität Braunschweig, Langer Kamp 8, 38106, Braunschweig, Germany
+ARTICLE INFO
+Keywords:
+Calendering
+Compaction model
+Lithium-ion battery electrodes
+Porosity
+Ni-rich cathode materials
+Mass loading
+ABSTRACT
+The process chain for production of lithium-ion battery electrodes commonly includes the compaction by
+calendering. This process step decisively determines the pore structure of the coating and therefore the electro￾chemical performance of the produced lithium-ion battery cells. For the targeted adjustment of the pore structure, it
+is of substantial interest to be able to control this process comprehensively. In this study, a Heckel-based model
+equation is supplemented by a predictive model for the lowest achievable coating porosity based on the theoretical
+packing structures of equally sized spheres. Using this approach, the influence of different active materials, varying in
+particle size distribution and mechanical characteristics, on the compaction behavior is examined. An addition of
+smaller particles as well as increased initial porosities due to coarser particles decrease the compaction resistance.
+Furthermore, the impact of increasing mass loadings of the coating on the compaction resistance is analysed,
+resulting in a linear proportional relationship for the considered range from 80 to 280 g/m2
+.
+1. Introduction
+As the volumetric energy density is possibly the most important
+characteristic of an energy storage system, especially for portable sys￾tems or electromobility purposes with a limited space, the compaction
+process of the electrode is crucial. By minimizing the necessary space
+per electrode mass, the electrode mass in the limited space raises and
+therefore the energy density in lithium-ion batteries increases. The es￾tablished method for industrial scale is the continuous roll compaction,
+usually called calendering, as depicted in Fig. 1.
+The electrode, a particulate composite coated on a metal foil (for
+example aluminum for cathodes or copper for anodes), is compacted in
+between two rolls. Either the gap size or the force between the two rolls
+is set previously to compact the coating to the required porosity. The
+coating relaxes elastically when it leaves the gap. Chapter 2.2 provides
+specific details regarding the used machine and procedure.
+As the pore structure of the electrode coating is highly important for
+the electrochemical performance, the calendering step has a huge im￾pact on the physical and electrochemical properties of electrodes as
+addressed in various studies [1–6]. These influences differ significantly
+for anodes and cathodes, hence the calendering process has to be ad￾justed accordingly. For instance, graphite, commonly used as active
+material in anodes, has in general a much higher specific electric con￾ductivity compared to cathode active materials (AM). This results in
+very different measureable electric resistances of the electrodes [7].
+Thus, the embedding of cathode particles in the highly electrically
+conductive carbon black matrix of the coating is significantly more
+important than for the anode. Moreover, the resulting electric re￾sistance is strongly influenced by the calendering. An increasing effect
+of higher solid volume fractions and uniaxial compaction, especially for
+lithium-ion battery electrodes, was shown on the effective conductivity
+by using a fast and flexible resistor-network model [8].
+The enhancement of the electric conductivity usually outweighs the
+rise in diffusive resistance due to compaction in the compacted pores as
+demonstrated for LCO [6], for LFP [5] and for NCA [3]. Similar ob￾servations are stated for NCM plus a beneficial enhancement of the
+adhesion strength [4]. On the other hand, the increasing tortuosity
+possibly impedes the wetting step of the electrode [9]. A major negative
+impact on the electrochemical performance is the lowered ionic con￾ductivity resulting in reduced available capacity at high currents, which
+is reported for LFP cathodes at 10C [2], for LCO cathodes at 3C [1] and
+for LMS/NCA hybrid cathodes of high mass loadings at 7.5C [10].
+Moreover, high compactions may fracture especially mechanically
+sensitive active materials like LMO, leading to an accelerated aging of
+the cells [11]. This phenomenon is also reported for NCM [12,13].
+Bockholt et al. additionally discussed the interaction between disper￾sion and calendering [12] and Kang et al. indicated an optimal coating
+density of 3.0 g/cm3 (ca. 35% porosity calculated with the given data)
+https://doi.org/10.1016/j.est.2018.05.018
+Received 11 April 2018; Received in revised form 25 May 2018; Accepted 26 May 2018
+⁎ Corresponding author at: Institute for Particle Technology, Technische Universität Braunschweig, Volkmaroder Straße 5, 38104 Braunschweig, Germany.
+E-mail address: cmeyer@tu-braunschweig.de (C. Meyer).
+Journal of Energy Storage 18 (2018) 371–379
+Available online 19 June 2018
+2352-152X/ © 2018 Elsevier Ltd. All rights reserved.
+T
+
+[PDF PAGE 2]
+[13]. Nonetheless, the cycling stability is enhanced at high compaction
+degrees for NCM cathodes [14] and at moderate compaction degrees for
+graphite anodes [15].
+Results regarding the compaction behavior of high energy materials
+like Ni-rich NCM show similar tendencies concerning the electro￾chemical performance. Appiah et al. present that NCM622 cathodes of
+low mass loadings perform at best with minimal porosity of about 20 %
+and have a porosity optimum of about 30% for higher mass loadings of
+about 170 g/m2 with 142 mAh/gNCM (127 mAh/gcoating) at 3 C corre￾sponding 161 mAh/gNCM (145 mAh/gcoating) at 0.5 C (values estimated
+from the given data) [16]. Further promising specific capacities of
+about 195 mAh/gNCM (166 mAh/gcoating) at 0.5C at a wider voltage
+range are reported for Ni-richer NCM dependant on the manganese to
+cobalt ratio [17]. Increased Mn-contents results in better capacity re￾tention whereas higher Co-contents improves rate capability. Similar
+NCM811 achieves little less specific capacities, but the capacities are
+still significantly enhanced in comparison to NCM111 [18].
+Summarising the findings discussed above, the physical and me￾chanical characteristics as well as the electrochemical performance pass
+an optimum when the electrodes are compacted further and further.
+This optimum is influenced strongly with prior process steps, especially
+with the mixing of the electrode suspensions and the gained carbon
+black agglomerate size. Furthermore, material properties such as AM
+particle size have to be taken into account. Therefore, the ability to
+predict the desired compaction load in order to achieve a specific pore
+structure is of vital importance.
+Most investigations focus on the electrochemical performance of
+differently compacted electrodes, but few regard the relation between
+the calendering process and the product structure. Some researchs show
+data regarding the hydraulic pressing [3,19,20] and roll pressing [4],
+but there are to date no approaches to develop a process model for the
+calendering of battery electrodes.
+Heckel presented an exponential relation between the applied load
+and the resulting density of metal powders by assuming a similarity to a
+first-order chemical reaction, substituting the time by the pressure P
+and the concentration by the density or porosity ε [21]. Moreover, the
+resulting Eq. (1) contains the initial porosity of the loose particle
+packing ε0 and the parameter K representing the plastic deformability
+of the particular bulk. The Heckel equation was set up for the uniaxial
+compaction of metal powders and Heckel showed that it is less suitable
+for brittle materials as alumina. However, the brittle active materials in
+the coatings investigated in this work are embedded in the additive
+matrix increasing the deformability of the coating drastically.
+ε KP =+ − ε exp( · ) 0 (1)
+This exponential relation was transferred to Eq. (2) for the compaction
+behavior of electrodes regarding the active material particles, mixed
+oxides and graphite, as similar to the metal particles of Heckel. The
+compaction resistance γC functions as a reciprocal equivalent to Heckels
+constant K [22]. The minimum porosity of the coating εC,min is used as a
+second fitting parameter, the possibility to determine it independently
+would be beneficial to reduce the charactization of the compaction
+behavior to γC. On this basis, it is of major interest to derive the de￾pendencies of γC on different product parameters, such as the compo￾sition and the mass loading as discussed in this contribution.
+ϵ = +− − ϵ (ϵ ϵ )·exp( / qγ ) C C,min C,0 C,min LC (2)
+εC: porosity of the coating, εC,0: initial porosity of the coating, εC,min:
+minimum porosity of the coating, qL: applied line load, γC: compaction
+resistance of the coating
+2. Material and methods
+2.1. Electrode and particle characterization
+The porosity of the electrode coating εC is calculated from the mass
+loading, the coating thickness and the mean physical density of the
+components according to Eq. (3). This method delivers porosities which
+are in well corresponce with the porosities measured by mercury por￾osimetry [22,23]. The mass loading of the electrode mE and the current
+collector mC is measured by ultrasonic attenuation with a traversing
+sensor immediately after drying (USM200, Mesys, Germany), whereas a
+tactile dial gauge (ID-C, Mitutoyo, Japan) with a resolution of 1 μm is
+used to determine the electrode thickness hE and current collector
+thickness hC following a fixed pattern with 24 single measurements to
+control the homogeneity of the coating and the compaction process.
+The resulting error due to penetration of the current collector by active
+materials to a depth of 1–2 μm at very high compaction can be dis￾regarded in relation to the measurement error. The physical density of
+the components is measuered by gas pycnometry. In this method the
+volume of the powder sample is determined by filling the free volume in
+a defined sample vessel with a measured volume of Helium. The phy￾sical density of the sample is calculated out of the determined volume
+and weighed mass. The mean value ρph of a coating is calculated by
+taking the mass fractions of each component into account.
+=− =− − − ρ
+ρ ϵ 1 1 ( )/(( )· m m h hρ ) C
+ph
+C E C EC ph
+(3)
+ρC: density of the coating, ρph: mean physical density of the components;
+mE: mass loading electrode, mC: mass loading current collector, hE:
+thickness electrode, hC: thickness current collector
+The active material particles are mechanically characterized by
+microcompression (UNAT, ASMEC, Germany). Regarding the breaking
+strength, at least 24 separate particles were individually loaded by
+applying an increasing nominal force using a cylinder of 100 μm in
+diameter. The loading of the force is controlled at 2.8 mN/s. Force￾displacement curves are used to determine the force at which the first
+breakage occurs. The applied stress is gained by taking the projection
+area of the particles into account. The projection area of the particles is
+determined with the diameter of the particles measured under the mi￾croscope. The particle sizes are inbetween the specific maximal particle
+size of the first percentile x10 and ninth percentile x90.
+2.2. Electrodes
+The following tables provide an overview on the characteristics of
+the various electrodes studied under variation of active material
+(Table 1) as well as formulation and mass loading of the produced
+Fig. 1. Sketch of the calendering process including the varied product for￾mulation and geometric parameters active material AM, mass loading MC, in￾itial coating porosity εC,0 and the resulting electrode property coating porosity
+εC as well as the applied line load qL.
+C. Meyer et al. Journal of Energy Storage 18 (2018) 371–379
+372
+
+[PDF PAGE 3]
+electrodes (Table 2). The data are obtained as described in chapter 2.1.
+The electrodes No. 1–5 vary in the active material used while the for￾mulation and applied mass loading was kept constant. No. 6–12 are
+produced in one mixing batch but coated with different mass loadings.
+The last three electrodes (No. 13–15) are further examples from other
+studies (No. 14 [11], No. 13 and 15 [22]) to demonstrate the limits of
+the in chapter 3.1 presented prediction model for the smallest achiev￾able coating porosity. All electrodes were continuously coated with a
+doctor blade process, followed by three drying segments of increasing
+temperature.
+2.3. Calendering
+Calendering of the electrodes was performed by a pilot scale two roll
+compactor GKL 400 (Saueressig GmbH Co. KG, Germany) with rolls of
+430 mm in diameter and 465 mm in width. Different line loads were
+applied by varying the gap size between the rolls (maximal line load of
+the machine: 1500 N/mm). Further details regarding the machine
+operation and the measurement and analysis of the rolling force FN are
+explained in [22]. Beside the continuous calendering of electrodes No.
+13 and 15, all other electrodes were cut in sheets of about 300 mm
+length and calendered discontinuously. For every adjusted state of
+compaction two sheets were calendered. Using the coating width of the
+electrodes wC and the rolling forces FN, the applied line load qL is cal￾culated as follows: qL =FN/wC. The process was performed at ambient
+temperature.
+3. Results and discussion
+3.1. Prediction of the minimum coating porosity
+The minimum coating porosity in the model equation proposed in
+[22] is an extrapolation of the curve. It is favorable to determine the
+final porosity in a separate way to make the compaction resistance
+independant from this value. Thus, the compaction resistance is the sole
+fitting parameter of the compaction behavior.
+For the investigation of the variables influencing the minimum
+porosity, the initial and achieved minimum porosities of different
+electrodes are compared in Fig. 2. The initial porosities ε0 of electrodes
+No. 1–5 and 7–12 between 42 and 48% are generally speaking some￾what lower than the theoretical porosity of 47.64% of a simple cubic
+packing (scp) of hard, incompressible spheres of identical size. The
+coatings differ from this ideal structure as the particle sizes are not
+identical and the particles are not of ideal sphericity, but the particles
+can be assumed as hard and incompressible. Another deviating property
+is the additional content of binder, conductive carbon and/or con￾ductive graphite. However, this is possibly a partially self-balancing
+factor, since the additives are located inbetween the AM-particles, se￾parating them and raising the porosity (see interparticle space IS in
+Fig. 3), but they also fill volume, which cannot be occupied by the
+AM‐particles (see unoccupiable space US in Fig. 3) and lower the por￾osity this way. The generally lower porosities suggest that the latter
+effect seems to be slightly dominant.
+The electrodes No. 6 and 13–15 show significantly higher initial
+porosities. The low mass loading of 6 results in a higher value of initial
+porosity, because the fewer particles forming a thinner coating are not
+loaded by other particles from above. Thus, they are forming a lower
+packing density. At higher mass loadings from 160 g/m2 on, the weight
+of the suspension above ensures a denser packing due to sedimentation
+during the drying process. Since the proportion of the unloaded particle
+layers in the entire coating decreases decisively with higher mass
+Table 1
+Characteristics of the used active material particles (AM), 1
+according the
+technical data sheets; 2
+measured.
+No. electrode
+abbreviation
+AM type AM particle size x1 AM
+morphology
+x10 x50 x90
+[μm]
+1 NCA-80/20 80 wt.-%
+NCAI
+7.2 15.2 29.1 spheres
+20 wt.-%
+NCAII
+3.1 5.8 9.1
+2 NCA NCAI 7.2 15.2 29.1
+3 NCM811 NCM811 8.1 14.3 24.7
+4 NCM622 NCM622 6.5 11.7 20.7
+5 NCM111 NCM111 6.4 12.0 21.6
+6 80
+7 120
+8 160
+9 180
+10 200
+11 240
+12 280
+13 NCM cathode
+14 LMO LMO 5.5 9.1 14.6 undefined
+polygones
+15 graphite anode Graphite 14.32 20.42 27.72 flakes
+Table 2
+Characteristics of electrodes investigated (AM = active material, CC = conductive carbon, CG = conductive graphite, B = binder). The No. and electrode ab￾breviation are used as labels. a
+standard deviation ≤ 3 %; b
+two-side coated.
+No. electrode abbreviation mass fractions volume fraction mass loading [g/m2
+]
+AM CC CG B AM CC CG B
+[wt.-%] [vol.-%]
+1 NCA-80/20 94 3 0 3 45.9 4.3 0 4.2 223 ± 1
+2 NCA 46.5 4.3 4.2
+3 NCM811 44.0 4.1 4.0
+4 NCM622 45.6 4.2 4.1
+5 NCM111 47.4 4.2 4.1
+6 80 90 5 0 5 34.6 5.3 0 5.2 80 ± 2
+7 120 39.6 6.1 6.0 120 ± 3
+8 160 42.9 6.6 6.5 161 ± 3
+9 180 43.2 6.7 6.5 179 ± 3
+10 200 43.3 6.7 6.5 198 ± 3
+11 240 44.2 6.8 6.7 242 ± 2
+12 280 44.1 6.8 6.7 284 ± 4
+13 NCM cathode 86 4 4 6 34.0 4.4 3.1 6.4 451 ± 14b
+14 LMO 90 6 0 4 32.6 5.6 0 3.6 133a
+15 graphite anode 85 5 0 10 32.2 2.6 0 5.0 197 ± 3b
+C. Meyer et al. Journal of Energy Storage 18 (2018) 371–379
+373
+
+[PDF PAGE 4]
+loadings this effect becomes less important and the porosity stays
+roughly constant (No. 8–12). The same applies for the interface porosity
+at the substrate surface as shown by Fig. 4, the sphere packing on the
+relatively even current collector surface has to be less dense [24].
+Considering the low coating thickness in absolute scale, the second
+reason, namely the decreasing proportions of the interface porosity at
+the coating surface and substrate interface from the total coating vo￾lume, is the dominant one. This effect responsible for higher porosities
+decreases with rising total coating thickness.
+Electrodes No. 13 and 15 have a significantly higher content of
+additives. In case of electrode No. 13, conductive graphite particles
+with a median particle size of 2.4 μm are involved, which disrupt the
+particle packing even more if they are located in the IS. Additionally,
+the electrodes No. 14 and 15 differ decisively in the morphology of the
+AM-particles. Both, the LMO-polygones and the graphite flakes, form
+initially very loose packings as their rough edges are interfering with
+each other.
+Furthermore, Fig. 2 shows the minimal achieved porosities εC,min_a at
+the minimal roller gap of 25 μm, the extrapolated minimum εC,min_e
+according to the fit of the porosity degression with increasing line load
+by Eq. (2) and εC,min_p = p ∙ εC,0 with p = 0.4 as a prediction approach
+for the minimally achievable coating porosity. The minimal achieved
+porosities εC,min_a resemble or are a little below data about comparable
+NCM cathodes from the literature [4,16,25]. The prediction approach is
+based on the assumption that the compaction factor p between the in￾itial and the minimum coating porosity is similar to the factor between
+the simple cubic packing (scp, 47.64%.) and the cubic close packing
+(ccp, 25.95%), which is 0.54. However, the minimal achieved porosities
+εC,min_a of electrodes No. 1–5 and 7–12 between 19 and 21 % deviate
+especially in relative terms significantly more from the ccp-porosity (up
+to 7 % or in relative terms 37 %) than the initial porosities from the scp￾porosity (up to 6 % or in relative terms 13 %). The additives in the
+studied particle coatings plausibly get pushed out of the IS, stay in the
+US and hence decrease the porosity (see Fig. 3). Therefore p has to be
+much smaller for the electrodes. The proposed p = 0.4 turns out to be
+an appropriate estimation of practical use.
+For the electrodes No. 1–12 the prediction approach works quite
+well: εC,min_p with p = 0.4 corresponds to the achieved and extrapolated
+εC,min. In case of increasing mass loadings (No. 10–12) the deviation
+between the predicted εC,min and the achieved εC,min_a increases sig￾nificantly, probably because the applied line load is not sufficient. In
+Section 3.3 the correlation of mass loading and necessary line load is
+discussed.
+For the electrodes No. 13–15, the prediction approach works sig￾nificantly worse with p = 0.4. Thus, it is calculated which factors are
+suitable for the prediction of the minimum porosity of electrodes No
+13–15.
+The NCM cathode No. 13 favors a slightly varied factor of pNCM111-
+451 = 0.33. The main difference to the previously discussed electrode is
+the content of conductive graphite. These particles (x50 = 2.4 μm,
+x90 = 4.1 μm) fit very well in the US of these cathodes. This is well
+supported by mercury porosimetry measurements, which show un￾compacted AM pore diameters of xP =2 μm [22]. In addition, it should
+be taken into account that via mercury porosimetry it is possible to
+measure bottlenecks, and thus, the absolute pore size is plausible
+slightly larger.
+The LMO cathode No. 14 deviates from the predicted value by
+significantly higher porosities than expected. The resulting pLMO = 0.60
+is attributed to the polygonal particle morphology, which is not suitable
+for dense packings due to their bulkiness. This finding manifests itself
+also in the following mercury porosimetry results. The pore volume
+attributed to the pores between the active material particles
+(0.3 μm< xP <9 μm) is 3.27 times the pore volume ascribed to the
+carbon black porosity (0.02 μm< xP < 0.3 μm) [11]. Electrode No. 8
+has the most similar mass loading and mass composition but spherical
+cathode particles. It shows a much smaller ratio of about 1.34 instead of
+3.27. Thus, the LMO electrode No. 14 has a very high proportion of
+Fig. 2. Initial coating porosities and minimally achieved, extrapolated and
+predicted coating porosities regarding variation of active material, mass
+loading, composition and processing. The labels consists of the electrode No.
+and abbreviation (Table 2).
+Fig. 3. Illustration of the packing differences induced by compaction of electrodes.
+C. Meyer et al. Journal of Energy Storage 18 (2018) 371–379
+374
+
+[PDF PAGE 5]
+large pore sizes generated by the polygonal LMO particles.
+The graphite anode No. 15 shows a substantially lower minimum
+porosity than expected of pgraphiteanode = 0.29. One reason is the low
+sphericity of the graphite flakes (compare Table 1) generating a very
+high initial porosity. Further, the particle morphology of flakes allows a
+much more dense packing because the stacking of the flakes results in
+less gaps in comparison to spheric or especially polygonal particles.
+Moreover, the graphite particles have a very low breaking strength (see
+Fig. 7), so that fragments resulting from the calendering can fill the US.
+The high mass content of additives does not seem to be a reasonable
+cause as the volume fraction of the total additives of about 7.6 vol.-% is
+rather small compared to the range of the other electrodes of 8.1–13.9
+vol.-%.
+In the following, the presented predictive model to determine the
+minimum porosity (εC,min_p = p ∙ εC,0 with p = 0.4) is implemented in
+Eq. (2) resulting in Eq. (4) after some mathematical transformations.
+No. 13–15 are not further discussed, because the prediction is un￾conclusive within their range due to the presented reasons.
+ϵ = +− − ϵ ( (1 )·exp( / ) p p qγ ) C C,0 LC (4)
+3.2. Impact of active material on the compaction resistance
+First, the influence of active material (AM) on the compaction re￾sistance is discussed. The exponential decrease of the coating porosities
+plotted against the applied line load is shown in Fig. 5. The left diagram
+displays that the compaction behavior of the mixed NCA and the
+NCM111 cathode are very similar, while the NCA cathode exhibits
+slightly higher porosities. In contrast, the NCA‐80/20 cathode has a
+more distinct porosity decrease at low line loads and thus a significantly
+lower porosity at these compaction states.
+The right diagram presents the compaction behavior of the different
+NCM cathodes. The NCM622 cathode like NCA shows a parallel pro￾gression to the one of NCM111, whereas the initial porosity of the
+NCM811 cathode is the sharpest dropping at low line loads. The de￾scribed compaction behavior of the different active materials can be
+quantified by the compaction resistance γC as displayed in Fig. 6. The
+electrodes No. 2, 4 and 5 show very similar values as it can be seen by
+their curve forms in Fig. 5. The sharp porosity decline of the NCA-80/20
+and NCM811 electrodes result in lower values of the compaction re￾sistance. In comparison with NCA, the porosity drop of NCA‐80/20 can
+be attributed to the fraction of smaller AM-particles. These particles get
+easily pushed into the US of the larger AM-particles at low applied line
+loads up to about 100 N/mm2
+. The NCM811 particles are coarse com￾pared to the other active materials used. This leads to the highest initial
+porosity and a 20 % lower specific surface. The friction between the
+particle surfaces is proposed as one major impact factor for the com￾paction resistance [22]. Taking this into consideration, the small con￾tact surface between the NCM811 particles and the carbon black￾binder-matrix decreases the possible friction surface area and therefore
+facilitates the compaction at lower line loads.
+To investigate if particle breaking phenomena may influence the
+Fig. 4. SEM cross section of the NCM cathodes No. 6 and 8 with coating mass loadings of 80 g/cm2 (left) and 160 g/cm2 (right), respectively; No. 6 is remarkable
+more porous.
+Fig. 5. Decrease of the coating porosity of the electrodes No. 1–5 with different active materials compacted with varied line loads. Electrode No. 5 is shown as a
+reference in both graphs. The data are approximated with the model Eq. (4). The reduced chi-squared χn
+2 as a measure for the goodness of fit is displayed in the
+legends. Even though the values for χν
+2 are very near to 1, the approximations describe the data courses visually sufficiently well for practical purposes.
+C. Meyer et al. Journal of Energy Storage 18 (2018) 371–379
+375
+
+[PDF PAGE 6]
+compaction during calendering, the breaking strength of the different
+cathode active materials was measured and depicted in Fig. 7. For
+comparison, the results are supplemented by the outcome for the gra￾phite. The data are plotted as cumulative distributions. The graph
+shows the amount of particle breakages occurring at increasing
+breaking strengths. At 0.5 the median value for the breaking strength is
+readable. As a general trend, it is observable that the breaking strength
+decreases with increasing Ni-content and slightly decreases with par￾ticle size for the two NCA fractions. The NCM811 shows the lowest
+values, followed by NCAI and NCM622. NCM111 turns out to be the
+mechanically most stable material at similar particle sizes.
+The SEM images in Fig. 8 show that the structure of the particles varies
+with increasing Ni-content. The particles are noticeable looser packed al￾lowing less area for solid bridges within the aggregates, which results in
+lower breaking strength. The loose packing results in a smoother aggregate
+surface, measured by the significantly smaller BET surface area of the
+NCM111 particles of 0.22 m2
+/g in comparison to 0.30 m2
+/g for NCM622
+and 0.27 m2
+/g for NCM811. The value for NCM811 is slightly lower due to
+the higher particle size. It is important to clarify that the different active
+materials were obtained by different producers using probably different
+manufacturing processes. Thus, the shown results have no general validity
+about the effect of the Ni-content on the mechanical integrity, but surely
+on the materials investigated in this work.
+The results regarding the NCAII particles differ substantially from
+the described trend since they are significantly smaller than the other
+particles which are of relatively similar size. The smaller NCAII ag￾gregates turn out to be more compact in the synthesis step.
+Furthermore, the probability of defective aggregate bonds rises with
+higher particles sizes. This difference is observable when considering
+the physical density of the NCA particles measured by gas pycnometry.
+The density of the smaller NCAII particles ρph,NCAII = 4.892 ± 0.003 g/
+cm3 is noticeable higher than the density of the larger NCAI particles
+ρph,NCAI = 4.829 ± 0.003 g/cm3
+.
+In comparison with the compaction resistance, the results indicate
+that low breaking strengths are one factor leading to a low compaction
+resistance, but not the only one as the comparable compaction re￾sistance of the NCM111 electrode No. 5 shows. Due to the high
+breaking strength of NCM111, the compaction resistance of electrode
+No. 5 should be significantly higher than the ones of the NCA electrode
+No. 2 and the NCM622 electrode No. 4, if the breaking strength of the
+particles was a dominant factor influencing the compaction behavior of
+the electrodes. Moreover, the low compaction resistance of No. 3 does
+not result from particular low porosities at high possibly particle
+breaking line loads, but from the strong porosity drop due to the high
+initial porosity, which supports the thesis mentioned above.
+Ultimately, the friction, hence the particle size distribution and
+surface, appears to be the most important particulate characteristic
+determining the line load necessary for the compaction of the electrodes
+with different spherical active materials. The differences discussed
+above occur in the early state of compaction and the impact of the data
+of this state has a large influence on the compaction resistance γC. At
+this stage, rearrangement is the dominant densification mechanism for
+composites of metallic nano- and microparticles [26] and the inter￾particular friction affects the compaction pressure significantly [27].
+The potential impact of the breaking strength on the electrochemical
+performance of the cathodes is not discussed in this work as it requires a
+deep investigation of the electrode structure resulting from the ca￾lendering. The properties of the calendered cathodes will be discussed
+in a future publication.
+3.3. Impact of mass loading on the compaction resistance
+For electrodes No. 6–12 the mass loading is varied between 80 and
+285 g/m2
+. The coating porosity is plotted against the applied line load
+in Fig. 9. The data of the electrodes with lower mass loads up to 160 g/
+m2 and increased initial porosities are depicted separately on the left
+side. The high start values of the more porous electrodes No. 6 and 7
+undergo a sharp decrease with increasing line load resulting in greater
+final porosities compared to the other cathodes. As the minimum roll
+gap width of 25 μm is relatively high compared to the thin electrode
+thicknesses of No. 6 and 7, the geometrically limited applicable line
+load is smaller than for thicker electrodes. The coating porosities of
+electrodes No. 8–12, depicted on the right, start almost at the same
+level, but show a slower reduction and a flater end as the mass loading
+rises. Higher line loads have to be applied to decrease the porosity to
+the same level. The applicable line load rises with the mass loading as
+the minimal gap size decreases in relation to the electrode thickness.
+The compaction resistance γC is plotted in Fig. 10 to depict the
+impact of the mass loading MC on the compaction process. The data is
+linearly fitted with a coefficient of determination R2 = 0,996 demon￾strating the proportional correlation of γC and MC. This results in the
+slope coefficient μ, which describes the mass dependency of γC. The
+higher the amount of particles that have to be compacted, the more
+friction between the particles has to be overcome as the friction area
+increases. The fit function implies a compaction resistance of zero at a
+mass loading of zero, but it has to be assumed, that the curve deviates
+from the linear course at very low mass loadings. As it is not possible to
+compact a monolayer of particles without particle breakage, the com￾paction resistance must increase at very low mass loadings. Electrode
+Fig. 6. The compaction resistance γC for the electrodes No. 1–5 with different
+active materials. The standard errors result from the error propagation of the
+approximations.
+Fig. 7. Breaking strength of the different used active materials.
+C. Meyer et al. Journal of Energy Storage 18 (2018) 371–379
+376
+
+[PDF PAGE 7]
+Fig. 8. SEM images of the different active material particles within the coating.
+Fig. 9. Decrease of the coating porosity of the electrodes No. 6–12 with different mass loadings, compacted by varied line loads. Electrode No. 8 is shown as a
+reference in both graphs. The data are approximated with the model Eq. (4). The reduced chi-squared χν
+2 as a measure for the goodness of fit is displayed in the
+legends. Even though χν
+2 is not for every fit near to 1, the approximations describe the data courses visually sufficiently well for practical purposes.
+C. Meyer et al. Journal of Energy Storage 18 (2018) 371–379
+377
+
+[PDF PAGE 8]
+No. 6 consists of about three layers of active material particles (see
+Fig. 4) and is already a relatively thin NCM cathode with a coating
+thickness of about 45 μm and a capacity loading of 1.1 mAh/cm2
+. Thus,
+the presented model is valid by all means for relevant mass loadings
+MC > 80 g/m2
+. Therefore, knowing the compaction resistance of one
+mass loading the compaction resistance for other mass loadings can be
+estimated by the correlation γC = μ ∙ MC. This results in the modified Eq.
+(5).
+ϵC C,0 = +− − ϵ ( (1 )·exp( ( · ))) p p q μM L C (5)
+On the basis of the linear model, the mass loading dependency μ of the
+compaction resistance was estimated in Table 3 for the electrodes No.
+1–5 containing different cathode materials. The values of μ correlate
+with the compaction resistance γC from Fig. 6. The mass dependency of
+No. 5 is not so pronounced in comparison to No. 6–12. This can be
+explained by the lower content of carbon conductive additives, which
+have a very high specific surface area. The lower amounts significantly
+reduce the friction surface within the coating.
+4. Conclusions
+The investigation of the initial and the resulting coating porosities
+achieved by calendering cathodes with different active materials and
+mass loadings results in a simple model for the prediction of the
+achievable minimum coating porosity. Lower porosities may be pos￾sible with a more powerful calendering machine, but then ion diffusion
+limitations and particle breakage are expected. Due to theses aspects,
+this is not of practical relevance. The model is based on the comparison
+with sphere packing structures and is limited to the application of
+spherical active materials and additive contents up to 10 wt.-%. It was
+implemented in the model Eq. (2) for characterization the calendering
+process of cathodes differing in mass loading and active material. Sig￾nificant differences in the coating properties regarding their compac￾tion behavior are described by the fitting parameter γC, the compaction
+resistance.
+The effect of different mass loadings on the compaction resistance
+could be described by a compaction coefficient μ. The modified model
+Eq. (5) shows good accuracy for characterizing the influence of diverse
+active materials and different mass loadings on the compaction beha￾vior. The standard errors resulting from the error propagation of the
+approximations are suitable as a measure for the accuracy (Fig. 6 and
+10). The maximum is 12 %, converted into relative errors.
+Regarding the active material, the findings indicate that the particle
+size distribution primarly affects the compaction resistance due to dif￾ferent interparticular friction during the rearrangement in the early
+state of compaction. Future work will supplement the model by a sys￾tematical examination of the impact of the product properties such as
+formulation (e.g. binder and additive content) and the operating
+parameters such as roll temperature.
+Acknowledgements
+The results were generated in the projects S-ProTrak
+(Förderkennzeichen: 01MX13003B) funded by the Federal Ministry of
+Economic Affairs and Energy and ProKal (Förderkennzeichen:
+03XP0077A) funded by the Federal Ministry of Education and
+Research. The authors express their gratitude for the financial support
+by the Ministries.
+Furthermore, the authors thank Alexander Neuberger and Axel
+Rosenkranz for their support in electrode production as well as Sarah
+Pommerien, Julia Stiller‐Stuve and Jan-Michael Kröhnke from the
+Institute for Particle Technology and Simone Schulze from the Institute
+for Chemical and Thermal Process Engineering for their assistance in
+analyses. Moreover, the authors gratefully acknowledge Christiane
+Schilcher and Paul Titscher for their contribution discussing the results.
+References
+[1] C.-M. Chu, C.-Y. Liu, Y.-Y. Wang, C.-C. Wan, C.-R. Yang, On the evaluation of the
+factors influencing the rate capability of a LiCoO2 Li battery, J. Taiwan Inst. Chem.
+Eng. 43 (2012) 201–206.
+[2] W. Lu, A. Jansen, D. Dees, G. Henriksen, Olivine electrode engineering impact on
+the electrochemical performance of lithium-ion batteries, J. Mater. Res. 25 (2010)
+1656–1660.
+[3] H.Y. Tran, G. Greco, C. Täubert, M. Wohlfahrt-Mehrens, W. Haselrieder, A. Kwade,
+Influence of electrode preparation on the electrochemical performance of
+LiNi0.80Co0.15Al0.05O2 composite electrodes for lithium-ion batteries, J. Power Sour.
+210 (2012) 276–286.
+[4] T. Marks, S. Trussler, A.J. Smith, D. Xiong, J.R. Dahn, A guide to Li-ion coin-cell
+electrode making for academic researchers, J. Electrochem. Soc. 158 (2011)
+A51–A57.
+[5] A.V. Bommel, R. Divigalpitiya, Effect of calendering LiFePO4 electrodes, J.
+Electrochem. Soc. 159 (2012) A1791–A1795.
+[6] J.S. Gnanaraj, Y.S. Cohen, M.D. Levi, D. Aurbach, The effect of pressure on the
+electroanalytical response of graphite anodes and LiCoO2 cathodes for Li-ion bat￾teries, J. Electroanal. Chem. 516 (2001) 89–102.
+[7] B.G. Westphal, N. Mainusch, C. Meyer, W. Haselrieder, M. Indrikova, P. Titscher,
+H. Bockholt, W. Viöl, A. Kwade, Influence of high intensive dry mixing and ca￾lendering on relative electrode resistivity determined via an advanced two point
+approach, J. Energy Storage 11 (2017) 76–85.
+[8] J. Ott, B. Völker, Y. Gan, R.M. McMeeking, M. Kamlah, A micromechanical model
+for effective conductivity in granular electrode structures, Acta Mech. Sin. 29
+(2013) 682–698.
+[9] X.-H. Li, L.-J. Zhao, M.-D. Li, Y. Feng, D.-S. Xu, K.-F. Ruan, Applications and
+characteristics of mathematical models to study compression process of pharma￾ceutical powder, Chin. J. New Drugs 21 (2012) 1362–1366.
+[10] S. Rauscher, Einfluss von Material-und Beschichtungsparametern auf die
+Elektrodenmorphologie und die Leistungsparameter von Lithiumionen-Zellen, dis￾sertation Fakultät für Naturwissenschaften, Universität Ulm, 2014.
+[11] C. Schilcher, C. Meyer, A. Kwade, Structural and electrochemical properties of ca￾lendered LMO cathodes, Energy Technol. 4 (2016) 1–8.
+[12] H. Bockholt, M. Indrikova, A. Netz, F. Golks, A. Kwade, The interaction of con￾secutive process steps in the manufacturing of lithium-ion battery electrodes with
+Fig. 10. The compaction resistance γC for the electrodes No. 6–12 with different
+mass loadings and linearly fitted with γC(MC = 0) = 0. The first fitting pro￾posed an ordinate intercept near zero.
+Table 3
+Mass dependency factor μ of different electrodes. +This standard error results
+from the error propagation of the approximation, whereas the data of No. 1–5
+are projected from the standard errors of the compaction resistance from Fig. 6
+as they are higher than the mass loading standard errors.
+No. electrode abbreviation mass dependency factor μ [kNmlength/g]
+1 NCA-80/20 0.99 ± 0.13
+2 NCA 1.40 ± 0.11
+3 NCM811 1.04 ± 0.10
+4 NCM622 1.36 ± 0.09
+5 NCM111 1.33 ± 0.16
+6–12 80; 120; 160; 180; 200; 240; 285 1.31 ± 0.03+
+C. Meyer et al. Journal of Energy Storage 18 (2018) 371–379
+378
+
+[PDF PAGE 9]
+regard to structural and electrochemical properties, J. Power Sources 325 (2016)
+140–151.
+[13] H. Kang, C. Lim, T. Li, Y. Fu, B. Yan, N. Houston, V. De Andrade, F. De Carlo, L. Zhu,
+Geometric and electrochemical characteristics of LiNi1/3Mn1/3Co1/3O2 electrode
+with different calendering conditions, Electrochim. Acta 232 (2017) 431–438.
+[14] N. Loeffler, J. Von Zamory, N. Laszczynski, I. Doberdo, G.T. Kim, S. Passerini,
+Performance of LiNi1/3Mn1/3Co1/3O2/graphite batteries based on aqueous binder, J.
+Power Sour. 248 (2014) 915–922.
+[15] W. Haselrieder, S. Ivanov, D.K. Christen, H. Bockholt, A. Kwade, Impact of the
+calendering process on the interfacial structure and the elated electrochemical
+performance of secondary lithium-ion batteries, ECS Trans. 50 (2013) 59–70.
+[16] W.A. Appiah, J. Park, S. Song, S. Byun, M.-H. Ryou, Y.M. Lee, Design optimization
+of LiNi0.6Co0.2Mn0.2O2/graphite lithium-ion cells based on simulation and experi￾mental data, J. Power Sour. 319 (2016) 147–158.
+[17] H.-H. Sun, W. Choi, J.K. Lee, I.-H. Oh, H.-G. Jung, Control of electrochemical
+properties of nickel-rich layered cathode materials for lithium ion batteries by
+variation of the manganese to cobalt ratio, J. Power Sour. 275 (2015) 877–883.
+[18] D.-L. Vu, J.-W. Lee, Properties of LiNi0.8Co0.1Mn0.1O2 as a high energy cathode
+material for lithium-ion batteries, Korean J. Chem. Eng. 33 (2016) 514–526.
+[19] W. Porcher, B. Lestriez, S. Jouanneau, D. Guyomard, Optimizing the surfactant for
+the aqueous processing of LiFePO4 composite electrodes, J. Power Sour. 195 (2010)
+2835–2843.
+[20] C. Fongy, A.-C. Gaillot, S. Jouanneau, D. Guyomard, B. Lestriezb, Ionic vs electronic
+power limitations and analysis of the fraction of wired grains in LiFePO4 composite
+electrodes, J. Electrochem. Soc. 157 (2010) A885–A891.
+[21] R.W. Heckel, Density-pressure relationships in powder compaction, Trans. Metall.
+Soc. AIME 221 (1961) 671–675.
+[22] C. Meyer, H. Bockholt, W. Haselrieder, A. Kwade, Characterization of the ca￾lendering process for compaction of electrodes for lithium-ion batteries, J. Mater.
+Process. Technol. 249 (2017) 172–178.
+[23] L. Froboese, P. Titscher, B.G. Westphal, W. Haselrieder, A. Kwade, Mercury intru￾sion for ion- and conversion-based battery electrodes – structure and diffusion
+coefficient determination, Mater. Charact. 133 (2017) 102–111.
+[24] G.D. Scott, Radial distribution of the random close packing of equal spheres, Nature
+194 (1962) 956–957.
+[25] J. Kang, H.Q. Pham, D.-H. Kang, H.-Y. Park, S.-W. Song, Improved rate capability of
+highly loaded carbon fiber-interwoven LiNi0.6Co0.2Mn0.2O2 cathode material for
+high-power Li-ion batteries, J. Alloys Compd. 657 (2016) 464–471.
+[26] Z.R. Hesabi, H.R. Hafizpour, A. Simchi, An investigation on the compressibility of
+aluminum/nano-alumina composite powder prepared by blending and mechanical
+milling, Mater. Sci. Eng. A 454–455 (454–455) (2007) 89–98.
+[27] J. Zhang, A study of compaction of composite particles by multi-particle finite
+element method, Compos. Sci. Technol. 69 (2009) 2048–2053.
+C. Meyer et al. Journal of Energy Storage 18 (2018) 371–379
+379

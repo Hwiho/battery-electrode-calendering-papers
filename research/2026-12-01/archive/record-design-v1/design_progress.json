@@ -1,0 +1,33 @@
+{
+  "recorded_at": "2026-12-01T06:36:38.115560+00:00",
+  "user_scope": "upfront Rollpress DX variable/covariate design",
+  "latest_process_mode_answer": "both_or_undecided",
+  "assumed_material_context": "황화물계 전고체 롤프레스 DX; 시트와 R2R 공통+조건부 설계; 현장 승인 전",
+  "variable_entries": 140,
+  "records_are_not_all_required_per_sample": true,
+  "artifacts_status": "complete: dictionary, blank workbook template and design saved and checked",
+  "scientific_status": "10 source anchors from4papers14pages; engineering design proposal; no effect sizes or operating limits prescribed",
+  "local_only": true,
+  "verified_at": "2026-12-01T06:36:38.165349+00:00",
+  "verification": {
+    "dictionary_exact_readback": true,
+    "dictionary_entries": 140,
+    "workbook_tabs": 3,
+    "blank_log_columns": 17,
+    "blank_log_rows": 20,
+    "all_tabs_visual_review": true,
+    "root_dictionary_and_log_visual_review": true
+  },
+  "pending_field_confirmation": [
+    "actual control modes and PLC signals",
+    "sensor definitions, locations and calibration",
+    "SOP measurement times and forces",
+    "approved operating ranges and pass/fail criteria",
+    "automated collection responsibilities and sample frequency"
+  ],
+  "future_analysis": [
+    "material system-specific evidence mapping",
+    "blocked pilot experiments",
+    "batch/parent/time-separated model validation"
+  ]
+}

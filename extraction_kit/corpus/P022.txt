@@ -1,0 +1,981 @@
+[PDF PAGE 1]
+A Comparative Study of Uniaxial Flat-Plate and
+Roller-Based Calendering in Battery Electrode
+Manufacturing Using Discrete Element Modelling
+Aparna Parakkad Unnikrishnan | Juan Huang | Sandip Guin | Chuanyu Wu | Qiong Cai
+School of Chemistry and Chemical Engineering, Faculty of Engineering and Physical Sciences, University of Surrey, Guildford, UK
+Correspondence: Qiong Cai (q.cai@surrey.ac.uk)
+Received: 10 January 2026 | Revised: 10 March 2026 | Accepted: 7 April 2026
+Keywords: calendering | conductivity | discrete element method | Froude scaling | porosity | roller compaction
+ABSTRACT
+Calendering is a key manufacturing step that strongly influences the microstructure and performance of battery electrodes, yet
+most simulations rely on flat-plate compression that does not represent the industrial calendering processes that typically use
+rollers. This work develops a discrete element method (DEM) framework, enhanced with a Froude-based scaling approach, to
+efficiently model roller calendering and directly compare it with flat plate compressions. It is shown that both methods capture
+key densification trends, including decreasing porosity and increasing tortuosity, along with increasing coordination number,
+contact area, and electronic conductivity during the calendering process. However, the roller configuration achieves comparable
+structural evolution at much lower pressures due to the combined normal-shear stresses induced and smoother particle rear￾rangement. It is interesting to find out that the variation of conductivity with porosity follows a unified power-law relationship
+with both methods, implying that transport is governed by microstructural densification rather than the loading path. The scaled
+DEM model with rollers offers a more realistic and computationally efficient approach for predicting practical calendering
+behaviour.
+1 | Introduction
+Driven by the global energy crisis and the demand for sustainable
+technologies, lithium-ion batteries (LIBs) play an indispensable
+role in clean energy storage. Their widespread adoption in elec￾tric vehicles, grid-scale storage, and portable electronics stems
+from their high energy density, long cycle life, and stable perfor￾mance. The mechanical and electrochemical properties of LIBs
+are strongly influenced by the manufacturing process, which typ￾ically involves mixing, coating, drying, calendering, slitting, and
+cell assembly, with calendering being one of the most critical
+steps. During calendering, the electrode coating is compressed
+between rollers under controlled speed and temperature condi￾tions to achieve the desired density, porosity, and mechanical
+properties. As the final stage of electrode production, this process
+also directly affects electrochemical performance by modifying
+ion transport pathways, electronic conductivity, and interfacial
+contact. Experimental studies have shown that controlled com￾pression improves particle contact and cycling stability, whereas
+excessive compaction increases tortuosity, wettability, and may
+induce mechanical defects such as cracks, particle fracture, or
+delamination, which ultimately degrade electrochemical perfor￾mance [1–3]. These observations underscore the need to balance
+mechanical, structural, and transport properties to optimise elec￾trode performance. However, experimental investigation of cal￾endering is resource-intensive, requiring substantial material
+consumption, lengthy testing, and iterative trial-and-error with
+different compositions. To overcome these challenges, modelling
+approaches have been increasingly employed. Early studies
+relied on finite element or continuum-scale methods to analyse
+electrode compaction by emphasising particle deformation and
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided
+the original work is properly cited.
+© 2026 The Author(s). Batteries & Supercaps published by Wiley-VCH GmbH.
+Batteries & Supercaps, 2026; 9:e70302 1 of 14
+https://doi.org/10.1002/batt.70302
+Batteries & Supercaps
+RESEARCH ARTICLE
+
+[PDF PAGE 2]
+bulk compressibility [4, 5]. However, these approaches often
+neglected particle-scale interactions and were limited in captur￾ing microstructural heterogeneity.
+In recent years, there has been growing interest in applying the
+discrete element method (DEM) to analyse electrode calendering.
+DEM is a powerful numerical tool for capturing particle-scale
+behaviour and microstructural evolution, as it treats each particle
+as a discrete entity, tracking its translational and rotational
+motions under applied forces and torques. Gimenez et al.
+[6, 7] conducted some of the earliest DEM studies on LIB electro￾des to investigate calendering-induced microstructural evolution,
+focusing on porosity reduction, particle rearrangement, contact
+development, and stress generation under uniaxial compression.
+Schreiner et al. [8, 9] approached electrode calendering from a
+process-modelling perspective, combining experiments with
+DEM simulations to calibrate contact and bonding parameters,
+including stiffness, cohesion, and elastic–plastic response using
+nanoindentation data. Their work focused on parameterisation
+and process prediction, enabling the selection of calendering
+parameters and the reproduction of densification trends, rather
+than detailed particle-scale stress or microstructural analysis.
+Ngandjong et al. [10] developed an experimentally validated dig￾ital twin DEM model for NMC cathodes, linking calendering
+pressure to mesoscale electrode structure and electrochemical
+performance. They modelled the carbon-binder domain (CBD)
+as discrete particles, rather than treating it as a homogenous
+medium, an important step toward realistic prediction of electri￾cal conductivity. Ge et al. [11, 12] employed DEM based on X-ray
+computed tomography derived electrode microstructures to
+investigate electrode microstructure under different calendering
+conditions, incorporating bonded interactions to represent the
+mechanical response of the electrode composite. Their simula￾tions revealed inhomogeneous stress distributions and pro￾nounced anisotropy in electrode structures induced by
+calendering. Zhang and co-workers [13] used DEM to link cal￾endering-induced interparticle force networks with structural
+mechanics and heat-transfer behaviour in porous electrodes,
+demonstrating that anisotropic force transmission governs direc￾tion-dependent thermal conductivity and interfacial resistance
+during compression. Collectively, these studies demonstrated
+the potential of DEM to bridge particle-scale mechanics and elec￾trode-level performance. Nevertheless, most existing DEM stud￾ies relied on a uniaxial flat plate approach to mimic the
+calendering process, based on the assumption that the roller￾electrode contact angle during calendering is negligibly small
+(less than 1°), resulting in predominantly unidirectional com￾pression with minimal lateral deformation. However, this simpli￾fied plate configuration fails to capture the curved deformation
+zone, the impact of the shear stresses, and material flow within
+the nip region that characterise actual calendering. To date, only
+limited research [14, 15] has explored the feasibility of incorpo￾rating a roller-based geometry in DEM, and to date, no studies
+have systematically compared the two methods in terms of their
+influence on microstructural evolution, transport phenomena,
+and electronic conductivity.
+Therefore, in this study, we investigate both the uniaxial flat plate
+and roller-based calendering approaches in DEM simulations to
+evaluate their impact on electrode microstructure and perfor￾mance. By systematically varying compression levels in both
+approaches, we compare the resulting differences in porosity,
+stress distribution, coordination number (CN), and transport
+properties such as electronic conductivity and tortuosity. This
+comparative study provides new insights into whether the sim￾plified flat plate model is sufficient for capturing key calendering
+effects, or if the roller-based approach offers significant advan￾tages in representing the mechanical and structural evolution
+of lithium battery electrodes.
+2 | Modelling Strategy
+2.1 | DEM Model
+DEM, originally developed by Cundall and Strack, is a numerical
+technique designed to simulate interactions between discrete
+particles [16]. It has been extensively used to examine particle–
+scale interactions and behaviours in granular systems and
+processes, such as material flow, compaction, mixing, and
+mechanical deformation across various industries. Based on
+Newton’s law of motion, DEM provides a framework for describ￾ing the translational and rotational motion of individual particles
+within a system. For the i-th particle, the governing equations of
+motion can be written as:
+mi
+dvi
+dt =
+X Fn
+ij +Ft
+ij + mig (1)
+Ii
+dωi
+dt =
+X Ri × Ft
+ij −τr
+ij  (2)
+where mi, Ii, ωi, and vi are the mass, moment of inertia, angular
+velocity, and linear velocity of particle i, respectively. Fn
+ij and Ft
+ij
+represent the normal and tangential forces acting on particle i
+due to particle j at each time step, and τr
+ij denotes the rolling resis￾tance torque acting on particle i due to its interaction with parti￾cle j. Ri is the vector from the particle’s centre to the contact point
+where the tangential force is applied, and dt is the time step. The
+term mig stands for the gravitational force acting on the particle.
+In this study, we employ the hysteretic linear spring model, first
+introduced by Walton & Braun [17], to simulate elastic-plastic
+behaviour during particle interactions. This model provides a
+computationally efficient way to capture contact forces without
+introducing viscous damping terms. Unlike purely elastic contact
+models such as the Hertzian model, the hysteretic linear spring
+model incorporates distinct loading and unloading stiffnesses,
+enabling representation of irreversible deformation during parti￾cle compaction. The difference between loading and unloading
+stiffnesses introduces a hysteresis in the force–overlap relation￾ship, allowing partial elastic recovery during unloading while
+retaining permanent particle overlap to capture plastic deforma￾tion, thereby representing the irreversible densification behav￾iour during particle compaction. The hysteretic linear spring
+model determines the normal force between particles based
+on their overlap. It follows an incremental approach, where
+the force is updated iteratively at each time step as the particles
+interact. The equations for the normal force ðFt
+nÞ at the current
+time step are as follows:
+Ft
+n ðÞ = min Knlst
+n, FtΔt n +KnuΔsn ðÞifΔsn ≥ 0 (3)
+Ft
+n ðÞ = max FtΔt n +KnuΔsn, λKnlst
+n ðÞifΔsn<0 (4)
+2 of 14 Batteries & Supercaps, 2026
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 3]
+where ðFt
+nÞ and ðFt − Δt n Þ represent the normal contact forces at
+the current and previous time steps, respectively. Δsn is the
+change in the overlap between the particles during the current
+time step and is given as, Δsn = Δst
+n − Δst − Δt n . Positive Δsn indi￾cates loading (increasing overlap), while negative Δsn corre￾sponds to unloading (reducing overlap). Knl and Knu are the
+loading stiffness and unloading stiffness, respectively. λ is a
+dimensionless constant, ensuring that the normal force reduces
+to zero at minimal overlap during unloading. The stiffness
+parameters depend on particle size, bulk Young’s modulus,
+and the restitution coefficient of materials.
+The loading stiffness (Knl) and unloading stiffness (Knu) are cal￾culated using the following relationships:
+• Particle-to-Particle Contact:
+1
+Knl
+= 1
+Knl,p1
++
+1
+Knl,p2
+(5)
+where Knl, p1 and Knl, p2 are the individual stiffnesses of the two
+interacting particles.
+• Particle-to-Boundary Contact:
+1
+Knl
+= 1
+Knl,p
++
+1
+Knl,b
+(6)
+where Knl, p and Knl, b represent the stiffnesses of the particle and
+boundary, respectively.
+The unloading stiffness is defined as:
+Knu = Knl
+ϵ2 (7)
+where ϵ is the coefficient of restitution. The stiffness of an indi￾vidual particle or boundary is determined as:
+Knl,p =EpL (8)
+Knl,b =EbL (9)
+where Ep and Eb are the bulk Young’s modulus of the particle and
+boundary, respectively, and L is the particle size.
+The linear spring Coulomb limit model is used to calculate the tan￾gential forces acting between particles in contact. The tangential
+force used in this study is elastic-frictional, as described as follows:
+If the interaction were purely elastic, it would be given as:
+Ft
+τ,e =Ft − Δt τ −KτΔsτ (10)
+where Ft − Δt τ is the tangential force from the previous time step.
+Δsτ is the tangential displacement during the time step.
+Tangential stiffness is defined as:
+Kτ =rKKnl (11)
+where rK is the tangential stiffness ratio, and Knl is the normal
+contact stiffness.
+The tangential force cannot exceed the Coulomb limit. The tan￾gential force is hence expressed as:
+Ft
+τ = min jFt
+τ,ej, μFt
+n
+ Ft
+τ,e
+jFt
+τ,ej (12)
+μ is the Friction coefficient, which depends on whether the con￾tact is sliding or non-sliding.
+μ = μs, if the contact is not sliding
+μ = μd, if the contact is sliding
+here μs and μd are the static and dynamic friction coefficients,
+respectively. Ft
+n is the normal contact force at time t, calculated
+using the normal contact model.
+In this study, the Linear Adhesive Force Model is used to simu￾late the adhesive interactions between particles. The adhesive
+force Fn,adh is calculated as:
+Fn,adh =0, if −sn ≥ δadh (13)
+Fn,adh =radhKnl sn +δadh ðÞ, otherwise (14)
+where sn is the normal overlap or separation distance between
+particles, δadh is the maximum distance where adhesive forces
+act, and radh is the stiffness fraction.
+2.2 | Electrode Structure Generation
+A schematic representation of the DEM simulation setup of cal￾endering is shown in Figure 1. In this study, two distinct config￾urations, a uniaxial flat-plate and a roller-based model, were
+created in Ansys Rocky 2024 R1 software. In the plate approach,
+a 100 μm × 100 μm × 75 μm representative volume element
+(RVE) with periodic boundaries in the x and y directions was
+modelled to minimise boundary effects. Particles were initially
+released above the aluminium current collector and allowed
+to settle under gravity to form a mechanically stable loose
+bed. The domain was then bounded by two parallel plates: a steel
+top plate representing the roller surface, which moved downward
+at a velocity of 0.01 m·s
+−1 to achieve the target compression and
+then retracted at the same speed to unload, and a fixed alumin￾ium bottom plate resembling a current collector. The RVE con￾tained 2,658 spherical particles, consisting of 982 lithium nickel
+manganese cobalt oxide (NMC) active-material (AM) particles
+and 1,676 CBD particles, corresponding to 96 wt% NMC and
+4 wt% CBD. The CBD is a composite phase consisting of carbon
+black and a binder, which functions as the binding phase and
+ensures structural cohesion within the electrode. NMC sizes fol￾lowed a log-normal distribution (D10 = 5.5 μm, D50 = 10 μm,
+D90 = 18 μm), while CBD particles were assumed to have a
+monosize of 3.5 μm. A time step of 1 × 10−10 s was used in the
+DEM simulations. Details about the material parameters are
+listed in Table 1.
+In the roller-based approach, electrode compression was mod￾elled by simulating the passage of the particle bed through the
+narrow contact region, commonly referred to as the ‘nip’,
+beneath a fixed rotating roller. A larger simulation domain of
+500 μm × 100 μm × 75 μm was employed, with periodic bound￾aries applied only in the x-direction, while the y-direction
+remained open to allow bed translation. The electrode composi￾tion, particle-size distributions, and material properties were
+identical to those used in the uniaxial flat plate approach;
+Batteries & Supercaps, 2026 3 of 14
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 4]
+however, the larger domain required a total of 13,262 spherical
+particles (4,959 NMC and 8,303 CBD). A rigid steel roller of
+radius R was held fixed and rotated at an angular speed ω, while
+the aluminium current collector translated in the +y direction at
+a translational speed V = ωR, ensuring that the bed passed under
+the roller with minimal slip. As material entered the nip, the gap
+narrowed, and the bed was compressed along the z direction to
+the specified thickness reduction before exiting the deformation
+region.
+2.3 | Calibration and Validation
+The DEM model used in this study was calibrated to ensure its
+physical accuracy and alignment with experimental observa￾tions. Bulk material properties such as density, Young’s modulus,
+and Poisson’s ratio were obtained from literature, shown in
+Table 1. However, micro-contact parameters governing interparti￾cle adhesion, namely the adhesive distance δadh and stiffness frac￾tion radh, cannot be directly measured. These parameters were
+therefore calibrated iteratively within physically reasonable ranges
+to reproduce experimentally validated macroscopic responses. The
+initial particle size distribution, domain geometry, and bulk prop￾erties were selected to replicate a reference electrode compaction
+study reported in the literature [12]. Adhesion-related parameters
+were systematically calibrated to reproduce the experimentally
+validated macroscopic response reported in the reference study,
+particularly the pressure–porosity relationship. This calibration
+ensured that simulated outputs, including porosity evolution
+and compaction behaviour, were consistent with established
+experimental benchmarks.
+To reduce computational cost while maintaining physical simi￾larity, a downscaling approach based on the Froude number (Fr)
+was applied. The Froude number is defined as:
+Fr = V2
+gR (15)
+where V is the translational velocity of the roller, g is the gravi￾tational acceleration, and R is the roller radius. This dimension￾less parameter characterises the balance between inertial and
+gravitational forces. By keeping Fr constant, dynamic similarity
+is preserved between down-scaled simulations and industrial￾scale processes. In this study, a large roller (R = 400 mm,
+V = 0.17 m·s
+−1
+) was selected as representative of industrial calen￾dering conditions. These values were scaled down to R = 3000 μm
+and V = 0.01 m·s
+−1 for simulation, ensuring that particle defor￾mation and flow behaviour remained physically representative
+of large-scale manufacturing. This Froude-based scaling strategy
+is widely adopted in DEM studies of granular and powder-proc￾essing systems to achieve computational efficiency without
+sacrificing physical fidelity [19]. While Froude scaling preserves
+the balance between inertial and gravitational forces, it assumes
+that particle interaction parameters and contact mechanics
+remain physically consistent in the scaled system. As a result,
+certain scale-dependent effects, such as detailed particle defor￾mation behaviour, may not be fully captured. Nevertheless, for
+DEM simulations of calendering processes, this approach pro￾vides a practical compromise between computational efficiency
+and physical representativeness.
+Model validation was carried out for both the plate and roller
+approaches. For plate compression, porosity–pressure trends
+from Gu et al. [12] were reproduced, while for roller calendering,
+porosity–line load behaviour was compared with the experimen￾tal results of Zhang et al. [13]. As shown in Figure 2, the simu￾lated results are in excellent agreement with experimental data in
+both cases, with deviations remaining within acceptable ranges.
+This confirms that the developed DEM model can reliably repro￾duce the microstructural evolution of electrodes during compres￾sion. The validated model was applied to simulate the
+calendering processes using the specific material properties
+and process conditions in this work.
+2.4 | Calculation of Electrode Properties
+Microstructural and mechanical properties such as porosity, CN,
+stress analysis, tortuosity, and effective electronic conductivity
+TABLE 1 | Material parameters in the DEM simulation [18].
+Materials
+Young’s
+modulus, GPa
+Poisson’s
+ratio
+Density,
+kg m−3
+NMC 622
+CBD
+Aluminium
+Steel
+75
+1.9
+68.9
+208
+0.25
+0.3
+0.3
+0.3
+4,740
+2,000
+2,700
+7,900
+FIGURE 1 | Schematic representation of the DEM simulation setups for electrode compression: (a) uniaxial flat-plate method, where the top plate
+moves vertically to compact the particle bed, and (b) roller-based method, where the electrode passes beneath a rotating roller with angular velocity ω
+and translational velocity V.
+4 of 14 Batteries & Supercaps, 2026
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 5]
+(EEC) were extracted from the DEM simulations to quantify elec￾trode compaction behaviour.
+Porosity was determined in Ansys Rocky using the post-process￾ing module as:
+ε=1−ϕs (16)
+where ϕs is the bulk solid fraction. Bulk solid fraction is
+defined as:
+ϕs = Vs
+Velectrode
+(17)
+where Vs is the volume of solid material, and Velectrode is the total
+volume of the electrode.
+Coordination number (CN) is defined as the number of con￾tacts per particle. The CN is computed by tracking particle-to￾particle contact points at each simulation time step. The CN
+module determines the number of contacts per particle and cal￾culates the instantaneous CN for each time step. The average CN
+over time is then computed using a weighted averaging
+approach, given by:
+CRNavgðÞi = ðÞ n−1 CRNavgðÞ i −1 +CRNðÞi
+n (18)
+where CRNavg(i) is the average CN at the current time step,
+CRNavg(i − 1) is the average CN from the previous time step,
+CRN(i) is the instantaneous CN at the current time step, and
+n is the current number of time steps.
+Elastic recovery denotes the extent to which electrodes partially
+regain thickness after the applied pressure is released and is
+defined as:
+Specific elastic recovery = hC −hB
+hA
+(19)
+where hA corresponds to the initial electrode thickness, hB is the
+thickness at maximum applied pressure, and hC represents the
+final recovered thickness after elastic recovery.
+Stress analysis is conducted by computing the stress tensor
+based on particle contact forces and their spatial distribution.
+Contact force data were recorded during the simulation to enable
+post-processing of stress fields within the domain. The stress ten￾sor for an individual particle is calculated as:
+σp = 1
+Vp
+XNc
+p
+c =1
+lcFc (20)
+where Vp is the volume of the particle, lc is the vector from the
+particle centroid to the contact point c, Fc is the contact force at
+the contact point, and Nc
+p is the number of contacts of particle p.
+To obtain a bulk stress distribution, per-particle stress values are
+spatially averaged within predefined Eulerian bins. The average
+stress tensor is computed as:
+σi = 1
+Vi
+XNi
+p =1
+σpVp (21)
+where Vi is the volume of the Eulerian bin, Ni is the number of
+particles within the bin i, and σp is the stress tensor of individual
+particle p. This tensor formulation captures the stress compo￾nents in the x, y, and z directions, enabling a comprehensive eval￾uation of stress distribution across various compression levels.
+Tortuosity is a measure of the complexity of transport pathways
+in porous media, which is illustrated in Figure 3. It can be geo￾metrically defined as the ratio of the effective diffusion length
+(Leff) to the geometric length (L):
+τ = Leff
+L (22)
+A tortuosity value of τ = 1 corresponds to straight transport path￾ways, where the effective diffusion length equals the geometric
+length. As tortuosity increases, transport pathways become
+increasingly convoluted, resulting in longer diffusion paths
+and greater resistance to mass transport.
+Alternatively, tortuosity can also be defined in terms of porosity
+and diffusion coefficients as [20]:
+FIGURE 2 | Validation of the DEM model against experimental data from literature: (a) plate-based compression showing porosity as a function of
+applied pressure, compared with experimental data reported by Gu et al. (2023) [12]; (b) roller-based calendering showing porosity as a function of line
+load, compared with experimental data reported by Zhang et al. (2024) [13].
+Batteries & Supercaps, 2026 5 of 14
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 6]
+τ = ε
+Deff
+D (23)
+where ε is the porosity, D is the intrinsic diffusion coefficient, and
+Deff is the effective diffusion coefficient. In this work, tortuosity is
+determined using TauFactor, a MATLAB application that deter￾mines transport pathways by numerically solving steady-state dif￾fusion equations across the pore space [21]. Using TauFactor, both
+pore tortuosity and AM tortuosity were measured by selecting the
+appropriate phase and diffusion direction in the software interface.
+Pore tortuosity was obtained by considering only the void phase,
+whereas AM tortuosity was determined by simulating diffusion
+through the solid phase.
+The effective electronic conductivity (EEC) of the simulated
+electrode microstructures was calculated as a post-processing
+step using an in-house MATLAB implementation of the three￾dimensional lattice Boltzmann method (LBM). The LBM solves
+the steady-state charge-transport equation within the electroni￾cally conductive phase of the composite electrode. In the recon￾structed microstructure, the AM and CBD are treated as distinct
+solid phases with different intrinsic electronic conductivities. The
+EEC is therefore evaluated for the combined AM–CBD solid net￾work, reflecting both the intrinsic conductivity of each phase and
+the connectivity of particles within the electrode microstructure.
+At the macroscopic scale, electronic transport in solid electrodes
+is governed by Ohm’s law:
+i = −σe∇ϕs (24)
+where i is the electronic current density, σe is the material elec￾tronic conductivity, and ϕs is the solid-phase electrical potential.
+Imposing charge conservation (∇⋅ i = 0) yields the governing
+equation for steady-state conduction:
+∇⋅ ðσe∇ϕsÞ =0 (25)
+In the mesoscopic LBM framework, this diffusion equation is
+recovered via the Chapman–Enskog expansion. The potential
+field ϕ is represented by a distribution function fα(r,t) that evolves
+according to a discrete Boltzmann-type equation:
+f αðÞ r +eαΔt, t + Δt −f αðÞ r, t = − 1
+τϕ
+f αðÞ r, t −f
+eq ½ α ðÞ r, t (26)
+where α denotes the number of lattice vectors, r is the grid coor￾dinate, eα is the discrete lattice velocity, wα is the weighting fac￾tor, and τϕ is the relaxation time for the potential field. The
+equilibrium distribution is defined as:
+f
+eq
+α =wαϕs (27)
+and the macroscopic solid-phase potential is obtained by sum￾ming over all discrete directions:
+ϕs =Σαf α (28)
+The relationship between the relaxation time and the bulk elec￾tronic conductivity is given by:
+σ =c2
+s τϕ − 1
+2
+Δt (29)
+where cs =1= ffiffi
+3 p is the lattice sound speed. To compute the EEC
+of the entire microstructure, fixed-potential (Dirichlet) bound￾aries were applied at the inlet and outlet faces of the domain,
+while all remaining surfaces were treated with zero-flux (adia￾batic) Neumann boundary conditions. Once the steady state
+was reached, the homogenised current density and potential drop
+across the electrode were used to compute EEC using:
+σe,ef f = i
+ðΔϕ=ΔxÞ (30)
+where i is the net current density between the inlet and outlet
+faces, Δx is the electrode thickness, and Δϕ=ϕinlet −ϕoutlet is
+the applied potential difference.
+3 | Results and Discussion
+3.1 | Microstructural Evolution: Porosity, CN, and
+Electrode Density
+Microstructural consolidation during calendering is reflected in
+the coupled evolution of porosity, CN, and electrode density.
+Porosity governs the void space available for electrolyte infiltra￾tion and ionic transport, while CN and density determine particle
+connectivity and packing efficiency. Together, these parameters
+provide a comprehensive description of how compression alters
+electrode structure.
+Figure 4a,b compare the porosity evolution of electrodes com￾pressed using the plate and roller-based approaches, respectively.
+In both cases, porosity decreases with increasing pressure,
+reflecting progressive collapse of voids and particle rearrange￾ment. For the plate approach (Figure 4a), porosity decreases
+sharply from ~0.47 in the uncalendered state to around 0.30
+at ~300 MPa, followed by a more gradual decline to ~0.20 at
+~900 MPa. This behaviour indicates that most of the large voids
+are eliminated at intermediate pressures, while further densifica￾tion is limited by close particle packing. In contrast, the roller
+approach (Figure 4b) achieves comparable densification at sub￾stantially lower pressures. Porosity decreases to ~0.30 at only
+~200 MPa and reaches ~0.20 at ~450 MPa, which is nearly half
+the effective compaction pressure required in the plate setup
+to achieve similar compaction. In both the plate-based and
+FIGURE 3 | Illustration of tortuosity in a porous medium. The blue
+line represents the effective transport path length (Leff) through the mate￾rial, while L indicates the straight geometric thickness.
+6 of 14 Batteries & Supercaps, 2026
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 7]
+roller-based models, the effective compaction pressure was
+obtained from the area-averaged normal contact stress on the
+compressing geometry (plate or roller), based on particle–wall
+contact interactions, as calculated in Ansys Rocky. In the
+roller-based configuration, the roller diameter affects the contact
+area between the roller and the particle bed, which consequently
+influences the calculated effective pressure. The enhanced den￾sification efficiency arises from the fundamentally different
+deformation mode in roller calendering. Unlike plate compres￾sion, stresses in the roller configuration are applied progressively
+along the electrode length, allowing particles to rearrange con￾tinuously rather than being compressed instantaneously over
+the entire surface. In addition, the relative motion between
+the rotating roller and the electrode induces shear deformation
+within the powder bed, promoting particle sliding, rotation, and
+local rearrangement. These combined normal and shear defor￾mation mechanisms facilitate more effective void collapse and
+packing at lower applied pressures.
+The relationship between pressure and porosity was quantified
+by fitting the simulated data to the Heckel model, originally
+developed for powder densification and later adapted to LIB elec￾trode calendering [22]
+εðÞ P =εmin +ðÞ ε0 −εmin expð −P=γcÞ (31)
+where ε0 is the initial porosity, εmin is the minimum achievable
+porosity, and γc denotes the compaction resistance of the
+coating. The fitted parameters show that the roller-based
+configuration exhibits a substantially lower compaction resis￾tance (γc,roller = 181 MPa) than the plate configuration
+(γc,plate = 306 MPa), indicating that similar densification can be
+achieved at markedly lower pressures. This reduced γc reflects
+the more efficient deformation mode in the roller geometry,
+where stresses are applied progressively along the electrode
+length and thickness rather than instantaneously over the entire
+surface, promoting enhanced particle rearrangement and more
+uniform stress distribution. Overall, two key findings emerge:
+(i) porosity reduction follows a first-order kinetics-like decay
+with applied pressure, consistent with the theoretical framework
+of Heckel, and (ii) roller calendering achieves greater densifica￾tion at lower loads, providing a closer representation of industrial
+processing.
+The CN, presented in Figure 4c, provides a quantitative measure
+of the interparticle connectivity developed during electrode den￾sification. Both the roller-based and flat-plate simulations exhibit
+FIGURE 4 | Microstructural evolution of electrodes during flat-plate and roller compaction. (a,b) Porosity as a function of applied pressure, showing
+rapid densification at low loads and a gradual approach to steady porosity at higher pressures, with the roller configuration achieving similar porosity
+levels at lower pressures. (c) CN versus porosity, illustrating nearly identical structural evolution for both compaction modes. (d) Electrode density as a
+function of porosity, displaying a linear relationship that indicates comparable densification behaviour.
+Batteries & Supercaps, 2026 7 of 14
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 8]
+a strong inverse relationship between CN and porosity, indicat￾ing that contact formation is primarily governed by the degree of
+compaction rather than the specific compression mode. As poros￾ity decreases from ~0.45 to ~0.20, the CN rises from ~4.5 to ~7.0,
+signifying enhanced particle rearrangement and structural con￾solidation into a mechanically stable network. The data exhibit
+an approximately linear trend over the investigated porosity
+range, and linear fitting was performed to quantify this relation￾ship (R2  0.992). This strong linear correlation indicates that
+interparticle connectivity is primarily governed by porosity.
+The near overlap of the fitted trends further demonstrates that
+both approaches achieve comparable levels of microstructural
+coordination at equivalent porosity states.
+The relationship between porosity and electrode density, shown
+in Figure 4d, exhibits an almost perfectly linear correlation for
+both approaches, with linear fitting yielding a high coefficient
+of determination (R2  0.999). As voids are progressively elimi￾nated, electrode density increases proportionally, indicating uni￾form packing evolution across both setups. The coalescence of
+the fitted trends indicates that both the plate-based and roller￾based configurations follow an equivalent densification pathway
+when compared at the same porosity level. This consistency con￾firms the physical reliability and numerical robustness of the
+DEM framework. While higher electrode density is generally
+beneficial for improving volumetric energy density, excessive
+densification reduces the remaining pore space, which may hin￾der electrolyte infiltration and ionic transport [23]. Thus, careful
+control of the calendering process is essential to balance density
+and porosity, ensuring both mechanical integrity and favourable
+electrochemical performance.
+3.2 | Elastic Recovery
+As shown in Figure 5, elastic recovery increases during the early
+stages of compaction because moderate compression primarily
+induces elastic deformation within the particle network, allowing
+the structure to rebound when the load is released. As compac￾tion progresses, the growing number of particle contacts and the
+reduction of voids facilitate more elastic deformation of particles,
+which leads to the rising recovery observed up to ~40% compres￾sion for the roller and ~45% for the plate configuration. Beyond
+these compression levels, elastic recovery declines because the
+structure enters a regime where deformation becomes increas￾ingly irreversible. At high densification, particles are tightly
+packed, and the contact network becomes more stable, restricting
+particle rearrangement during unloading. In this regime, perma￾nent particle rearrangement and localised plastic deformation
+dominate the response, reducing the amount of elastic strain that
+can be recovered. As a result, both compaction methods show a
+decrease in elastic recovery at high compression, although the
+difference between the two configurations remains small and
+both ultimately exhibit the same characteristic decline.
+3.3 | Stress Analysis
+Stress evolution during calendering plays a critical role in shaping
+the structural, mechanical, and electrochemical performance of
+NMC electrodes. Unlike scalar descriptors such as porosity or
+CN, which have no directionality, stress analysis incorporates vec￾tor-based contact force networks to capture the anisotropic redis￾tribution of forces within the particle bed. These networks, formed
+as particles compress and rearrange, provide detailed information
+on how stresses develop along different directions, offering deeper
+insight into the mechanics of electrode compaction.
+In the flat-plate simulations shown in Figure 6a, all stress com￾ponents (σxx, σyy, σzz) increase with compression, with the
+through-thickness stress σzz initially dominating due to the uni￾axial nature of the applied load. At intermediate compression lev￾els, the lateral stresses (σxx and σyy) rise and approach the
+magnitude of σzz, reflecting force redistribution as particle rear￾rangements become more constrained. At the highest compac￾tion stages (45–50%), the lateral stresses even surpass σzz,
+indicating that further densification along the z-direction is lim￾ited. At this stage, restricted particle rearrangement in the thick￾ness direction leads to transmission of the applied load through
+interparticle contacts in the lateral directions. This stress diver￾gence highlights the onset of anisotropy, with particle jamming
+and inhomogeneous load transfer restricting further compaction.
+FIGURE 5 | Schematic representation and comparison of elastic recovery behaviour during electrode compaction. (a) Roller-based compaction
+showing the initial (hA), compressed (hB), and recovered (hC) stages. (b) Flat-plate compaction illustrating the corresponding height variations during
+loading and unloading. (c) Specific elastic recovery as a function of compression rate for roller and plate configurations, showing comparable overall
+trends for both methods and a characteristic decline in recovery at high densification.
+8 of 14 Batteries & Supercaps, 2026
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 9]
+In contrast, the roller-based simulations (Figure 6b) display a dis￾tinct stress evolution consistent with the progressive nature of
+rolling deformation. Here, σzz remains the dominant component
+throughout all compression levels, while σxx and σyy increase
+more gradually. The maintenance of σzz as the highest stress
+reflects the localised and continuous application of vertical load
+as the electrode passes beneath the rollers. This directional bias is
+characteristic of industrial calendering, where vertical compres￾sion governs densification but is accompanied by lateral redistri￾bution due to shear and rolling-induced particle accommodation.
+The more balanced growth of lateral stresses in the roller case
+indicates smoother compaction and reduced stress heterogeneity
+compared to the plate approach.
+In summary, these results emphasise that while both models cap￾ture the general trend of increasing stress with densification,
+their stress distributions diverge at high compression. The plate
+model exaggerates stress isotropy and lateral force buildup,
+which can lead to unrealistic predictions of jamming and hetero￾geneity. The roller model, by contrast, preserves σzz dominance
+and reflects the anisotropic but continuous stress environment of
+practical calendering. This distinction is crucial, as the stress ten￾sor directly governs microstructural evolution, influencing parti￾cle rearrangement, CN, and ultimately transport properties.
+3.4 | Tortuosity
+Tortuosity plays a critical role in governing ionic and electronic
+transport within LIB electrodes. It describes the complexity of
+pathways for ionic transport through the porous network and
+electronic conduction through the AM. Figures 7a,b show the
+variation of pore tortuosity and AM tortuosity as a function of
+porosity with both the plate and roller-based approaches.
+Although the roller and plate methods apply compression differ￾ently, both produce almost identical trends, showing that tortu￾osity is controlled mainly by the degree of densification rather
+than by the specific mechanical approach.
+Pore tortuosity increases strongly as porosity decreases, rising
+from τ ~ 1.8 at ε ~ 0.47 to τ ~ 8 at ε ~ 0.19. The dependence of
+tortuosity on porosity can be well described by a modified
+Bruggeman-type relationship expressed as [24],
+τpore =a ε−b (32)
+with fitted constants a = 0.454 and b = 1.742. The exponent b is
+significantly higher than the classical Bruggeman value of 0.5,
+which is only valid for monodispersed spherical packing with
+negligible heterogeneity. Several studies have shown that real
+FIGURE 6 | Normal stress evolution during electrode compaction for (a) flat-plate and (b) roller configurations. In the plate case, lateral stresses
+(σxx, σyy) rise sharply at high compression, indicating jamming and plastic deformation. The roller case maintains σzz dominance with smoother lateral
+stress development, consistent with progressive and localised compaction behaviour.
+FIGURE 7 | Variation of tortuosity with porosity for roller and flat-plate compacted electrodes: (a) pore tortuosity and (b) AM tortuosity.
+Batteries & Supercaps, 2026 9 of 14
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 10]
+battery electrodes exhibit much larger empirical exponents, typi￾cally 1.3 ≤ b ≤ 2.6, due to particle irregularity, anisotropy, binder
+effects, and compression-induced pore constriction [25, 26]. The
+elevated exponent found here is therefore consistent with the
+reported behaviour of real electrode microstructures.
+In contrast to the pore phase, AM tortuosity decreases with den￾sification. At high porosity, limited particle–particle contact leads
+to poorly connected pathways and high tortuosity values τAM ~ 6,
+whereas compression enhances coordination and forms a contin￾uous solid backbone, reducing tortuosity to ~1.5 at low porosity.
+This trend can be described well by the exponential relation
+τAM =τ0 +A expðÞ R0ε (33)
+with fitted parameters y0 = 1.57, A = 0.0092, and R0 = 13.1. Here,
+τ0 represents the minimum tortuosity of a highly percolated solid
+network, while A and R0 describe how quickly tortuosity
+increases when porosity rises.
+These results highlight a fundamental trade-off created by calen￾dering. Increasing compression enhances electronic transport by
+reducing AM tortuosity but simultaneously restricts ionic trans￾port by enriching pore tortuosity. The close agreement between
+the roller and plate data confirms that this trade-off is fundamen￾tally governed by the microstructural state rather than by the
+deformation route. However, careful optimisation of calendering
+parameters is essential to balance ionic and electronic contribu￾tions and achieve optimal electrode performance.
+3.5 | Contact Area Between AM Particles and the
+Current Collector
+To gain a deeper understanding of how AM particles engage with
+the current collector during compression, a focused study was
+conducted using only NMC particles, excluding the CBD, which
+is shown in Figure 8. By focusing on NMC alone, the study aims
+to quantify the extent of their contact with the current collector
+under different levels of compression since this contact area
+directly affects the overall performance of the battery cell.
+Westphal et al. [27] have shown that increasing the interface
+between particles and the current collector significantly enhan￾ces electrical contact and reduces electrical resistance.
+The total contact area (Acc, NMC ) between NMC particles and the
+current collector was calculated as [7]:
+Acc,NMC = ΣAcc,NMC
+Acc
+(34)
+where ΣAcc,NMC is the sum of all particle-current collector contact
+areas, and Acc is the total surface area of the current collector.
+As shown in Figure 9, both the plate and roller calendering con￾figurations exhibit a steady increase in total contact area between
+NMC particles and the current collector with increasing com￾pression rate. This behaviour reflects the progressive enhance￾ment of interfacial bonding and particle rearrangement, which
+improves mechanical integrity and facilitates electron transport
+across particle–particle and particle–collector interfaces. In the
+plate configuration, the contact area increases gradually from
+approximately 53.8% in the uncalendered state to about 70.9%
+at 45% compression, indicating uniform densification under uni￾axial loading. The roller-based configuration follows a compara￾ble trend, reaching a maximum contact area of ~71.3% at 45%
+compression.
+Although both approaches ultimately achieve similar degrees of
+interfacial consolidation, the roller configuration attains these
+values at lower applied pressures, reflecting its greater efficiency
+in promoting contact development through the combined action
+of normal and tangential stresses. This mixed stress state enables
+smoother particle rearrangement and more realistic surface
+accommodation, closely mimicking actual calendering condi￾tions. Importantly, the progressive growth of particle–particle
+and particle-collector contacts forms the structural basis for
+the electronic transport behaviour described in the next section.
+As compression strengthens these interfacial connections, the
+continuity of the solid-phase pathways improves, directly influ￾encing the electrode’s ability to conduct electrons. This
+FIGURE 8 | Representative 3D structure of NMC particles (CBD excluded), illustrating their distribution and direct interfacial contact with the
+current collector.
+10 of 14 Batteries & Supercaps, 2026
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 11]
+relationship between interfacial structure and transport behav￾iour will be further explored in the subsequent conductivity
+analysis.
+3.6 | EEC
+Figure 10a illustrates the variation of EEC with applied pressure
+for electrodes compacted with plate and roller approaches. In
+both cases, conductivity increases steadily with rising pressure,
+improving from ~0.12 S m−1 at low pressures to ~0.35 S m−1 at
+high pressures. This enhancement results from the progressive
+reduction of interparticle voids and the strengthening of contact
+networks among AM particles and between AM and the CBD.
+With increasing compression, particles rearrange to form contin￾uous conductive bridges, while the CBD redistributes along par￾ticle interfaces, lowering contact resistance and promoting
+electron transport through interconnected NMC pathways.
+At low pressures (<150 MPa), both approaches yield comparable
+conductivities because the microstructure is still transitioning
+toward a continuous electronic network. Differences become evi￾dent at intermediate pressures (200–400 MPa), where the roller
+configuration delivers higher conductivity at the same applied
+load. This behaviour reflects its mixed normal–shear loading,
+which promotes earlier particle rearrangement, faster void elim￾ination, and more efficient formation of conductive pathways. In
+contrast, the plate configuration relies mainly on uniaxial vertical
+compression, which restricts lateral particle motion and delays
+the development of well-connected contact networks until higher
+pressures are applied.
+To identify the microstructural factors governing electronic
+transport, the conductivity data were also replotted as a function
+of porosity, which is shown in Figure 10b. Although pressure is
+the external variable applied during calendering, the resulting
+conductivity is governed not by the magnitude of pressure itself
+but by the microstructural changes that it induces, principally the
+reduction of porosity and the strengthening of particle contact
+networks. When expressed in terms of porosity, both datasets fol￾low the same monotonic trend: conductivity increases markedly
+as porosity decreases from ~0.40 to ~0.20. This behaviour aligns
+closely with the structural evolution quantified earlier, including
+higher CN, increased particle–particle and particle–collector con￾tact areas, and reduced AM tortuosity. All of which enhance the
+continuity of electron-transport pathways.
+A close examination of the data reveals that the dependence of
+conductivity on porosity is well described by a simple empirical
+power law,
+σ =σ0ð1−εÞn (35)
+where (1 − ε) represents the solid volume fraction, σ0 is a fitting
+prefactor corresponding to the extrapolated conductivity in the
+limit of vanishing porosity, where the particle network would
+be maximally connected, while n is a dimensionless exponent
+capturing the sensitivity of electronic transport to changes in
+pore volume. The excellent agreement of the data with this rela￾tion confirms that EEC is governed primarily by the degree of
+FIGURE 9 | Contact area between AM particles and the current col￾lector as a function of compression rate for the plate and roller-based
+approaches.
+FIGURE 10 | EEC for electrodes compacted using plate and roller configurations: (a) conductivity as a function of applied pressure, and (b) con￾ductivity as a function of porosity with an empirical power-law fit.
+Batteries & Supercaps, 2026 11 of 14
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 12]
+densification and the resulting microstructural connectivity,
+rather than the deformation mechanism.
+Although the simulations explored a wide pressure range to reveal
+underlying transport trends, it is important to note that practical
+calendering processes typically operate at moderate compression
+levels (around 10%–20%), where a balance between ionic and elec￾tronic transport is maintained without inducing particle fracture
+or excessive pore collapse. The insights gained here therefore pro￾vide valuable mechanistic understanding for optimising calender￾ing conditions in industrial electrode manufacturing.
+4 | Conclusion
+This study presented a comprehensive DEM-based comparison of
+plate and roller calendering approaches to evaluate their influ￾ence on electrode microstructure and transport properties.
+Using identical material parameters and contact models, both
+approaches captured the fundamental densification trends
+observed in electrode compaction, such as reductions in porosity
+and AM tortuosity, and increases in CN, contact area, and elec￾tronic conductivity. However, the roller-based approaches
+achieved comparable structural evolution at significantly lower
+pressures, reflecting their more realistic stress transmission
+and gradual particle rearrangement characteristic of practical
+calendering. Stress analysis further revealed that the roller
+approach promoted smoother lateral stress distribution and
+greater particle accommodation, while the plate approach exhib￾ited higher stress anisotropy and limited rearrangement at high
+compression. These distinctions underline the superior capability
+of the roller-based DEM framework to mimic the mechanical
+environment of industrial calendering. Overall, the findings con￾firm that while the flat-plate model serves as a useful framework
+for fundamental studies, the roller-based DEM approach pro￾vides a more physically representative and scalable framework.
+By accurately capturing stress evolution, contact formation, and
+transport pathways, this work demonstrates that DEM, under
+appropriate scaling, can effectively reproduce the real calender￾ing process and guide the optimisation of battery electrode
+manufacturing under industrially relevant conditions.
+Nomenclature
+A fitting parameter in active-material tortuosity relation, –
+b empirical exponent in pore tortuosity relation, –
+cs lattice sound speed, m s−1
+CN coordination number, –
+D intrinsic diffusion coefficient, m2 s
+−1
+Deff effective diffusion coefficient, m2 s
+−1
+dt simulation time step, s
+Fc contact force at contact point, N
+Fij
+n normal contact force between particles i and j,N
+Fij
+t tangential contact force between particles i and j,N
+Fn,adh adhesive normal force, N
+Fr Froude number, –
+g gravitational acceleration, m s−2
+hA initial electrode thickness, m
+hB electrode thickness at maximum compression, m
+hC Recovered electrode thickness after unloading, m
+i electronic current density, A m−2
+Ii moment of inertia of particle i, kg m2
+Knl loading stiffness in hysteretic contact model, N m−1
+Knu unloading stiffness in hysteretic contact model, N m−1
+Kt tangential stiffness, N m−1
+L electrode thickness, m
+Leff Effective diffusion path length, m
+mi mass of particle i, kg
+R roller radius, m
+Ri Vector from particle centre to contact point, m
+R0 fitting parameter in AM tortuosity relation, –
+rK Tangential stiffness ratio, –
+radh adhesion stiffness fraction, –
+sn normal overlap between particles, m
+V roller translational velocity, m s−1
+Vi Volume of Eulerian bin, m3
+Vp particle volume, m3
+Vs Volume of solid phase, m3
+Velectrode total electrode volume, m3
+vi Linear velocity of particle i,ms−1
+wα lattice weighting factor, –
+Greek Symbols
+Δsn increment of normal overlap, m
+Δsτ increment of tangential displacement, m
+Δx electrode thickness, m
+Δφ applied potential difference, V
+δadh maximum adhesive interaction distance, m
+ε porosity, –
+ε0 initial porosity, –
+εmin minimum achievable porosity, –
+γc compaction resistance parameter, Pa
+λ dimensionless unloading constant, –
+μ friction coefficient, –
+μs static friction coefficient, –
+μd dynamic friction coefficient, –
+σ electronic conductivity, S m−1
+σ0 conductivity prefactor, S m−1
+σe material electronic conductivity, S m−1
+σe, eff effective electronic conductivity, S m−1
+σp stress tensor of particle p, Pa
+σi averaged stress tensor in Eulerian bin, Pa
+τ tortuosity, –
+τAM active-material tortuosity, –
+12 of 14 Batteries & Supercaps, 2026
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 13]
+τpore pore tortuosity, –
+τφ relaxation time in LBM model, s
+τij
+r rolling resistance torque, N m
+φs solid-phase electrical potential, V
+ωi angular velocity of particle i, rad s−1
+Operators
+P summation over interacting particles or contacts, –
+∇ gradient operator, –
+Δ increment or difference, –
+Acknowledgements
+Q.C. would like to acknowledge funding support from UK Research and
+Innovation (UKRI) Engineering and Physical Sciences Research Council
+(EPSRC) via the UK Consortium on Mesoscale Engineering Science
+(UKCOMES) (Grant No. EP/X035875/1).
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Data Availability Statement
+The data that support the findings of this study are available from the
+corresponding author upon reasonable request.
+References
+1. W. Haselrieder, S. Ivanov, D. K. Christen, H. Bockholt, and A. Kwade,
+“Impact of the Calendering Process on the Interfacial Structure and the
+Related Electrochemical Performance of Secondary Lithium-Ion
+Batteries,” ECS Transactions 50 (2013): 59–70.
+2. D. Schmidt, M. Kamlah, and V. Knoblauch, “Highly Densified NCM￾Cathodes for High Energy Li-Ion Batteries: Microstructural Evolution
+during Densification and Its Influence on the Performance of the
+Electrodes,” Journal of Energy Storage 17 (2018): 213–223.
+3. C. Schilcher, C. Meyer, and A. Kwade, “Structural and Electrochemical
+Properties of Calendered Lithium Manganese Oxide Cathodes,” Energy
+Technol 4 (2016): 1604–1610.
+4. C. Meyer, H. Bockholt, W. Haselrieder, and A. Kwade,
+“Characterization of the Calendering Process for Compaction of
+Electrodes for Lithium-Ion Batteries,” Journal of Materials Processing
+Technology 249 (2017): 172–178.
+5. S. J. Tambio, F. Cadiou, E. Maire, N. Besnard, M. Deschamps, and
+B. Lestriez, “The Concept of Effective Porosity in the Discharge Rate
+Performance of High-Density Positive Electrodes for Automotive
+Application,” Journal of the Electrochemical Society 167 (2020): 160509.
+6. C. Sangrós, C. Schilde, and A. Kwade, “Effect of Microstructure on
+Thermal Conduction Within Lithium-Ion Battery Electrodes Using
+Discrete Element Method Simulations,” Energy Technol 4 (2016):
+1611–1619.
+7. C. Sangrós Giménez, B. Finke, C. Schilde, L. Froböse, and A. Kwade,
+“Numerical Simulation of the Behavior of Lithium-Ion Battery Electrodes
+during the Calendaring Process via the Discrete Element Method,”
+Powder Technology 349 (2019): 1–11.
+8. D. Schreiner, J. Lindenblatt, F. J. Günter, and G. Reinhart, ”DEM
+Simulations of the Calendering Process: Parameterization of the
+Electrode Material of Lithium-Ion Batteries,” Procedia CIRP 104
+(2021): 91–97.
+9. D. Schreiner, J. Lindenblatt, R. Daub, and G. Reinhart, “Simulation of
+the Calendering Process of NMC-622 Cathodes for Lithium-Ion
+Batteries,” Energy Technology 11 (2023): 2200442.
+10. A. C. Ngandjong, T. Lombardo, E. N. Primo, et al., “Investigating
+Electrode Calendering and Its Impact on Electrochemical Performance
+by Means of a New Discrete Element Method Model: Towards a
+Digital Twin of Li-Ion Battery Manufacturing,” Journal of Power
+Sources 485 (2021): 229320.
+11. R. Ge, D. J. Cumming, and R. M. Smith, “Discrete Element Method
+(DEM) Analysis of Lithium Ion Battery Electrode Structures from X-Ray
+Tomography-the Effect of Calendering Conditions,” Powder Technology
+403 (2022): 117366.
+12. R. Ge, A. M. Boyce, Y. S. Zhang, P. R. Shearing, D. J. Cumming,
+R. M. Smith, “Discrete Element Method and Electrochemical Modelling
+of Lithium Ion Cathode Structures Characterised by X-Ray Computed
+Tomography,” Chemical Engineering Journal 465 (2023): 142749.
+13. J. Zhang, J. Sun, H. Huang, and Z. Yuan, “Influence of Calendering
+Process on the Structural Mechanics and Heat Transfer Characteristics of
+Lithium-Ion Battery Electrodes via DEM Simulations,” Particuology 85
+(2024): 252–267.
+14. K. Yang, J. Zhao, X. Du, X. Xie, and H. Du, “Microstructure Evolution
+and Mechanical Analysis of Lithium Battery Electrode in Calendering
+Deformation Zone,” Computational Particle Mechanics 11 (2024):
+2791–2801.
+15. M. Sonzogni, J. M. Vanson, Y. Reynier, S. Martinet, K. Ioannidou, and
+F. Radjai, “Discrete Modeling of the Calendering Process for Positive
+Electrodes of Li-Ion Batteries,” Powder Technology 442 (2024): 119891.
+16. P. A. Cundall and O. D. L. Strack, “A Discrete Numerical Model for
+Granular Assemblies,” Geotechnique 29 (1979): 47–65.
+17. O. R. Walton and R. L. Braun, “Viscosity, Granular-temperature, and
+Stress Calculations for Shearing Assemblies of Inelastic, Frictional
+Disks,” Journal of Rheology 30 (1986): 949–980.
+18. J. Zhang, H. Huang, and J. Sun, “Investigation on Mechanical and
+Microstructural Evolution of Lithium-Ion Battery Electrode during the
+Calendering Process,” Powder Technology 409 (2022): 117828.
+19. A. P. Herman, Z. Zhou, J. Gan, and A. Yu, “Scaling up Studies for
+Mixing of Granular Materials in Rotating Drums,” Powder Technology
+403 (2022): 117408.
+20. C. Sangrós Giménez, L. Helmers, C. Schilde, A. Diener, and A. Kwade,
+“Modeling the Electrical Conductive Paths Within All-Solid-State Battery
+Electrodes,” Chemical Engineering & Technology 43 (2020): 819–829.
+21. S. J. Cooper, A. Bertei, P. R. Shearing, J. A. Kilner, and N. P. Brandon,
+“TauFactor: An Open-Source Application for Calculating Tortuosity
+Factors from Tomographic Data,” SoftwareX 5 (2016): 203–210.
+22. C. Meyer, M. Kosfeld, W. Haselrieder, and A. Kwade, “Process
+Modeling of the Electrode Calendering of Lithium-Ion Batteries regard￾ing Variation of Cathode Active Materials and Mass Loadings,” Journal of
+Energy Storage 18 (2018): 371–379.
+23. M. Abdollahifar, H. Cavers, S. Scheffler, A. Diener, M. Lippke, and
+A. Kwade, “Insights into Influencing Electrode Calendering on the
+Battery Performance,” Advanced Energy Materials 13 (2023): 2300973.
+24. L. Holzer, P. Marmet, M. Fingerle, A. Wiegmann, M. Neumann, and
+V. Schmidt, Tortuosity and Microstructure Effects in Porous Media:
+Classical Theories, Empirical Data and Modern Methods (Springer
+International Publishing, 2023).
+25. M. Ebner, D. W. Chung, R. E. García, and V. Wood, “Tortuosity
+Anisotropy in Lithium-Ion Battery Electrodes,” Advanced Energy
+Materials 4 (2014): 1301278.
+26. B. Tjaden, D. J. L. Brett, and P. R. Shearing, “Tortuosity in
+Electrochemical Devices: A Review of Calculation Approaches,”
+International Materials Reviews 63 (2016): 47–67.
+Batteries & Supercaps, 2026 13 of 14
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 14]
+27. B. G. Westphal, N. Mainusch, C. Meyer, et al., “Influence of High
+Intensive Dry Mixing and Calendering on Relative Electrode
+Resistivity Determined via an Advanced Two Point Approach,”
+Journal of Energy Storage 11 (2017): 76–85.
+14 of 14 Batteries & Supercaps, 2026
+ 25666223, 2026, 5, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.70302 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

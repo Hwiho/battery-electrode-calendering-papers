@@ -1,0 +1,2649 @@
+{
+  "schema_version": "rollpress-roadmap-continuation.v1",
+  "prepared_at": "2026-12-01T05:09:57.790996+00:00",
+  "scope": "실제 로컬 로드맵 및 인계 데이터 읽기·출처 대조. 논문 원문 수치 재검증, 외부 구현 실행, 실제 클라우드 접근 검증은 이 하위 작업 범위 밖.",
+  "source_files": {
+    "handoff": {
+      "path": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\CLOUD_HANDOFF.txt",
+      "bytes": 6327,
+      "sha256": "905004bc25ca82ff971ebd4ada63a37f5290a358918a4826a91fb61cebd071f8",
+      "actually_read_in_this_audit": true,
+      "access_location": "local Windows PC",
+      "hash_present_in_original_handoff_manifest": true
+    },
+    "manifest": {
+      "path": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\CLOUD_SOURCE_MANIFEST.json",
+      "bytes": 57270,
+      "sha256": "3fd66d9a0fbe3aa3ee16d608edf0ff6c00ac2089e6cea023ed868c956f0bb4e1",
+      "actually_read_in_this_audit": true,
+      "access_location": "local Windows PC",
+      "hash_present_in_original_handoff_manifest": false
+    },
+    "gp_bo_outline": {
+      "path": "D:\\Codex\\2026-11-24\\new-chat-2\\outputs\\bo-example\\rollpress_gp_bo_roadmap.md",
+      "bytes": 8008,
+      "sha256": "4e1ff14ec1b8174485f926e868283c974306a3fc78b266c9621b345989277d52",
+      "actually_read_in_this_audit": true,
+      "access_location": "local Windows PC",
+      "hash_present_in_original_handoff_manifest": false
+    },
+    "integrated_v3": {
+      "path": "D:\\Codex\\2026-11-26\\dlrj-x20\\work\\review_source\\rollpress_AX\\00_docs\\roadmap\\rollpress_AX_integrated_roadmap_v3.md",
+      "bytes": 39756,
+      "sha256": "2628b37c3ac355ef2d681a2bb083eabdd872cdd8490f8e70bdc9db8096a74f92",
+      "actually_read_in_this_audit": true,
+      "access_location": "local Windows PC",
+      "hash_present_in_original_handoff_manifest": false
+    },
+    "source_agents": {
+      "path": "D:\\Codex\\2026-11-26\\dlrj-x20\\work\\review_source\\rollpress_AX\\AGENTS.md",
+      "bytes": 2537,
+      "sha256": "450b1f026e763fbca9a843e8e044772de5e9f5e72e0987a57f50ee508d450dad",
+      "actually_read_in_this_audit": true,
+      "access_location": "local Windows PC",
+      "hash_present_in_original_handoff_manifest": false
+    },
+    "applications": {
+      "path": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\extraction_kit\\data\\applications.json",
+      "bytes": 191544,
+      "sha256": "6e2735b5c552915c430edcb3fcac8bb15cd0f23ab62f5bb1b7e17be1b1ea994d",
+      "actually_read_in_this_audit": true,
+      "access_location": "local Windows PC",
+      "hash_present_in_original_handoff_manifest": true
+    },
+    "observations": {
+      "path": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\extraction_kit\\data\\observations.json",
+      "bytes": 3162268,
+      "sha256": "dc8c22837c38a74963cc37982950608364e3af8204d5f4b70d514f5f5e3a024a",
+      "actually_read_in_this_audit": true,
+      "access_location": "local Windows PC",
+      "hash_present_in_original_handoff_manifest": true
+    },
+    "github_review": {
+      "path": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\GITHUB_IMPLEMENTATIONS.json",
+      "bytes": 179397,
+      "sha256": "7504357b2bca8b174c7b066d95beea2e781e4815ae69efc885620e95d2d6e0dc",
+      "actually_read_in_this_audit": true,
+      "access_location": "local Windows PC",
+      "hash_present_in_original_handoff_manifest": true
+    }
+  },
+  "handoff_gap": {
+    "roadmap_named_manifest_entries": [],
+    "roadmap_exact_hash_matches": {
+      "gp_bo_outline": false,
+      "integrated_v3": false
+    },
+    "finding": "두 로드맵 원문은 원래 인계 ZIP manifest에서 파일명과 SHA-256 모두 찾지 못함. application의 roadmap_reference 문자열은 원문 포함과 다름.",
+    "limitation": "통합 v3는 2026-11-26 검토용 사본이다. D:\\2027\\rollpress_AX\\00_docs\\roadmap\\rollpress_AX_integrated_roadmap_v3.md 및 해당 프로젝트 AGENTS.md를 정확한 경로로 확인했으나 파일이 없어 최신 프로젝트 원본과 동일성 비교를 하지 못했다."
+  },
+  "version_reconciliation": [
+    {
+      "topic": "목적함수",
+      "older_outline": "치밀화도 최대화와 성능 제약 또는 다목적 정책 미확정",
+      "integrated_v3": "하드 제약·최대화 목적·성능 기준·기록 지표의 4층 구조. 기준 C-rate 부피당 용량을 권장 최대화 목적, 치밀화도는 기록 지표로 둠.",
+      "action": "후속 연결은 구체적인 v3 요구사항을 기준으로 작성하되 실제 G1 목표·가중치 확정 기록은 별도 확인."
+    },
+    {
+      "topic": "진행 수준",
+      "older_outline": "GP/BO/초기 실험 생성기 구현 전이라고 명시",
+      "integrated_v3": "Ax1.3.1 고정·게이트·변환 스크립트 MVP 요구사항 및 패키지 소스 확인 진술 존재",
+      "action": "설계와 구현·현장 검증을 분리한다. 과거 문서만으로 현재 구현 완료나 G0–G7 PASS를 추정하지 않음."
+    },
+    {
+      "topic": "추천 엔진",
+      "older_outline": "GP+BO 일반 구조",
+      "integrated_v3": "Ax1.3.1 고정",
+      "action": "후속 GitHub 조사에서 BayBE가 우선 후보로 등장해도 기존 엔진을 자동 교체하지 않는다. 변경하려면 버전·동작 의존성을 별도 검증."
+    }
+  ],
+  "existing_evidence_status": {
+    "applications": 197,
+    "application_adoption_status": {
+      "proposal_only": 197
+    },
+    "observation_review_status": {
+      "extracted_unreviewed": 665,
+      "pilot_checked": 52,
+      "needs_check": 390
+    },
+    "interpretation": "pilot_checked는 제한적 파일럿 확인 표지다. 논문 전체·보충자료·그림·모든 수치 검증이나 현장 채택을 뜻하지 않는다. 이번 작업은 상태를 승격하지 않았다."
+  },
+  "github_implementation_review": {
+    "count": 22,
+    "checked_on": "2026-12-01",
+    "scope_as_recorded": "공개 GitHub 기능별 선행 구현; 설치/실행 미검증",
+    "explicit_execution_unverified_field_count": 6,
+    "missing_execution_status_field_count": 16,
+    "commit_available_in_normalized_fields": 14,
+    "interpretation": "상위 scope와 handoff가 전체 설치/실행 미검증을 명시한다. 16개 누락 상태를 실행 성공으로 해석하지 않는다. 버전 고정이 가능한 commit 필드는 14/22개. 이는 외부 URL 재접속 확인 결과가 아니다.",
+    "records": [
+      {
+        "repo": "emdgroup/baybe",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "우선 검토",
+        "commit": "2ea88ddc0447322b8a0219aca127666886529a4c",
+        "commit_field": "default_branch_commit",
+        "execution_validation_field": "실행 검증 미수행",
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "Apache-2.0",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "meta/Ax",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "우선 검토",
+        "commit": "a86d5b039ae3e31631815e02b0cee454e0b3dc6f",
+        "commit_field": "default_branch_commit",
+        "execution_validation_field": "실행 검증 미수행",
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "MIT",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "evenrose/LIBAD",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "높음: 영상 결함의 비교 기준",
+        "commit": "8f98f2ebde63cd45660e58d6413f5ccd638966f4",
+        "commit_field": "commit_sha",
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "코드 BSD-3-Clause; 별도 데이터 CC BY 4.0, Hugging Face 로그인 및 이용조건 동의 필요",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "NatLabRockies/MATBOX_Microstructure_analysis_toolbox",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "높음: 단면/CT 정량화 구성 요소",
+        "commit": "a45bd9625b99d86ffd83ab9047844b41c8ef409c",
+        "commit_field": "commit_sha",
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "License.txt의 BSD 형태 2개 조건; GitHub 자동 식별은 NOASSERTION. 동봉된 외부 코드 라이선스 별도",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "TRI-AMDD/beep",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "높음: 기존 배터리 데이터 처리 기반",
+        "commit": "f2b984e4bbf54554d9514c1defc81d09ac2a3dee",
+        "commit_field": "commit_sha",
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "Apache-2.0",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "ImperialCollegeLondon/PyProBE",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "높음: 실험실용 셀 결과 관리 대안",
+        "commit": "755bb00aa883f3b0cbaf3c225a975701fdcb08ca",
+        "commit_field": "commit_sha",
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "BSD-3-Clause",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "BIG-MAP/FINALES2",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "운영 구조 참고",
+        "commit": "a100bb63f92e4674cfd2221b8c6c142ad50cccbc",
+        "commit_field": "default_branch_commit",
+        "execution_validation_field": "실행 검증 미수행",
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "MIT",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "BIG-MAP/F2Opt",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "운영 구조 참고",
+        "commit": "c449a4b2dcf6c02ac092e93737ffaaafe2472f5a",
+        "commit_field": "default_branch_commit",
+        "execution_validation_field": "실행 검증 미수행",
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "MIT",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "ravinsingh166/Manufacturing-Model-Codes",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "우선 검토 · 원본 대신 공개 보존본",
+        "commit": null,
+        "commit_field": null,
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "README: CC BY-NC-SA 4.0; GitHub API: Other/NOASSERTION; 비상업 조건을 재사용 검토 시 확인",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "MarcDuquesnoy/Battery_Combining_In_Silico",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "우선 검토 · 보유 논문의 원저자 코드",
+        "commit": null,
+        "commit_field": null,
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "README: CC BY-NC-SA 4.0; GitHub API license:null; 명시적 비상업 라이선스 안내 존재",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "MarcDuquesnoy/Battery_Combining_Learning",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "우선 검토 · 보유 논문의 원저자 코드",
+        "commit": null,
+        "commit_field": null,
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "충돌: 루트 CC BY-NC-SA 4.0 / 하위 README GPL3; API license:null. 재사용 범위 확정 필요.",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "pybamm-team/PyBaMM",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "중간: 측정 데이터 확보 후 물리 보조 모델",
+        "commit": "70e45a95a7339002a57e625bf2a9d84d131df6f3",
+        "commit_field": "commit_sha",
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "BSD-3-Clause",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "ShuHuang/batterydataextractor",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "추출 비교 기준",
+        "commit": null,
+        "commit_field": null,
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "MIT",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "Future-House/paper-qa",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "문헌 검색 보조",
+        "commit": null,
+        "commit_field": null,
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "Apache-2.0",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "Heet0910/LFP-DEM-Calendering",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "조건부 참고 · 학부 논문용 연구 코드",
+        "commit": null,
+        "commit_field": null,
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "축약된 MIT 제목의 허용 문구만 확인; API Other/NOASSERTION",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "ARTISTIC-ERC/electrode-heterogeneity",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "인접 참고",
+        "commit": null,
+        "commit_field": null,
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "README CC BY-NC-SA4.0; API license:null",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "jpfolch/MFBoom",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "연구 방법 참고",
+        "commit": "6d32a8027a4cbcdb308c28ebcf89397f8f55b58d",
+        "commit_field": "default_branch_commit",
+        "execution_validation_field": "실행 검증 미수행",
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "BSD-3-Clause",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "pchliu/BatteryBO",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "제한적 연구 참고",
+        "commit": "a608df687c72e4efee7ac74a89b2a9b8a25d56e6",
+        "commit_field": "default_branch_commit",
+        "execution_validation_field": "실행 검증 미수행",
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "MIT",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "alfauzan003/mini-mes",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "조건부: 화면·데이터 모델 참고",
+        "commit": "242f294e3a840999870780300799117e4a618cf1",
+        "commit_field": "commit_sha",
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "MIT",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "vigsam-coder/CoatingVision",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "조건부: 라이선스와 데이터 확보 후 검토",
+        "commit": "19d857658207491c5711625017c0db9a14233965",
+        "commit_field": "commit_sha",
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "저장소에 LICENSE 파일 및 pyproject 라이선스 선언을 확인하지 못함; 공개 접근만으로 재사용 허가를 추정하지 않음",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "EdDarnbrough/DEBEN-and-ThorCam",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "조건부: 보유 논문 P030의 직접 연결 코드",
+        "commit": "d412aad5fb61189438867aa5533db65c5deadb7b",
+        "commit_field": "commit_sha",
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "LICENSE 파일을 확인하지 못함; 코드 재사용 허가 확인 필요",
+        "not_rechecked_online_in_this_audit": true
+      },
+      {
+        "repo": "ARTISTIC-ERC/BatteriesMining",
+        "prior_review_checked_on": "2026-12-01",
+        "priority": "항목 정의 참고",
+        "commit": null,
+        "commit_field": null,
+        "execution_validation_field": null,
+        "overall_interpretation": "prior source review; no execution validation established",
+        "license_as_previously_recorded": "CC BY-NC-SA 4.0",
+        "not_rechecked_online_in_this_audit": true
+      }
+    ]
+  },
+  "mapping": [
+    {
+      "id": "RP-01",
+      "area": "공정 변수",
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_sections": [
+        "1.1 대상 공정",
+        "2. 핵심 운영 규칙",
+        "4.2 AX-1 데이터 구조",
+        "8. 잠재적 문제점 및 리스크 메모"
+      ],
+      "requirement": "설정 갭을 주요 조작변수로 두고 실제 갭, DS/OS 하중, 투입 두께·로딩, 롤 온도·속도·장력·토크·노점, MD/TD 위치는 역할을 구분해 기록한다. 양극과 음극 캠페인의 판정은 분리한다.",
+      "application_ids": [
+        "P002-A01",
+        "P003-A02",
+        "P005-A04"
+      ],
+      "next_evidence_task": "하중·선하중·접촉압·유압의 정의와 분모를 원문 표/식과 대조하고 힘 제어 연구와 설정 갭 제어 연구를 별도 분류한다. 장비 강성 보정은 자체 동일 조건 반복 데이터와 연결한다.",
+      "output": "역할·단위·제어모드·장비·분모·근거 ID가 붙은 공정 변수 사전 초안",
+      "local_input_needed": "PLC 신호·단위·주기·설정 갭 분해능·제어가능 범위 및 원시 로그",
+      "classification": "continuation_proposal_based_on_existing_roadmap_and_unadopted_applications",
+      "roadmap_source": "integrated_v3",
+      "roadmap_section_lines": {
+        "1.1 대상 공정": 24,
+        "2. 핵심 운영 규칙": 44,
+        "4.2 AX-1 데이터 구조": 164,
+        "8. 잠재적 문제점 및 리스크 메모": 269
+      },
+      "evidence_links": [
+        {
+          "application_id": "P002-A01",
+          "paper_id": "P002",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "데이터 사전에 힘(N), 선하중(N/mm), 접촉압력(MPa), 유압(bar)을 별도 필드로 두고 코팅 폭과 힘 환산 경로를 저장한다. 선하중을 접촉압력으로 바꾸려면 별도의 접촉길이 또는 접촉모델이 필요하며 이 식만으로 변환하지 않는다.",
+          "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+          "observations": [
+            {
+              "observation_id": "P002-E01",
+              "field_id": "line_load",
+              "review_status": "pilot_checked",
+              "pdf_page": 9,
+              "figure_table": "본문 qL = FN/wC"
+            }
+          ]
+        },
+        {
+          "application_id": "P003-A02",
+          "paper_id": "P003",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "힘을 조정하는 실험으로 분류하고 고정 갭 실험으로 해석하지 않는다. 목표값 100 kN과 실측 약 120 kN을 별도 열에 보관하며, 온도·속도·장력의 효과를 이 실험에서 검증한 것으로 간주하지 않는다.",
+          "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+          "observations": [
+            {
+              "observation_id": "P003-E02",
+              "field_id": "control_mode",
+              "review_status": "pilot_checked",
+              "pdf_page": 4,
+              "figure_table": ""
+            }
+          ]
+        },
+        {
+          "application_id": "P005-A04",
+          "paper_id": "P005",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "문헌의 기울기를 자사 설비에 그대로 이식하지 않고 장비·정비 상태별 하중–갭 보정을 측정한다. 코팅 폭이 달라지면 하중 분포와 휨도 함께 검토한다.",
+          "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+          "observations": [
+            {
+              "observation_id": "P005-E04",
+              "field_id": "machine_compliance",
+              "review_status": "pilot_checked",
+              "pdf_page": 4,
+              "figure_table": "Figure 3(PDF p5) 및 PDF p3–4 본문"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RP-02",
+      "area": "공정 변수",
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_sections": [
+        "2. 핵심 운영 규칙",
+        "6. 게이트별 필수 결정 사항"
+      ],
+      "requirement": "고정 조건도 수치로 보존하고 새로운 X는 발견 시점과 실제 변경 시점을 분리해 기록한 뒤 캠페인 버전을 갱신한다. 미기록 과거 값은 보간해 채우지 않는다.",
+      "application_ids": [
+        "P017-AS001",
+        "P017-AS003",
+        "P138-AD009"
+      ],
+      "next_evidence_task": "직접 성형·라미네이션·후가압·셀 조립·운전 구속압을 공정 단계별로 분해하고 패스 순서·압출 이력·노출·보관 정보를 연결한다. P017의 조건군 교란과 Si-Gr+SE로의 전이 한계를 재검토한다.",
+      "output": "공정 단계/패스 이력과 고정 조건·공변량 변경 기록 초안",
+      "local_input_needed": "실제 제조 순서, 양·음극 조성·lot, 후가압·조립 절차",
+      "classification": "continuation_proposal_based_on_existing_roadmap_and_unadopted_applications",
+      "roadmap_source": "integrated_v3",
+      "roadmap_section_lines": {
+        "2. 핵심 운영 규칙": 44,
+        "6. 게이트별 필수 결정 사항": 237
+      },
+      "evidence_links": [
+        {
+          "application_id": "P017-AS001",
+          "paper_id": "P017",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "성형 선하중, 라미네이션 선하중, cathode 후가압, separator 후가압, stack 압축, 운전 구속압을 독립 항목으로 저장한다.",
+          "transfer_limit": "온도 변경 시 스크루 속도도 달라져 온도 단독 인과 효과가 아니다. 건식 PTFE 0.5%와 습식 PIB 4%의 차이, 용매 노출과 조립·후가압이 함께 결과에 기여한다. force-mode 성형의 선하중 최적값은 set-gap 제어 설비의 최적 갭이 아니다. 장기 cycling은 후속 연구로 남아 있다. 수명 최적 조건이라고 해석할 수 없다. 본문의 습식 1 C 비교값은 문단별 39와 34 mAh/gNCM이 나타나므로 패널·군별 출처를 유지해야 한다.",
+          "observations": [
+            {
+              "observation_id": "P017-D001",
+              "field_id": "composition_fractions",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D002",
+              "field_id": "baseline_controls",
+              "review_status": "needs_check",
+              "pdf_page": 2,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D003",
+              "field_id": "factor_levels",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Table1"
+            },
+            {
+              "observation_id": "P017-D004",
+              "field_id": "fibrillation_history",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D005",
+              "field_id": "confounding",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D006",
+              "field_id": "control_mode",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D007",
+              "field_id": "pass_sequence",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D008",
+              "field_id": "exposure_time",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D009",
+              "field_id": "transition_state",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": "Figure1g–i"
+            },
+            {
+              "observation_id": "P017-D010",
+              "field_id": "measurement_uncertainty",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D011",
+              "field_id": "microscopy_preparation",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Figure2"
+            },
+            {
+              "observation_id": "P017-D012",
+              "field_id": "ionic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Figure5"
+            },
+            {
+              "observation_id": "P017-D013",
+              "field_id": "electronic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Figure4"
+            },
+            {
+              "observation_id": "P017-D014",
+              "field_id": "se_degradation",
+              "review_status": "needs_check",
+              "pdf_page": 9,
+              "figure_table": "Figure6"
+            },
+            {
+              "observation_id": "P017-D015",
+              "field_id": "rate_test",
+              "review_status": "needs_check",
+              "pdf_page": 12,
+              "figure_table": "Figure7h"
+            },
+            {
+              "observation_id": "P017-D016",
+              "field_id": "negative_results",
+              "review_status": "needs_check",
+              "pdf_page": 11,
+              "figure_table": "Figure7g"
+            },
+            {
+              "observation_id": "P017-D017",
+              "field_id": "negative_results",
+              "review_status": "needs_check",
+              "pdf_page": 12,
+              "figure_table": "Figure7i"
+            },
+            {
+              "observation_id": "P017-D018",
+              "field_id": "post_press",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D019",
+              "field_id": "stack_pressure",
+              "review_status": "needs_check",
+              "pdf_page": 14,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D020",
+              "field_id": "impedance_model",
+              "review_status": "needs_check",
+              "pdf_page": 14,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D021",
+              "field_id": "solid_electrolyte",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D022",
+              "field_id": "author_limitations",
+              "review_status": "needs_check",
+              "pdf_page": 12,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P017-AS003",
+          "paper_id": "P017",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "압출 이력, 노점, 고온 노출 시간, 보관 시간을 우선 공변량에 추가한다. 온도를 새 X로 확대할 때 균일성 개선과 SE 열화를 동시에 검증한다.",
+          "transfer_limit": "온도 변경 시 스크루 속도도 달라져 온도 단독 인과 효과가 아니다. 건식 PTFE 0.5%와 습식 PIB 4%의 차이, 용매 노출과 조립·후가압이 함께 결과에 기여한다. force-mode 성형의 선하중 최적값은 set-gap 제어 설비의 최적 갭이 아니다. 장기 cycling은 후속 연구로 남아 있다. 수명 최적 조건이라고 해석할 수 없다. 본문의 습식 1 C 비교값은 문단별 39와 34 mAh/gNCM이 나타나므로 패널·군별 출처를 유지해야 한다.",
+          "observations": [
+            {
+              "observation_id": "P017-D001",
+              "field_id": "composition_fractions",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D002",
+              "field_id": "baseline_controls",
+              "review_status": "needs_check",
+              "pdf_page": 2,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D003",
+              "field_id": "factor_levels",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Table1"
+            },
+            {
+              "observation_id": "P017-D004",
+              "field_id": "fibrillation_history",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D005",
+              "field_id": "confounding",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D006",
+              "field_id": "control_mode",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D007",
+              "field_id": "pass_sequence",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D008",
+              "field_id": "exposure_time",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D009",
+              "field_id": "transition_state",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": "Figure1g–i"
+            },
+            {
+              "observation_id": "P017-D010",
+              "field_id": "measurement_uncertainty",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D011",
+              "field_id": "microscopy_preparation",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Figure2"
+            },
+            {
+              "observation_id": "P017-D012",
+              "field_id": "ionic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Figure5"
+            },
+            {
+              "observation_id": "P017-D013",
+              "field_id": "electronic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Figure4"
+            },
+            {
+              "observation_id": "P017-D014",
+              "field_id": "se_degradation",
+              "review_status": "needs_check",
+              "pdf_page": 9,
+              "figure_table": "Figure6"
+            },
+            {
+              "observation_id": "P017-D015",
+              "field_id": "rate_test",
+              "review_status": "needs_check",
+              "pdf_page": 12,
+              "figure_table": "Figure7h"
+            },
+            {
+              "observation_id": "P017-D016",
+              "field_id": "negative_results",
+              "review_status": "needs_check",
+              "pdf_page": 11,
+              "figure_table": "Figure7g"
+            },
+            {
+              "observation_id": "P017-D017",
+              "field_id": "negative_results",
+              "review_status": "needs_check",
+              "pdf_page": 12,
+              "figure_table": "Figure7i"
+            },
+            {
+              "observation_id": "P017-D018",
+              "field_id": "post_press",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D019",
+              "field_id": "stack_pressure",
+              "review_status": "needs_check",
+              "pdf_page": 14,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D020",
+              "field_id": "impedance_model",
+              "review_status": "needs_check",
+              "pdf_page": 14,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D021",
+              "field_id": "solid_electrolyte",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P017-D022",
+              "field_id": "author_limitations",
+              "review_status": "needs_check",
+              "pdf_page": 12,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P138-AD009",
+          "paper_id": "P138",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "젖은 SE층 도공·건조 이력과 압밀 이력을 계보로 연결한다.",
+          "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+          "observations": [
+            {
+              "observation_id": "P138-D009",
+              "field_id": "coating_drying",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RP-03",
+      "area": "측정 항목",
+      "gates": [
+        "G0",
+        "G2"
+      ],
+      "roadmap_sections": [
+        "2. 핵심 운영 규칙",
+        "4.2 AX-1 데이터 구조",
+        "8. 잠재적 문제점 및 리스크 메모"
+      ],
+      "requirement": "압연·두께측정·조립 시각과 체류 시간을 기록하고 공정 응답 SOP를 G0 전에 동결한다. 스프링백과 동일 갭 두께 편차를 사전 진단한다.",
+      "application_ids": [
+        "P001-AD003",
+        "P022-AR024",
+        "P022-AS003",
+        "P002-A05"
+      ],
+      "next_evidence_task": "스프링백 식의 초기/최대압축/회복 두께와 분모·측정 시점을 그림/식으로 확인한다. 두께 분포의 MD/TD 표본설계를 자체 시편 설계와 구별한다.",
+      "output": "두께·스프링백·연신율·두께 균일도 측정 정의표 및 측정시점 계획",
+      "local_input_needed": "두께 계측기·측정력·분해능·반복 측정·검사자·Gage R&R 및 예비 회복 시간 데이터",
+      "classification": "continuation_proposal_based_on_existing_roadmap_and_unadopted_applications",
+      "roadmap_source": "integrated_v3",
+      "roadmap_section_lines": {
+        "2. 핵심 운영 규칙": 44,
+        "4.2 AX-1 데이터 구조": 164,
+        "8. 잠재적 문제점 및 리스크 메모": 269
+      },
+      "evidence_links": [
+        {
+          "application_id": "P001-AD003",
+          "paper_id": "P001",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "실제 gap, 출구 두께, 정해진 시간 후 두께를 서로 다른 필드로 기록한다.",
+          "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+          "observations": [
+            {
+              "observation_id": "P001-D003",
+              "field_id": "springback_definition",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P022-AR024",
+          "paper_id": "P022",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "우리 적용 제안: AX-1/AX-4, G0/P1에서 초기·최대압축·회복 두께와 측정 시점을 저장하고 분모가 다른 회복률을 혼합하지 않는다.",
+          "transfer_limit": "원문 용어는 specific elastic recovery이다. 압축두께나 감육량을 분모로 한 다른 스프링백 지표와 혼용하지 않음. 식 이미지 미검증.",
+          "observations": [
+            {
+              "observation_id": "P022-R024",
+              "field_id": "springback_definition",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Equation19"
+            }
+          ]
+        },
+        {
+          "application_id": "P022-AS003",
+          "paper_id": "P022",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "스프링백 식·분모·측정 시점을 변수 사전에 강제한다.",
+          "transfer_limit": "SE상·CAM-SE 계면·PTFE 섬유화·화학 열화가 없다. 구형 입자와 접촉 모델 보정 결과이며 실제 입자 파괴의 상세 검증이나 직접 셀 성능 평가가 없다. 접촉면적 분석은 CBD를 제외한 별도 모델이다. 평판과 롤 검증에 서로 다른 문헌 자료를 쓰며 자체 독립 제조 회차의 예측 오차 검증이 아니다. Fr 불일치는 분석자의 원문 수치 재계산 결과로, 논문 자체가 이를 오류라고 인정한 것은 아니다.",
+          "observations": [
+            {
+              "observation_id": "P022-D001",
+              "field_id": "composition_fractions",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D002",
+              "field_id": "model_family",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D003",
+              "field_id": "boundary_conditions",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D004",
+              "field_id": "boundary_conditions",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D005",
+              "field_id": "scale_transfer",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D006",
+              "field_id": "split_validation",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": "Figure2"
+            },
+            {
+              "observation_id": "P022-D007",
+              "field_id": "contact_pressure",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D008",
+              "field_id": "model_parameters",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D009",
+              "field_id": "springback_definition",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Eq19"
+            },
+            {
+              "observation_id": "P022-D010",
+              "field_id": "springback_result",
+              "review_status": "needs_check",
+              "pdf_page": 8,
+              "figure_table": "Figure5"
+            },
+            {
+              "observation_id": "P022-D011",
+              "field_id": "pore_size_tortuosity",
+              "review_status": "needs_check",
+              "pdf_page": 9,
+              "figure_table": "Eq32"
+            },
+            {
+              "observation_id": "P022-D012",
+              "field_id": "electronic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 11,
+              "figure_table": "Eq35"
+            },
+            {
+              "observation_id": "P022-D013",
+              "field_id": "collector_indentation",
+              "review_status": "needs_check",
+              "pdf_page": 10,
+              "figure_table": "Figure8/9"
+            },
+            {
+              "observation_id": "P022-D014",
+              "field_id": "author_limitations",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D015",
+              "field_id": "model_domain",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P002-A05",
+          "paper_id": "P002",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "오프라인 두께 라벨에 MD·TD 좌표를 남기고 평균뿐 아니라 폭 방향·길이 방향 분포를 분리한다. 20×3 배열은 이 논문의 표본설계로 자체 시편 길이와 결함 규모에 맞게 검증한다.",
+          "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+          "observations": [
+            {
+              "observation_id": "P002-E05",
+              "field_id": "thickness_uniformity",
+              "review_status": "pilot_checked",
+              "pdf_page": 10,
+              "figure_table": "본문"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RP-04",
+      "area": "측정 항목",
+      "gates": [
+        "G0",
+        "G1",
+        "G4"
+      ],
+      "roadmap_sections": [
+        "2. 핵심 운영 규칙",
+        "4.3 AX-2 이미지 정량화",
+        "4.4 AX-3 조기 성능 예측"
+      ],
+      "requirement": "육안 결함을 하드 제약과 연결하고 SEM은 선별 촬영 및 보관 시편 계보로 관리한다. 셀 SOP에는 구속압·셀 형식·노점·화성·율특성·DCIR 조건을 보존하며 예측값으로 실측값을 대체하지 않는다.",
+      "application_ids": [
+        "P017-AR059",
+        "P017-AR072",
+        "P138-AD017",
+        "P138-AS001"
+      ],
+      "next_evidence_task": "운전 구속압과 각 계측 구속압, 이미지 시편 준비/후가압/SOC/노출 상태를 원문·SI에서 확인한다. 기준 C-rate·비용량·부피당 용량·유지율의 분모와 기준 사이클을 명시한다.",
+      "output": "셀·이미지 SOP 메타데이터 및 정규화 기준표",
+      "local_input_needed": "실제 셀 raw, 구속압 설정/측정, 화성·DCIR 조건, 이미지 원본·배율·스케일바",
+      "classification": "continuation_proposal_based_on_existing_roadmap_and_unadopted_applications",
+      "roadmap_source": "integrated_v3",
+      "roadmap_section_lines": {
+        "2. 핵심 운영 규칙": 44,
+        "4.3 AX-2 이미지 정량화": 177,
+        "4.4 AX-3 조기 성능 예측": 186
+      },
+      "evidence_links": [
+        {
+          "application_id": "P017-AR059",
+          "paper_id": "P017",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "우리 적용 제안: AX-3, G4에서 운전 구속압과 측정 구속압을 별도 조건으로 저장한다.",
+          "transfer_limit": "본문에 명시된 내용만 전사한 부분 추출 초안. 표·그림 이미지와 SI 미검토; 로컬 PDF 미확보.",
+          "observations": [
+            {
+              "observation_id": "P017-R059",
+              "field_id": "stack_pressure",
+              "review_status": "needs_check",
+              "pdf_page": 14,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P017-AR072",
+          "paper_id": "P017",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "우리 적용 제안: AX-3, G4에서 운전 구속압과 측정 구속압을 별도 조건으로 저장한다.",
+          "transfer_limit": "예비 12MPa의 접촉 오차를 줄이기 위해 올렸다. 이온전도·셀시험의 12MPa와 분리.",
+          "observations": [
+            {
+              "observation_id": "P017-R072",
+              "field_id": "stack_pressure",
+              "review_status": "needs_check",
+              "pdf_page": 14,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P138-AD017",
+          "paper_id": "P138",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "이미지 라벨에 단면 가공·공기 노출·평가 SOC를 첨부하여 준비 손상과 공정 결함을 구분한다.",
+          "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+          "observations": [
+            {
+              "observation_id": "P138-D017",
+              "field_id": "microscopy_preparation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P138-AS001",
+          "paper_id": "P138",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "화성온도·SOC·구속압·셀형식의 효과를 공정 응답과 분리하고 이미지 촬영 시점/준비 방법을 고정한다.",
+          "transfer_limit": "롤프레스 인자 연구가 아니라 셀 온도·formation 연구이다. Ag–C 무음극 결과를 Si-Gr+SE 직접 결과로 취급하지 않는다. SI 미확보로 반복수·추가 압력 시험 원자료의 전수 검증은 남아 있다.",
+          "observations": [
+            {
+              "observation_id": "P138-D001",
+              "field_id": "cell_architecture",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D002",
+              "field_id": "formation_protocol",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 7,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D003",
+              "field_id": "specific_capacity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 7,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D004",
+              "field_id": "specific_capacity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 7,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D005",
+              "field_id": "cycle_life",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 6,
+              "figure_table": "Figure 4f / caption"
+            },
+            {
+              "observation_id": "P138-D006",
+              "field_id": "stack_pressure",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D007",
+              "field_id": "post_press",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D008",
+              "field_id": "post_press",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D009",
+              "field_id": "coating_drying",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D010",
+              "field_id": "binder_identity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D011",
+              "field_id": "particle_size",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D012",
+              "field_id": "post_thickness",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D013",
+              "field_id": "composition_fractions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D014",
+              "field_id": "areal_capacity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D015",
+              "field_id": "storage_atmosphere",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D016",
+              "field_id": "rate_test",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D017",
+              "field_id": "microscopy_preparation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D018",
+              "field_id": "crack_delamination",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D019",
+              "field_id": "negative_results",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 8,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D020",
+              "field_id": "model_domain",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 8,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D021",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P138-D022",
+              "field_id": "supplement_availability",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 11,
+              "figure_table": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RP-05",
+      "area": "데이터 구조",
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_sections": [
+        "2. 핵심 운영 규칙",
+        "4.2 AX-1 데이터 구조"
+      ],
+      "requirement": "원자료 불변, 변수 행 저장, 단위·정규화·방법 버전·설정/실측/예측 분리, 부모-자식 시편 계보, MD/TD 위치, 상태 5종·결측 사유 5종·품질 플래그를 저장한다.",
+      "application_ids": [
+        "P002-A01",
+        "P017-AR055",
+        "P138-AD009",
+        "P138-AD015",
+        "P065-AS001"
+      ],
+      "next_evidence_task": "paper/source/evidence/material/condition/process_stage를 실제 campaign/batch/press segment/sample/cell/measurement 계보와 연결하는 변환표를 설계한다. 문헌 review_status와 현장 결측·실패 상태는 별도 열로 유지한다.",
+      "output": "문헌 근거와 현장 데이터의 연결 스키마 및 변환 규칙",
+      "local_input_needed": "시편 ID 규칙·PLC와 절단 위치 연결·셀 채널과 시편 연결·실제 누락/실패 예제",
+      "classification": "continuation_proposal_based_on_existing_roadmap_and_unadopted_applications",
+      "roadmap_source": "integrated_v3",
+      "roadmap_section_lines": {
+        "2. 핵심 운영 규칙": 44,
+        "4.2 AX-1 데이터 구조": 164
+      },
+      "evidence_links": [
+        {
+          "application_id": "P002-A01",
+          "paper_id": "P002",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "데이터 사전에 힘(N), 선하중(N/mm), 접촉압력(MPa), 유압(bar)을 별도 필드로 두고 코팅 폭과 힘 환산 경로를 저장한다. 선하중을 접촉압력으로 바꾸려면 별도의 접촉길이 또는 접촉모델이 필요하며 이 식만으로 변환하지 않는다.",
+          "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+          "observations": [
+            {
+              "observation_id": "P002-E01",
+              "field_id": "line_load",
+              "review_status": "pilot_checked",
+              "pdf_page": 9,
+              "figure_table": "본문 qL = FN/wC"
+            }
+          ]
+        },
+        {
+          "application_id": "P017-AR055",
+          "paper_id": "P017",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "우리 적용 제안: AX-1/AX-3, G0/G4에서 후속 일축 성형의 압력·시간·접촉면적·시편상태를 롤 조건과 분리해 성능 라벨 계보에 연결한다.",
+          "transfer_limit": "롤프레스 이후의 별도 일축 가압이다. 셀 성능을 롤 조건 단독 효과로 학습하면 교란된다.",
+          "observations": [
+            {
+              "observation_id": "P017-R055",
+              "field_id": "post_press",
+              "review_status": "needs_check",
+              "pdf_page": 13,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P138-AD009",
+          "paper_id": "P138",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "젖은 SE층 도공·건조 이력과 압밀 이력을 계보로 연결한다.",
+          "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+          "observations": [
+            {
+              "observation_id": "P138-D009",
+              "field_id": "coating_drying",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P138-AD015",
+          "paper_id": "P138",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "제조·보관·측정 환경 및 노출 시간을 시편 ID와 연결한다.",
+          "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+          "observations": [
+            {
+              "observation_id": "P138-D015",
+              "field_id": "storage_atmosphere",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 9,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P065-AS001",
+          "paper_id": "P065",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "실측·시뮬레이션·문헌 데이터를 분리 저장하고 실제 제조 조건 수와 합성 반복 수를 따로 집계한다.",
+          "transfer_limit": "무작위 합성 데이터 검증이며 독립 제조 회차·새 설비 검증이 아니다. CBD 내부 공극·입자 파괴·실제 변형 경로를 충분히 모델링하지 않는다. 40–50% 초기 공극, 93–96% AM, 20–170 MPa의 액계 NMC111 범위이다.",
+          "observations": [
+            {
+              "observation_id": "P065-D001",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D002",
+              "field_id": "model_family",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Figs1–2"
+            },
+            {
+              "observation_id": "P065-D003",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D004",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D005",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D006",
+              "field_id": "prediction_error",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D007",
+              "field_id": "model_domain",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D008",
+              "field_id": "boundary_conditions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D009",
+              "field_id": "roll_temperature",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D010",
+              "field_id": "coating_drying",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D011",
+              "field_id": "pore_size_tortuosity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D012",
+              "field_id": "electronic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Fig4"
+            },
+            {
+              "observation_id": "P065-D013",
+              "field_id": "ionic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Eq1"
+            },
+            {
+              "observation_id": "P065-D014",
+              "field_id": "author_limitations",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Fig5"
+            },
+            {
+              "observation_id": "P065-D015",
+              "field_id": "unmapped_finding",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Figs6–7"
+            },
+            {
+              "observation_id": "P065-D016",
+              "field_id": "optimization_definition",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Fig8"
+            },
+            {
+              "observation_id": "P065-D017",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 8,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D018",
+              "field_id": "supplement_availability",
+              "review_status": "needs_check",
+              "pdf_page": 9,
+              "figure_table": "AppendixA–B"
+            },
+            {
+              "observation_id": "P065-D019",
+              "field_id": "throughput_setup",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RP-06",
+      "area": "데이터 구조",
+      "gates": [
+        "G1",
+        "G4",
+        "G5"
+      ],
+      "roadmap_sections": [
+        "2. 핵심 운영 규칙",
+        "4.2 AX-1 데이터 구조"
+      ],
+      "requirement": "DB → 버전 스냅샷 → Ax 1.3.1 변환을 검증하고 라운드별 코드·패키지·시드·예측 근거를 저장한다. 공정 실패와 셀 조립·측정 실패는 Ax 매핑에서 구별한다.",
+      "application_ids": [
+        "P065-AS001"
+      ],
+      "next_evidence_task": "문헌·실측·합성 데이터를 명시적으로 분리하고 상태별 변환 계약을 문서화한다. 기존 v3가 보고하는 Ax1.3.1 소스 동작을 고정 버전에서 다시 실행 검증한다.",
+      "output": "상태 변환 계약·스냅샷 메타데이터·재현 기록 항목",
+      "local_input_needed": "운영용 DB 샘플과 Ax 고정 버전 환경; 현 작업에서 외부 구현 실행은 하지 않음",
+      "classification": "continuation_proposal_based_on_existing_roadmap_and_unadopted_applications",
+      "roadmap_source": "integrated_v3",
+      "roadmap_section_lines": {
+        "2. 핵심 운영 규칙": 44,
+        "4.2 AX-1 데이터 구조": 164
+      },
+      "evidence_links": [
+        {
+          "application_id": "P065-AS001",
+          "paper_id": "P065",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "실측·시뮬레이션·문헌 데이터를 분리 저장하고 실제 제조 조건 수와 합성 반복 수를 따로 집계한다.",
+          "transfer_limit": "무작위 합성 데이터 검증이며 독립 제조 회차·새 설비 검증이 아니다. CBD 내부 공극·입자 파괴·실제 변형 경로를 충분히 모델링하지 않는다. 40–50% 초기 공극, 93–96% AM, 20–170 MPa의 액계 NMC111 범위이다.",
+          "observations": [
+            {
+              "observation_id": "P065-D001",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D002",
+              "field_id": "model_family",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Figs1–2"
+            },
+            {
+              "observation_id": "P065-D003",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D004",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D005",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D006",
+              "field_id": "prediction_error",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D007",
+              "field_id": "model_domain",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D008",
+              "field_id": "boundary_conditions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D009",
+              "field_id": "roll_temperature",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D010",
+              "field_id": "coating_drying",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D011",
+              "field_id": "pore_size_tortuosity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D012",
+              "field_id": "electronic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Fig4"
+            },
+            {
+              "observation_id": "P065-D013",
+              "field_id": "ionic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Eq1"
+            },
+            {
+              "observation_id": "P065-D014",
+              "field_id": "author_limitations",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Fig5"
+            },
+            {
+              "observation_id": "P065-D015",
+              "field_id": "unmapped_finding",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Figs6–7"
+            },
+            {
+              "observation_id": "P065-D016",
+              "field_id": "optimization_definition",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Fig8"
+            },
+            {
+              "observation_id": "P065-D017",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 8,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D018",
+              "field_id": "supplement_availability",
+              "review_status": "needs_check",
+              "pdf_page": 9,
+              "figure_table": "AppendixA–B"
+            },
+            {
+              "observation_id": "P065-D019",
+              "field_id": "throughput_setup",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RP-07",
+      "area": "모델 검증",
+      "gates": [
+        "G2",
+        "G4",
+        "G5",
+        "G7"
+      ],
+      "roadmap_sections": [
+        "3. 게이트 흐름 및 차단(Blocking) 구조",
+        "4.1 GP+BO 레인",
+        "6. 게이트별 필수 결정 사항"
+      ],
+      "requirement": "G2 독립 제조 회차 2개 이상, G4 회차 단위 교차검증과 셀 SOP 동결을 거친 뒤 BO를 시작하고 G7에서 고정 후보의 독립 제조 재현성을 판정한다. 게이트 PASS는 문헌 검토만으로 부여하지 않는다.",
+      "application_ids": [
+        "P005-A11",
+        "P065-AS001",
+        "P065-AS002"
+      ],
+      "next_evidence_task": "문헌별 실제 제조 조건·독립 batch·셀 반복·합성 구조 수를 나눠 세고 train/test 분할·가용 입력 시점·예측오차·불확실성 평가를 추출한다. 동일 제조 회차/시편 파생 데이터의 분할 누출 여부를 검토한다.",
+      "output": "모델 카드와 G4/G7 검증 계획 초안",
+      "local_input_needed": "독립 제조 회차별 실측 데이터·기준 시편 반복·허용오차·최소 관심 차이·G7 합격 기준",
+      "classification": "continuation_proposal_based_on_existing_roadmap_and_unadopted_applications",
+      "roadmap_source": "integrated_v3",
+      "roadmap_section_lines": {
+        "3. 게이트 흐름 및 차단(Blocking) 구조": 114,
+        "4.1 GP+BO 레인": 153,
+        "6. 게이트별 필수 결정 사항": 237
+      },
+      "evidence_links": [
+        {
+          "application_id": "P005-A11",
+          "paper_id": "P005",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "학습·검증 데이터의 포함/제외 조건과 근거를 남기고 4 wt% 최대압축점을 실패/예외 사례로 보존한다. 저자의 산업적 관련성 판단을 현재 자사 적용 범위로 자동 채택하지 않는다.",
+          "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+          "observations": [
+            {
+              "observation_id": "P005-E11",
+              "field_id": "model_domain",
+              "review_status": "pilot_checked",
+              "pdf_page": 9,
+              "figure_table": "Figure 6b,d(PDF p8); Figure 7"
+            }
+          ]
+        },
+        {
+          "application_id": "P065-AS001",
+          "paper_id": "P065",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "실측·시뮬레이션·문헌 데이터를 분리 저장하고 실제 제조 조건 수와 합성 반복 수를 따로 집계한다.",
+          "transfer_limit": "무작위 합성 데이터 검증이며 독립 제조 회차·새 설비 검증이 아니다. CBD 내부 공극·입자 파괴·실제 변형 경로를 충분히 모델링하지 않는다. 40–50% 초기 공극, 93–96% AM, 20–170 MPa의 액계 NMC111 범위이다.",
+          "observations": [
+            {
+              "observation_id": "P065-D001",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D002",
+              "field_id": "model_family",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Figs1–2"
+            },
+            {
+              "observation_id": "P065-D003",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D004",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D005",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D006",
+              "field_id": "prediction_error",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D007",
+              "field_id": "model_domain",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D008",
+              "field_id": "boundary_conditions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D009",
+              "field_id": "roll_temperature",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D010",
+              "field_id": "coating_drying",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D011",
+              "field_id": "pore_size_tortuosity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D012",
+              "field_id": "electronic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Fig4"
+            },
+            {
+              "observation_id": "P065-D013",
+              "field_id": "ionic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Eq1"
+            },
+            {
+              "observation_id": "P065-D014",
+              "field_id": "author_limitations",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Fig5"
+            },
+            {
+              "observation_id": "P065-D015",
+              "field_id": "unmapped_finding",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Figs6–7"
+            },
+            {
+              "observation_id": "P065-D016",
+              "field_id": "optimization_definition",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Fig8"
+            },
+            {
+              "observation_id": "P065-D017",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 8,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D018",
+              "field_id": "supplement_availability",
+              "review_status": "needs_check",
+              "pdf_page": 9,
+              "figure_table": "AppendixA–B"
+            },
+            {
+              "observation_id": "P065-D019",
+              "field_id": "throughput_setup",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            }
+          ]
+        },
+        {
+          "application_id": "P065-AS002",
+          "paper_id": "P065",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "설명 가능 식은 후보 모델로 사용하되 gap 설정 전 가용 입력만 넣고 불확실성·외삽 범위를 표시한다.",
+          "transfer_limit": "무작위 합성 데이터 검증이며 독립 제조 회차·새 설비 검증이 아니다. CBD 내부 공극·입자 파괴·실제 변형 경로를 충분히 모델링하지 않는다. 40–50% 초기 공극, 93–96% AM, 20–170 MPa의 액계 NMC111 범위이다.",
+          "observations": [
+            {
+              "observation_id": "P065-D001",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D002",
+              "field_id": "model_family",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Figs1–2"
+            },
+            {
+              "observation_id": "P065-D003",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D004",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D005",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D006",
+              "field_id": "prediction_error",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D007",
+              "field_id": "model_domain",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D008",
+              "field_id": "boundary_conditions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D009",
+              "field_id": "roll_temperature",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D010",
+              "field_id": "coating_drying",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D011",
+              "field_id": "pore_size_tortuosity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D012",
+              "field_id": "electronic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Fig4"
+            },
+            {
+              "observation_id": "P065-D013",
+              "field_id": "ionic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Eq1"
+            },
+            {
+              "observation_id": "P065-D014",
+              "field_id": "author_limitations",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Fig5"
+            },
+            {
+              "observation_id": "P065-D015",
+              "field_id": "unmapped_finding",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Figs6–7"
+            },
+            {
+              "observation_id": "P065-D016",
+              "field_id": "optimization_definition",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Fig8"
+            },
+            {
+              "observation_id": "P065-D017",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 8,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D018",
+              "field_id": "supplement_availability",
+              "review_status": "needs_check",
+              "pdf_page": 9,
+              "figure_table": "AppendixA–B"
+            },
+            {
+              "observation_id": "P065-D019",
+              "field_id": "throughput_setup",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RP-08",
+      "area": "모델 검증",
+      "gates": [
+        "G0",
+        "G4",
+        "G5"
+      ],
+      "roadmap_sections": [
+        "4.5 AX-4 하이브리드 모델",
+        "4.7 레인 간 게이트 의존성"
+      ],
+      "requirement": "단순 압밀식·갭–두께/밀도·설비 강성 보정부터 비교하고 G4에서 효과를 확인한 prior만 순차 반영한다. DEM 확장은 기존 로드맵에서 보류돼 있다.",
+      "application_ids": [
+        "P022-AS002",
+        "P061-AS001",
+        "P061-AS002",
+        "P065-AS002"
+      ],
+      "next_evidence_task": "평판/실제 롤, 경계조건·접촉법칙·누락 파괴기구·소재계·보정 자료를 모델별로 표기한다. 정규화 곡선 적합·무작위 합성 검증과 실제 제조 배치 예측을 분리한다.",
+      "output": "물리/대리모델 적용범위 표와 기준모델 대비 검증 항목",
+      "local_input_needed": "현 장비 하중–변위·TD 편차·자체 조성 압밀·회복 실측 데이터",
+      "classification": "continuation_proposal_based_on_existing_roadmap_and_unadopted_applications",
+      "roadmap_source": "integrated_v3",
+      "roadmap_section_lines": {
+        "4.5 AX-4 하이브리드 모델": 195,
+        "4.7 레인 간 게이트 의존성": 213
+      },
+      "evidence_links": [
+        {
+          "application_id": "P022-AS002",
+          "paper_id": "P022",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "AX-4에서는 단순 갭-밀도·설비 강성 보정을 우선하고, DEM 계수는 메커니즘 가설과 추후 확장 자료로 둔다.",
+          "transfer_limit": "SE상·CAM-SE 계면·PTFE 섬유화·화학 열화가 없다. 구형 입자와 접촉 모델 보정 결과이며 실제 입자 파괴의 상세 검증이나 직접 셀 성능 평가가 없다. 접촉면적 분석은 CBD를 제외한 별도 모델이다. 평판과 롤 검증에 서로 다른 문헌 자료를 쓰며 자체 독립 제조 회차의 예측 오차 검증이 아니다. Fr 불일치는 분석자의 원문 수치 재계산 결과로, 논문 자체가 이를 오류라고 인정한 것은 아니다.",
+          "observations": [
+            {
+              "observation_id": "P022-D001",
+              "field_id": "composition_fractions",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D002",
+              "field_id": "model_family",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D003",
+              "field_id": "boundary_conditions",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D004",
+              "field_id": "boundary_conditions",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D005",
+              "field_id": "scale_transfer",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D006",
+              "field_id": "split_validation",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": "Figure2"
+            },
+            {
+              "observation_id": "P022-D007",
+              "field_id": "contact_pressure",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D008",
+              "field_id": "model_parameters",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D009",
+              "field_id": "springback_definition",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Eq19"
+            },
+            {
+              "observation_id": "P022-D010",
+              "field_id": "springback_result",
+              "review_status": "needs_check",
+              "pdf_page": 8,
+              "figure_table": "Figure5"
+            },
+            {
+              "observation_id": "P022-D011",
+              "field_id": "pore_size_tortuosity",
+              "review_status": "needs_check",
+              "pdf_page": 9,
+              "figure_table": "Eq32"
+            },
+            {
+              "observation_id": "P022-D012",
+              "field_id": "electronic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 11,
+              "figure_table": "Eq35"
+            },
+            {
+              "observation_id": "P022-D013",
+              "field_id": "collector_indentation",
+              "review_status": "needs_check",
+              "pdf_page": 10,
+              "figure_table": "Figure8/9"
+            },
+            {
+              "observation_id": "P022-D014",
+              "field_id": "author_limitations",
+              "review_status": "needs_check",
+              "pdf_page": 4,
+              "figure_table": null
+            },
+            {
+              "observation_id": "P022-D015",
+              "field_id": "model_domain",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": null
+            }
+          ]
+        },
+        {
+          "application_id": "P061-AS001",
+          "paper_id": "P061",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "AX4 물리 모델은 최소 두께/회복과 하중/기계 응답을 함께 보정하고, 전도·셀 성능을 별도의 검증 계층으로 둔다.",
+          "transfer_limit": "실제 회전 롤 대신 평면 압축을 사용하며 입자 파쇄는 미포함이다. 정규화 압입 일치는 절대 하중 예측 검증과 다르다. NMC111/PVDF 액계 모델로 SE 접촉·파괴·건식 섬유화를 보정하지 않았다.",
+          "observations": [
+            {
+              "observation_id": "P061-D001",
+              "field_id": "composition_fractions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 2,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D002",
+              "field_id": "model_family",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Fig1"
+            },
+            {
+              "observation_id": "P061-D003",
+              "field_id": "initial_density_porosity",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Table1"
+            },
+            {
+              "observation_id": "P061-D004",
+              "field_id": "model_parameters",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D005",
+              "field_id": "boundary_conditions",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Eqs1–2"
+            },
+            {
+              "observation_id": "P061-D006",
+              "field_id": "model_parameters",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": "Table2"
+            },
+            {
+              "observation_id": "P061-D007",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": "Fig2"
+            },
+            {
+              "observation_id": "P061-D008",
+              "field_id": "normalization_basis",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": "Fig2"
+            },
+            {
+              "observation_id": "P061-D009",
+              "field_id": "springback_definition",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D010",
+              "field_id": "pore_size_tortuosity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": "Fig3"
+            },
+            {
+              "observation_id": "P061-D011",
+              "field_id": "ionic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 8,
+              "figure_table": "Table3"
+            },
+            {
+              "observation_id": "P061-D012",
+              "field_id": "specific_capacity",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Fig7"
+            },
+            {
+              "observation_id": "P061-D013",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 7,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D014",
+              "field_id": "boundary_conditions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 7,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D015",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D016",
+              "field_id": "roll_temperature",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D017",
+              "field_id": "replicate_structure",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D018",
+              "field_id": "throughput_setup",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D019",
+              "field_id": "imaging_resolution",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 11,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D020",
+              "field_id": "model_parameters",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 11,
+              "figure_table": ""
+            }
+          ]
+        },
+        {
+          "application_id": "P061-AS002",
+          "paper_id": "P061",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "시뮬레이션 결과에는 경계조건, 접촉 법칙, 수렴용 변경 물성, 포함하지 않은 파괴 기구를 저장한다.",
+          "transfer_limit": "실제 회전 롤 대신 평면 압축을 사용하며 입자 파쇄는 미포함이다. 정규화 압입 일치는 절대 하중 예측 검증과 다르다. NMC111/PVDF 액계 모델로 SE 접촉·파괴·건식 섬유화를 보정하지 않았다.",
+          "observations": [
+            {
+              "observation_id": "P061-D001",
+              "field_id": "composition_fractions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 2,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D002",
+              "field_id": "model_family",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Fig1"
+            },
+            {
+              "observation_id": "P061-D003",
+              "field_id": "initial_density_porosity",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Table1"
+            },
+            {
+              "observation_id": "P061-D004",
+              "field_id": "model_parameters",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D005",
+              "field_id": "boundary_conditions",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Eqs1–2"
+            },
+            {
+              "observation_id": "P061-D006",
+              "field_id": "model_parameters",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": "Table2"
+            },
+            {
+              "observation_id": "P061-D007",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": "Fig2"
+            },
+            {
+              "observation_id": "P061-D008",
+              "field_id": "normalization_basis",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": "Fig2"
+            },
+            {
+              "observation_id": "P061-D009",
+              "field_id": "springback_definition",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D010",
+              "field_id": "pore_size_tortuosity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": "Fig3"
+            },
+            {
+              "observation_id": "P061-D011",
+              "field_id": "ionic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 8,
+              "figure_table": "Table3"
+            },
+            {
+              "observation_id": "P061-D012",
+              "field_id": "specific_capacity",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Fig7"
+            },
+            {
+              "observation_id": "P061-D013",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 7,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D014",
+              "field_id": "boundary_conditions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 7,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D015",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D016",
+              "field_id": "roll_temperature",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D017",
+              "field_id": "replicate_structure",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D018",
+              "field_id": "throughput_setup",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 10,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D019",
+              "field_id": "imaging_resolution",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 11,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P061-D020",
+              "field_id": "model_parameters",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 11,
+              "figure_table": ""
+            }
+          ]
+        },
+        {
+          "application_id": "P065-AS002",
+          "paper_id": "P065",
+          "adoption_status": "proposal_only",
+          "proposal_ko": "설명 가능 식은 후보 모델로 사용하되 gap 설정 전 가용 입력만 넣고 불확실성·외삽 범위를 표시한다.",
+          "transfer_limit": "무작위 합성 데이터 검증이며 독립 제조 회차·새 설비 검증이 아니다. CBD 내부 공극·입자 파괴·실제 변형 경로를 충분히 모델링하지 않는다. 40–50% 초기 공극, 93–96% AM, 20–170 MPa의 액계 NMC111 범위이다.",
+          "observations": [
+            {
+              "observation_id": "P065-D001",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D002",
+              "field_id": "model_family",
+              "review_status": "needs_check",
+              "pdf_page": 3,
+              "figure_table": "Figs1–2"
+            },
+            {
+              "observation_id": "P065-D003",
+              "field_id": "training_data",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D004",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D005",
+              "field_id": "split_validation",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D006",
+              "field_id": "prediction_error",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D007",
+              "field_id": "model_domain",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D008",
+              "field_id": "boundary_conditions",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 3,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D009",
+              "field_id": "roll_temperature",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D010",
+              "field_id": "coating_drying",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D011",
+              "field_id": "pore_size_tortuosity",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 5,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D012",
+              "field_id": "electronic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 5,
+              "figure_table": "Fig4"
+            },
+            {
+              "observation_id": "P065-D013",
+              "field_id": "ionic_transport",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Eq1"
+            },
+            {
+              "observation_id": "P065-D014",
+              "field_id": "author_limitations",
+              "review_status": "needs_check",
+              "pdf_page": 6,
+              "figure_table": "Fig5"
+            },
+            {
+              "observation_id": "P065-D015",
+              "field_id": "unmapped_finding",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Figs6–7"
+            },
+            {
+              "observation_id": "P065-D016",
+              "field_id": "optimization_definition",
+              "review_status": "needs_check",
+              "pdf_page": 7,
+              "figure_table": "Fig8"
+            },
+            {
+              "observation_id": "P065-D017",
+              "field_id": "author_limitations",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 8,
+              "figure_table": ""
+            },
+            {
+              "observation_id": "P065-D018",
+              "field_id": "supplement_availability",
+              "review_status": "needs_check",
+              "pdf_page": 9,
+              "figure_table": "AppendixA–B"
+            },
+            {
+              "observation_id": "P065-D019",
+              "field_id": "throughput_setup",
+              "review_status": "extracted_unreviewed",
+              "pdf_page": 4,
+              "figure_table": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unresolved_operational_inputs": [
+    "통합 v3의 현재 승인 버전과 실제 G0/G1 등 게이트 PASS 기록",
+    "양극/음극별 실제 조성·lot·장비 제어 범위·설정 갭 하한·분해능",
+    "PLC 신호·단위·주기·실제 로그 및 연속 R2R/시트 투입 방식",
+    "두께·연신·결함 SOP, 스프링백 예비 진단, Gage R&R, 기준 셀 반복 변동",
+    "화성·율특성·DCIR·수명 평가 리드타임과 반복 셀 수·채널 수",
+    "구속압·노점·화성 온도·시험 C-rate·정규화 분모 및 기준 사이클",
+    "실제 시편 계보·보관·SEM 선별·미측정 사유와 이미지 원본",
+    "G1 목적·성능 기준·가중치, G4 신뢰도 판정 정량 기준, G7 독립 반복 수와 합격 기준",
+    "원래 v3는 제조 회차 2개 이상을 게이트 조건으로 제시한다. 이를 모델의 충분한 일반화 검증으로 자동 간주하지 않으며 실제 데이터와 오차로 판단",
+    "특정 문헌 최적 숫자의 자체 장비 설정값 전환은 미수행"
+  ],
+  "priority_work_queue": [
+    {
+      "order": 1,
+      "task": "클라우드 실제 작업에서 저장소·PDF·인계 ZIP 및 누락된 로드맵 원문의 접근을 검증",
+      "done_in_this_subtask": false
+    },
+    {
+      "order": 2,
+      "task": "근거 ID–원문 페이지–조건/단위–검수 상태–로드맵 항목 연결표 구축; 197개 제안 상태를 유지",
+      "done_in_this_subtask": "8개 작업 묶음에 해당 기존 제안과 근거 ID 연결"
+    },
+    {
+      "order": 3,
+      "task": "P053 OCR, P060 중복 텍스트층, P018 색인 후보12건 및 P017·P022 등의 식/단위/그림/SI 대조",
+      "done_in_this_subtask": false
+    },
+    {
+      "order": 4,
+      "task": "현장 정보가 필요한 항목을 표시한 변수 사전·SOP·데이터 계약·G4/G7 검증 계획 초안 작성",
+      "done_in_this_subtask": "기존 요구사항과 다음 작업 정의만 완료"
+    },
+    {
+      "order": 5,
+      "task": "독립 검수 후 근거를 채택하고 실제 게이트 통과 증거로 초기 실험 및 BO 진행 여부 판정",
+      "done_in_this_subtask": false
+    }
+  ],
+  "stale_notes": "일부 P017 기존 application transfer_limit에는 로컬 PDF 미확보 문구가 남아 있다. 이 문구는 과거 추출 시점 기록이며 현재 PDF 접근 판정은 별도 audit 결과를 따른다.",
+  "no_changes_to_source_documents": true,
+  "no_gate_pass_claimed": true,
+  "no_scientific_fact_revalidated_in_this_subtask": true,
+  "project_source_probe": {
+    "checked_at": "2026-12-01T05:11:12.179851+00:00",
+    "project_path": "D:\\2027\\rollpress_AX",
+    "exact_paths_checked": [
+      {
+        "path": "D:\\2027\\rollpress_AX\\AGENTS.md",
+        "exists": false
+      },
+      {
+        "path": "D:\\2027\\rollpress_AX\\00_docs\\AGENTS.md",
+        "exists": false
+      },
+      {
+        "path": "D:\\2027\\rollpress_AX\\00_docs\\roadmap\\AGENTS.md",
+        "exists": false
+      },
+      {
+        "path": "D:\\2027\\rollpress_AX\\00_docs\\roadmap\\rollpress_AX_integrated_roadmap_v3.md",
+        "exists": false
+      }
+    ],
+    "recursive_search_performed": false,
+    "conclusion": "기존 AGENTS가 가리킨 정확한 프로젝트 경로에서 AGENTS와 v3 로드맵을 찾지 못함. 현재 읽을 수 있는 최선의 자료는 2026-11-26 review_source 사본이며 현 프로젝트 원본과 해시 비교 불가."
+  }
+}

@@ -1,0 +1,2786 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P138",
+  "bibliography": {
+    "title": "Low-temperature operation of Ag–C based anodeless all-solid-state pouch cells",
+    "doi": "10.1038/s41467-026-79291-1",
+    "year": 2026,
+    "source": "사용자 제공 원문 2026-12-01"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": true,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P138-PDF",
+      "paper_id": "P138",
+      "kind": "pdf",
+      "file": "../pdfs/P138_10.1038_s41467-026-79291-1.pdf",
+      "sha256": "be6d43b984db5004f74d76afbf33165eb4ecff8b139e74f2f0e8be3928d9d0f0",
+      "page_count": 11,
+      "version": "Article in Press",
+      "url": "https://doi.org/10.1038/s41467-026-79291-1"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P138-M001",
+      "description": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P138-C001",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "12 mAh 단층 파우치 Ag–C|LPSC|NCM 셀을 평가했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C002",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "AAP는 첫 충전을 45 °C에서 수행한 뒤 5 °C로 낮춰 방전 및 후속 사이클을 진행한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C003",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "AAP의 첫 5 °C 방전은 약 173 mAh/g, 5 °C 고정 조건은 48 mAh/g로 보고됐다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C004",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "AAP 두 번째 사이클 용량은 약 135 mAh/g로, 첫 방전 약173 mAh/g보다 낮다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C005",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "AAP는 5 °C·0.2C·운전압 4 MPa에서 화성 1회 이후 완료한 250사이클에 약87%를 유지한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C006",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "파우치셀 전기화학 평가의 운전 구속압은 4 MPa이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C007",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "조립된 파우치셀은 WIP 500 MPa에서 30분 처리했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C008",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "반쪽전지용 LPSC는 380 MPa 1분, 전극 적층 후 500 MPa 1분으로 압축하고 평가에는 4 MPa를 적용했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C009",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "독립 SE 시트는 LPSC·아크릴계 바인더를 에스터 용매에 분산해 PET에 캐스팅하고 80 °C 및 70 °C 진공 overnight로 건조했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C010",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "SE 시트에는 비수계 acrylate-type binder 1 wt%가 사용됐다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C011",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "SE 시트의 LPSC 입도는 D50=3 µm로 명시됐다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C012",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "SE 시트는 준비 후 약80 µm, 셀 가압 후 약60 µm로 기술됐다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C013",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "양극 NCM/SE/CNT/PVDF-HFP 조성은 무게비 85:14.5:0.5:1로 표기됐다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C014",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "양극 시트의 NCM 면적용량은 4.3 mAh/cm2로 명시됐다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C015",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "제조·취급은 25±1 °C, 노점 −50 °C 미만 dry room에서 수행했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C016",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "충전 CC40 mA/g(0.2C), 4.25 V CV에서20 mA/g 종료, 방전40 mA/g 및 전압범위2.5–4.25 V로 평가했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C017",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "단면은 −100 °C·6 kV 극저온 연마 후 대기 노출을 막아 SEM으로 이송했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C018",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "5 °C 충전에서 Ag–C 내부 Li 석출·평면 크랙·박리를 관찰했으며 45 °C 비교 조건에서는 같은 손상이 관찰되지 않았다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C019",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "8 MPa로 운전압을 높인 추가 실험에서 뚜렷한 저온 성능 개선이 없었다고 본문이 보고한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C020",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "확산 장벽 기반 Arrhenius 비례식은 고정 기하·구동력의 경향이며 prefactor와 절대 flux는 계산하지 않았다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C021",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "FT-EXAFS는 정성적으로 해석했고 합금상은 별도 XRD로 판단했으며 정량 구조 피팅을 수행하지 않았다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P138-C022",
+      "material_id": "P138-M001",
+      "stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "description": "Supplementary Information 및 Source Data가 별도 제공되나 이번 Downloads에는 본문 PDF만 확인됐다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P138-D001",
+      "paper_id": "P138",
+      "field_id": "cell_architecture",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "12 mAh 단층 파우치 Ag–C|LPSC|NCM 셀을 평가했다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C001",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "12",
+      "value_number": 12,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mAh",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D001",
+        "paper_id": "P138",
+        "field_id": "cell_architecture",
+        "claim_ko": "12 mAh 단층 파우치 Ag–C|LPSC|NCM 셀을 평가했다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 3,
+        "section": null,
+        "figure_table": null,
+        "value_original": "12",
+        "value_kind": "reported_scalar",
+        "value_number": 12,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "mAh",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "12 mAh 단층 파우치 Ag–C|LPSC|NCM 셀을 평가했다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "reported_value"
+      }
+    },
+    {
+      "observation_id": "P138-D002",
+      "paper_id": "P138",
+      "field_id": "formation_protocol",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "AAP는 첫 충전을 45 °C에서 수행한 뒤 5 °C로 낮춰 방전 및 후속 사이클을 진행한다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C002",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "45 °C initial charge; 5 °C subsequent cycling",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D002",
+        "paper_id": "P138",
+        "field_id": "formation_protocol",
+        "claim_ko": "AAP는 첫 충전을 45 °C에서 수행한 뒤 5 °C로 낮춰 방전 및 후속 사이클을 진행한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 7,
+        "section": null,
+        "figure_table": null,
+        "value_original": "45 °C initial charge; 5 °C subsequent cycling",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "AAP는 첫 충전을 45 °C에서 수행한 뒤 5 °C로 낮춰 방전 및 후속 사이클을 진행한다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "method",
+        "ax_proposal": {
+          "proposal_ko": "셀 응답 모델에 화성 온도 이력과 운전 온도를 분리 기록하고 압연 효과와 교란되지 않게 고정한다.",
+          "ax_lanes": [
+            "AX-1",
+            "AX-3"
+          ],
+          "gates": [
+            "G0",
+            "G4"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P138-D003",
+      "paper_id": "P138",
+      "field_id": "specific_capacity",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "AAP의 첫 5 °C 방전은 약 173 mAh/g, 5 °C 고정 조건은 48 mAh/g로 보고됐다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C003",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "AAP approximately 173 vs FTP 48",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mAh/g",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 첫 방전 비교이며 후속 사이클 초기용량 약135 mAh/g와 동일한 기준점이 아니다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D003",
+        "paper_id": "P138",
+        "field_id": "specific_capacity",
+        "claim_ko": "AAP의 첫 5 °C 방전은 약 173 mAh/g, 5 °C 고정 조건은 48 mAh/g로 보고됐다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 7,
+        "section": null,
+        "figure_table": null,
+        "value_original": "AAP approximately 173 vs FTP 48",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "mAh/g",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "AAP의 첫 5 °C 방전은 약 173 mAh/g, 5 °C 고정 조건은 48 mAh/g로 보고됐다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "첫 방전 비교이며 후속 사이클 초기용량 약135 mAh/g와 동일한 기준점이 아니다.",
+        "visual_check": "text_only",
+        "evidence_type": "method"
+      }
+    },
+    {
+      "observation_id": "P138-D004",
+      "paper_id": "P138",
+      "field_id": "specific_capacity",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "AAP 두 번째 사이클 용량은 약 135 mAh/g로, 첫 방전 약173 mAh/g보다 낮다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C004",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "approximately 135",
+      "value_number": 135,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mAh/g",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "approximate",
+      "comparison_operator": null,
+      "approximate": true,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D004",
+        "paper_id": "P138",
+        "field_id": "specific_capacity",
+        "claim_ko": "AAP 두 번째 사이클 용량은 약 135 mAh/g로, 첫 방전 약173 mAh/g보다 낮다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 7,
+        "section": null,
+        "figure_table": null,
+        "value_original": "approximately 135",
+        "value_kind": "author_reported_approximate",
+        "value_number": 135,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "mAh/g",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "AAP 두 번째 사이클 용량은 약 135 mAh/g로, 첫 방전 약173 mAh/g보다 낮다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "reported_value"
+      }
+    },
+    {
+      "observation_id": "P138-D005",
+      "paper_id": "P138",
+      "field_id": "cycle_life",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "AAP는 5 °C·0.2C·운전압 4 MPa에서 화성 1회 이후 완료한 250사이클에 약87%를 유지한다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Figure 4f / caption",
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C005",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "~87% after 250 completed cycles following one formation cycle",
+      "value_number": 87,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 유지율의 시작점은 후속 저온 사이클 기준이다. 첫45 °C충전 후 방전173 mAh/g를 분모로 바꾸면 안 된다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "approximate",
+      "comparison_operator": null,
+      "approximate": true,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D005",
+        "paper_id": "P138",
+        "field_id": "cycle_life",
+        "claim_ko": "AAP는 5 °C·0.2C·운전압 4 MPa에서 화성 1회 이후 완료한 250사이클에 약87%를 유지한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 6,
+        "section": null,
+        "figure_table": "Figure 4f / caption",
+        "value_original": "~87% after 250 completed cycles following one formation cycle",
+        "value_kind": "author_reported_approximate",
+        "value_number": 87,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "%",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "AAP는 5 °C·0.2C·운전압 4 MPa에서 화성 1회 이후 완료한 250사이클에 약87%를 유지한다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "유지율의 시작점은 후속 저온 사이클 기준이다. 첫45 °C충전 후 방전173 mAh/g를 분모로 바꾸면 안 된다.",
+        "visual_check": "verified",
+        "evidence_type": "reported_value"
+      }
+    },
+    {
+      "observation_id": "P138-D006",
+      "paper_id": "P138",
+      "field_id": "stack_pressure",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "파우치셀 전기화학 평가의 운전 구속압은 4 MPa이다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C006",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "4",
+      "value_number": 4,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "MPa",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D006",
+        "paper_id": "P138",
+        "field_id": "stack_pressure",
+        "claim_ko": "파우치셀 전기화학 평가의 운전 구속압은 4 MPa이다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": "4",
+        "value_kind": "reported_scalar",
+        "value_number": 4,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "MPa",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "파우치셀 전기화학 평가의 운전 구속압은 4 MPa이다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "reported_value",
+        "ax_proposal": {
+          "proposal_ko": "성형 압력·셀 조립 압력·운전 구속압을 각각 별도 기록한다.",
+          "ax_lanes": [
+            "AX-1",
+            "AX-3"
+          ],
+          "gates": [
+            "G0",
+            "G4"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P138-D007",
+      "paper_id": "P138",
+      "field_id": "post_press",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "조립된 파우치셀은 WIP 500 MPa에서 30분 처리했다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C007",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "500 MPa for 30 min",
+      "value_number": 500,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "MPa",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 조립 후 등방 가압이며 롤프레스 선하중·접촉압이 아니다. 본문 방법에 WIP 온도 숫자는 명시되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D007",
+        "paper_id": "P138",
+        "field_id": "post_press",
+        "claim_ko": "조립된 파우치셀은 WIP 500 MPa에서 30분 처리했다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": "500 MPa for 30 min",
+        "value_kind": "reported_scalar",
+        "value_number": 500,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "MPa",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "조립된 파우치셀은 WIP 500 MPa에서 30분 처리했다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "조립 후 등방 가압이며 롤프레스 선하중·접촉압이 아니다. 본문 방법에 WIP 온도 숫자는 명시되지 않는다.",
+        "visual_check": "text_only",
+        "evidence_type": "reported_value"
+      }
+    },
+    {
+      "observation_id": "P138-D008",
+      "paper_id": "P138",
+      "field_id": "post_press",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "반쪽전지용 LPSC는 380 MPa 1분, 전극 적층 후 500 MPa 1분으로 압축하고 평가에는 4 MPa를 적용했다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C008",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "380 MPa 1 min; 500 MPa 1 min; operating 4 MPa",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 반쪽전지 단축 가압 절차를 파우치 WIP30분 또는 롤프레스로 합치면 안 된다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D008",
+        "paper_id": "P138",
+        "field_id": "post_press",
+        "claim_ko": "반쪽전지용 LPSC는 380 MPa 1분, 전극 적층 후 500 MPa 1분으로 압축하고 평가에는 4 MPa를 적용했다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": "380 MPa 1 min; 500 MPa 1 min; operating 4 MPa",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "반쪽전지용 LPSC는 380 MPa 1분, 전극 적층 후 500 MPa 1분으로 압축하고 평가에는 4 MPa를 적용했다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "반쪽전지 단축 가압 절차를 파우치 WIP30분 또는 롤프레스로 합치면 안 된다.",
+        "visual_check": "text_only",
+        "evidence_type": "method"
+      }
+    },
+    {
+      "observation_id": "P138-D009",
+      "paper_id": "P138",
+      "field_id": "coating_drying",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "독립 SE 시트는 LPSC·아크릴계 바인더를 에스터 용매에 분산해 PET에 캐스팅하고 80 °C 및 70 °C 진공 overnight로 건조했다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C009",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D009",
+        "paper_id": "P138",
+        "field_id": "coating_drying",
+        "claim_ko": "독립 SE 시트는 LPSC·아크릴계 바인더를 에스터 용매에 분산해 PET에 캐스팅하고 80 °C 및 70 °C 진공 overnight로 건조했다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "독립 SE 시트는 LPSC·아크릴계 바인더를 에스터 용매에 분산해 PET에 캐스팅하고 80 °C 및 70 °C 진공 overnight로 건조했다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "method",
+        "ax_proposal": {
+          "proposal_ko": "젖은 SE층 도공·건조 이력과 압밀 이력을 계보로 연결한다.",
+          "ax_lanes": [
+            "AX-1"
+          ],
+          "gates": [
+            "G0"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P138-D010",
+      "paper_id": "P138",
+      "field_id": "binder_identity",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "SE 시트에는 비수계 acrylate-type binder 1 wt%가 사용됐다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C010",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "1",
+      "value_number": 1,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "wt%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D010",
+        "paper_id": "P138",
+        "field_id": "binder_identity",
+        "claim_ko": "SE 시트에는 비수계 acrylate-type binder 1 wt%가 사용됐다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": "1",
+        "value_kind": "reported_scalar",
+        "value_number": 1,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "wt%",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "SE 시트에는 비수계 acrylate-type binder 1 wt%가 사용됐다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "reported_value"
+      }
+    },
+    {
+      "observation_id": "P138-D011",
+      "paper_id": "P138",
+      "field_id": "particle_size",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "SE 시트의 LPSC 입도는 D50=3 µm로 명시됐다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C011",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "D50 = 3",
+      "value_number": 3,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "µm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D011",
+        "paper_id": "P138",
+        "field_id": "particle_size",
+        "claim_ko": "SE 시트의 LPSC 입도는 D50=3 µm로 명시됐다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": "D50 = 3",
+        "value_kind": "reported_scalar",
+        "value_number": 3,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "µm",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "SE 시트의 LPSC 입도는 D50=3 µm로 명시됐다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "reported_value"
+      }
+    },
+    {
+      "observation_id": "P138-D012",
+      "paper_id": "P138",
+      "field_id": "post_thickness",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "SE 시트는 준비 후 약80 µm, 셀 가압 후 약60 µm로 기술됐다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C012",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "approximately 80 µm before and 60 µm after cell pressurization",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "µm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 셀 가압 전후 두께이며 롤 gap 또는 특정 캘린더링 전후 두께로 바꾸지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D012",
+        "paper_id": "P138",
+        "field_id": "post_thickness",
+        "claim_ko": "SE 시트는 준비 후 약80 µm, 셀 가압 후 약60 µm로 기술됐다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": "approximately 80 µm before and 60 µm after cell pressurization",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "µm",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "SE 시트는 준비 후 약80 µm, 셀 가압 후 약60 µm로 기술됐다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "셀 가압 전후 두께이며 롤 gap 또는 특정 캘린더링 전후 두께로 바꾸지 않는다.",
+        "visual_check": "text_only",
+        "evidence_type": "method"
+      }
+    },
+    {
+      "observation_id": "P138-D013",
+      "paper_id": "P138",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "양극 NCM/SE/CNT/PVDF-HFP 조성은 무게비 85:14.5:0.5:1로 표기됐다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C013",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "85:14.5:0.5:1",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "weight ratio",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 원문은 비율이며 합계101인 원비를 그대로 보존한다. wt%로 단순 표기하거나 임의 반올림하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D013",
+        "paper_id": "P138",
+        "field_id": "composition_fractions",
+        "claim_ko": "양극 NCM/SE/CNT/PVDF-HFP 조성은 무게비 85:14.5:0.5:1로 표기됐다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": "85:14.5:0.5:1",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "weight ratio",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "양극 NCM/SE/CNT/PVDF-HFP 조성은 무게비 85:14.5:0.5:1로 표기됐다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "원문은 비율이며 합계101인 원비를 그대로 보존한다. wt%로 단순 표기하거나 임의 반올림하지 않는다.",
+        "visual_check": "text_only",
+        "evidence_type": "method"
+      }
+    },
+    {
+      "observation_id": "P138-D014",
+      "paper_id": "P138",
+      "field_id": "areal_capacity",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "양극 시트의 NCM 면적용량은 4.3 mAh/cm2로 명시됐다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C014",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "4.3",
+      "value_number": 4.3,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mAh/cm2",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D014",
+        "paper_id": "P138",
+        "field_id": "areal_capacity",
+        "claim_ko": "양극 시트의 NCM 면적용량은 4.3 mAh/cm2로 명시됐다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": "4.3",
+        "value_kind": "reported_scalar",
+        "value_number": 4.3,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "mAh/cm2",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "양극 시트의 NCM 면적용량은 4.3 mAh/cm2로 명시됐다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "reported_value"
+      }
+    },
+    {
+      "observation_id": "P138-D015",
+      "paper_id": "P138",
+      "field_id": "storage_atmosphere",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "제조·취급은 25±1 °C, 노점 −50 °C 미만 dry room에서 수행했다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C015",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "25 ± 1 °C; dew point below −50 °C",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D015",
+        "paper_id": "P138",
+        "field_id": "storage_atmosphere",
+        "claim_ko": "제조·취급은 25±1 °C, 노점 −50 °C 미만 dry room에서 수행했다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": "25 ± 1 °C; dew point below −50 °C",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "제조·취급은 25±1 °C, 노점 −50 °C 미만 dry room에서 수행했다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "method",
+        "ax_proposal": {
+          "proposal_ko": "제조·보관·측정 환경 및 노출 시간을 시편 ID와 연결한다.",
+          "ax_lanes": [
+            "AX-1"
+          ],
+          "gates": [
+            "G0"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P138-D016",
+      "paper_id": "P138",
+      "field_id": "rate_test",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "충전 CC40 mA/g(0.2C), 4.25 V CV에서20 mA/g 종료, 방전40 mA/g 및 전압범위2.5–4.25 V로 평가했다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C016",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "40 mA/g (0.2C); CV cutoff 20 mA/g; 2.5–4.25 V",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D016",
+        "paper_id": "P138",
+        "field_id": "rate_test",
+        "claim_ko": "충전 CC40 mA/g(0.2C), 4.25 V CV에서20 mA/g 종료, 방전40 mA/g 및 전압범위2.5–4.25 V로 평가했다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 10,
+        "section": null,
+        "figure_table": null,
+        "value_original": "40 mA/g (0.2C); CV cutoff 20 mA/g; 2.5–4.25 V",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "충전 CC40 mA/g(0.2C), 4.25 V CV에서20 mA/g 종료, 방전40 mA/g 및 전압범위2.5–4.25 V로 평가했다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "method"
+      }
+    },
+    {
+      "observation_id": "P138-D017",
+      "paper_id": "P138",
+      "field_id": "microscopy_preparation",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "단면은 −100 °C·6 kV 극저온 연마 후 대기 노출을 막아 SEM으로 이송했다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C017",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "−100 °C; 6 kV",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D017",
+        "paper_id": "P138",
+        "field_id": "microscopy_preparation",
+        "claim_ko": "단면은 −100 °C·6 kV 극저온 연마 후 대기 노출을 막아 SEM으로 이송했다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 10,
+        "section": null,
+        "figure_table": null,
+        "value_original": "−100 °C; 6 kV",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "단면은 −100 °C·6 kV 극저온 연마 후 대기 노출을 막아 SEM으로 이송했다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "method",
+        "ax_proposal": {
+          "proposal_ko": "이미지 라벨에 단면 가공·공기 노출·평가 SOC를 첨부하여 준비 손상과 공정 결함을 구분한다.",
+          "ax_lanes": [
+            "AX-2"
+          ],
+          "gates": [
+            "G0",
+            "G2"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P138-D018",
+      "paper_id": "P138",
+      "field_id": "crack_delamination",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "5 °C 충전에서 Ag–C 내부 Li 석출·평면 크랙·박리를 관찰했으며 45 °C 비교 조건에서는 같은 손상이 관찰되지 않았다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C018",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 작동 중 열화 기구이며 롤프레스 직후 발생한 제조 결함이라는 인과 증거가 아니다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D018",
+        "paper_id": "P138",
+        "field_id": "crack_delamination",
+        "claim_ko": "5 °C 충전에서 Ag–C 내부 Li 석출·평면 크랙·박리를 관찰했으며 45 °C 비교 조건에서는 같은 손상이 관찰되지 않았다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 5,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "5 °C 충전에서 Ag–C 내부 Li 석출·평면 크랙·박리를 관찰했으며 45 °C 비교 조건에서는 같은 손상이 관찰되지 않았다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "작동 중 열화 기구이며 롤프레스 직후 발생한 제조 결함이라는 인과 증거가 아니다.",
+        "visual_check": "text_only",
+        "evidence_type": "method"
+      }
+    },
+    {
+      "observation_id": "P138-D019",
+      "paper_id": "P138",
+      "field_id": "negative_results",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "8 MPa로 운전압을 높인 추가 실험에서 뚜렷한 저온 성능 개선이 없었다고 본문이 보고한다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C019",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": "8",
+      "value_number": 8,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "MPa",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 근거 그림은 SI Fig.S14이며 SI 원파일은 미확보. 본문 보고 수준으로 기록하고 일반적인 압력 무효론으로 확장하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D019",
+        "paper_id": "P138",
+        "field_id": "negative_results",
+        "claim_ko": "8 MPa로 운전압을 높인 추가 실험에서 뚜렷한 저온 성능 개선이 없었다고 본문이 보고한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 8,
+        "section": null,
+        "figure_table": null,
+        "value_original": "8",
+        "value_kind": "reported_scalar",
+        "value_number": 8,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": "MPa",
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "8 MPa로 운전압을 높인 추가 실험에서 뚜렷한 저온 성능 개선이 없었다고 본문이 보고한다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "근거 그림은 SI Fig.S14이며 SI 원파일은 미확보. 본문 보고 수준으로 기록하고 일반적인 압력 무효론으로 확장하지 않는다.",
+        "visual_check": "text_only",
+        "evidence_type": "reported_value"
+      }
+    },
+    {
+      "observation_id": "P138-D020",
+      "paper_id": "P138",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "확산 장벽 기반 Arrhenius 비례식은 고정 기하·구동력의 경향이며 prefactor와 절대 flux는 계산하지 않았다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C020",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D020",
+        "paper_id": "P138",
+        "field_id": "model_domain",
+        "claim_ko": "확산 장벽 기반 Arrhenius 비례식은 고정 기하·구동력의 경향이며 prefactor와 절대 flux는 계산하지 않았다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 8,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "확산 장벽 기반 Arrhenius 비례식은 고정 기하·구동력의 경향이며 prefactor와 절대 flux는 계산하지 않았다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "method",
+        "ax_proposal": {
+          "proposal_ko": "물리 모형의 경향 설명과 정량 예측 가능 범위를 구분해 AX-4 모델 카드에 기록한다.",
+          "ax_lanes": [
+            "AX-4"
+          ],
+          "gates": [
+            "G4"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P138-D021",
+      "paper_id": "P138",
+      "field_id": "author_limitations",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "FT-EXAFS는 정성적으로 해석했고 합금상은 별도 XRD로 판단했으며 정량 구조 피팅을 수행하지 않았다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C021",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D021",
+        "paper_id": "P138",
+        "field_id": "author_limitations",
+        "claim_ko": "FT-EXAFS는 정성적으로 해석했고 합금상은 별도 XRD로 판단했으며 정량 구조 피팅을 수행하지 않았다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 10,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "FT-EXAFS는 정성적으로 해석했고 합금상은 별도 XRD로 판단했으며 정량 구조 피팅을 수행하지 않았다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+        "visual_check": "text_only",
+        "evidence_type": "method"
+      }
+    },
+    {
+      "observation_id": "P138-D022",
+      "paper_id": "P138",
+      "field_id": "supplement_availability",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "Supplementary Information 및 Source Data가 별도 제공되나 이번 Downloads에는 본문 PDF만 확인됐다.",
+      "source": {
+        "source_id": "P138-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P138-M001",
+      "condition_id": "P138-C022",
+      "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. SI와 원시 데이터의 수치/반복수는 이번 분석에서 전수 검토하지 않았다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P138-D022",
+        "paper_id": "P138",
+        "field_id": "supplement_availability",
+        "claim_ko": "Supplementary Information 및 Source Data가 별도 제공되나 이번 Downloads에는 본문 PDF만 확인됐다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1038/s41467-026-79291-1",
+        "pdf_page": 11,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "Ag–C 무음극 | LPSC | Ni-rich NCM 황화물 전고체 셀",
+        "condition_description": "Supplementary Information 및 Source Data가 별도 제공되나 이번 Downloads에는 본문 PDF만 확인됐다.",
+        "process_stage": "습식 전극·SE 제조, 셀 가압 및 화성/운전",
+        "limitations": "SI와 원시 데이터의 수치/반복수는 이번 분석에서 전수 검토하지 않았다.",
+        "visual_check": "text_only",
+        "evidence_type": "method"
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P138-AD002",
+      "paper_id": "P138",
+      "evidence_ids": [
+        "P138-D002"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3"
+      ],
+      "gates": [
+        "G0",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "셀 응답 모델에 화성 온도 이력과 운전 온도를 분리 기록하고 압연 효과와 교란되지 않게 고정한다.",
+      "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P138-AD006",
+      "paper_id": "P138",
+      "evidence_ids": [
+        "P138-D006"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3"
+      ],
+      "gates": [
+        "G0",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "성형 압력·셀 조립 압력·운전 구속압을 각각 별도 기록한다.",
+      "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P138-AD009",
+      "paper_id": "P138",
+      "evidence_ids": [
+        "P138-D009"
+      ],
+      "ax_lanes": [
+        "AX-1"
+      ],
+      "gates": [
+        "G0"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "젖은 SE층 도공·건조 이력과 압밀 이력을 계보로 연결한다.",
+      "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P138-AD015",
+      "paper_id": "P138",
+      "evidence_ids": [
+        "P138-D015"
+      ],
+      "ax_lanes": [
+        "AX-1"
+      ],
+      "gates": [
+        "G0"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "제조·보관·측정 환경 및 노출 시간을 시편 ID와 연결한다.",
+      "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P138-AD017",
+      "paper_id": "P138",
+      "evidence_ids": [
+        "P138-D017"
+      ],
+      "ax_lanes": [
+        "AX-2"
+      ],
+      "gates": [
+        "G0",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "이미지 라벨에 단면 가공·공기 노출·평가 SOC를 첨부하여 준비 손상과 공정 결함을 구분한다.",
+      "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P138-AD020",
+      "paper_id": "P138",
+      "evidence_ids": [
+        "P138-D020"
+      ],
+      "ax_lanes": [
+        "AX-4"
+      ],
+      "gates": [
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "물리 모형의 경향 설명과 정량 예측 가능 범위를 구분해 AX-4 모델 카드에 기록한다.",
+      "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P138-AS001",
+      "paper_id": "P138",
+      "evidence_ids": [
+        "P138-D001",
+        "P138-D002",
+        "P138-D003",
+        "P138-D004",
+        "P138-D005",
+        "P138-D006",
+        "P138-D007",
+        "P138-D008",
+        "P138-D009",
+        "P138-D010",
+        "P138-D011",
+        "P138-D012",
+        "P138-D013",
+        "P138-D014",
+        "P138-D015",
+        "P138-D016",
+        "P138-D017",
+        "P138-D018",
+        "P138-D019",
+        "P138-D020",
+        "P138-D021",
+        "P138-D022"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-3"
+      ],
+      "gates": [
+        "G0",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "화성온도·SOC·구속압·셀형식의 효과를 공정 응답과 분리하고 이미지 촬영 시점/준비 방법을 고정한다.",
+      "transfer_limit": "롤프레스 인자 연구가 아니라 셀 온도·formation 연구이다. Ag–C 무음극 결과를 Si-Gr+SE 직접 결과로 취급하지 않는다. SI 미확보로 반복수·추가 압력 시험 원자료의 전수 검증은 남아 있다.",
+      "local_validation": "동일 전극의 표준 셀 프로토콜 반복으로 셀 편차를 확인한 뒤 롤프레스 성능 상관을 평가한다.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "rate_test",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "PDF1–11쪽 본문/방법,6쪽 Fig.4와9쪽 방법 시각 대조. SI·Source Data 미확보.",
+      "observations_added": 22,
+      "pages_with_observations": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

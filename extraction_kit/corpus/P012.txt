@@ -1,0 +1,870 @@
+[PDF PAGE 1]
+Heated Calendering of Cathodes for Lithium-Ion Batteries
+with Varied Carbon Black and Binder Contents
+Chris Meyer,* Matthias Weyhe, Wolfgang Haselrieder, and Arno Kwade
+Electrodes are usually calendered to enhance the energy density and improve the
+electrochemical cell performance. However, low porosities can compromise
+these two important features. To achieve the optimum porosity, a comprehensive
+process control is of major interest. This study further develops a Heckel-based
+compaction model considering the impact of the roll temperature and discusses
+the effect of the composition. Increasing the temperature of the roll linearly
+decreases the achievable coating porosity and the line load effort due to the rise of
+the elastic deformability of the thermoplastic binder PVDF. Reduced contents of
+simultaneously less-distributed additives increase the achievable coating poro￾sity. Furthermore, the poor distribution is the main factor for lower line load
+efforts with lower additive contents. Moreover, the adhesion strength of the
+coating improves with increasing the temperature of the rolls due to the thermal
+rising of the elasticity of the binder.
+1. Introduction
+Especially for portable systems, the volumetric energy density
+may be the most important feature of lithium-ion batteries as
+the given space is limited. Therefore, the compaction process
+of the electrodes is crucial. The continuous compaction between
+the two rolls, called calendering, is the established method on
+industrial scale. During the process, electrodes, which consist
+of particulate composite coatings on a metal foil (usually alumi￾num for cathodes and copper for anodes), are compacted
+between the two rolls. Either the gap size or the force between
+the rolls is set, which leads to different porosities of the resulting
+compacted coating after the elastic recovery is completed, suc￾ceeding the completion of the process. Details concerning the
+used machine and procedure are given in the Experimental
+Section.
+The porosity of the coating is highly important for the electro￾chemical performance, and further electrical and mechanical
+properties of the electrode are shown in
+the following study. First, cathodes and
+anodes have to be distinguished because
+the specific electric conductivity of the cath￾ode active material particles is much lower
+than that of graphite, which is commonly
+used for anodes. This results in higher elec￾tric resistances for cathodes.[1] Thus, it is
+much more important for cathode active
+material particles to be properly embedded
+in the highly conductive and cross-linked
+carbon black binder matrix than it is in
+the case of anodes.
+In general, the calendering enhances the
+embedding and, therefore, improves the
+electrochemical performance of cathodes
+despite the fact that the compaction
+increases the diffusive resistance in the
+pores as well. This has already been shown
+for LiCoO2 (LCO),[2] LiFePO4 (LFP),[3] LiNi0.33Co0.33Mn0.33O2
+(NCM),[4] and LiNi0.8Co0.15Al0.05O2 (NCA).[5] Moreover, for
+NCM and NCA, there is a positive influence of the compaction
+on the adhesion strength,[4,5] but too high mechanical stresses
+can lead to a contact loss between the particulate coating and
+the foil.[6] Furthermore, it needs to be borne in mind that the
+compaction increases the tortuosity, which results in wetting
+problems[7] and higher ion-diffusion resistances.[8] The reduction
+of the ionic conductivity can restrict the capacity retention at high
+currents. This has been reported for LCO at 3 C,[9] for LFP at
+10 C,[10] and for LiMn2O4 (LMO)/NCA hybrid cathodes with high
+mass loadings at 7.5 C.[11] Another negative impact can be the
+presence of particle fracture at high compaction degrees, which
+is very prominent for LMO cathodes,[12] but there are also indi￾cations for the particle fracture of NCM.[13,14] Consequently,
+Kang et al. proposed an optimal coating density of 3.0 g cm3
+for NCM cathodes,[14] which is equivalent to a porosity of
+35% (recalculated from given data).
+Overall, there is an optimum porosity regarding the physical,
+mechanical, and electrochemical characteristics. Therefore, find￾ings, which help to predict the necessary compaction load to
+achieve the desired porosity, are very useful for the quality￾oriented production of lithium-ion electrodes. As the electrochem￾ical performance of the electrodes of different porosities has been
+the focus of most publications, this work concentrates on the rela￾tion between the process parameters and the generated product
+porosity. Although some researchers have also presented data con￾cerning this matter,[4] there is only one approach to develop a pro￾cess model for the calendering of battery electrodes.[15]
+This approach is based on Equation (1) from Heckel,[16] which
+describes an exponential relation between the applied load
+C. Meyer, M. Weyhe, Dr. W. Haselrieder, Prof. A. Kwade
+Institute for Particle Technology
+Technische Universität Braunschweig
+Volkmaroder Straße 5, 38104 Braunschweig, Germany
+E-mail: cmeyer@tu-bs.de
+C. Meyer, M. Weyhe, Dr. W. Haselrieder, Prof. A. Kwade
+Battery LabFactory Braunschweig
+Technische Universität Braunschweig
+Langer Kamp 19, 38106 Braunschweig, Germany
+The ORCID identification number(s) for the author(s) of this article
+can be found under https://doi.org/10.1002/ente.201900175.
+DOI: 10.1002/ente.201900175
+FULL PAPER
+www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (1 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+
+[PDF PAGE 2]
+and the resulting density of metal powders. It assumes a com￾parability of the compaction process with a first-order chemical
+reaction by the substitution of the time with the pressure P and
+the concentration with the density or porosity ε. Further param￾eters are the initial porosity of the loose particle packing ε0 and a
+parameter named K, which represents the plastic deformability
+of the particular bulk. It has to be remarked that Heckel devel￾oped the model for the uniaxial compaction of metal powders
+and that he found a low suitability for brittle materials such
+as alumina. The cathode active material particles are brittle,
+but the embedment in the carbon black binder matrix increases
+the deformability of the coating tremendously.
+ε ¼ ε0 þ expðK  PÞ (1)
+The Heckel equation was transferred to Equation (2) for the
+characterization of the compaction of electrode coatings, which
+resemble the metal powders investigated by Heckel.[15] The
+required parameters are the porosity of the coating εC, the initial
+porosity of the coating εC,0, the minimum porosity of the coating
+εC,min, the applied line load qL, and the compaction resistance of
+the coating γC. The last-named parameter γC is a reciprocal equiv￾alent to the constant K from Heckel. For the initial stages of com￾paction, the rearrangement of the particles is the dominant
+densification mechanism for composites of metallic nano- and
+microparticles,[17] whereas the interparticular friction affects
+the compaction pressure significantly.[18] Hence, it is assumed
+that the compaction resistance is highly dependent on the inter￾particular friction within the coating.
+εC ¼ εC, min þðεC,0  εC, minÞ expðqL=γCÞ (2)
+An approach to predict the minimal achievable porosity on the
+basis of a sphere packing model was introduced[19] in the previ￾ous work. The initial porosity εC,0 is comparable with the theo￾retical porosity of 47.64% of a simple cubic packing (scp) of hard,
+incompressible spheres of identical size. The minimal porosity
+εC,min is compared with the theoretical porosity of 26.95% of a
+cubic close packing (ccp), which is significantly decreased to
+about 20% by the content of carbon black and binder.
+Therefore, the proposed compaction factor p is about 0.4 in
+the relation εC,min ¼ p  εC,0. Introducing this term into
+Equation (2) leads to Equation (3).
+εC ¼ εC,0 ðp þð1  pÞ expðqL=γCÞÞ (3)
+Furthermore, a linear relationship between the compaction
+resistance γC and the mass loading of the coating was found:
+γC ¼ μ·MC.
+[19] It is ascribed to the increase in the interparticular
+friction due to the increase in the total number of particles within
+the coating. However, the impact of other parameters such as the
+temperature of the rolls and the additive content within the coat￾ing is first investigated in this work.
+2. Results and Discussion
+2.1. The Compaction Factor
+In the first part, this investigation focuses on the relation between
+the initial porosity εC,0 and the minimal porosity εC,min via the
+compaction factor p in εC,min ¼ p  εC,0. A universal value of about
+0.4 is proposed for spherical active materials and additive contents
+up to 10 wt%.[19] For comparison, εC,0 and εC,min of the different
+compositions are plotted in Figure 1 against the mass loading MC.
+The porosities decrease with the increase in the mass loading
+due to the decrease in the proportion of the interface porosity at
+the coating surface and substrate interface from the total coating
+volume. Moreover, the prolonged drying process of higher coat￾ing masses leads to an improved settling of the resulting particle
+packing.[19]
+The minimal porosities show a clear trend to higher values
+with decreasing contents of carbon black and binder from
+5 wt% (90-5-5) to 4 wt% (92-4-4) and down to 3 wt% (94-3-3).
+The additives are positioned directly in between the active mate￾rial particles (interstitial space, IS) as well as in the pores of the
+sphere packing, which are unoccupiable by active materials even
+after compaction (unoccupiable space, USA). The compaction
+pushes a large part of the additives positioned in the IS into
+the US. Higher additive contents fill this space to a larger degree,
+and therefore, the minimal porosity decreases more significantly.
+There is a similar trend for the initial porosities of mass load￾ings ≥160 g m2
+, which can be explained by the decreasing dis￾persion intensity with decreasing additive contents due to lower
+viscosities. This results in larger carbon black agglomerates and a
+poorer distribution degree of the carbon black binder matrix
+within the coating (comparing top left and right in Figure 2).
+The coarse agglomerates expand the interparticular distance
+between the active material particles and thus the IS. The con￾sideration of the binder behavior during the drying step offers
+another explanatory approach. As the solvent evaporates, the
+binder precipitates. The progressing vaporization of the residual
+moisture in the binder leads to binder shrinkage. The binder
+forms bridges between the active material particles. These binder
+bridges shorten due to the binder shrinkage, resulting in higher
+packing densities respectively lower porosities. This effect would
+decrease with the binder content.
+At mass loading ≤120 g m2
+, the initial porosity of 90-5-5 is
+higher than that of 92-4-4, at around 80 g m2 and even higher
+Figure 1. Initial coating porosities and minimally achieved coating poros￾ities regarding the variation of composition and mass loading. The data
+for 90-5-5 were taken from ref. [19] and is compared with the other
+compositions.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (2 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 3]
+than that of 94-3-3. It is assumed that the high amount of additive
+loosens the active material particle packing by separating them as
+the additives are positioned in the IS of the active material par￾ticles. The prolonged drying process of higher coating masses
+combined with the additional particle mass results in lower ini￾tial porosities as discussed before. This effect offsets the loosen￾ing effect at lower mass loadings. Therefore, additional additives
+not only have a decreasing impact on the initial porosity but also
+on the minimal porosity by filling the US. At low mass loadings
+≤120 g m2
+, they also have an increasing impact on the initial
+porosity, if too much additive amount is in the IS separating
+the active material particles.
+Figure 3 shows how the described porosity differences
+between the compositions affect the porosity-compaction-ratio
+εC,min_a/εC,0, which is used as the basis for the estimation of
+the compaction factor p.
+[19] The factor is estimated at around
+0.4 for 90-5-5 and other exemplary cathodes because the mathe￾matical minimum limit in the model (Equation (3)) has to
+be lower than the actually achieved minimum porosity. The
+higher porosities, especially minimal porosities, of the other
+compositions of this work result in the increasing values for
+εC,min_a/εC,0 with higher additive content. The used compaction
+factor p ¼ 0.4 is 90% of the average porosity-compaction￾ratio of 90-5-5. An analogous estimation approach according
+to Equation (4) leads to p ¼ 0.44 for 92-4-4 and p ¼ 0.47 for
+94-3-3, as shown in Figure 3. Therefore, with decreasing content
+of additives, the compaction factor p approaches the theoretical
+quotient of 0.57 concerning the porosity of a simple cubic pack￾ing divided by the porosity of a cubic close packing of equal
+spheres.
+p ¼ 0.9  εC,min a=εC,0 (4)
+Figure 4 shows the impact of the roll temperature TR on the
+porosity-compaction-ratio εC,min_a/εC,0. For all three composi￾tions with varied mass loadings, there is a clear tendency to lower
+ratios with higher temperatures.
+The reason for the decreasing ratio is the reduced minimal
+porosity achievable at higher temperatures. The deformability
+of the thermoplastic binder polyvinylidene difluoride (PVDF)
+increases with rising temperatures. Thus, lower porosities are
+achievable at the same line load. This will be discussed in more
+detail in Section 2.2. The higher deviations at mass loadings of
+around 80 g m2 are due to the geometrical limitations of the
+fixed minimal roller gap of 25 μm. It is higher in relation to
+the thinner coatings and, therefore, limits the full compaction
+potential. The relation between the porosity-compaction-ratio
+and the roll temperature is assumed to be linear. Thus, an
+approximation can be proposed according to Equation (5) with
+a slope parameter mT and an ordinate intercept (εC,min_a/εC,0)0 C
+Figure 2. Scanning electron microscopy (SEM) images with corresponding energy dispersive X-ray spectroscopy (EDX) results below. The element
+carbon C, presented in green (left), serves as an indicator for the carbon black (aware that carbon is also present in the PVDF binder). The element
+fluorine F, presented in yellow (right), serves as a specific indicator for the PVDF binder.
+Figure 3. The ratio of the minimal achieved coating porosity εC,min_a to the
+initial porosity εC,0 plotted against the mass loadings MC at a roll temper￾ature TR ¼ 25 C. The average ratios (εC,min_a/εC,0)Ø for each composition
+as well as the resulting corresponding compaction factor p are added.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (3 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 4]
+εC,min a=εC,0 ¼ mT  TR þðεC,min a=εC,0Þ0 °C (5)
+The resulting slope parameters of very similar scale
+are listed in Table 1. The absolute values range between 6
+and 13  104 C1
+. For simplification purposes, the data are
+averaged, which leads to a general mean value of
+mT ¼ 9.08  104 C1
+, which describes the temperature depen￾dency of the ratio of minimal coating porosity to initial porosity.
+Combining the linear relationship of Equation (5) between the
+porosity-compaction-ratio εC,min_a/εC,0 and the compaction factor
+p, the latter can be evaluated for different roll temperatures. The
+combination results in Equation (6) for the temperature depen￾dency slope mT,p of the compaction factor p. The composition
+and temperature-specific compaction factors are listed in
+Table 2 and used hereinafter for the characterization of the com￾paction behavior on the basis of Equation (3).
+mT,p ¼ p
+TR
+¼ 0:9  εC, min a=εC,0
+TR
+¼ 0:9  mT ¼ 8:18  104
+°C
+(6)
+2.2. The Compaction Resistance
+Figure 5 shows the porosity evolution of cathodes 90-5-5 with
+changing line loads qL at different mass loadings MC and at dif￾ferent roll temperatures TR. To provide an overview, the data are
+presented in one diagram for each mass loading variation.
+As expected from previous results,[15,19] the coating porosity εC
+decreases exponentially to a minimum. Thus, the data are
+approximated analogously according to Equation (3) using the
+specific porosity factors from Table 2 in Section 2.1. At
+MC ¼ 80 g m2
+, the achievable minimum porosity is higher than
+for higher mass loadings because the applied line load is geomet￾rically limited for low coating thicknesses due to the constant
+minimal roller gap. Furthermore, high roll temperatures gener￾ally reduce the porosity achieved with similar line loads. This
+effect is most pronounced at high mass loadings.
+A previous work already presented a linear correlation
+between the compaction resistance γC of 90-5-5 at TR ¼ 25 C
+and the mass loading MC, which was attributed to the interpar￾ticular friction within the coating.[19] The greater the number of
+particles, the larger the friction area (in absolute terms) within
+the coating and therefore, the higher the resistance it has to
+be overcome during compaction. Figure 6 complements this
+result with the data for higher roll temperatures from Figure 5.
+Figure 4. The ratio of the minimal achieved coating porosity εC,min_a to the
+initial porosity εC,0 plotted against the roll temperature TR at varied mass
+loadings MC. The measurement points are linearly approximated according
+to the given equation. The slope parameters mT are compared in Table 1.
+Table 1. Dependency of the porosity-compaction-ratio on the roll
+temperature.
+Mass loading [MC, gm2
+]
+Absolute slope—porosity-compaction-ratio versus roll
+temperature [mT,·104C1
+]
+90-5-5 92-4-4 94-3-3
+80 8.70 8.25 10.10
+160 6.65 8.01 9.81
+200 6.91 10.40 6.19
+280 13.30 11.10 9.59
+Composition specific average 8.89  3.08 9.44  1.54 8.92  1.83
+General mean value 9.08  0.31
+Table 2. Dependency of the porosity-compaction-ratio on the roll
+temperature.
+Roll temperature [TR,·
+C]
+Compaction factor [p, ]
+90-5-5 92-4-4 94-3-3
+25 0.40 0.44 0.47
+45 0.38 0.42 0.45
+60 0.37 0.41 0.44
+75 0.36 0.40 0.43
+90 0.35 0.39 0.42
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (4 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 5]
+The linear correlation, fitted with γC¼μMC, is constant for the
+divergent temperatures, but the slope decreases slightly with ris￾ing temperatures. The slope parameter μ is the mass loading
+dependency of the compaction resistance. It has to be assumed
+that the fit function is not suitable for very low mass loadings as
+the compaction of a monolayer of particles is not possible with￾out particle breakage or deformation. Thus, the compaction resis￾tance must increase in this case.
+Figure 7 shows the analogous mass dependency of the
+compaction resistance for the different compositions 92-4-4
+and 94-3-3. The linear relationship with the mass loading is also
+valid, and higher roll temperatures lead to lower slopes as well.
+Moreover, it is apparent that the decrease in the slope gets
+smaller at lower additive contents as the mass loading dependen￾cies μ become more and more similar for different temperatures.
+In Figure 8, the mass loading dependency of the compaction
+resistance is plotted against the roll temperature. The correlation
+can be linearly described, approximated by μ ¼ μ0 C  ξ·TR. The
+ordinate intercept μ0 C is the mass loading dependency μ at the
+theoretical roll temperature of TR ¼ 0 C, called mass coefficient.
+ξ is the (negative) slope of μ, which corresponds to the tempera￾ture coefficient. The resulting values for the approximation
+parameters are presented in the diagram. The negative propor￾tionality is due to the thermoplasticity of the used PVDF binder,
+which reduces the previously discussed interparticular friction
+with increasing temperature. Castagnet et al. reported that the
+elastic modulus of PVDF decreases linearly in the concerning
+temperature range.[20] Thus, the linear decline of the compaction
+resistance correlates with the elastic modulus, the resistance
+against elastic deformation of the binder. The elastic deformation
+of the binder is sufficient for the rearrangement of the active
+Figure 5. Decrease in the coating porosity εC of 90-5-5 with different mass loadings MC compacted with varied line loads qL at different roll temperatures
+TR. The data are approximated with the model (Equation (3)). The reduced chi-squared χν
+2 as a measure for the goodness of fit is displayed in the legends.
+They are well below the according critical χν
+2 value of 18.31 for the significance level of 0.05 (11 data points result in degree of freedom of ten). The data for
+TR ¼ 25 C were taken from ref. [19] and used for comparison with the other roll temperatures.
+Figure 6. Linear approximation by the given equation of the compaction
+resistance γC of 90-5-5 with the mass loading MC at different roll temper￾atures TR. The data for TR ¼ 25 C were taken from ref. [19] and used for
+comparison with the other roll temperatures.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (5 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 6]
+material particles through compaction because the reduction of
+the coating thickness is not mainly based on the plastic deforma￾tion of the binder as the binder only accounts for maximally 5%
+of the coating mass and 6.7% of the noncompacted coating vol￾ume (90-5-5).
+The linear approximations in Figure 8 are only valid in a rea￾sonable temperature range. The melting temperature of the
+used PVDF is between 158 and 166 C according to manufac￾turer specifications. Hence, the decline of the compaction resis￾tance is probably more pronounced in this temperature range,
+but it cannot be zero according to Equation (3). At low temper￾atures, there is a further limit at the glass transition tempera￾ture of 40 C, at which a disproportionately high increase is
+anticipated due to the embrittlement of the binder. Thus, it
+is to be assumed that the linearity is only valid for the
+rubber-elastic range between the glass transition temperature
+and the melting temperature.
+In comparison with the mass dependency, the effect of the
+roll temperature appears to be less dominant in the investigated
+parameter range. For 90-5-5 (see Figure 6), the compaction
+resistance shows nearly a threefold increase from 120 to
+340 N mm1 when the mass loading is roughly tripled from
+about 80 to 280 g m2
+. In contrast, the raise of the temperature
+from 25 to 90 C decreases the resistance at about 80 g m2
+unnoticeably and at about 280 g m2 only by 15% to
+290 N mm1
+, even for the highest binder content of 90-5-5.
+The total amount of particles turns out to be much more impor￾tant than the thermoplasticity of the binder. The first is an
+extensive property, which is directly related to the friction resis￾tance within the coating, whereas the latter is an intensive prop￾erty, which does not depend on the size or the amount of
+material.
+Finally, the compaction resistance γC can be calculated from
+the mass coefficient μ0 C and the temperature coefficient ξ
+according to Equation (7). Its implementation in Equation (3)
+results in Equation (8).
+γC ¼ðμ0°C  ξ  TRÞ MC (7)
+εC ¼ εC,0 
+
+p þð1  pÞ e
+ qL ðμ0°Cξ·TRÞ·MC
+
+(8)
+Figure 8 shows only slight differences between the different
+compositions, especially considering the standard errors. How￾ever, at room temperature, the mass dependency μ of the compac￾tion resistance γC tends to increase with higher additive contents.
+Based on the simplistic definition of μ as the slope of a straight line
+through the origin, μ is also a scale for the level of γC. Apparently,
+higher additive contents lead to generally higher compaction resis￾tances. This may be due to an overall increase in the friction surface
+within the coating because of higher contents of carbon black,
+which has a 248-fold higher specific surface (62 m2 gCB1
+) than
+the active material (0.25 m2 gNCM1
+). Moreover, the higher amount
+of binder may also increase the number of binder bridges increas￾ing the resistance. In fact, this is further discussed, considering the
+additional diagram of Figure 9.
+Furthermore, the absolute value of the negative slope in
+Figure 7, the temperature coefficient ξ, increases with a higher
+additive content. The decrease in the mass loading dependency
+Figure 7. Linear approximation by the given equation of the compaction resistance γC of 92-4-4 (left) and 94-3-3 (right) with the mass loading MC at
+different roll temperatures TR.
+Figure 8. Linear approximation by the presented equation of the correla￾tion between mass loadings dependency μ of the compaction resistance
+γC and the roll temperature TR.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (6 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 7]
+and, therefore, the compaction resistance with rising roll temper￾ature is more pronounced for high additive fractions. This results
+in a decrease in μ-values for 90-5-5 below the data of the cathodes
+with lower additive contents at increasing temperatures, whereas
+the extrapolated approximation for 92-4-4 undercuts the one for
+94-3-3 at around 110 C. Thus, it seems to be possible to over￾compensate the effect of rising compaction resistances with
+higher additive fractions through higher roll temperatures due
+to the increasing elasticity of the binder.
+For the quantitative analysis, the gathered mass coefficients
+μ0 C and temperature coefficients ξ are plotted in Figure 9 against
+the mass fractions of carbon black wCB and binder wB. Both frac￾tions are depicted on one joint abscissa because they are equal in
+each composition variation.
+The increase in μ0 C as well as in ξ with an increase in the
+additive content of wCB and wB ≥ 3 wt% turns out to be linear.
+Thus, the data are fitted with the given linear equation. As the
+carbon black and binder fraction are always equal, it appears log￾ical that the effect of the increasing total additive content on the
+mass dependence—affected by the carbon black—and tempera￾ture dependence—influenced by the binder—is linked.
+Associated with the increase in the additive content, the inten￾sity of the dispersion process increased at a constant solid fraction
+(comparing top left and right in Figure 2). The carbon black binder
+matrix within the coating of 90-5-5, which is more homogeneously
+distributed, is a second cause for the higher μ0 C and ξ; 90-5-5 con￾tains more carbon black particles with a high specific friction sur￾face concerning μ0 C as well as more thermoplastic binder
+regarding ξ in the interstitial space in between the active material
+particles. The coarser additive conglomerates in 94-3-3 in the pore
+space, which is unoccupiable by the active material particles, have
+less effect on the compaction.
+In summary, the compaction resistance γC can be defined by
+its dependency on the mass loading, quantified by the mass coef￾ficient μ0 C and on the roll temperature, quantified by the
+temperature coefficient ξ. The resistance itself is a measure
+for the necessary effort for the relative reduction of the difference
+between initial and minimum porosity. It describes the relation
+between the compaction force and the achieved porosity within
+the porosity window in which the porosity can be adjusted. This
+porosity difference is characterized by the compaction factor p.
+For cathodes with a well-distributed carbon black binder matrix,
+p is around 0.4, whereas poor distributions lead to higher factors.
+Large carbon black agglomerates decrease the minimal porosity
+by separating the active material particles, whereas well￾distributed additives fill the pores. For comparison of compaction
+resistances, the related porosity factors have to be considered.
+On the one hand, the compaction effort in relation to the
+porosity difference, the compaction resistance γC, decreases with
+lower additive contents (see Figure 6 and 8 as well as μ0 C, which
+is a measure for γC in Figure 7). On the other hand, the porosity
+difference drops as well. Thus, the minimum porosity increases
+for lower additive fractions. Figure 10 shows this relation by
+direct comparison of the compaction behavior of the different
+cathodes. The compaction resistance γC for 90-5-5 is significantly
+higher than for 92-4-4 and 94-3-3. Consequently, the porosity
+evolution approaches the minimum with a gentler slope.
+Nevertheless, the achieved porosities are the lowest for 90-5-5.
+2.3. Adhesion Strength
+The adhesion strength is used as a scale for the further pro￾cessability of the differently compacted cathodes. Figure 11 shows
+the data for 94-3-3 of different mass loadings MC calendered at
+varied roll temperatures TR. As the evolution of the measured
+adhesion strength resembles a parabola, the data are fitted for
+illustration purposes with the given quadratic equation. The
+measured adhesion failure occurs mainly at the interface between
+Figure 9. Mass coefficient μ0 C and temperature coefficient ξ plotted
+against mass fractions of carbon black wCB and binder wB. The fractions
+of binder and carbon black are equal for each cathode. The blank data are
+from a comparative cathode 9622 (compaction factor p ¼ 0.47), which
+originate from an intense dispersing step in comparison with 94-3-3.
+The other data are approximated according to the given linear equations.
+Figure 10. Compaction behavior of the different compositions at a constant
+roll temperature of TR ¼ 25 C and a similar mass loading MC  280 g m2
+.
+The data are approximated with the model (Equation (3)). The reduced chi￾squared χν
+2 as a measure for the goodness of fit is displayed in the legend.
+They are well below the according critical χν
+2 value of 18.31 for the signifi￾cance level of 0.05 (11 data points result in degree of freedom of ten). The
+data for TR ¼ 25 C originate from ref. [19] and are for comparison with the
+other roll temperatures.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (7 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 8]
+coating and aluminum foil. The results are similar to the inves￾tigations concerning the adhesion strength of cathodes from
+the literature.[21] Therefore, they can be explained analogously
+as follows: the shear and normal stresses of the electrode in the
+roller gap lead to a particularly high stress at the interface
+between the different materials because the mechanical charac￾teristics of the coating (elastic modulus of PVDF ≤ 1 GPa) and
+the substrate (elastic modulus of aluminum 70 GPa) differ
+greatly. Thus, the coating is stretched laterally to normal direc￾tion of the load much more distinctly than the substrate. Shear
+stress at the interface is followed, which damages and/or sep￾arates the binder substrate contacts. Similarly to the results for
+cathodes reported by Haselrieder,[21] the adhesion strength
+decreases to a minimum. This minimum is found in the poros￾ity range between 30% and 35% at line loads between about 150
+and 250 N mm1
+.
+The following increase in the adhesion strength at lower
+porosities, i.e., higher line loads, can be explained by the adhe￾sion mechanism of mechanical interlocking.[21] The active
+material particles are pressed into the aluminum foil at a cer￾tain normal load. This can be proved via the SEM images of
+cross sections of cathodes compacted at 694 MPa with a
+hydraulic press[5] and the SEM images of aluminum foil
+free of cathode coating after calendering with line loads of
+150 N mm1
+.
+[21] The penetration of the active material particles
+into the Al substrate increases the contact area and thus
+improves the adhesion strength of the coating and the current
+collector foil.
+The variation of the mass loading of the calendered electrodes
+shows that the level of the adhesion strength decreases with
+increasing mass loadings from above 1.5 MPa at 79 g m2 to a
+minimum below 1 MPa at 283 g m2
+. This complies with the
+literature.[4] All cathodes with MC ≤ 201 g m2 are processed
+at constant drying parameters. Only for the electrodes with
+MC > 220 g m2
+, in this case MC ¼ 283 g m2
+, the velocity had
+to be reduced from 2 to 1 m min1 to avoid drying defects in
+the coating. High drying temperatures lead to more pronounced
+binder gradients in coatings with high mass loadings. The dura￾tion until the complete drying of the coating is prolonged. Thus,
+the binder fades at the interface with the current collector foil
+because it is dissolved in the evaporating solvent and is carried
+with it convectively toward the coating surface as explained by
+Westphal et al.[22] and Font et al.[23] The lower velocity at
+MC ¼ 283 g m2 enhances this effect.
+The recovery of the adhesion strength with decreasing poros￾ity in Figure 11 is more pronounced at higher mass loadings.
+This is due to the higher line loads occurring in the compaction
+of the thicker coatings as the same minimum roller gap is used.
+The higher line loads result in higher penetration depths of the
+active material particles in the substrate foil, which benefits the
+mechanical interlocking. Thus, this effect is hardly noticeable at
+the lowest mass loading of MC ¼ 79 g m2
+. The measured adhe￾sion strength at the highest compaction should increase with
+higher line loads, which is why the achieved maxima do not
+appear suitable as a characteristic parameter of the compaction
+behavior of the adhesion strength. Instead, Figure 12 illustrates
+Figure 11. Adhesion strength σZ of 94-3-3 under influence of calendering at varied mass loadings MC and roll temperatures TR. For the purpose of
+illustration, the data are approximated with the given quadratic equation.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (8 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 9]
+the inverse proportional relation between the mass loading and
+the adhesion strength on the basis of the initial adhesion
+strength σZ,0 and the detected minimal adhesion strength
+σZ,min at TR ¼ 25 C and TR ¼ 90 C. The data are fitted according
+to Equation (9) with the mass dependency of the adhesion
+strength μZ and the theoretical adhesion strength at MC ¼ 0 σZ,0M
+σZ,i ¼ σZ,0M  μZ  MC (9)
+The initial values and the minima decrease linearly with the
+mass loading. The linear approximations according to the equa￾tion given in the diagram indicate that the absolute value of the
+negative slope μZ, the mass dependency of the adhesion strength,
+is significantly higher for the initial adhesion strength than for
+the minima. The slope values for both roll temperatures resem￾ble each other concerning the standard deviations. Consequently,
+the adhesion strength decrease for high mass loadings is less
+pronounced in absolute scale (at TR ¼ 25 C by 900 MPa at
+MC ¼ 79 g m2 versus by 500 MPa at MC ¼ 283 g m2
+). In con￾trast, the relative decline is constant with about 35% at
+TR ¼ 25 C. At TR ¼ 90 C, the decline is only about 27%. The
+higher temperatures facilitate a more gentle deformation of
+the thermoplasticity of the binder PVDF at the substrate inter￾face. Lower line loads are necessary for the deformation, as
+shown in Section 2.2, resulting in lower stress within the coating
+and at the interface. The elastic modulus of PVDF drops in the
+investigated range with rising temperature[20] and, therefore, also
+the elastic deformability. Thus, the binder is more flexible and
+can reach higher deformation levels without damaging the coat￾ing integrity, thus increasing the adhesion strength minima.
+Moreover, the lower elastic modulus of aluminum at higher tem￾peratures makes the penetration of the active material particles
+into the substrate foil easier so that the measured adhesion
+strength at porosities <30% improves as well (Figure 11).
+The results for the cathodes of higher additive and especially
+binder content, 92-4-4 and 90-5-5, exceed the measuring limit of
+the pull-off test due to adhesion failure between the adhesive tape
+and the electrode sample. This becomes very frequent at
+measured adhesion strengths of above 2.5 MPa and makes it
+impossible to determine the adhesion strength of all variations
+in mass loading and roll temperature quantitatively and
+completely. However, based on the incidence of failures of the
+adhesive tape, the same tendencies—as described above for
+94-3-3—can be found for the alternate compositions. Because
+of the lower adhesion of high mass loadings, the variations in
+adhesion of the highest mass loading of MC  280 g m2 are
+measurable for all three compositions. The results are displayed
+in Figure 13 and allow a quantitative comparison. As expected,
+the level of the adhesion strength increases with increasing
+binder content. Furthermore, the parabolic data evolution as a
+function of the porosity is similar for all compositions, but
+the corresponding minimum values increase in relation to the
+initial adhesion strength from 64% for 94-3-3 to 77% for
+90-5-5. A further effect is the poorer binder distribution due
+to the less intensive dispersion process of 94-3-3 (comparing
+Figure 2), which additionally decreases the adhesion strength.[24]
+In conclusion, the calendering impacts the adhesion strength
+critically. Especially, if just sufficient amounts of binder are used
+in cathodes with high mass loadings, moderate compaction can
+result in a critical loss in adhesion strength. This loss of mechan￾ical integrity can lead to handling problems in the consequent
+process steps. Sufficiently, high compaction and/or high roll
+temperatures can compensate this phenomenon. While the addi￾tional cost for higher compactions would be a greater machine
+investment, the heating alternative would imply higher operating
+costs in addition to investment costs for the tempering system.
+For the production of cathodes of middle porosities for high
+power applications, these extra costs have to be compared with
+the shortcoming of higher binder contents. Thus, it is crucial
+for economic success of the electrode production to evaluate
+the calendering process step financially regarding the targeted
+product quality as well as the interactions within the whole
+process chain.
+Figure 12. The initial adhesion strength σZ,0 of the noncompacted
+cathode and the measured adhesion strength minimum σZ,min of 94-3-3
+plotted against the mass loading MC at the roll temperatures TR ¼ 25 and
+90 C. The approximations are performed with Equation (9).
+Figure 13. Adhesion strength σZ of cathodes of different compositions at
+a constant mass loading MC  280 g m2 and constant roll temperature
+TR ¼ 25 C under the influence of the calendering. For the purpose of illus￾tration, the data are approximated with the given quadratic equation.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (9 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 10]
+3. Conclusions
+The process parameters mass loading and roll temperature as
+well as the product parameter additive content of the coating have
+differently strong impact on the calendering process and the
+adhesion strength of cathodes for lithium-ion batteries.
+A Heckel-based process model is used to characterize the com￾paction process based on two parameters, the compaction factor
+p, which describes the minimal achievable coating porosity in
+relation to the initial one, and the compaction resistance γC,
+which characterizes the compaction effort. Both parameters
+decline linearly with rising roll temperatures due to thermally
+induced increasing of the elastic deformability of the thermoplas￾tic binder PVDF. Reduced contents of less-distributed additives
+increase the compaction factor because the space between the
+active material particles can only be filled less efficiently by addi￾tives. The compaction resistance decreases with lower additive
+contents. It is assumed that the less-distributed carbon black
+agglomerates provide a smaller friction surface within the coat￾ing. This results in lower necessary line loads.
+The evolution of the adhesion strength versus porosity has a
+minimum at a porosity of around 30–35%. Low calendering line
+loads lead to a shearing stress at the interface between coating
+and substrate, whereas higher loads effect an enhanced mechan￾ical interlocking between the active material particles and the col￾lector foil. Decreasing contents of binder and carbon black cause
+lower adhesion strengths as expected, whereas increased roll
+temperatures raise the level of the minimum and improve the
+mechanical interlocking due to the thermal rising of the elasticity
+of the binder and aluminum foil.
+Further development of the process model may address the
+implementation of the process speed as well as machine param￾eters, such as the roll diameter, which determines the rate of
+compaction. Another key parameter concerning the coating
+properties should be the ratio of the binder content to the carbon
+black content and its specific impact on the compaction depen￾dency on the temperature and mass loading. Furthermore, the
+comparison of slurries of different composition but same viscos￾ity would further complement the comprehension of the effect of
+the composition on calendering. Moreover, the investigation of
+the suitability of the model for alternate nonthermoplastic bind￾ers would be highly interesting.
+4. Experimental Section
+Cathode Manufacturing: Cathodes of three different component ratios were
+manufactured—90-5-5 with 90 wt% LiNi0.33Co0.33Mn0.33 (NCM), 5 wt% car￾bon black (CB; C-NERGY Super C65; Timcal), and 5 wt% polyvinylidene fluo￾ride binder (B; PVDF Solef 5130; Solvay). The mass ratios of 92:4:4 and
+94:3:3 are given by 92-4-4 and 94-3-3, respectively. The components were
+dry-mixed for 5 min in a planetary mixer (PMH 10; Netzsch). The dispersion
+has taken place in the same machine for 60 min at a solid content of 65 wt%
+in N-methyl-2-pyrrolidone (standard grade; BASF). The viscosity was mea￾sured at a shear rate of 100 s1 in the rheometer system Bohlin CVO 120 by
+Malvern equipped with a cone-plate geometry (4; 40 mm in diameter). It
+was 3 Pas for 94-3-3, 7 Pas for 92-4-4, and 11 Pas for 90-5-5. The suspen￾sions were diluted down to 62 wt% for 92-4-4 and 58 wt% for 90-5-5 to
+adjust the viscosity to 3–4 Pas for coating purposes. The coating and drying
+of the suspensions on a 20 μm aluminum foil happened in a pilot-scale
+coater (Krönert/DryTec/BMB) at a coating width of 150 mm and a path
+Table 3. Experimental matrix with initial coating porosities εC,0 and
+corresponding volume fractions of the components C ϕC;0 of 90-5-5
+with a powder mix density ρP,M ¼ 3.93 g cm3 (ρNCM ¼ 4.62 g cm3
+,
+ρB ¼ 1.70 g cm3
+, and ρCB ¼ 1.66 g cm3
+; measured by gas pycnometry).
+The data for TR ¼ 25 C were presented by Meyer et al. [19] and is used
+for comparison with the other roll temperatures and compositions.
+Mass loading
+[MC, gm2
+]
+Roll temperature
+[TR, C]
+Initial porosity
+[εC,0, %]
+Volume fraction [ϕC;0,·vol%]
+NCM CB B
+80 25 54.8 34.6 5.3 5.2
+120 25 48.3 39.6 6.1 6.0
+161 25 44.0 42.9 6.6 6.5
+179 25 43.6 43.2 6.7 6.5
+198 25 43.5 43.3 6.7 6.5
+242 25 42.3 44.2 6.8 6.7
+284 25 42.4 44.1 6.8 6.7
+161 45 45.9 41.4 6.4 6.3
+80 60 55.5 34.1 5.3 5.2
+161 60 44.0 42.9 6.6 6.5
+198 60 42.4 44.1 6.8 6.7
+284 60 41.3 45.0 7.0 6.8
+161 75 44.6 42.5 6.6 6.4
+80 90 55.6 34.0 5.3 5.1
+161 90 45.1 42.1 6.5 6.4
+198 90 42.8 43.8 6.8 6.6
+284 90 41.2 45.1 7.0 6.8
+Table 4. Experimental matrix with initial coating porosities εC,0 and
+corresponding volume fractions of the components C ϕC;0 of 92-4-4
+with a powder mix density ρP,M ¼ 4.05 g cm3 (ρNCM ¼ 4.62 g cm3
+,
+ρB ¼ 1.70 g cm3
+, and ρCB ¼ 1.66 g cm3
+; measured by gas pycnometry).
+Mass loading
+[MC, gm2
+]
+Roll temperature
+[TR, C]
+Initial porosity
+[εC,0, %]
+Volume fraction [ϕC;0, vol%]
+NCM CB B
+78 25 51.2 39.4 4.8 4.7
+120 25 47.2 42.7 5.2 5.0
+157 25 45.1 44.3 5.4 5.2
+199 25 43.5 45.6 5.5 5.4
+240 25 43.9 45.3 5.5 5.3
+281 25 43.4 45.7 5.5 5.4
+157 45 44.8 44.6 5.4 5.3
+78 60 51.9 38.8 4.7 4.6
+157 60 44.4 44.9 5.4 5.3
+199 60 43.8 45.4 5.5 5.4
+281 60 42.9 46.1 5.6 5.4
+157 75 44.2 45.0 5.4 5.3
+78 90 51.6 39.1 4.7 4.6
+157 90 43.7 45.4 5.5 5.4
+199 90 43.2 45.8 5.5 5.4
+281 90 42.7 46.3 5.6 5.5
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (10 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 11]
+velocity of 2 m min1 (1 m min1 for mass loadings >210 g m2
+). The
+machine has three drying sections (section length: 2 m) whose tempera￾tures were set to 80, 100, and 120 C. A traversing sensor (USM200;
+Mesys) measured the mass loading of the coating by ultrasonic attenuation.
+Calendering: The compaction of the cathode coatings has taken place
+in a pilot scale two-roll compactor GKL 400 (Saueressig GmbH Co. KG)
+with rolls of 430 mm in diameter and 465 mm in width. Different gap
+sizes between the rolls were set to vary the applied line load (maximal
+line load of the machine: 1500 N mm1
+). In this way, the coatings were
+compacted to different porosities. Moreover, the temperature of each
+roll was controlled by a separate heat cycle. For double determination
+purposes, two sheets of about 300 mm length were calendered for every
+adjusted state of compaction. Additional information concerning the
+machine operation and the methods for measurement and analysis of
+the rolling force FN can be found in the study given by Meyer et al.[15]
+The applied line load qL was calculated by dividing it by the coating width
+of the electrodes wC.
+Analysis: The porosity εC of the cathode coatings was calculated accord￾ing to Equation (10). The measurement of the mass loading MC has taken
+place immediately after drying. The coating thickness hC was measured
+with a tactile dial gauge (ID-C; Mitutoyo). The homogeneity of the coating
+and compaction process was controlled by the thickness measurement,
+which followed a fixed pattern of 24 single measurements. A gas pycnom￾eter was used to determine the physical density of the components.
+The mean value ρP,M was calculated by considering the mass fractions
+of each component.
+εC ¼ 1  MC=ðhC  ρP,MÞ (10)
+The Table 3–5 list the cathodes varied in composition, mass loading,
+and roll temperature for subsequent calendering with their corresponding
+initial porosities and component volume fractions. Table 3 presents the
+data for 90-5-5, Table 4 for 92-4-4, and Table 5 for 94-3-3.
+The adhesion strength was investigated by a pull-off test with a material
+testing machine (Zwick Z020; Zwick Roell).[25] The machine has two cylin￾drical stamps with diameters of 12 mm pointing at each other. Double-sided
+adhesive tape was affixed on both. On the one above, a punched-out cath￾ode sample with the same diameter was adhered, and the stamp
+approached its lower counterpart with a speed of 0.75 mm min1
+. The sam￾ple was compressed at a mechanical stress of 601 kPa for 30 s. Afterward,
+the aforementioned stamp was retracted at 100 mm min1 while measuring
+the necessary pull-off force.
+Acknowledgements
+The results were generated in the project ProKal (Förderkennzeichen:
+03XP0077A). The authors express their gratitude for the financial support
+by the Federal Ministry of Education and Research. Furthermore, the
+authors thank Stoyan Ivanov, Jan-Michael Kröhnke, Alexander
+Neuberger, and Axel Rosenkranz from the Institute for Particle
+Technology for their support in electrode production. Moreover, the
+authors gratefully acknowledge Christiane Schilcher and Paul Titscher
+for their contribution discussing the results.
+Conflict of Interest
+The authors declare no conflict of interest.
+Keywords
+calendering, carbon black, lithium-ion battery cathodes, porosities, roll
+temperatures
+Received: February 9, 2019
+Revised: April 1, 2019
+Published online: April 25, 2019
+[1] B. G. Westphal, N. Mainusch, C. Meyer, W. Haselrieder, M. Indrikova,
+P. Titscher, H. Bockholt, W. Viöl, A. Kwade, J. Energy Storage 2017, 11, 76.
+[2] J. S. Gnanaraj, Y. S. Cohen, M. D. Levi, D. Aurbach, J. Electroanal.
+Chem. 2001, 516, 89.
+[3] A. van Bommel, R. Divigalpitiya, J. Electrochem. Soc. 2012, 159, A1791.
+[4] T. Marks, S. Trussler, A. J. Smith, D. Xiong, J. R. Dahn, J. Electrochem.
+Soc. 2011, 158, A51.
+[5] H. Y. Tran, G. Greco, C. Täubert, M. Wohlfahrt-Mehrens,
+W. Haselrieder, A. Kwade, J. Power Sources 2012, 210, 276.
+[6] A. Kwade, W. Haselrieder, R. Leithoff, A. Modlinger, F. Dietrich,
+K. Droeder, Nat. Energy 2018, 3, 290.
+[7] X.-H. Li, L.-J. Zhao, M.-D. Li, Y. Feng, D.-S. Xu, K.-F. Ruan, Chin. J.
+New Drugs 2012, 21, 1362.
+[8] J. Landesfeind, M. Ebner, A. Eldiven, V. Wood, H. A. Gasteiger,
+J. Electrochem. Soc. 2018, 165, A469.
+[9] C.-M. Chu, C.-Y. Liu, Y.-Y. Wang, C.-C. Wan, C.-R. Yang, J. Taiwan Inst.
+Chem. Eng. 2012, 43, 201.
+[10] W. Lu, A. Jansen, D. Dees, G. Henriksen, J. Mater. Res. 2010, 25, 1656.
+[11] S. Rauscher, PhD Thesis, Universität Ulm 2014.
+[12] C. Schilcher, C. Meyer, A. Kwade, Energy Technol. (Weinheim, Ger.)
+2016, 4, 1.
+[13] H. Bockholt, M. Indrikova, A. Netz, F. Golks, A. Kwade, J. Power
+Sources 2016, 325, 140.
+Table 5. Experimental matrix with initial coating porosities εC,0 and
+corresponding volume fractions of the components C ϕC;0 of 94-3-3
+with a powder mix density ρP,M ¼ 4.18 g cm3 (ρNCM ¼ 4.62 g cm3
+,
+ρB ¼ 1.70 g cm3
+, and ρCB ¼ 1.66 g cm3
+; measured by gas pycnometry).
+Mass loading
+[MC, gm2
+]
+Roll temperature
+[TR, C]
+Initial porosity
+[εC,0, %]
+Volume fraction [ϕC;0, vol%]
+NCM CB B
+79 25 53.6 39.5 3.5 3.4
+126 25 49.0 43.4 3.8 3.8
+161 25 48.8 43.5 3.9 3.8
+183 25 46.3 45.7 4.1 4.0
+201 25 46.8 45.2 4.0 3.9
+238 25 46.5 45.5 4.0 3.9
+283 25 46.3 45.7 4.1 4.0
+79 45 54.7 38.5 3.4 3.3
+161 45 48.8 43.5 3.9 3.8
+201 45 47.5 44.6 4.0 3.9
+79 60 52.4 40.5 3.6 3.5
+161 60 48.8 43.5 3.9 3.8
+201 60 47.0 45.1 4.0 3.9
+283 60 46.5 45.5 4.0 3.9
+79 75 54.1 39.1 3.5 3.4
+161 75 48.8 43.5 3.9 3.8
+201 75 46.9 45.2 4.0 3.9
+79 90 52.7 40.2 3.6 3.5
+161 90 48.8 43.5 3.9 3.8
+201 90 47.2 45.0 4.0 3.9
+283 90 46.3 45.6 4.1 4.0
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (11 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 12]
+[14] H. Kang, C. Lim, T. Li, Y. Fu, B. Yan, N. Houston, V. De Andrade,
+F. De Carlo, L. Zhu, Electrochim. Acta 2017, 232, 431.
+[15] C. Meyer, H. Bockholt, W. Haselrieder, A. Kwade, J. Mater. Process.
+Technol. 2017, 249, 172.
+[16] R. W. Heckel, Trans. Metall. Soc. AIME 1961, 221, 671.
+[17] Z. R. Hesabi, H. R. Hafizpour, A. Simchi, Mater. Sci. Eng. A 2007,
+454–455, 89.
+[18] J. Zhang, Compos. Sci. Technol. 2009, 69, 2048.
+[19] C. Meyer, M. Kosfeld, W. Haselrieder, A. Kwade, J. Energy Storage
+2018, 18, 371.
+[20] S. Castagnet, J.-L. Gacougnolle, P. Dang, Mater. Sci. Eng. A 2000, 276,
+152.
+[21] W. Haselrieder, PhD Thesis, Technische Universität Carolo￾Wilhelmina zu Braunschweig 2017.
+[22] B. G. Westphal, H. Bockholt, T. Günther, W. Haselrieder, A. Kwade,
+ECS Trans. 2015, 64, 57.
+[23] F. Font, B. Protas, G. Richardson, J. M. Foster, J. Power Sources 2018,
+393, 177.
+[24] H. Bockholt, PhD Thesis, Technische Universität Carolo-Wilhelmina
+zu Braunschweig 2016.
+[25] W. Haselrieder, B. G. Westphal, A. Diener, S. Höft, A. Kwade, Int. J.
+Adhes. Adhes. 2015, 60, 276.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900175 1900175 (12 of 12) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900175 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

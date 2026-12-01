@@ -1,0 +1,1190 @@
+[PDF PAGE 1]
+REVIEW
+Multiscale Science and Engineering (2026) 8:175–192
+https://doi.org/10.1007/s42493-026-00157-1
+Hayoung Chung
+hychung@unist.ac.kr
+1 Department of Mechanical Engineering, Ulsan National 
+Institute of Science and Technology, 50 UNIST-gil, Ulju-gun, 
+Ulsan 44919, South Korea
+Abstract
+This paper reviews techniques for modeling binders during electrode calendering process using the Discrete Element 
+Method (DEM), one of the battery multiscale simulation techniques. Simulation techniques are broadly divided into two 
+types: the first is the bonded-particle model, which implements the binder as a bond between active materials without 
+explicit consideration of the binder, and the second is the explicit binder model, which explicitly considers the binder 
+particles. Along with each binder model, the contact model between particles is also described. Afterwards, based on the 
+case in the reference paper, the application of the binder model is explained, and the advantages and disadvantages of 
+each binder model are explained based on the application. Overall, the bonded-particle model has the advantage of reduc￾ing the calculation time and reproducing the mechanical properties of the binder, while the explicit binder model has the 
+advantage of more realistically simulating the electrode structure and electrochemical coupling. Based on this, the main 
+limitations of the current simulation model and future research directions toward overcoming these limitations through 
+multiscale, multiphysics simulation and data-driven approaches are presented.
+Keywords Lithium-ion batteries · Simulation · Binder · Binder modeling · Bonding model · Porosity
+Received: 15 June 2026 / Revised: 29 July 2026 / Accepted: 1 August 2026 / Published online: 17 August 2026
+© The Author(s) 2026
+Binder Modeling Techniques and Applications for Lithium-Ion 
+Batteries: A Review
+Chanhyuk Song1
+ · Jeseung Moon1
+ · Hayoung Chung1
+between particles, realigning charge transport pathways and 
+influencing electrical performance. Therefore, establishing 
+optimal calendering conditions directly leads to improved 
+energy density, cycle life, and rate performance.
+However, reduced porosity is accompanied by a decrease 
+in internal effective surface area and an increase in tortu￾osity (ratio of the actual path length Le and the straight￾line length L0 (Fig. 2)). Increased tortuosity can create a 
+bottleneck in high-speed charging performance by making 
+ion transport paths tortuous [2]. Consequently, this reduces 
+ion conductivity and induces concentration polarization. 
+Furthermore, while an appropriate compression ratio sig￾nificantly improves volumetric energy density, excessive 
+densification reduces the effective gain due to percolation, 
+decreased ion transport, and reduced structural stability 
+caused by fracture [3, 4].
+Therefore, it is important to pre-define the allowable tor￾tuosity range relative to the target energy density, and to dif￾ferentiate the target density by material so that the optimal 
+density can be secured for each material, as NCM cathodes 
+tend to have high densification and graphite anodes tend to 
+Introduction
+Calendering, a Key Process in Battery Electrode 
+Manufacturing
+Calendering is a key process in lithium-ion battery manu￾facturing, applying pressure to the electrode to restructure 
+its microstructure and contact network, thereby determining 
+key properties such as volumetric energy density, porosity, 
+tensile strength, adhesive strength, and ionic conductivity 
+(Fig. 1). The primary purpose of calendering is to maximize 
+volumetric energy density by reducing the porosity of the 
+electrode coating layer from an initial 50–70% to a target 
+level of 20–40%, thereby increasing the active material per 
+unit volume. Compression between two rolls controls the 
+electrode thickness and pore size, and increases contact 
+
+[PDF PAGE 2]
+1 3
+176 Multiscale Science and Engineering (2026) 8:175–192
+require an intermediate degree of densification for cycle sta￾bility [5].
+Mechanical Defects and Optimization Difficulties 
+due to Calendering
+The difficulty in optimizing the calendering process stems 
+from the complex interactions among process parameters, 
+such as pressure, temperature, and speed. Excessive pres￾sure can lead to particle fragmentation and pore collapse, 
+while insufficient pressure can lead to reduced electrode 
+density, making it difficult to achieve improved energy 
+density [7]. Furthermore, it is difficult to apply uniform 
+calendering conditions to each material. While cathode 
+materials such as NCM-622 have a high crystal density of 
+4.74g/cm3, offering high compression resistance, graphite 
+anode materials have a low density of 2.26g/cm3, requiring 
+different approaches for each material [5].
+Detecting and predicting microscopic defects occurring 
+during the calendering process in real time is also techni￾cally challenging. A monitoring system for accurately 
+measuring key quality indicators such as electrode thick￾ness, density, adhesion, and surface roughness is lacking. 
+Furthermore, the complex correlation between calender￾ing conditions and final battery performance makes model 
+development difficult and requires extensive trial and error 
+to determine optimal process conditions [8].
+The calendering process thus involves complex trade￾offs between battery performance indicators, making find￾ing optimal process conditions a daunting task. Traditional 
+experimental-based optimization and analysis methods 
+require consideration of numerous variables, resulting in 
+significant time and cost. To overcome these limitations, 
+computational modeling, which virtually implements elec￾trodes and simulates the calendering process through com￾puter simulation, is gaining attention as a valuable research 
+method.
+Computational Simulation of Battery Electrodes at 
+the Particle Level Using Discrete Element Method
+Among various computational modeling techniques, Dis￾crete Element Method (DEM) is a type of particle method 
+that tracks the position, velocity, and rotation of individ￾ual particles at the microscale to predict the macroscopic 
+Fig. 2 Illustration of tortuosity in porous electrode structures by Ge et 
+al. [6]. Note. Figure reproduced from [6] under the creative commons 
+CC-BY license
+Fig. 1 Schematic of lithium-ion battery calendering process by Yang 
+et al. [1]. Note: This article was published in computational particle 
+mechanics, Vol 11, Issue 6, Yang et al., Microstructure evolution and 
+mechanical analysis of lithium battery electrode in calendering defor￾mation zone, Pages 2791–2801, Copyright Elsevier 2024
+
+[PDF PAGE 3]
+1 3
+Multiscale Science and Engineering (2026) 8:175–192 177
+behavior of the entire system. DEM is characterized by 
+updating particle velocity and position over time based on 
+particle interactions and external forces, using Newton’s 
+second law. DEM has been widely used to analyze particle 
+interactions in the mineral, concrete, and pharmaceutical 
+industries. More recently, it has been widely used in the 
+battery industry to analyze the microstructure of battery 
+electrodes. It is particularly useful for analyzing structural 
+changes caused by compression during the calendering pro￾cess at the particle level (Fig. 3).
+Importance of Binder Modeling in DEM Simulation
+In this review, binder refers to the polymeric inactive phase 
+(e.g., PVDF) that provides adhesion and mechanical integ￾rity, conductive additive refers to the carbon phase (e.g., 
+carbon black) that establishes the electronic conduction 
+network, and the carbon-binder domain (CBD) denotes the 
+composite inactive phase formed by the two. Electronic con￾ductivity is therefore associated with the conductive-addi￾tive network within the CBD, whereas the binder itself is 
+electronically insulating and contributes mainly to adhesion 
+and mechanical integrity. In battery electrodes, the binder is 
+a polymeric inactive material that is distributed between the 
+active material particles to bind the particles together and 
+provide mechanical stability, while significantly influencing 
+the ion transport pathway and reaction uniformity through 
+the micro-pore structure [9, 10]. Together with a conduc￾tive additive, mainly carbon black, the binder forms the 
+carbon-binder domain (CBD), which establishes the elec￾tronic conduction network throughout the electrode. The 
+binder plays a crucial role in maintaining the mechanical 
+integrity of the battery electrode by supporting the micro￾structure of the electrode by bonding the active material 
+particles and current collector, and suppressing particle 
+detachment and cracking during calendering, charge/dis￾charge processes, and external impact situations [11]. How￾ever, the non-uniform distribution of the binder can cause 
+local stress generation and disconnection between particles, 
+which can lead to electrical path damage and performance 
+degradation. In addition, excessive binder accumulation has 
+the problem of filling the voids between the active material 
+particles, blocking the conduction path of ions, and increas￾ing the ionic resistance and tortuosity [11, 12]. In addition, 
+since the binder occupies the volume and mass fraction as 
+an inactive material, as the binder increases, the active mate￾rial fraction decreases, thus negatively affecting the energy 
+density [9, 13, 14]. In DEM-based calendering process 
+modeling, the binder forms a bonding network between par￾ticles, which affects the electrode response to compression 
+(pressure), spring-back, porosity, tortuosity, particle contact 
+network, adhesion to the current collector, conduction path 
+reconstruction, and even electrochemical performance [15, 
+16]. There are two main binder modeling methods. The 
+bonded-particle model simulates the binder phase through 
+bonding between active materials, and the explicit binder 
+model (hereafter used broadly to include CBD-level explicit 
+representations, as clarified below) explicitly considers the 
+binder (Fig. 4).
+Fig. 4 a Schematic of CBD net￾work between active material, b
+Cross section of Scanning Electron 
+Microscope(SEM) micrograph of 
+active material particles and CBD 
+[9]. Note. Figures modified with 
+permission from Elsevier under 
+license no. 6285241384223
+Fig. 3 DEM simulation illustra￾tion when the electrode thickness 
+changes from hA to hB due to 
+calendering by Giménez et al. [3]. 
+Note. Figure modified with permis￾sion from Elsevier under license 
+no. 6285241133215
+
+[PDF PAGE 4]
+1 3
+178 Multiscale Science and Engineering (2026) 8:175–192
+Scope and Purpose of the Review
+This review focuses on the impact of binder modeling and 
+its implications for mechanical behavior simulations within 
+the battery electrode calendering process modeling research. 
+Several recent reviews have addressed related aspects 
+of calendering: Abdollahifar et al. [15] provided a broad, 
+experiment-oriented overview of calendering effects across 
+a wide range of active materials; Chen et al. [16] compared 
+empirical, numerical (DEM/FEM), and machine-learning 
+approaches to calendering modeling in general; and Entwis￾tle et al. [9] focused on the electrical conductivity networks 
+of the carbon-binder domain. What distinguishes the present 
+work is that the representation of the binder within DEM is 
+taken as the organizing axis. It clarifies where the binder 
+physics resides in each approach, namely in an added bond 
+constitutive law when the binder is not resolved and in the 
+discretization and parameterization of the particle assem￾bly when it is, and then evaluates published case studies 
+from this common perspective so that the trade-off between 
+mechanical fidelity and electrochemical-coupling capability 
+can be assessed on a consistent basis.
+The review is organized as follows. Section 2 provides 
+the theoretical background for the binder and simulation 
+techniques. Based on particle-to-particle interaction mod￾els, the theoretical background and model implementation 
+of the bonded-particle model, which represents the binder 
+as a solid bond between active material particles, and 
+explicit binder model are discussed in Sect. 3. Application 
+examples are presented in Sect. 4, examining the impact of 
+binder modeling on the results of modeling using polyvi￾nylidene fluoride binders. Section 5 compares the bonded￾particle model with the explicit binder model, based on the 
+examples presented in Sect. 4. Section 6 further examines 
+the limitations of current research and future directions, and 
+Sect. 7 explains the conclusion.
+Theoretical Background
+Basic Principles of Discrete Element Method
+Since its development by Cundall and Strack in 1979, DEM 
+has been used as a simulation tool for handling granu￾lar materials, including electrodes [17]. DEM is a type of 
+particle-based method that operates in a similar manner to 
+molecular dynamics. The core of this method is the soft￾sphere method, which views the system as a collection of 
+individual particles rather than a continuum and models the 
+deformation caused by particle contact as a superposition. 
+DEM calculates particle interactions and motion based on 
+the contact forces between particles. The translational and 
+rotational motions of particles are based on Newton’s sec￾ond law, and the position and velocity of particles over time 
+are calculated. The simulation repeats the following process 
+at fixed time intervals (timesteps): (1) detecting contact for 
+all particle pairs; (2) calculating the interaction forces and 
+torques for particle pairs that have contact using the con￾tact model; (3) calculating the resultant of all forces and 
+torques acting on each particle; and (4) using this resul￾tant to calculate the acceleration, velocity, and position of 
+each particle at the next timestep. This allows for particle 
+analysis from stress and structural perspectives. DEM has 
+been widely used to analyze particle interactions primar￾ily in the mineral, concrete, and pharmaceutical industries, 
+and has recently been widely used in the battery industry to 
+analyze the microstructure of battery electrodes. In particu￾lar, a key application of DEM in the battery industry is to 
+analyze structural changes caused by compression during 
+the calendering process at the particle level. To realistically 
+model battery electrodes, it is crucial to properly implement 
+contact and bonding models between particles within the 
+DEM. Rotational and translational motions in a DEM are 
+described by the following two equations:
+mk dvk
+dt = Fk
+b + Fk
+p (1)
+Ik dωk
+dt = Mk
+b + Mk
+p (2)
+In this equation, mk is the mass of the particle and Ik is 
+the moment of inertia. dvk is the translational velocity, and 
+dωk is the angular velocity. Fk
+b and Mk
+b are the bonding 
+force and bonding torque representing the interaction in 
+the carbon-binder domain. Fk
+p represents the contact force 
+between particles, and Mk
+p represents contact torque gener￾ated by the tangential contact force between particles and 
+rolling friction. (k represents the k th particle.)
+Roles, Types, and Binding Mechanisms of Binders
+The binder binds the active material and conductive addi￾tives within the battery electrode, and also enables the elec￾trode coating layer to adhere to the current collector region 
+below. The binding mechanism is a complex combination 
+of physical and chemical interactions, ensuring the integrity 
+of the electrode through electrochemical and mechanical 
+stability within the electrolyte. Physical interactions include 
+mechanical interlocking and intermolecular interactions. 
+Mechanical interlocking occurs when the binder physi￾cally penetrates the pores and rough surfaces of the active 
+
+[PDF PAGE 5]
+1 3
+Multiscale Science and Engineering (2026) 8:175–192 179
+material, mechanically interlocking them to form adhesive 
+force. Intermolecular interactions are interactions between 
+molecules, such as van der Waals forces, electrostatic 
+attraction, and dipole interactions. Chemical interactions, 
+such as covalent bonds and ionic bonds between the binder 
+and functional groups on the surface, provide the strongest 
+adhesion [18].
+Binders are divided into organic and aqueous binders 
+depending on the type of solvent used. Organic binders 
+are used with organic solvents such as NMP (N-Methyl￾2-pyrrolidone) and are primarily used as binders for cath￾ode materials. Structurally, they are characterized by 
+forming a linear-type adhesion with the active material. 
+(Fig. 5a) A representative binder is PVDF (Polyvinylidene 
+fluoride), which is characterized by fine chemical stabil￾ity and electrochemical performance. However, since the 
+main interaction mechanism is physical interaction, includ￾ing van der Waals forces and dipole interactions between 
+molecules, their mechanical performance is poor, and their 
+weak adhesiveness makes them unsuitable for application 
+to silicon active materials, which experience significant 
+volume expansion [19–21]. Aqueous binders use water as 
+a solvent and are primarily used as binders for anode mate￾rials, including graphite. They form point-type adhesion 
+with the active material, and representative binders include 
+CMC (Carboxymethyl Cellulose)/SBR (Styrene-Butadiene 
+Rubber) binders. (Fig. 5b) CMC and SBR are often used 
+together. CMC is characterized by high viscosity and strong 
+adhesive strength, while SBR adds mechanical flexibility 
+and reduces friction [21]. These binders contain polar func￾tional groups such as -COOH, -OH, and -NH2, and can form 
+strong hydrogen bonds and covalent bonds with surfaces 
+containing hydroxyl groups, such as silicon active materials. 
+Since the main interaction is chemical bonding, the adhe￾sive strength is stronger than physical interaction, and it is 
+effective in maintaining the mechanical integrity of the elec￾trode. Furthermore, it has the advantage of being more envi￾ronmentally friendly than organic binders because it uses 
+water as a solvent. Currently, research is being conducted 
+toward increasing strength by enhancing fracture resistance 
+through chemical modification of polymer binders, forming 
+copolymers, and introducing additional functional groups 
+[22]. In DEM simulation, binder modeling is performed by 
+approximating and simplifying the binding physics based 
+on these binding mechanisms.
+Modeling of Particle Interactions and 
+Binders Considering Plastic Deformation
+Interactions between particles in battery electrodes are 
+simulated using a contact model, in addition to the effects 
+of binders. The most basic contact model in DEM is the 
+Hertz-Mindlin model, which considers elastic deforma￾tion and friction [24, 25]. However, when the high pressure 
+of the calendering process is applied to the electrode, the 
+active material particles do not simply deform elastically 
+and then return to their original state, but rather undergo 
+some permanent plastic deformation. Therefore, a contact 
+model accounting for both elastic and plastic deformation 
+is required.
+There are two main approaches to modeling binders 
+in DEM electrode simulations. The first is to represent 
+the binder as a bond connecting active material particles, 
+abstracting and implicitly implementing the mechanical 
+effects it embodies (bonded-particle model). The second is 
+to explicitly consider the binder (explicit model). The mate￾rial properties and results obtained through simulation play a 
+key role in determining the binder modeling approach. This 
+section describes these two binder modeling approaches and 
+the contact models applied to each.
+Bonded-Particle Model (Implicit Binder Model)
+The bonded-particle model, which implements the binder as 
+a bond connecting active material particles, implements the 
+binder as a massless cylindrical bond connecting pairs of 
+active material particles, so that normal force, shear force, 
+as well as normal and tangential torque are transmitted 
+through the bond even without physical contact [6, 26, 27].
+Fig. 5 Classification of binders 
+according to bonding structure. a
+line-contact type binder, b point￾contact type binder [23]. Note. 
+Figure reproduced from THE BAT￾TERY INSIDE (LG energy solu￾tion) under the creative commons 
+CC-BY-NC-ND 2.0 license
+
+[PDF PAGE 6]
+1 3
+180 Multiscale Science and Engineering (2026) 8:175–192
+The normal force of bond can be expressed as the sum￾mation of previous time step bond force Fn(n−1),b and the 
+incremental normal force −kn,bvn,b∆t:
+Fn.b = (
+Fn(n−1),b − kn,bvn,b∆t
+) (3)
+where kn,b is the bond normal stiffness, and vn,b is the 
+velocity in the normal direction.
+The tangential spring force Ft,b is calculated as:
+Ft,b = (
+Ft(n−1),b − kt,bvt,b∆t
+) (4)
+where Ft(n−1),b is the bond tangential force of the previous 
+time step, −kt,bvt,b∆t is the incremental tangential force, 
+kt,b is the bond tangential stiffness, and vt,b is the tangential 
+velocity.
+The bond tangential moments and bond normal moments 
+are calculated by adding the incremental value to the previ￾ous value:
+Mt,b = (
+Mt(n−1),b − kt,bAbωt,b∆tIb
+) (5)
+Mn,b = (
+Mn(n−1),b − kn,bAbωn,b∆tJb
+) (6)
+where Ab is the cross-sectional area of the bond, Ib and Jb
+are the moment of inertia and the polar moment of inertia 
+of the bond. ωt,b and ωn,b are relative angular velocities in 
+tangential and normal directions.
+Since modeling nanometer-sized binder particles indi￾vidually increases the number of particles exponentially and 
+computational time and cost also increase, instead of simu￾lating the binder particles themselves, the adhesive effect 
+of the binder is replaced with the force (bonding) between 
+particles to predict the stability of the electrode and defor￾mation and destruction. Bond is formed when the center-to￾center distance between two adjacent particles is less than 
+the sum of their radii multiplied by λb (an arbitrary value). 
+And the radius of the bond reflects the radius of the active 
+material particles (Fig. 6a),
+Rb = λb · min (RA,RB) (7)
+Thus, the radius of bond is calculated by multiplying the 
+radius of the smaller particle and λb. The bonding param￾eters are corrected so that the simulation can reproduce the 
+load-displacement curve experiments of bulk mechanical 
+testing including nano-indentation experiments. This bond￾ing model forms a binding force between particles through 
+bonding and adhesion between active material particles, and 
+provides a load transfer path, so that it can reproduce the 
+bulk stiffness of the electrode, plastic damping, and crack 
+initiation and propagation through accumulated bond fail￾ure. In addition, the thickness, spring-back, and porosity 
+during calendering can also be predicted through this model 
+[28]. Currently, many cases of utilizing this cylindrical 
+bonding model are presented to reflect the mechanical role 
+of the binder in DEM-based electrode process and structural 
+analysis.
+Hertzian-Bond Contact Model
+According to Gimenez, the Hertzian-bond contact model is 
+a model that describes elasto-plastic characteristics based 
+on Hertz’s basic elasticity model [26, 29]. Considering that 
+energy dissipation occurs due to plastic deformation dur￾ing the calendering process, the method proceeds by adding 
+a velocity-dependent damping factor (γnvn,γtvt) to the 
+force calculation formula.
+F =(knδn − γnvn)+(ktδt − γtvt) (8)
+In this equation, the first term describes the normal force 
+(spring and damping force) and the second term describes 
+the tangential force (shear and damping force) between two 
+interacting particles. kn and kt are the elastic constant for 
+normal and tangential contact. γn and γt are the viscoelas￾tic damping constant for normal and tangential contact. 
+δn is the normal overlap and δt is the tangential contact 
+Fig. 6 The bonding model: a DEM 
+bond formation, b inter particle 
+bond [6]. Note. Figures modified 
+from [6] under the creative com￾mons CC-BY license
+
+[PDF PAGE 7]
+1 3
+Multiscale Science and Engineering (2026) 8:175–192 181
+displacement. vn and vt are the normal and tangential com￾ponent of relative velocity.
+In addition to this equation, the bonding model is also 
+considered to effectively calculate the energy loss and plas￾tic deformation due to damping and bond failure.
+EEPA Model
+The Edinburgh Elasto-Plastic Adhesion (EEPA) model 
+comprehensively describes the elastic-plastic contact and 
+adhesion behavior of fine particles in a DEM, realistically 
+reproducing the loading-unloading history of processes 
+such as calendering. In addition to plastic deformation, the 
+model can also account for adhesion due to surface energy, 
+enabling more realistic battery electrode simulations [5, 30, 
+31] (Fig. 7).
+The equation of the EEPA model is composed as follows.
+Normal force Fn,p is calculated as the sum of fhys(hys￾teretic spring force) and fnd(damping force):
+Fn,p =(fhys + fnd) n (9)
+Here, n is the unit normal vector from the contact pnt to the 
+particle center.
+The force-displacement relationship of fhys is expressed 
+as follows depending on the situation:
+fhys =
+
+
+
+f0 + k1δn if k2
+(
+δn − δn
+p
+)
+≥ k1δn
+f0 + k2
+(
+δn − δn
+p
+) if k1δn >k2
+(
+δn − δn
+p
+)
+> −kadhδn
+f0 − kadhδn if kadhδn ≥ k2
+(
+δn − δn
+p
+) (10)
+Here, f0 represents the contact adhesion force, δn represents 
+the total normal overlap, δn
+p represents the plastic overlap, 
+k1 represents the loading stiffness, k2 represents the unload￾ing stiffness, kadh represents the adhesive stiffness, and n 
+represents the non-linear index parameter.
+Fig. 7 Schematic of normal contact force-displacement function for the EEPA contact model by Pan et al. [32]. Note. Figure reproduced by permis￾sion of the publisher from Taylor & Francis Ltd, https://www.tandfonline.com under license no. 6285251186840
+
+[PDF PAGE 8]
+1 3
+182 Multiscale Science and Engineering (2026) 8:175–192
+Loading stiffness k1 is calculated as follows, where 
+R∗ and E∗ represent the equivalent Young’s modulus and 
+radius:
+k1 = 4
+3
+√
+R∗E∗ (11)
+Contact plasticity ratio is calculated as follows:
+λp =
+(
+1 − k1
+k2
+)
+(12)
+The value zero represents a purely elastic and the value one 
+represents fully plastic behavior.
+Damping force is calculated as follows:
+fnd = −βnvn (13)
+Here, βn. represents the tangential damping coefficient, and 
+vn. represents the relative normal velocity.
+β n =
+√ 4m∗k1
+1+ ( π
+lne
+)2 (14)
+Here, e is the coefficient of restituon.
+The contact tangential force Ft,p is calculated as the sum 
+of the tangential spring force fts and the tangential damping 
+force ftd:
+Ft,p =(fts + ftd) (15)
+The tangential spring force is formulated as follows:
+fts = (
+fts(n−1) + ∆fts) (16)
+Here, fts(n−1) is the force of the previous time step, and 
+incremental tangential force ∆fts is calculated using the 
+following calculation:
+∆fts = −ktvt∆t (17)
+Here, the tangential stiffness kt represents the resistance to 
+deformation in the tangential direction. vt is the velocity in 
+tangential direction. ∆t is the duration of each time step.
+The tangential stiffness can be expressed as follows:
+kt =
+{ ζtmk1 if n =1
+ζtm8G∗√R∗δn if n > 1 (18)
+Here, ζtm is the tangential stiffness multiplier and G∗ is the 
+equivalent shear modulus.
+The tangential damping force is expressed as follows:
+ftd = −βtvt (19)
+Here, the tangential damping coefficient βt is determined 
+as follows:
+β t =
+√ 4m∗kt
+1+ ( π
+lne
+)2 (20)
+The critical tangential force value fct is established by the 
+following equation:
+fct ⩽ µ |fhys + kadhδn − f0| (21)
+Here, µ is the friction parameter.
+When the normal overlap (δn) between particles occurs, 
+hysteresis is implemented by applying different stiffnesses 
+to the loading situation (stiffness: k1) and the unloading 
+situation (stiffness: k2) to simulate plastic deformation. 
+By calculating the restoring force through the difference 
+between the normal overlap (δn) and the plastic overlap (δn
+p
+) in the force-displacement relationship, the effect of plastic 
+deformation is updated according to the time step. The bond 
+model, which represents binder modeling as described in 
+Sect. 3.1, is composed of a separate equation from the con￾tact model, and the modeling proceeds in a manner in which 
+the bond model ruptures after elastic behavior. According to 
+Ge et al., the EEPA model and bonding model were applied 
+to the actual electrode structure acquired by X-ray tomog￾raphy and the calendering process was performed, and it 
+was confirmed that the structural indices such as porosity, 
+stress tensor, and tortuosity showed values very similar to 
+the actual experiment [6] (Fig. 8).
+Explicit Binder Model
+This model is an approach that can reproduce and predict 
+the electronic conduction path, pore connectivity, tortuosity, 
+and electrochemical behavior based on the microstructure 
+by generating the CBD as a collection of actual particles 
+that fill the pores between the active material particles 
+[13, 34]. It should be noted that “explicit binder model” 
+is used here as a broad category label; in the DEM studies 
+reviewed, the phase that is actually resolved as discrete par￾ticles is not the polymer binder alone but a coarse-grained 
+carbon-binder domain (CBD), in which the polymer binder 
+and the conductive carbon additive are lumped into a sin￾gle effective particle type rather than resolved individu￾ally. Daemi et al. [13] provide the experimental basis for 
+
+[PDF PAGE 9]
+1 3
+Multiscale Science and Engineering (2026) 8:175–192 183
+this representation: using X-ray nanocomputed tomography 
+(nano-CT) and SEM, they visualized the three-dimensional 
+morphology of the carbon-binder phase, supplying the parti￾cle-size and volume-fraction information subsequently used 
+to parameterize explicit CBD particles in DEM models such 
+as that of Ngandjong et al. [34]. In [34], the electrode is 
+modeled using DEM by considering the particle-size dis￾tribution of both the active material (AM) and the CBD, 
+and the adhesive force is simulated by adding a Simplified 
+Johnson-Kendall-Roberts (SJKR) term based on the cohe￾sion energy density to the contact model. Consequently, 
+unlike the bonded-particle model, this explicit CBD rep￾resentation does not require an additional constitutive law 
+dedicated to the binder specifically. Since the CBD is dis￾cretized as particles, its mechanical role is carried entirely 
+by the standard DEM contact framework supplemented by a 
+generic cohesion term, and no bond force or bond moment 
+equations analogous to Eqs. (3)–(7) are introduced. The 
+binder-specific information instead enters through the dis￾cretization and parameterization, such as the size and vol￾ume fraction of the CBD particles and the cohesion energy 
+density assigned to each interaction pair (e.g., CBD-CBD 
+and AM-CBD). In other words, the two approaches differ 
+in where the binder physics is located: in an added interac￾tion law in the bonded-particle model, and in the geometry 
+and parameterization of the particle assembly in the explicit 
+binder model. A practical consequence of this distinction 
+is that adhesion exists only where particles are in contact, 
+so no tensile load can be transmitted across a gap, whereas 
+the cylindrical bond of Sect. 3.1 transmits force and torque 
+even without physical contact. We note that to date, DEM￾based calendering studies have represented the CBD as a 
+single lumped phase; explicit, separate resolution of the 
+polymer binder and the conductive carbon additive as two 
+distinct particle types has not yet been demonstrated in this 
+literature.
+GH+SJKR Model
+The GH (granular Hertz) + SJKR (Simplified Johnson-Ken￾dall-Roberts) model is a contact model used by Ngandjong 
+et al. [34] using an explicit binder model, and the GH model 
+is described in the reference [35]. The GH model represents 
+Fig. 9 Schematic comparison of 
+binder modeling approaches: a
+bonded-particle model, b explicit 
+binder model [15]. Note. Figure 
+reproduced with permission from 
+John Wiley and Sons under license 
+no. 6285260401706
+Fig. 8 a porosity εpore+binder comparison under different compres￾sion pressures, the tomography data is from Ebner et al. [33], b diago￾nal components of the stress tensor σij for the calendered electrodes 
+under different compression pressures, c comparison of average tortu￾osity factor τpore+binder under different compression pressures [6]. 
+Note. Figures modified from [33] with permission from John Wiley 
+and Sons under license no. 6285260105291, and from [6] under the 
+creative commons CC-BY license
+
+[PDF PAGE 10]
+1 3
+184 Multiscale Science and Engineering (2026) 8:175–192
+elasticity and damping, calculates the restoring force when 
+overlap occurs between particles, and implements energy 
+loss through the viscoelastic damping term (γn,γt). The 
+model is formulated in a way very similar to the Hertzian￾bond contact model excluding the bond term. The SJKR is 
+calculated by multiplying the particle contact area by the 
+cohesion energy density [36], and generates the effect of 
+adhesion through this term. When particles come into con￾tact, a force proportional to the cohesion energy density 
+acts to prevent separation between particles. Irreversible 
+deformation of the electrode occurs through the GH+SJKR 
+model, and in this explicit binder model, the effect of the 
+binder is implemented through adhesion based on cohesion 
+energy density without a bonding model.
+Application and Verification in Simulation
+Prediction of Dynamic Behavior of Particles in the 
+Calendering Process
+Simulation of Porosity Changes and Elastic Recovery 
+Phenomena
+In Gimenez et al. [3], the calendering compression-unload￾ing process was simulated using a DEM approach that com￾bined the elastic-plastic contact of active particles (NMC) 
+with a bonding model. The data and graphs presented the 
+porosity reduction during compression and the partial 
+porosity recovery during unloading. The electrode thick￾ness, particle-to-particle contact and bonding, the contact 
+area between the electrode and the current collector, and 
+the mechanical stress of the electrode were measured as 
+a function of load and time. The compression-unloading 
+path is presented by overlaying it on a graph, and a figure 
+for the cross-sectional structure of each point is also pre￾sented to intuitively present the reduction in porosity and 
+the elastic recovery according to unloading (Fig. 10a). 
+The specific elastic recovery based on thickness is defined 
+as ER = hC −hB
+hA , where hC is the final thickness, hB is 
+the thickness at the most compressed state, and hA is the 
+initial thickness. The relative elastic recovery ranges up to 
+17%, and recovery tends to decrease as the load increases. 
+However, in the figure, electrode C1, which has the lowest 
+load, shows a lower recovery rate than C2 even though the 
+load is lower. The reason for this is that the external load in 
+C1 is not high enough to reach the elastic region, and the 
+overlap between the contacting particles is not prominent, 
+which also affects the plastic deformation of the binder [3, 
+37] (Fig. 10b). Through the simulation that replaced the 
+binder with a bonding model, the porosity prediction was 
+successfully performed by performing electrode analysis in 
+compressed and unloaded states, which are not easy to mea￾sure experimentally with a sensor, and a series of behav￾iors in which spring-back occurs through the minimum 
+porosity state set as the target value in the loading situa￾tion were quantified and analyzed, which can contribute to 
+the process design that prevents the problem of reduced ion 
+transport and mechanical damage due to excessive electrode 
+compression.
+Fig. 10 a Electrode porosity change along the simulation for the calendered electrodes, b Specific elastic recovery for each calendered structure 
+[3]. Note. Figures modified with permission from Elsevier under license no. 6285241133215
+
+[PDF PAGE 11]
+1 3
+Multiscale Science and Engineering (2026) 8:175–192 185
+Quantification of Compression Resistance and Process 
+Variables
+In Schreiner et al. [5], the accuracy of process-structure pre￾diction was improved through reduction and optimization 
+of sensitive parameters using EEPA+bonding based DEM 
+modeling, and the experimental and simulation approxi￾mation of compressive resistance was performed through 
+nanoindentation-based correction. Sensitive parameters 
+among friction (µs,µr), binder plasticity ratio (λp), adhe￾sion energy (∆γ), tensile exponent (X), tangential stiffness 
+coefficient (ζtm), bond stiffness (kn,kt), and critical stress 
+(σmax,τmax) were identified, and the correlation for load￾ing and unloading errors was presented.
+The effects of speed and pressure, key process variables 
+in calendering, on the microstructure, mechanical, electri￾cal, ion transport properties, and adhesion of the electrode 
+were quantitatively and qualitatively analyzed. Increasing 
+pressure reduces electrode thickness, increases density, and 
+reduces porosity. Consequently, contact between active 
+materials and between the active material and the carbon￾binder domain (CBD) improves, increasing the electrical 
+conductivity of the electrode. However, excessive densifi￾cation limits ion transport by increasing the tortuosity of ion 
+paths and increasing diffusion resistance, thus necessitat￾ing an optimal porosity level. While NMC-based cathode 
+materials exhibit improved cycle stability at high densifica￾tion, graphite is effective at intermediate densification levels 
+[38]. It has been reported that line speed has a limited effect 
+on mechanical densification itself at target porosity condi￾tions [39, 40].
+Determining the Structural Stability of the Electrode 
+Through the Destruction of the Bond
+Xu et al. [41] showed the change in the number of bonds 
+(the binding effect of the binder) between active materials 
+as a ratio according to the increase in pressure in a 40% cal￾endering situation (Fig. 11a). Figure 11b shows the change 
+in the shape of the electrode particles according to the pres￾sure during the calendering process, and Fig. 11c shows 
+the change in the particle bonds during calendering. The 
+blue color indicates the bonds that will be broken during 
+the calendering process. Considering these figures, it can be 
+inferred that when the electrode is subjected to a calender￾ing pressure exceeding 120 MPa, noticeable bond failure 
+occurs and particle cracking begins in earnest. In this case, 
+where the binder is implicitly represented as bonds between 
+active materials, analysis of the change in the number of 
+bonds and the shape of the electrode can be used to identify 
+cracks and determine the structural stability of the electrode.
+Prediction of Multiphysics Properties of Electrodes 
+After Calendering and Analysis of Process-Structure￾Electrochemical Performance Linkage
+Ngandjong et al. [34] analyzed the changes in pore struc￾ture, radial distribution function, tortuosity, and electrical/
+ionic conductivity according to calendering pressure based 
+on a CGMD-DEM-FEM coupled framework in which the 
+active material and an effective, coarse-grained carbon–
+binder domain (CBD) that lumps the polymer binder and 
+Fig. 11 a Decrease in bond number 
+with increasing calendering pres￾sure, b Particle shape evolution 
+during the compression, c The 
+change in bonds during calender￾ing. The blue color indicates bonds 
+that will break during the com￾pression, while the purple color 
+indicates bonds that remain intact 
+[41]. Note. Figure modified from 
+[41] under the creative commons 
+CC BY license
+
+[PDF PAGE 12]
+1 3
+186 Multiscale Science and Engineering (2026) 8:175–192
+the conductive carbon are represented as distinct explicit 
+particle phases, rather than resolving the polymer binder 
+alone. The experimental and simulation results were com￾pared to show that as the calendering intensity increases, 
+the porosity of the electrode and the size distribution of the 
+pores decrease. In addition, it was confirmed that the con￾tact between particles increases, which reduces the distance 
+between CBD-CBD, AM-CBD, and AM-AM and induces 
+alignment of the distribution function (local alignment in 
+terms of particle position) (Fig. 12a, b, c and d). Therefore, 
+the cohesion between CBDs is further strengthened, and it 
+was confirmed that the density of particles in this situation 
+results in a decrease in the connectivity of the pores, which 
+in turn increases the tortuosity.
+Additionally, the specific capacity was compared by sim￾ulating discharge at a rate of 1 C (defined by a reference 
+NMC capacity of 280 mAh/g) using COMSOL software￾based FEM coupled analysis (Fig. 13a). It was confirmed 
+that the calendered electrode had a higher capacity than the 
+non-calendered electrode (Fig. 13b). Additionally, current 
+density was analyzed to understand the interconnectivity 
+of the CBD network. While homogeneity in current density 
+provides high electronic conductivity, local current density 
+dispersion can impede electronic conductivity, as it implies a 
+heterogeneous current density distribution. To quantify this, 
+the transmission observation value of the CBD was calcu￾lated by defining it as the reciprocal of the average standard 
+Fig. 12 a Pore size distribution of the simulated electrode calculated 
+by the open source software PorosityPlus [42]. b, c, d Radial distri￾bution function g(r) of the un-calendered electrode (black curve) and 
+electrodes calendered up to 31.5% (red curve) and to 27.2% (blue 
+curve) porosity for b CBD-CBD, c CBD-AM and d AM-AM particles. 
+The distances were calculated from the center of mass of b CBD, c AM 
+and d AM particles [34]. Note. Figures in b–d modified with permis￾sion from Elsevier under license no. 6285281178957
+
+[PDF PAGE 13]
+1 3
+Multiscale Science and Engineering (2026) 8:175–192 187
+deviation of the local current density passing through the 
+CBD. This confirms that calendering improves the electron 
+transport capacity of the CBD. In terms of lithium-ion trans￾port, the electrolyte transport amount was defined as the 
+reciprocal of the average lithium-ion concentration gradi￾ent, which can be explained as a situation where the limit of 
+lithium-ion flux is lowered, and as calendering progresses, 
+the decrease in ionic conductivity due to the increase in 
+tortuosity and the decrease in porosity could be explained 
+through electrolyte transport. Additionally, the interface 
+between AM and electrolyte where lithium can react and 
+be inserted is represented by the active surface area, which 
+well explains the decrease in the active surface area due to 
+the increase in AM-AM and AM-CBD contacts as calender￾ing progresses (Fig. 13c).
+Gimenez et al. [29], unlike cases that explicitly con￾sider binder particles, introduced a bonding model between 
+active materials and linked the formation, destruction, and 
+strength of binder-mediated interparticle bonds within the 
+electrode during calendering and electrode cycling to struc￾tural indices and scale properties of the electrode (electrical 
+conductivity, ionic conductivity, coating adhesion strength). 
+Through this, scale properties and bonding were causally 
+linked. Electrical conductivity is modeled by the number 
+of contacts, the contact radius/particle radius ratio, and the 
+diagonal fabric tensor components, while ionic conductivity 
+is modeled by the specific free surface area (FSA) where no 
+contacts exist, and the vertical/horizontal contact ratio. This 
+reproduced the trend that increased calendering intensity 
+leads to increased bonding, increased contact, and conse￾quently decreased free surface area, resulting in increased 
+electrical conductivity and decreased ionic conductivity 
+(Fig. 14a). Consequently, it is shown that the mechanical 
+integrity of the electrode depends on the performance of the 
+binder, which is represented through the bonding between 
+particles in the simulation, as well as the interface between 
+the particle assembly and the current collector. However, 
+the calculated electrical conductivity and ionic conductivity 
+are indirect estimates using a correlation equation and cor￾rection coefficient based on structural indicators obtained 
+from DEM. In other words, there is a limitation in that it is 
+an indirect modeling through the correlation between struc￾ture and performance, rather than directly solving the con￾tinuum equation that governs the conduction phenomenon 
+or directly estimating it with the current-voltage response. 
+This is a limitation of electrochemical performance calcula￾tions when replacing the binder with a bonding model.
+In addition, the number of contacts and the number of 
+bonds per particle fluctuated due to the expansion/contrac￾tion of the particles and the change in elastic modulus during 
+5 cycles of electrochemical lithiation/delithiation, and the 
+coordination number and bond number gradually decreased 
+with each cycle, showing a structural degradation phenom￾enon (Fig. 14b and c). The macroscopic stress of the elec￾trode is calculated by volume-averaging the particle stress 
+tensor, which is the sum of the contributions of the particle 
+contact force and bonding force. The stress is lower in the 
+case where the bond term is included than in the case where 
+the bond term is not included, reproducing the phenomenon 
+in which the binder absorbs and relieves stress (Fig. 14d).
+Fig. 13 a Meshed half-cells used 
+for the electrochemical simulations 
+(calendering pressure increases 
+from left to right), b Discharge 
+curves as a function of the specific 
+capacity for the un-calendered and 
+calendered elec trodes, c Electro￾lyte Transport (the inverse of the 
+average Li+ concentration gradi￾ent value along the z-axis); CBD 
+Transport (defined as the inverse 
+of the average standard deviation 
+of local current density at the CBD 
+surface); and the active surface 
+area (AM surface area in contact 
+with the electrolyte) [34]. Note. 
+Figure reproduced with permission 
+from Elsevier under license no. 
+6285281178957
+
+[PDF PAGE 14]
+1 3
+188 Multiscale Science and Engineering (2026) 8:175–192
+Comparison of Bonded-Particle Model and 
+Explicit Binder Model
+The differences observed across the application examples in 
+Sect. 4 originate from a single structural distinction intro￾duced in Sect. 3, namely whether the CBD is resolved as 
+particles. This choice determines both what the simulation 
+can predict and what it costs.
+Because the bonded-particle model replaces the CBD 
+with an interaction law acting between AM particles, only 
+the AM length scale needs to be resolved. The mechanical 
+role of the binder is nevertheless retained: the bond pro￾vides a load transfer path that reproduces the bulk stiffness 
+of the electrode, the porosity reduction and spring-back 
+during compression and unloading, and, through accumu￾lated bond failure, crack initiation and propagation [3, 6, 
+28, 41]. The bond contribution also appears explicitly in the 
+volume-averaged stress tensor, so the stress-relieving effect 
+of the binder can be quantified directly [29]. The cost of this 
+abstraction is that the CBD has no geometric existence. The 
+electronic conducting structure formed by the conductive 
+additive and the AM–CBD interfacial area therefore cannot 
+be represented, and electrical and ionic conductivities can 
+only be inferred from correlations built on DEM structural 
+indices such as coordination number, contact radius ratio 
+and free surface area, rather than by solving the governing 
+transport Eqs [15, 29].
+The explicit binder model retains this geometric infor￾mation. Since the CBD occupies volume and forms 
+contacts, the pore network, tortuosity and conduction path￾ways follow directly from the simulated mesostructure, 
+and the resulting structure can be passed to a continuum 
+electrochemical model without further approximation [34]. 
+The penalty is computational. Resolving sub-micron CBD 
+particles increases the particle count substantially and 
+simultaneously reduces the admissible timestep, so the cost 
+grows by orders of magnitude rather than in proportion to 
+the added phase [34]. Practical simulations are consequently 
+restricted to reduced representative volume elements with 
+periodic boundary conditions, and the nanoporous internal 
+structure of the CBD itself remains below the resolved scale 
+[3, 9, 34, 43].
+Neither approach is therefore superior in a general sense; 
+the two are calibrated against different experiments and 
+answer different questions. The bonded-particle model is 
+appropriate when the objective is the mechanical response 
+and structural stability of the electrode at a manageable 
+computational cost, whereas the explicit binder model is 
+appropriate when the microstructure itself, or its link to 
+electrochemical performance, is the quantity of interest. 
+Table 1 summarizes this comparison.
+Limitations of the Current Study and Future 
+Research Directions
+Limitations
+The approach of replicating the calendering process by 
+simulating the binder based on DEM is useful as described 
+above, but has limitations in terms of computational cost, 
+uncertainty in material parameters, and the need for more 
+sophisticated modeling of CBD. Furthermore, this has been 
+pointed out as a drawback of simulation in studies that 
+Fig. 14 a Specific electrical conductivity, specific ionic conductivity, 
+and adhesion strength as a function of the final electrode porosity after 
+calendering. Experimental values are shown in black and simulated 
+values are shown in blue, b Coordination number along the charging–
+discharging process for the four calendered electrodes, c Number of 
+bonds per particle along the charging–discharging process for the four 
+calendered electrodes, d Stress evolution along the first electrochemi￾cal cycle for the previously calendered electrodes C2 and C4, consid￾ering the effect of the binder (solid lines) and without the effects of 
+the binder (dashed lines) [29]. Note. Figures modified with permission 
+from John Wiley and Sons under license no. 6285281353178
+
+[PDF PAGE 15]
+1 3
+Multiscale Science and Engineering (2026) 8:175–192 189
+combine experiments and simulations, and improvements 
+are needed [34].
+According to Ngandjong et al., a DEM calendering simu￾lation performed using LIGGGHTS, an open-source DEM 
+software, required a very small timestep of 0.1 ns and tens 
+of millions of timesteps, and it took about 4 days to imple￾ment the compression of the actual speed (0.0002 m/s) using 
+two nodes consisting of two processors [34]. This paper 
+explicitly considered binder particles in its simulations, 
+demonstrating significant computational cost. Furthermore, 
+process simulations, including calendering simulations, 
+often pursue computational conveniences such as Repre￾sentative Volume Element (RVE) reduction and Periodic 
+Boundary Condition (PBC) settings, so they face practical 
+limitations in simulating the entire electrode area [3].
+The accuracy of the contact-adhesion (GH-SJKR) model 
+and bonding model, which explicitly consider binders, 
+depends on accurately identifying key properties and apply￾ing them as property parameters in simulations. However, 
+direct measurement of key properties (elastic modulus, vis￾cous damping, friction coefficient, bond strength, and bond 
+stiffness) is difficult through experiments, and the parameter 
+accuracy is low due to reliance on inverse estimation using 
+microindentation tests and pressure-porosity tests [34]. Fur￾thermore, the CBD structure is difficult to quantify due to 
+the limitations of X-ray imaging, which leads to uncertainty 
+in the estimation of effective properties such as tortuosity 
+and effective diffusivity [9, 43].
+The introduction of explicit CBD should be considered 
+to influence the electronic conduction network, ion trans￾port pathways, and the aggregation and dispersion of the 
+CBD itself. Therefore, it is important to consistently explain 
+the effects of the calendering process, such as reduced elec￾tronic resistance, increased tortuosity, and increased energy 
+density. However, due to limitations in the actual measure￾ment of the location and distribution of CBD, there is a limit 
+to relying on approximations, including bonding models 
+[9, 44]. In addition, the interfacial peeling rate and peeling 
+strength of binders such as PVDF and SBR+CMC change 
+during the calendering process, wetting process, and cycling 
+process, but many DEM models are standardized only with 
+fixed adhesion parameters and critical strength, and thus do 
+not consider changes in the interface composition, surface 
+roughness, and mechanical performance of the binder due 
+to changes in the electrolyte solution during the process and 
+cycling [19]. In addition, due to the problem of process con￾tinuity, the capillary phenomenon of binder and carbon and 
+bridge formation during the drying process play a key role 
+in determining the final electrode network (electron and ion 
+channels). However, many DEM-based calendering process 
+simulations omit the drying and migration situations caused 
+by drying, and set and proceed with the formation of the 
+electrode structure homogeneously and randomly, which 
+has the disadvantage of not reflecting the actual formation 
+process of the electrode and the resulting structural shape as 
+they actually are [6, 34].
+Future Research Directions
+DEM is a simulation technique specialized in the mechani￾cal approach of electrode particles, but batteries are subject 
+to a complex combination of thermal, chemical, and electro￾chemical phenomena in addition to mechanical phenomena, 
+which determine the performance and safety of the battery. 
+Table 1 Comparison of the bonded-particle model and the explicit binder model
+Bonded-particle model Explicit binder model
+Model 
+representation
+Implicit; massless cylindrical bond between AM particles, 
+transmitting force and torque without physical contact [6, 26, 
+27]; elasto-plastic contact combined with a separate bond law 
+(Hertzian-bond [26, 29]; EEPA [5, 30, 31])
+Explicit CBD particles filling inter-AM pores [13, 
+34]; standard DEM contact with a generic cohesion 
+term based on cohesion energy density (GH+SJKR) 
+[34–36]; no binder-specific constitutive law
+Computational cost Low; only AM particles resolved [3, 26] High; sub-micron CBD particles greatly increase par￾ticle count and timestep number (0.1 ns timestep, ~4 
+days per compression at experimental speed) [34]
+Main advantages Porosity, spring-back and bulk stiffness reproduced at low cost 
+[3, 6, 28]; crack initiation and propagation via accumulated 
+bond failure [41]; stress-relieving role of the binder captured as 
+the bond contribution to the macroscopic stress [29]
+Resolved microstructure including pore and CBD 
+phases [34]; pore size distribution, tortuosity and 
+electronic conduction network obtained directly [34]; 
+natural coupling to FEM for electrochemical perfor￾mance [34]
+Limitations CBD not resolved, so the electronic conduction network and 
+AM–CBD interfacial area are absent [15]; electrical and ionic 
+conductivities estimated only indirectly through correlations 
+with DEM structural indices [29]
+Cost restricts the accessible domain, commonly requir￾ing RVE reduction and periodic boundary conditions 
+[3, 34]; CBD nanoporosity unresolved and its spatial 
+distribution difficult to quantify experimentally [9, 43]; 
+cohesion energy density not directly measurable [34]
+Suitable 
+applications
+Process-window definition and structural stability [3, 5]; par￾ticle fracture and bond-failure analysis [41]; electrode–current 
+collector adhesion [29]
+Process–structure–performance linkage and electro￾chemical coupling [34]; microstructure and tortuosity 
+analysis [34]
+
+[PDF PAGE 16]
+1 3
+190 Multiscale Science and Engineering (2026) 8:175–192
+For example, although the expansion of the active material 
+due to the intercalation of lithium-ions is a phenomenon, 
+the expansion itself is a chemical (electrochemical)-based 
+phenomenon, and the amount of stress generated by the 
+expansion phenomenon is a mechanical phenomenon. Simi￾larly, an in-depth multiphysics-based approach is needed 
+to understand how binder breakage or separation during 
+charge/discharge cycling affects ionic and electronic con￾ductivity within the electrode. The heat generation phenom￾enon that occurs during battery operation also affects the 
+change in the physical properties and mechanical deterio￾ration of the binder, so it is necessary to comprehensively 
+consider various physical phenomena.
+Additionally, in binder modeling studies, it is neces￾sary to more accurately reflect the interaction mechanism 
+of binders at the nanoscale in higher-scale models. As in 
+Silveri et al. [45], based on the data on the expansion phe￾nomenon of silicon composite anodes due to lithiation at 
+the nanoscale based on Density Functional Theory (DFT), 
+many multiscale studies have been conducted to link this to 
+the expansion of electrode models, rearrangement of elec￾trode particles, and binder destruction [46–49]. The limita￾tions of DEM-based binder modeling due to approximation 
+can be alleviated by conducting analyses at multiple scales 
+and linking them.
+Furthermore, data-driven approaches are becom￾ing increasingly active, analyzing simulation results and 
+experimental data using machine learning algorithms to 
+identify complex relationships between process variables, 
+binder content, and binder distribution, affecting electrode 
+mechanical properties, failure, and even electrochemical 
+performance, and identifying optimal process conditions 
+[50–52].
+Conclusion
+Among DEM-based approaches for simulating mechani￾cal phenomena occurring in the battery manufacturing pro￾cess, especially the calendering process, it was focused on 
+binder modeling, examining the modeling method and the 
+interpretation of simulation results according to the mod￾eling. Based on the interaction model (contact model) that 
+considers plastic deformation, the bonded-particle model, 
+which implements the binder as a bonding between active 
+materials in the simulation, and the explicit binder model, 
+which explicitly considers the binder, were distinguished, 
+and the advantages and disadvantages of each model were 
+compared through analysis of reference papers.
+The bonded-particle model accurately reproduces the 
+core mechanical behaviors of calendering, such as electrode 
+spring-back and crack propagation through bond failure, 
+while reducing computational costs. However, it is not easy 
+to understand the electronic conductivity structure and elec￾trochemical coupling perspective. On the other hand, the 
+explicit binder model more accurately represents the overall 
+structure of the electrode and is easy to use for microstruc￾tural analysis and electrochemical coupling. However, there 
+is a problem that the calculation time increases rapidly due 
+to problems caused by a decrease in particle size and an 
+increase in the number of particles. Therefore, it is neces￾sary to conduct simulations by selecting a model that is 
+more suitable for producing the desired results.
+Although there are problems such as computational cost 
+issues, limitations due to model approximation caused by 
+the DEM principle itself, and inaccuracy in identifying 
+material properties and parameters, it is expected that these 
+difficulties will be overcome through future research based 
+on multiphysics, multiscale-based modeling techniques, 
+and digital twins that replicate actual electrodes in a virtual 
+space. It is also expected that the time and effort required 
+to identify optimal variables through analysis of battery 
+cells and processes using data-based machine learning tech￾niques will be reduced, and the accuracy of the model will 
+be improved and development will proceed.
+Acknowledgements This research was supported by the National 
+R&D Program through the National Research Foundation of Korea 
+(NRF), funded by the Ministry of Science and ICT (No. RS-2025-
+23525252) and by the Human Resources Development of the Korea 
+Institute of Energy Technology Evaluation and Planning grant funded 
+by the Korea government Ministry of Trade, Industry and Energy (No. 
+RS-2023–00240918).
+Author contributions Chanhyuk Song and Jeseung Moon contributed 
+equally to this work. Chanhyuk Song drafted the main manuscript text 
+and prepared all figures. Jeseung Moon contributed to the literature 
+collection and data analysis. Hayoung Chung conceptualized the re￾view framework, supervised the project, and critically revised the in￾tellectual content of the manuscript. All authors reviewed, approved 
+the final version, and agreed to be accountable for all aspects of the 
+work.
+Funding Open Access funding enabled and organized by Ulsan Na￾tional Institute of Science and Technology (UNIST)
+Data availability No datasets were generated or analysed during the 
+current study.
+Declarations
+Conflict of interest The authors declare no conflict of interest.
+Open Access This article is licensed under a Creative Commons 
+Attribution-NonCommercial-NoDerivatives 4.0 International License, 
+which permits any non-commercial use, sharing, distribution and 
+reproduction in any medium or format, as long as you give appropri￾ate credit to the original author(s) and the source, provide a link to the 
+Creative Commons licence, and indicate if you modified the licensed 
+material. You do not have permission under this licence to share 
+
+[PDF PAGE 17]
+1 3
+Multiscale Science and Engineering (2026) 8:175–192 191
+adapted material derived from this article or parts of it. The images or 
+other third party material in this article are included in the article’s Cre￾ative Commons licence, unless indicated otherwise in a credit line to 
+the material. If material is not included in the article’s Creative Com￾mons licence and your intended use is not permitted by statutory regu￾lation or exceeds the permitted use, you will need to obtain permission 
+directly from the copyright holder. To view a copy of this licence, visit 
+http://creativecommons.org/licenses/by-nc-nd/4.0/.
+References
+1. K. Yang, J. Zhao, X. Du, X. Xie, H. Du, Microstructure evolution 
+and mechanical analysis of lithium battery electrode in calender￾ing deformation zone. Comp. Part. Mech. 11, 2791–2801 (2024)
+2. B. Delattre, R. Amin, J. Sander, J.D. Coninck, A.P. Tomsia, Y.M. 
+Chiang, Impact of pore tortuosity on electrode kinetics in lith￾ium battery electrodes: Study in directionally freeze-cast LiNi0. 
+8Co0. 15Al0. 05O2 (NCA). J. Electrochem. Soc. 165, A388–
+A395 (2018)
+3. C.S. Giménez, B. Finke, C. Schilde, L. Froböse, A. Kwade, 
+Numerical simulation of the behavior of lithium-ion battery elec￾trodes during the calendaring process via the discrete element 
+method. Powder Technol. 349, 1–11 (2019)
+4. Y. Lyu, S. Dong, Z.S. Guo, 2D discrete element simulation of 
+electrode structural evolutions in li-ion battery during drying and 
+calendering. Energy Technol. 12, 2400583 (2024)
+5. D. Schreiner, J. Lindenblatt, F.J. Günter, G. Reinhart, DEM 
+simulations of the Calendering process: parameterization of the 
+electrode material of Lithium-ion batteries. Procedia CIRP. 104, 
+91–97 (2021)
+6. R. Ge, D.J. Cumming, R.M. Smith, Discrete element method 
+(DEM) analysis of lithium ion battery electrode structures from 
+X-ray tomography-the effect of calendering conditions. Powder 
+Technol. 403, 117366 (2022)
+7. E.N. Primo, M. Chouchane, M. Touzin, P. Vazquez, A.A. 
+Franco, Understanding the calendering processability of 
+Li(Ni0.33Mn0.33Co0.33)O2-based cathodes. J. Power Sources. 488, 
+229361 (2021)
+8. M. Duquesnoy, T. Lombardo, M. Chouchane, E. Primo, A.A. 
+Franco, Accelerating battery manufacturing optimization by com￾bining experiments. Silico Electrodes Generation and Machine 
+Learning. ChemRxiv. Preprint (2020)
+9. J. Entwistle, R. Ge, K. Pardikar, R. Smith, D. Cumming, Carbon 
+binder domain networks and electrical conductivity in lithium-ion 
+battery electrodes: a critical review. Renew. Sustain. Energy Rev. 
+166, 112624 (2022)
+10. S. Jang, Y. Kang, H. Kim, J. Park, K.T. Lee, Digital twin reveals 
+the impact of carbon binder domain distribution on performance 
+of lithium-ion battery cathodes. Small Struct. 6, 2400350 (2025)
+11. W. Sun, C. Huang, Exploring the role of carbon binder domain 
+morphology in enhancing the electrochemical performance of Li￾ion battery. J. Power Sources. 641, 236904 (2025)
+12. A. Chauhan, E. Asylbekov, S. Kespe, H. Nirschl, Influence of car￾bon binder domain on the performance of lithium-ion batteries: 
+Impact of size and fractal dimension. Electrochem. Sci. Adv. 3, 
+e2100151 (2023)
+13. S.R. Daemi, C. Tan, T. Volkenandt, S.J. Cooper, A. Palacios-Pad￾ros, J. Cookson, D.J.L. Brett, P.R. Shearing, Visualizing the car￾bon binder phase of battery electrodes in three dimensions. ACS 
+Appl. Energy Mater. 1, 3702–3710 (2018)
+14. P. Zhu, P.R. Slater, E. Kendrick, Insights into architecture, design 
+and manufacture of electrodes for lithium-ion batteries. Mater. 
+Design. 223, 111208 (2022)
+15. M. Abdollahifar, H. Cavers, S. Scheffler, A. Diener, M. Lippke, 
+A. Kwade, Insights into influencing electrode calendering on the 
+battery performance. Adv. Energy Mater. 13, 2300973 (2023)
+16. J. Chen, M. Asachi, A. Hassanpour, M. Babaie, M. Jabbari, 
+Modelling of lithium-ion battery electrode calendering: a critical 
+review. J. Energy Storage. 123, 116702 (2025)
+17. P.A. Cundall, O.D. Strack, A discrete numerical model for granu￾lar assemblies. Geotechnique. 29, 47–65 (1979)
+18. W. Zhu, J. Zhou, S. Xiang, X. Bian, J. Yin, J. Jiang, L. Yang, 
+Progress of binder structures in silicon-based anodes for advanced 
+lithium-ion batteries: a mini review. Front. Chem. 9, 712225 
+(2021)
+19. T. Qin, H. Yang, Q. Li, X. Yu, H. Li, Design of functional bind￾ers for high-specific-energy lithium-ion batteries: from molecular 
+structure to electrode properties. Ind. Chem. Mater. 2, 191–225 
+(2024)
+20. S.H. Sung, S. Kim, J.H. Park, J.D. Park, K.H. Ahn, Role of PVDF 
+in rheology and microstructure of NCM cathode slurries for lith￾ium-ion battery. Materials. 13, 4544 (2020)
+21. J. Yoon, J. Lee, H. Kim, J. Kim, H.J. Jin, Polymeric binder design 
+for sustainable lithium-ion battery chemistry. Polymers. 16, 254 
+(2024)
+22. T. Liu, R. Parekh, P. Mocny, B.P. Bloom, Y. Zhao, S.Y. Ahn, B. 
+Pan, R. Yin, D.H. Waldeck, J.F. Whitacre, K. Matyjaszewski, 
+Tailored PVDF graft copolymers via ATRP as high-performance 
+NCM811 cathode binders. ACS Mater. Lett. 5, 2594–2603 (2023)
+23. Battery Inside. A better life with batteries—binder, the hidden 
+facilitator behind higher battery performance, 2025, https://inside
+.lgensol.com/en/2025/12/a-better-life-with-batteries-binder/
+24. Y. Tsuji, T. Tanaka, T. Ishida, Lagrangian numerical simulation of 
+plug flow of cohesionless particles in a horizontal pipe. Powder 
+Technol. 71, 239–250 (1992)
+25. S. Ganguli, P.S. Goswami, M. Bose, Review of contact mod￾els used in Discrete Element Method (DEM). arXiv preprint 
+arXiv:2509.07461 (2025)
+26. C.S. Giménez, B. Finke, C. Nowak, C. Schilde, A. Kwade, 
+Structural and mechanical characterization of lithium-ion bat￾tery electrodes via DEM simulations. Adv. Powder Technol. 29, 
+2312–2321 (2018)
+27. D.O. Potyondy, P.A. Cundall, A bonded-particle model for rock. 
+Int. J. Rock Mech. Min. Sci. 41, 1329–1364 (2004)
+28. A. Lundkvist, P.L. Larsson, E. Olsson, A discrete element analy￾sis of the mechanical behaviour of a lithium-ion battery electrode 
+active layer. Powder Technol. 425, 118574 (2023)
+29. C.S. Giménez, C. Schilde, L. Froböse, S. Ivanov, A. Kwade, 
+Mechanical, electrical, and ionic behavior of lithium-ion battery 
+electrodes via discrete element method simulations. Energy Tech￾nol. 8, 1900180 (2020)
+30. S.C. Thakur, H. Ahmadian, J. Sun, J.Y. Ooi, An experimental and 
+numerical study of packing, compression, and caking behaviour 
+of detergent powders. Particuology. 12, 2–12 (2014)
+31. D. Schreiner, A. Klinger, G. Reinhart, Modeling of the calender￾ing process for lithium-ion batteries with DEM simulation. Pro￾cedia CIRP. 93, 149–155 (2020)
+32. J. Pan, Y. Zou, Modeling the effect of calendering pressure on the 
+microstructure and properties of Li-ion battery electrodes. Mech. 
+Adv. Mater. Struct. 32, 489–500 (2025)
+33. M. Ebner, F. Geldmacher, F. Marone, M. Stampanoni, V. Wood, 
+X-ray tomography of porous, transition metal oxide based lithium 
+ion battery electrodes. Adv. Energy Mater. 3, 845–850 (2013)
+34. A.C. Ngandjong, T. Lombardo, E.N. Primo, M. Chouchane, A. 
+Shodiev, O. Arcelus, A.A. Franco, Investigating electrode calen￾dering and its impact on electrochemical performance by means 
+of a new discrete element method model: towards a digital twin 
+of Li-Ion battery manufacturing. J. Power Sources. 485, 229320 
+(2021)
+
+[PDF PAGE 18]
+1 3
+192 Multiscale Science and Engineering (2026) 8:175–192
+35. Liggghts. Gran model hertz model, 2016, https://www.cfdem.co
+m/media/DEM/docu/gran_model_hertz.html
+36. Liggghts, Gran cohesion sjkr model. 2016, https://www.cfdem.co
+m/media/DEM/docu/gran_cohesion_sjkr.html
+37. D. Schreiner, J. Lindenblatt, R. Daub, G. Reinhart, Simulation 
+of the calendering process of NMC-622 cathodes for lithium‐ion 
+batteries. Energy Technol. 11, 2200442 (2023)
+38. W. Sun, C. Huang, Elucidating the effect of electrode calendering 
+on electrochemical performance using 3D image-based model￾ling. J. Power Sources. 611, 234774 (2024)
+39. C. Meyer, M. Weyhe, W. Haselrieder, A. Kwade, Heated calen￾dering of cathodes for lithium-ion batteries with varied carbon 
+black and binder contents. Energy Technol. 8, 1900175 (2020)
+40. D. Schreiner, M. Oguntke, T. Günther, G. Reinhart, Modelling of 
+the calendering process of NMC-622 cathodes in battery produc￾tion analyzing machine/material–process–structure correlations. 
+Energy Technol. 7, 1900840 (2019)
+41. J. Xu, B. Paredes-Goyes, Z. Su, M. Scheel, T. Weitkamp, A. 
+Demortière, A.A. Franco, Computational model for predicting 
+particle fracture during electrode calendering. Batteries Super￾caps. 6, e202300371 (2023)
+42. Molecular & Materials Modelling, PorosityPlus. 2016, https://res
+earch.csiro.au/mmm/porosityplus/
+43. F.L. Usseglio-Viretta, A.M. Colclasure, A.R. Dunlop, S.E. Trask, 
+A.N. Jansen, D.P. Abraham, M.F. Rodrigues, E.J. Dufek, T.R. 
+Tanim, P.R. Chinnam, Y. Ha, K. Smith, Carbon-binder weight 
+loading optimization for improved lithium-ion battery rate capa￾bility. J. Electrochem. Soc. 169, 070519 (2022)
+44. B.L. Trembacki, D.R. Noble, M.E. Ferraro, S.A. Roberts, Meso￾scale effects of composition and calendering in lithium-ion 
+battery composite electrodes. J. Electrochem. Energy Convers. 
+Storage. 17, 041001 (2020)
+45. F. Silveri, M. Alberghini, V. Esnault, A. Bertinetti, V. Rouchon, 
+M. Giuliano, G. Gudendorff, C. Zhao, J. Bikard, M. Sgroi, A. 
+Tommasi, M. Petit, Multiscale modelling of Si based Li-ion bat￾tery anodes. J. Power Sources. 598, 234109 (2024)
+46. K. Yang, L. Zhang, W. Wang, C. Long, S. Yang, T. Zhu, X. Liu, 
+Multiscale modeling for enhanced battery health analysis: path￾ways to longevity. Carbon Neutralization. 3, 348–385 (2024)
+47. M.A. Ali, C.M.D. Silva, C.H. Amon, Multiscale modelling meth￾odologies of lithium-ion battery aging: a review of most recent 
+developments. Batteries. 9, 434 (2023)
+48. R. Ye, L. Wang, F. Jin, Q.H. Yang, W. Lv, Multiscale simulation 
+drives the rational design of lithium-sulfur batteries. Adv. Sus￾tainable Syst. 9, e01199 (2025)
+49. P. Kumbhar, N. Swaminathan, R.K. Annabattula, Mesoscale anal￾ysis of Li-ion battery microstructure using sequential coupling of 
+discrete element and finite element method. Int. J. Energy Res. 
+46, 12003–12025 (2022)
+50. Z. Nozarijouybari, H.K. Fathy, Machine learning for battery 
+systems applications: progress, challenges, and opportunities. J. 
+Power Sources. 601, 234272 (2024)
+51. Z. Niu, W. Zhao, B. Wu, H. Wang, W.F. Lin, V.J. Pinfield, J. Xuan, 
+π learning: a performance-informed framework for microstruc￾tural electrode design. Adv. Energy Mater. 13, 2300244 (2023)
+52. Y. Wang, Application-oriented design of machine learning para￾digms for battery science. npj Comput. Mater. 11, 89 (2025)
+Publisher’s Note Springer Nature remains neutral with regard to juris￾dictional claims in published maps and institutional affiliations.

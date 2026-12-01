@@ -1,0 +1,2152 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P027",
+  "bibliography": {
+    "title": "Elimination of electrode corrugations via a two-step calendering process",
+    "doi": "10.1016/j.ijmecsci.2025.110525",
+    "year": 2025,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P027-PDF",
+      "paper_id": "P027",
+      "kind": "pdf",
+      "file": "../pdfs/P027_10.1016_j.ijmecsci.2025.110525.pdf",
+      "sha256": "83fec87e30342904879d5914aa3a28a824e3825ea428705d346914696383975a",
+      "page_count": 13,
+      "version": "사용자 제공 출판사 PDF",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0020740325006095"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P027-M001",
+      "description": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P027-C001",
+      "material_id": "P027-M001",
+      "stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P027-D001",
+      "paper_id": "P027",
+      "field_id": "model_family",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "DPC 보정에 단축압축·인장·구속압축을 사용하고 DIC로 실제 변위를 측정했다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "Drucker–Prager Cap;compression+tension+confined compression;DIC",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D001",
+        "paper_id": "P027",
+        "field_id": "model_family",
+        "claim_ko": "DPC 보정에 단축압축·인장·구속압축을 사용하고 DIC로 실제 변위를 측정했다.",
+        "pdf_page": 3,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "Drucker–Prager Cap;compression+tension+confined compression;DIC",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D002",
+      "paper_id": "P027",
+      "field_id": "machine_compliance",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "최대 하중에서 프레임 변형이0.16 mm에 달해 장비변위와 DIC변위가 달랐다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "0.16",
+      "value_number": 0.16,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D002",
+        "paper_id": "P027",
+        "field_id": "machine_compliance",
+        "claim_ko": "최대 하중에서 프레임 변형이0.16 mm에 달해 장비변위와 DIC변위가 달랐다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "0.16",
+        "value_number": 0.16,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_scalar",
+        "unit_original": "mm",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D003",
+      "paper_id": "P027",
+      "field_id": "factor_levels",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "초기 두께120/160/200 μm와 선하중100/200/300 N/mm의 조합을 실험했다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "120/160/200 μm×100/200/300 N/mm",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D003",
+        "paper_id": "P027",
+        "field_id": "factor_levels",
+        "claim_ko": "초기 두께120/160/200 μm와 선하중100/200/300 N/mm의 조합을 실험했다.",
+        "pdf_page": 6,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "120/160/200 μm×100/200/300 N/mm",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D004",
+      "paper_id": "P027",
+      "field_id": "roll_geometry",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "MSK2300E에서 롤 직경200 mm,보고된 압연속도1 m/s를 사용했다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "diameter200 mm;speed1 m/s",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D004",
+        "paper_id": "P027",
+        "field_id": "roll_geometry",
+        "claim_ko": "MSK2300E에서 롤 직경200 mm,보고된 압연속도1 m/s를 사용했다.",
+        "pdf_page": 6,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "diameter200 mm;speed1 m/s",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D005",
+      "paper_id": "P027",
+      "field_id": "imaging_resolution",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "레이저 프로파일러 Keyence LJ-X8020으로 압연 전후 형상을 측정했다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "KeyenceLJ-X8020 laser profiler",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D005",
+        "paper_id": "P027",
+        "field_id": "imaging_resolution",
+        "claim_ko": "레이저 프로파일러 Keyence LJ-X8020으로 압연 전후 형상을 측정했다.",
+        "pdf_page": 6,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "KeyenceLJ-X8020 laser profiler",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D006",
+      "paper_id": "P027",
+      "field_id": "model_parameters",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "DPC 파라미터는 응집력d0.53 MPa,마찰각β54.7°,cap편심R0.2였다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Table1",
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "d0.53 MPa;β54.7°;R0.2",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D006",
+        "paper_id": "P027",
+        "field_id": "model_parameters",
+        "claim_ko": "DPC 파라미터는 응집력d0.53 MPa,마찰각β54.7°,cap편심R0.2였다.",
+        "pdf_page": 6,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "d0.53 MPa;β54.7°;R0.2",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Table1",
+        "visual_check": "pending",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D007",
+      "paper_id": "P027",
+      "field_id": "prediction_error",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "구속압축 모델의 하중 편차는8% 미만으로 보고했다. 이는 물결 예측오차와 다르다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "compaction load deviation<8%",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D007",
+        "paper_id": "P027",
+        "field_id": "prediction_error",
+        "claim_ko": "구속압축 모델의 하중 편차는8% 미만으로 보고했다. 이는 물결 예측오차와 다르다.",
+        "pdf_page": 6,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "compaction load deviation<8%",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D008",
+      "paper_id": "P027",
+      "field_id": "elongation_result",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "MD 연신0.2~1%는 초기두께와 선하중에 양의 상관을 보였고 TD 연신은 미미했다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "0.2–1% longitudinal elongation",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D008",
+        "paper_id": "P027",
+        "field_id": "elongation_result",
+        "claim_ko": "MD 연신0.2~1%는 초기두께와 선하중에 양의 상관을 보였고 TD 연신은 미미했다.",
+        "pdf_page": 8,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "0.2–1% longitudinal elongation",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D009",
+      "paper_id": "P027",
+      "field_id": "prediction_error",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "물결 반파장·진폭의 시뮬레이션 편차는50% 미만으로 보고해 정밀 치수예측으로 보기 어렵다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "half-wavelength/amplitude deviation<50%",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D009",
+        "paper_id": "P027",
+        "field_id": "prediction_error",
+        "claim_ko": "물결 반파장·진폭의 시뮬레이션 편차는50% 미만으로 보고해 정밀 치수예측으로 보기 어렵다.",
+        "pdf_page": 9,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "half-wavelength/amplitude deviation<50%",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D010",
+      "paper_id": "P027",
+      "field_id": "pass_sequence",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "1단 사다리꼴 롤로 미도포 집전체를 선연신하고2단 원통롤로 코팅을 압밀했다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "foil pre-elongation→active-layer calendering",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D010",
+        "paper_id": "P027",
+        "field_id": "pass_sequence",
+        "claim_ko": "1단 사다리꼴 롤로 미도포 집전체를 선연신하고2단 원통롤로 코팅을 압밀했다.",
+        "pdf_page": 9,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "foil pre-elongation→active-layer calendering",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D011",
+      "paper_id": "P027",
+      "field_id": "elongation_result",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "포일 선연신은 모델0.75%,실험 약0.6%였고 차이는 롤 탄성변형에 기인한다고 해석했다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "0.75% simulated;~0.6% experimental",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D011",
+        "paper_id": "P027",
+        "field_id": "elongation_result",
+        "claim_ko": "포일 선연신은 모델0.75%,실험 약0.6%였고 차이는 롤 탄성변형에 기인한다고 해석했다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "0.75% simulated;~0.6% experimental",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D012",
+      "paper_id": "P027",
+      "field_id": "line_load",
+      "status": "ambiguous",
+      "evidence_kind": "method",
+      "claim_ko": "실험1단 선하중은1200 N/mm로 적혀 있으나 같은 페이지 모델 설명은1200 N을 선하중이라 불러 단위를 혼용한다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "model prose1200 N;experiment1200 N/mm",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 원문 하중 단위 불일치. 동일 값으로 자동 통합하지 않으며 그림·폭·보충자료 추가 확인 필요.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D012",
+        "paper_id": "P027",
+        "field_id": "line_load",
+        "claim_ko": "실험1단 선하중은1200 N/mm로 적혀 있으나 같은 페이지 모델 설명은1200 N을 선하중이라 불러 단위를 혼용한다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "model prose1200 N;experiment1200 N/mm",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "원문 하중 단위 불일치. 동일 값으로 자동 통합하지 않으며 그림·폭·보충자료 추가 확인 필요.",
+        "evidence_type": "method",
+        "review_status": "needs_check",
+        "status": "ambiguous",
+        "ambiguity_reason": "실험1단 선하중은1200 N/mm로 적혀 있으나 같은 페이지 모델 설명은1200 N을 선하중이라 불러 단위를 혼용한다."
+      }
+    },
+    {
+      "observation_id": "P027-D013",
+      "paper_id": "P027",
+      "field_id": "web_tension",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "2단 실험의 앞뒤 장력은 각10 N, 비교용 큰 장력차 조건은20 N이며 적어도3회 반복했다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "front/back10 N;comparisondifference20 N;≥3 repeats",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D013",
+        "paper_id": "P027",
+        "field_id": "web_tension",
+        "claim_ko": "2단 실험의 앞뒤 장력은 각10 N, 비교용 큰 장력차 조건은20 N이며 적어도3회 반복했다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "front/back10 N;comparisondifference20 N;≥3 repeats",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D014",
+      "paper_id": "P027",
+      "field_id": "wrinkle_corrugation",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "진폭/반파장 비와 형상 길이의 tortuosity=(L−L0)/L0가 모두60% 넘게 감소했다. 여기 tortuosity는 전극 거시 형상이며 공극 굴곡도가 아니다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": ">60% reduction in A/λ and (L−L0)/L0",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D014",
+        "paper_id": "P027",
+        "field_id": "wrinkle_corrugation",
+        "claim_ko": "진폭/반파장 비와 형상 길이의 tortuosity=(L−L0)/L0가 모두60% 넘게 감소했다. 여기 tortuosity는 전극 거시 형상이며 공극 굴곡도가 아니다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": ">60% reduction in A/λ and (L−L0)/L0",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D015",
+      "paper_id": "P027",
+      "field_id": "negative_results",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "큰 장력차는 코팅 물결을 줄였지만 집전체 주름을 발생시켰다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "high tension difference reducescorrugation but causesfoilwrinkles",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D015",
+        "paper_id": "P027",
+        "field_id": "negative_results",
+        "claim_ko": "큰 장력차는 코팅 물결을 줄였지만 집전체 주름을 발생시켰다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "high tension difference reducescorrugation but causesfoilwrinkles",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D016",
+      "paper_id": "P027",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "저자는 전극종별 사다리꼴 롤형상 최적화와 산업규모 검증이 필요하다고 명시한다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "industrial-scale validation remains future work",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D016",
+        "paper_id": "P027",
+        "field_id": "model_domain",
+        "claim_ko": "저자는 전극종별 사다리꼴 롤형상 최적화와 산업규모 검증이 필요하다고 명시한다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "industrial-scale validation remains future work",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P027-D017",
+      "paper_id": "P027",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "NCM523·Super P·PVDF를95.5:2.5:2 질량비로 NMP에 혼합하고110°C에서10시간 이상 건조한 시험편을 사용했다.",
+      "source": {
+        "source_id": "P027-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P027-M001",
+      "condition_id": "P027-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "NCM523/CB/PVDF95.5:2.5:2;NMP;110°C≥10h",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P027-D017",
+        "paper_id": "P027",
+        "field_id": "composition_fractions",
+        "claim_ko": "NCM523·Super P·PVDF를95.5:2.5:2 질량비로 NMP에 혼합하고110°C에서10시간 이상 건조한 시험편을 사용했다.",
+        "pdf_page": 3,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.ijmecsci.2025.110525",
+        "source_kind": "local_pdf",
+        "condition_description": "압축/인장/DIC 기반 DPC 보정;120/160/200 μm×100/200/300 N/mm;2단 압연 실험",
+        "material_system": "NCM523:carbonblack:PVDF=95.5:2.5:2 wt% 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "NCM523/CB/PVDF95.5:2.5:2;NMP;110°C≥10h",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P027-AS001",
+      "paper_id": "P027",
+      "evidence_ids": [
+        "P027-D001",
+        "P027-D002",
+        "P027-D003",
+        "P027-D004",
+        "P027-D005",
+        "P027-D006",
+        "P027-D007",
+        "P027-D008",
+        "P027-D009",
+        "P027-D010",
+        "P027-D011",
+        "P027-D012",
+        "P027-D013",
+        "P027-D014",
+        "P027-D015",
+        "P027-D016",
+        "P027-D017"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4"
+      ],
+      "gates": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "압연 전후 MD 연신과 물결 진폭·파장을 함께 라벨링한다.",
+      "transfer_limit": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "local_validation": "레이저·마커 길이와 단면 두께를 동일 구간에서 비교",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P027-AS002",
+      "paper_id": "P027",
+      "evidence_ids": [
+        "P027-D001",
+        "P027-D002",
+        "P027-D003",
+        "P027-D004",
+        "P027-D005",
+        "P027-D006",
+        "P027-D007",
+        "P027-D008",
+        "P027-D009",
+        "P027-D010",
+        "P027-D011",
+        "P027-D012",
+        "P027-D013",
+        "P027-D014",
+        "P027-D015",
+        "P027-D016",
+        "P027-D017"
+      ],
+      "ax_lanes": [
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G3",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "다단 압연은 별도 실험 후보로만 등록하고 파단·주름·치밀화의 동시 제약으로 평가한다.",
+      "transfer_limit": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+      "local_validation": "기존롤 조건 대조군과 독립 회차 반복 후 채택",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "본문 방법·결과·결론 중심; 전 페이지 텍스트 추출, 개별 그림 수치화 및 보충자료 미완료",
+      "observations_added": 17,
+      "pages_with_observations": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

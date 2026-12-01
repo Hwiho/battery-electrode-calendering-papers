@@ -1,0 +1,1111 @@
+[PDF PAGE 1]
+Journal of Power Sources 611 (2024) 234774
+Available online 29 May 2024
+0378-7753/© 2024 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+Elucidating the effect of electrode calendering on electrochemical 
+performance using 3D image-based modelling 
+Wei Sun a
+, Chun Huang a,b,c,* 
+a Department of Materials, Imperial College London, London, SW7 2AZ, UK b The Faraday Institution, Quad One, Becquerel Ave, Harwell Campus, Didcot, OX11 0RA, UK c Research Complex at Harwell, Appleton Laboratory, Didcot, OX11 0FA, UK 
+HIGHLIGHTS 
+• Coupling image-based finite element mechanical and electrochemical simulations. 
+• Evolution of particles, microstructure, stress and strain during calendering. 
+• Simulate gravimetric and volumetric electrochemical performance after calendering. 
+• Guidance on calendering parameters, electrode porosity and microstructure design. 
+ARTICLE INFO 
+Keywords: 
+Calendering 
+Electrode microstructure 
+Diffusivity 
+Stress 
+Strain 
+ABSTRACT 
+Calendering is the last step in manufacturing of electrodes to achieve optimal performance due to its effects on 
+electrode microstructure. However, the microstructural evolution during the compression process over a rela￾tively large range of calendering degrees (up to 45 %) and the effects on properties are less understood. Herein, 
+we develop a 3D image-based and physics-resolved finite element model using X-ray computed tomography and 
+scanning electron microscope images of real pristine lithium nickel manganese cobalt oxide (NMC) cathodes to 
+predict the evolution of electrode microstructure and mechanical behaviour during calendering, and the 
+resulting porosity, pore tortuosity, and electrochemical performance relating to the varied calendering degrees. 
+Our mechanical model illustrates the movement and deformation of active material particles to represent the 
+microstructure changes more realistically. The results show lithium ion diffusion inside the pore phase starts to 
+limit the overall ion diffusion at higher C rates (>2C) and state of lithiation (SOL). We also show the optimal 
+calendering degree and porosity and carbon binder domain (CBD) volumes that achieved both high gravimetric 
+and volumetric capacities for NMC cathodes at increasing (dis)charging C rates up to 5C, and their effects when 
+electrode thickness is doubled. 
+1. Introduction 
+Li-ion batteries (LIBs) have been widely used in electrical trans￾portation, grid-level energy storage and electronic devices due to their 
+high energy and power densities [1–6]. There are several battery per￾formance metrics. For capacity, energy and power densities, both 
+gravimetric and volumetric metrics are important at the battery device 
+level for applications [7–9]. The battery capacity retention as the (dis) 
+charge rate increases is also critical for high power applications [10]. 
+Despite the development in the technology of LIB, the challenges remain 
+in achieving high performance in all the abovementioned metrics or 
+understanding the optimal balance of the performance metrics [11,12]. 
+Therefore, efforts have been made to solve these issues from the 
+perspective of microstructural design and manufacturing for the elec￾trodes [13,14]. 
+The electrochemical performance of LIB is significantly influenced 
+by the microstructure of electrodes, which is altered during the 
+manufacturing of the electrodes, including the slurry, coating, drying 
+and calendering [15]. Electrode calendering is the last step of standard 
+industrial electrode manufacturing, where the electrodes are passed 
+through rollers that compress the electrodes [16]. It can reduce elec￾trode thickness and porosity, increase electrode density, and affect 
+* Corresponding author. Department of Materials, Imperial College London, London, SW7 2AZ, UK. 
+E-mail address: a.huang@imperial.ac.uk (C. Huang). 
+Contents lists available at ScienceDirect 
+Journal of Power Sources 
+journal homepage: www.elsevier.com/locate/jpowsour 
+https://doi.org/10.1016/j.jpowsour.2024.234774 
+Received 15 March 2024; Received in revised form 11 May 2024; Accepted 24 May 2024 
+
+[PDF PAGE 2]
+Journal of Power Sources 611 (2024) 234774
+2
+electrode microstructure and gravimetric and volumetric capacities of 
+LIBs [17–19]. A typical LIB electrode consists of active material (AM) 
+particles, conductive carbon additives, binder and electrolyte-filled 
+pores to provide ionic transport, laminated on a current collector, 
+facilitating the electron transfer to the external circuit [20]. Generally, 
+calendering of electrodes can increase the electronic conductive path￾ways within the electrodes, increase the electrode density, and enhance 
+the contact between the conductive additive and AM particles [21,22]. 
+In contrast, the ionic transport is reduced due to the reduced porosity 
+and progressively tortuous percolation path. Because of the trade-off 
+between electronic and ionic transport during calendering, there is an 
+optimal compaction degree at which both porosity and tortuosity 
+remain suitable for good ionic transport with enhanced electronic con￾ductivity. Therefore, a deep understanding of the microstructural evo￾lution of electrodes during the calendering process and its correlation to 
+the electrochemical performance of LIB is necessary for rational elec￾trode manufacturing. 
+Many researchers have investigated the effects of electrode calen￾dering on the electrochemical performance of lithium nickel manganese 
+cobalt oxides (NMC) cathodes for LIBs using experimental methods [18, 
+19,23,24] due to the high capacity of NMC materials [25–27]. However, 
+the debate over whether calendering will improve the rate capability has 
+long prevailed. On the one hand, calendering a 96 wt% LiNi0.7Mn0.22￾Co0.08O2 electrode (2 wt% Super P carbon black and 2 wt% poly￾vinylidene fluoride (PVDF) binder) with an initial thickness of 132 μm 
+and areal loading of 22.41 mg cm− 2 reduced porosity from 60 % to 40 % 
+and improved rate capability, namely, the specific capacity was 100 and 
+165 mAh g− 1 for the uncalendered and calendered cathodes, respec￾tively, at 2C rate [28]. Furthermore, an electrode of 96 wt% 
+LiNi0.6Mn0.2Co0.2O2 (NMC622) with 2 wt% C65 carbon black and 2 wt% 
+PVDF binder was examined [29]. The discharge capacity of the calen￾dered electrode was increased from 113 to 128 mAh g− 1 at 1C rate. On 
+the other hand, LiNi1/3Mn1/3Co1/3O2 (NMC111) electrodes containing 8 
+wt% PVDF binder and 7 wt% acetylene black show that the rate per￾formance of calendered electrodes was not significantly affected at 30 
+%–50 % porosity, but became worse when the electrode was calendered 
+to less than 20 % porosity [19]. The interplay between the electrode 
+thickness, porosity and density after calendering the NMC111 electrodes 
+(5 wt% C65 carbon black and 5 wt% PVDF binder) was explored, and 
+found that calendering worsened rate performance due to the high 
+compaction with increased ionic resistance [30]. In addition, the mi￾crostructures of NMC111 electrodes (4 wt% carbon conductive and 4 wt 
+% PVDF binder) with different calendering loads up to 1000 MPa were 
+investigated, resulting in porosity ranging from 50 % to 18 % [18]. 
+Interestingly, below 2C rate, specific discharge capacity slightly 
+increased with decreased porosity. However, the most highly densified 
+electrode with a porosity of 18 % had the lowest rate performance due to 
+limited ionic transport in the phase of the electrolyte-filled pores. 
+Therefore, it is necessary to explain the above phenomena by under￾standing the electrode microstructure evolution during the calendering 
+process. 
+With the rapid development of imaging technology, the porous 
+electrode microstructure has been examined by microscale X-ray 
+computed tomography (micro-XCT) [31–34] and nanoscale XCT 
+(nano-XCT) [30,35–38], focused ion beam scanning electron microscope 
+(FIB-SEM) [39], SEM [18], synchrotron transmission X-ray microscopy 
+(TXM) tomography [40,41], etc. The electrode microstructures, geo￾metric characteristics and electrochemical performance at different 
+calendering degrees have been investigated. For instance, micro-XCT 
+was employed to study the effects of calendering (0–200 MPa), carbon 
+black conductive (2–5 wt%) and PVDF binder (2–5 wt%) content on the 
+porosity of NMC111 electrode and discharge capacity [31]. It was found 
+the porosity of the NMC111 electrode (5 wt% carbon black and 5 wt% 
+PVDF) compressed up to 200 MPa was decreased by half compared to 
+the uncompressed electrode, but the constant current discharge capacity 
+was virtually unaffected. Thus, they asserted that the discharge capacity 
+was limited by electronic conduction rather than ionic transport and 
+that compression did not affect the interconnectivity of the carbon black 
+matrix. The microstructure evolution of electrodes was investigated 
+during calendering by in-situ nano-XCT testing [30] and subsequently 
+performed simulations using the microstructures obtained above [37]. 
+However, the calendering degree range was relatively small (7–24 %) 
+and the deformation evolution was only tested up to strain at 0.24 [30]. 
+Thus, it is imperative to develop a more effective model for a highly 
+densified electrode correlating with its microstructure evolution during 
+the calendering process. 
+To further understand the microstructure evolution of the electrode 
+during the calendering process, the simulation tools using the discrete 
+element method (DEM) have been widely adopted by researchers [29, 
+42–44]. For example, the calendering process of electrodes was simu￾lated by considering the bond force between the AM particles (NMC111) 
+and carbon binder domain (CBD) [42]. Later, the calendering process of 
+NMC111 electrode and the corresponding electrochemical performance 
+were numerically investigated [43]. Furthermore, the applicability of 
+the DEM-generated structures for modelling the evolution of calen￾dering by comparing them with realistic electrode microstructures 
+characterised by XCT was also studied [29]. However, the morphology 
+of AM particles generated by the above DEM is perfectly spherical, 
+lacking rough and uneven surfaces compared with the ones in reality, 
+whereas calendering has been shown to crack cathode particles which 
+increases active material surface area [45,46]. In addition, although the 
+continuative simulation results have been published on the compaction 
+of electrodes and their corresponding electrochemical performance, less 
+attention has been paid to AM particles mechanical deformation, the 
+stress and strain experienced by the electrodes, and the movement of 
+particles during the calendering process. Therefore, a more effective 
+computational model is necessary to understand the changes of particles 
+shape, mechanical behaviour and interactions among the AM particles 
+during the calendering process. 
+Here, a 3D image-based finite element (FE)-based and physics￾resolved model is developed for the NMC electrode using XCT image 
+datasets. Since the XCT images could not resolve nano-cracks inside 
+individual NMC particles, we simulated the changes of individual par￾ticle shapes, surface areas, stress concentrations, strain and plastic 
+deformation of particles and the electrochemical performance of the 
+cathodes over a wide range of calendering degrees (10–50 %). This 
+corresponds to porosity from being porous (42 vol% porosity, 10 % 
+calendering), to typical industrial value (35 vol% porosity, 20 % 
+calendering), and to highly calendered (25 vol% porosity, 30 % calen￾dering, etc.). The investigation ultimately identified an optimal calen￾dering degree and porosity that exhibited both high gravimetric and 
+volumetric capacity and energy and power densities at increasing C rate. 
+2. Material and methodology 
+2.1. Materials and data sources 
+The electrode microstructure from the National Renewable Energy 
+Laboratory (NREL) Battery Microstructure Library was utilised for 
+image processing, segmentation, meshing, and simulation [47]. In the 
+present study, an uncalendered electrode was employed, comprising 90 
+wt% polycrystal LiNi0.5Mn0.3Co0.2O2 (NMC532), 5 wt% C45 carbon 
+black and 5 wt% PVDF binder, resulting in a mass loading of 22.6 mg 
+cm− 2 and a thickness of 104.8 μm. This electrode composition is refer￾enced as “3-UNCAL” within that open source library. The electrode 
+microstructure was scanned by XCT using Zeiss-radia 520 with an 
+isotropic voxel dimension of 397 nm. 
+2.2. Image processing and segmentation 
+The 3D volume visualisation for XCT was conducted using Avizo 
+software. As presented in Fig. 1 (a-c), the raw image dataset was first 
+W. Sun and C. Huang 
+
+[PDF PAGE 3]
+Journal of Power Sources 611 (2024) 234774
+3
+reoriented to ensure the surface of the electrode is perpendicular to the 
+Z-axis, i.e. the through-thickness direction. The dataset was then 
+resampled and cropped into a 3D volume (680 × 547 × 264 voxels). 
+Subsequently, the non-local means filter was applied to the raw image 
+dataset to remove background noise. In order to save the computation 
+time, the filtered image dataset was converted to an 8-bit image. The 
+greyscale histogram of the dataset during image processing was checked 
+to assess the processed image quality, as provided in Fig. S1 in sup￾porting information (SI). 
+After obtaining the image dataset via the above image processing, 
+the next step was segmentation, which involved separating the AM 
+particles, CBD and macropore phases. Although there are various seg￾mentation methods, such as interactive or automatic threshold and 
+watershed segmentation, machine learning (ML) segmentation is one of 
+the efficient methods due to the multiple phases in the dataset [48]. As a 
+result, the user-friendly free open source image segmentation software 
+Ilastik was adopted in this study [49], and the obtained ML segmenta￾tion was illustrated in Fig. 1 (d). Furthermore, the dataset segmented 
+through the automatic threshold method in the Avizo software and ML 
+technique are presented to facilitate the comparative evaluation in 
+Figs. S2 and S3 in SI, showing it is efficient to use ML segmentation for 
+more than 2 phases. Eventually, the labelled AM particles are displayed 
+in Fig. 1 (e). The reconstructed 3D microstructure of the electrode, 
+emphasising the cubic region of interest (ROI) consisting of AM parti￾cles, is presented in Fig. 1(f), where it is distinctly highlighted with an 
+orange box for clarity. The segmentation process of this ternary elec￾trode image identified volume fractions for its components: AM particles 
+at 43.8 %, CBD at 13.0 %, and macropores at 43.2 %. 
+2.3. Meshing and calendering simulations 
+The above selected cubic ROI of the electrode was first exported as a 
+3D TIF from Avizo software, and then the meshing of the 3D electrode 
+was generated using Simpleware software. To understand the mechan￾ical behaviour of the electrode under the calendering process, the FE 
+software Abaqus was employed to simulate the microstructure evolution 
+Fig. 1. Flow chart of image processing, ML segmentation and 3D reconstruction for electrode XCT image dataset: (a) raw image dataset (the bright regions are AM 
+particles or CBD, the dark region is pore); (b) image after using non-local means filter; (c) image after using the operation of normalise grayscale; (d) image after ML 
+segmentation; (e) labelled AM particles; (f) 3D reconstruction of the electrode (only AM particles) and selected cubic ROI for further meshing and FE modelling 
+(highlighted by orange box). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.) 
+Fig. 2. Simulation setup used in FE software: (a) cubic sample of electrode sandwiched by top and bottom platens for calendering simulation in Abaqus; (b) an 
+example of uncalendered electrode in COMSOL Multiphysics (B––W=39.7 μm, tcc = 15 μm, tsep = 25 μm and te = 104.8 μm). 
+W. Sun and C. Huang 
+
+[PDF PAGE 4]
+Journal of Power Sources 611 (2024) 234774
+4
+using the above-generated mesh. As shown in Fig. 2 (a), the meshed 
+electrode has 3,338,126 linear tetrahedral elements of the C3D4 type 
+and 964,861 nodes. The FE solver Abaqus/Explicit was employed for the 
+numerical simulations. NMC532 AM particles are the main factor that 
+influences the mechanical properties of the electrode because they are 
+the dominant phase (90 wt%) and exhibit substantially higher me￾chanical properties with Young’s modulus of 142.5 GPa and hardness of 
+8.6 GPa, in contrast to the nanoporous CBD is characterised by signifi￾cantly lower values, with Young’s modulus ranging from 0.5 to 2.5 GPa 
+and a hardness between 0.02 GPa and 0.07 GPa [50]. Secondly, our 
+simulations indicate that the AM particles predominantly transmit the 
+structural force within the electrode. Herein, the yield strength (σY) of 
+AM particles (NMC532) with 2.87 GPa [51] (calculated from the hard￾ness (H) of the single particle (H ≈ 3σY) as the plastic flow occurs under 
+the indenter of the hardness testing [52]) was adopted in an isotropic 
+rate-independent elastic-perfectly plastic consitutive material model. 
+The elastic modulus, Poisson’s ratio and density of the AM particles were 
+taken to be 142.5 GPa [51], 0.3 [53] and 4.74 g cm− 3 [54], respectively. 
+The loading was applied across the two ends of the 3D cubic elec￾trode sample (104.8 × 104.8 × 104.8 μm3
+) by two rigid platens, i.e. top 
+and bottom platens shown in Fig. 2 (a). In the calendaring simulation 
+process, a prescribed displacement in the Z-direction (through-thickness 
+direction) was applied to make the top platen move downward, while 
+the bottom platen was fixed to support the sample. To save the 
+computational time and realise the quasi-static study, the time-scaling 
+method was employed, in which the time length of the loading period 
+is reduced to a certain value under the condition that the dynamic effects 
+do not affect the simulation results [55]. To accomplish periodic 
+boundary conditions along the side surfaces of the cubic sample, the 
+nodes of two sides along the X-axis were set as X-symmetric, which 
+makes the zero displacements along the X-axis. A similar boundary 
+definition was applied to the nodes along the sides of the Y-axis. The 
+general contact with a friction coefficient of 0.3 defined the contact 
+between the rigid platens and AM particles and the AM particles 
+themselves. 
+This numerical simulation defines the engineering compressive 
+stresses as the reaction force measured from the top rigid platen divided 
+by the sample’s surface area (104.8 × 104.8 μm2
+). The engineering 
+strain is the ratio of the top rigid platen displacement to the sample 
+original height. 
+2.4. Electrochemical simulations 
+In the electrochemical simulation of the uncalendered electrode, in 
+which the post-ML segmentation dataset contained only the AM parti￾cles and lumped pore and CBD, the separator and aluminium current 
+collector were appended to the top and bottom surfaces via the Avizo 
+software. As shown in Fig. 2 (b), the above-built sample was exported as 
+a 3D Tif file, which was prepared for meshing in Simpleware software 
+and gave 900,996 linear tetrahedral elements. 
+Subsequently, the meshed model was imported into COMSOL Mul￾tiphysics, and the embedded package of the LIB design module was 
+adopted. All the equations, boundary conditions and input parameters 
+used in the current model are listed in Table 1, Table 2 and Table 3, 
+respectively. Specifically, the solid diffusion coefficient (Dp) and the 
+open circuit voltage (OCV) of the NMC532 particles as a function of the 
+state of lithiation (SOL) were determined using the galvanostatic inter￾mittent titration technique (GITT) results [56], and shown in Fig. S5 (e) 
+and (f), respectively. The SOL window of NMC532 particles was set from 
+0.38 to 1, i.e. ranging from a fully delithiated state of 18,506 mol m− 3 to 
+Table 1 
+List of equations for the 3D image-based modelling in COMSOL Multiphysics. 
+Phase Equation Description Number 
+AM particles Jp = − Dp∇cp Fick’s first law (1) 
+∂cp
+∂t + ∇ • Jp = 0 Fick’s second law (2) 
+∇ • ip = 0 Charge conservation (3) 
+ip = − Kp∇φp Ohm’s law (4) 
+Electrolyte Je = − De,eff ∇ce + ie t+
+F 
+Diffusive and migration related flux (5) 
+∂ce
+∂t + ∇ • Je = 0 Fick’s second law (6) 
+∇ • ie = 0 Charge conservation (7) 
+ie = (
+− Ke,eff ∇φe
+)
++ 2Ke,effRT
+F
+(
+1 + ∂ln f
+∂ce
+)
+(1 − t+)∇ln ce 
+Electrolyte conduction-related flux (8) 
+Ke,eff = Keεpore sim1.5 Bruggeman equation (9) 
+De,eff = Deεpore sim1.5 Bruggeman equation (10) 
+Particle-electrolyte interface iBV = i0
+(
+exp(αaFη
+RT )
+− exp(αcFη
+RT )) Bulter-Volmer equation (11) 
+i0 = F(ka)
+αc
+(kc )
+αa
+(
+cp,max − cp
+)αa (
+cp
+)αc
+( ce
+ce,ref)αa Local exchange current density (12) 
+η = φp − φe − U Overpotential (13) 
+CBD ∇ • iC = 0 Charge conservation (14) 
+iC = − KCBD,eff ∇φC Ohm’s Law (15) 
+KCBD,eff = KCBDεCBD sim1.5 Bruggeman equation (16) 
+Table 2 
+Boundary conditions for the 3D image-based modelling in COMSOL Multi￾physics. Note that the walls of 3D model are assumed to have insulation 
+boundary conditions, insulating them from AM particles-, CBD- and electrolyte￾related current densities, as well as species fluxes. An initial AM concentration is 
+set as cp,min, while the initial electrolyte is specified as ce0. 
+Interface Equation Description Number 
+Current 
+collector 
+iC • n = iapp,1C Location z = 0 (17) 
+iapp,1C = (SOLmax −
+SOLmin)cp,maxFteVAM sim/3600 
+(18) 
+Lithium 
+surface iBV,Li = i0,Li(
+exp(
+− αaFφe
+RT )
+−
+exp(
+− αcFφe
+RT ))
+Bulter-Volmer 
+equation (location 
+z = tcc + te + tsep) 
+(19) 
+i0,Li = i0,Li,ref( ce
+ce,ref)αa Local exchange 
+current density 
+(location z = tcc +
+te + tsep) 
+(20) 
+φp = 0 location z = tcc +
+te + tsep 
+(21) 
+Separator￾electrode 
+interface 
+iC • n = 0 Location z = tcc +
+te 
+(22) 
+ip • n = 0 (23) 
+W. Sun and C. Huang 
+
+[PDF PAGE 5]
+Journal of Power Sources 611 (2024) 234774
+5
+a fully lithiated state of 48,700 mol m− 3 [57], which was computed 
+based on the ratio of the experimental reversible capacity of approxi￾mately 170 mAh g− 1 measured at 0.04C rate [54] to its theoretical ca￾pacity of 276 mAh g− 1
+. 
+As shown in Fig. 2 (b), the domain of lumped pore and CBD was 
+defined as a porous conductive binder in the current model using 
+COMSOL Multiphysics, which shows the properties of both electro￾chemical inactive electrolyte and electronically conductive electrode, 
+corresponding to the capability of ionic and electronic transport, 
+respectively. Therefore, due to the intrinsic properties of this porous 
+matrix, the effective ionic and electronic transport properties of the 
+porous conductive binder were corrected using Bruggeman equation 
+[58]. The effective ionic conductivity and diffusivity are present as Eqs. 
+9 and 10, respectively, and the effective electronic conductivity is 
+written as Eq. 16, all listed in Table 1. The intrinsic properties of elec￾trolyte (1200 mol m− 3 LiPF6 in EC/EMC 3:7 by wt%) and CBD were 
+obtained from Refs. [59,60], respectively. The electrochemical reactions 
+at the interface between AM particle and electrolyte, as well as at the 
+lithium metal surface, were modelled using the Butler-Volmer equation. 
+To observe the discharge capacity performance of the model, an out￾ward current density was applied at the surface of the current collector 
+using Eq. 18. The initial lithium ion concentration in the electrolyte is set 
+as 1200 mol m− 3
+, and the initial electric voltage of the cell is 4.23 V. 
+The above-built models were discharged at 0.5, 1, 2, 3 and 5C from 
+the fully charged state, i.e. all NMC532 particles have an initial SOL state 
+of 0.38. The parallel direct sparse solver (PARDISO) was used to solve 
+the discretised transport and electrode kinetics equations. A segregated 
+approach was taken involving solving the coupled field in a sequential, 
+staggered way. Time stepping was handled using 2nd order backward 
+Euler differentiation. A stop condition of the cell arriving at 3 V, i.e. at 
+the end of the cell discharge, was added to the solver. Furthermore, the 
+electrode surface area plays a role in the electrochemical performance. 
+To improve the computational efficiency in the present study, a 
+medium-size electrode surface area of 1576.09 μm2 was adopted, which 
+was determined via surface sensitivity analysis, and the corresponding 
+results were illustrated in Fig. S4. 
+The electrodes underwent various degrees of calendering, where 
+calendering refers to reducing electrode vertical thickness through 
+compression or rolling. Specifically, calendering degrees of 10 %, 20 %, 
+30 % and 40 % were applied. This means that the thickness of the 
+electrodes was decreased by 10 %, 20 %, 30 % and 40 %, respectively. 
+After conducting mechanical simulations using Abaqus software, the 
+resulting electrode geometries were exported as STL files. These STL files 
+were then imported into Avizo software for further analysis and 3D 
+microstructure reconstruction. A similar method was adopted as the 
+described method for the uncalendered electrode to build the calendered 
+electrode sample for electrochemical simulation. Both the reduced 
+geometric thickness and porosity of the electrodes under different de￾grees of calendering are the varied input parameters in the current 
+model, these consequently changes the volume fractions of AM particles 
+and CBD which will be discussed in section 3.2. 
+3. Results and discussions 
+3.1. Stress-strain results and microstructure evolution from FE modelling 
+during the calendering process 
+To simulate the calendering process and examine the progression of 
+deformation in the electrode manufacturing procedure, a 3D image￾based finite element method (FEM) model was constructed using Aba￾qus. Fig. 3 (a) presents the stress-strain curve derived from the FE 
+modelling, while Fig. 3 (b) provides the snapshots of the Von-Mises 
+stress distribution in deformed 3D models of the electrode, corre￾sponding to 10 %, 20 %, 30 %, 40 %, 45 % and 50 % levels of calen￾dering. The results show relatively low calculated stress for strains 
+below 0.2, and only a tiny fraction of AM particles exhibit deformation 
+at their surface area, which entails the self-arrangement of these AM 
+particles. Following this, the AM particles underwent compaction and 
+then made contact with one another, resulting in elastic deformation at a 
+strain range of 0.2–0.3. Subsequently, the AM particles underwent 
+plastic deformation at the strain of 0.3–0.4, leading to stress concen￾tration at the surface area. With further strain increases to 0.4 and 0.5, 
+this stress concentration eventually propagated into the interior region 
+of the AM particles which may result in nano-cracks inside AM particles. 
+Meanwhile, it was observed that the AM particles exhibit significant 
+spillage with substantial deformation. This finding aligns with the 
+experimental data obtained using in-situ nanoscale XCT scanning re￾ported in Ref. [38]. 
+In order to get a more comprehensive understanding of the micro￾structural evolution occurring in the electrode throughout the calen￾dering process, the volume fraction of AM particles (VAM sim) along the 
+Z-axis was determined slice-by-slice. Each slice had a thickness equiv￾alent to a single voxel, which was 397 nm. Fig. 3 (c) illustrates the 
+variation in VAM sim at different calendered degrees along the Z-axis of 
+the sample. The VAM sim exhibited a notable increment, predominantly 
+in the upper half of the electrode, at the 10 % calendering degree. With 
+an increase of the calendering degree to 20 % and 30 %, there was a 
+gradual increase in VAM sim in the upper half of the electrode, contrasted 
+by a more pronounced rise in the lower half of the electrode, respec￾tively. As the calendering degree approaches 40 %, an even overall in￾crease of VAM sim can be attributed to the enhaced compaction of the AM 
+particles. Following this to a 45 % calendering degree, the VAM sim is 
+subsequently increased in a gradual manner, which involves the densi￾fication process of AM particles. 
+Fig. 4 compares the simulation images illustrating the Von-Mise 
+stress distribution and the SEM images, which examine the deforma￾tion of AM particles in the electrode during the calendering process. 
+Based on the analysis of simulated images from the top surface view 
+(Fig. 4 (a)), it can be observed that the quantity of routes leading to the 
+pore network experiences a marginal decline at the calendering degree 
+below 20 %. As the calendering degree is further increased, the pore size 
+gradually diminishes, resulting in greater encapsulation for the AM 
+particles close to the surface. 
+Table 3 
+Material properties and model parameters in the electrochemical simulation. 
+Parameter and domain Unit Value Source 
+NMC 532 
+Dp m2 s
+− 1 f
+(
+cp /cp,max) [56] 
+Kp S m− 1 4.9 × 10− 5 [61] 
+cp,max mol m− 3 48,700 [57] 
+cp0 mol m− 3 18,506 – 
+SOLmin 1 0.38 [54] 
+SOLmax 1 1 [54] 
+OCV V f
+(
+cp /cp,max) [56] 
+Electrolyte 
+De m2 s
+− 1 f(ce
+) [59] 
+Ke S m− 1 f(ce
+) [59] 
+t+ 1 f(ce
+) [59] 
+∂ln f
+∂ce 
+1 f(ce
+) [59] 
+ce0 mol m− 3 1200 – 
+Vpore sim( = εpore sim ∗ (1 − VAM sim)
+) 1 See Table 4 – 
+CBD 
+KCBD S m− 1 375 [60] 
+VCBD sim( = εCBD sim ∗ (1 − VAM sim)) 1 See Table 4 – 
+Reaction kinetics 
+ka m s
+− 1 2 × 10− 11 [62] 
+kc m s
+− 1 2 × 10− 11 [62] 
+αa 1 0.5 – 
+αc 1 0.5 – 
+i0,Li,ref A m− 2 100 – 
+F C mol− 1 96,485 – 
+R J mol− 1 K− 1 8.314 – 
+T K 293.15 – 
+W. Sun and C. Huang 
+
+[PDF PAGE 6]
+Journal of Power Sources 611 (2024) 234774
+6
+Fig. 3. (a) Stress-strain curve of the electrode under calendering process; (b) 3D deformed microstructure of the electrode at the strain/calendering degree at 10 %, 
+20 %, 30 %, 40 %, 45 % and 50 %; (c) variation of the sliced volume fraction of AM particles in the electrode during calendering against the normalised distance 
+along Z-axis. 
+Fig. 4. Comparison between simulation and experimental examination for microstructure evolution of the electrodes: (a) and (b) are the surface and cross-section 
+views, respectively, from the mechanical simulation at calendering degrees of 0 %, 10 %, 20 %, 30 %, 40 %, 45 % and 50 %; (c) and (d) are the surface and cross￾section views, respectively, from SEM examination at stresses of 0 MPa, 100 MPa, 300 MPa and 1000 MPa, which are adapted from Ref. [18]. 
+W. Sun and C. Huang 
+
+[PDF PAGE 7]
+Journal of Power Sources 611 (2024) 234774
+7
+Regarding the corresponding cross-section view (Fig. 4 (b)), it can be 
+observed that the pore size is initially decreased in the region near the 
+top surface at calendering degrees below 10 %. Subsequently, at 20 % 
+calendering degree, the pore size drops towards the bottom surface, 
+indicating the occurrence of self-arrangement of the AM particles. 
+Moreover, when the calendering degree exceeds 30 %, the particles 
+experience compaction and start to undergo plastic deformation. The 
+stress concentration was predominantly observed at the tiny and 
+medium-sized AM particles due to their proximity to numerous larger 
+AM particles. 
+The aforementioned numerical results strongly correlate with the 
+experimental SEM observations presented in Ref. [18] and the decreased 
+pore size, particle deformation and rotation observed are consistent with 
+the previous speculation that the AM particles in electrodes experience 
+self-arrangement, plastic deformation and finally fracture [63]. These 
+results are used to represent more realistically electrode microstructural 
+changes for predicting electrochemical performance (shown later). The 
+results show that it is advisable to utilise a 30 % calendaring degree since 
+the electrode at this value effectively minimises stress accumulation 
+inside the AM particles. 
+3.2. Variations in the porosity and tortuosity of electrodes during the 
+calendering process 
+Following implementing the image-processing and segmentation 
+technique outlined in section 2.2, the obtained uncalendered electrode 
+exhibits a coating thickness of 104.8 μm, corresponding to a mass 
+loading of 22.6 mg cm− 2 given in Ref. [47]. It is assumed that this mass 
+loading remained constant throughout the calendering process. Hence, 
+using the relative density method, the relationship between the thick￾ness of the electrode (te) and the associated porosity (Vpore) is mutually 
+dependent during the calendering process and can be expressed as [19]: 
+Vpore = 1 − M((w1/ρ1) + (w2/ρ2) + (w3/ρ3))
+te
+(24) 
+where M is the mass loading of the coating layer, w1, w2 and w3 are the 
+weight percentages of AM particles, carbon black and PVDF binder, 
+respectively, ρ1, ρ2 and ρ3 denote the densities of AM particles, carbon 
+black and PVDF binder, respectively. As given in Ref. [47], the mixture 
+slurry of the electrode has weight ratios of AM particles, C45 carbon 
+black and PVDF binder at 90:5:5. Hence, by inputting the densities of 
+each phase (ρ1 = 4.74 g cm− 3 [54], ρ2 = 1.78 g cm− 3 and ρ3 = 2 g cm− 3 
+[31]), along with the varying thickness corresponding to different 
+calendering degrees, the analytical prediction of the pore volume frac￾tion (Vpore) was derived and presented in Table 4 and Fig. 5 (a). 
+Furthermore, using the VAM sim obtained from the modelling of the 
+calendering process in Abaqus and the known mass ratios (w2 = w3 =
+0.05) of carbon black and binder, the porosity (Vpore sim) and volume 
+fraction of CBD (VCBD sim) within the electrode can be estimated [31], 
+respectively, via 
+Vpore sim = 1 − VAM sim − VAM sim
+w2
+1 − 2w2
+(ρ1
+ρ2
++ ρ1
+ρ3
+)
+(25) 
+VCBD sim = 1 − VAM sim − Vpore sim (26) 
+consequently, Vpore sim, VAM sim and VCBD sim were obtained and listed 
+in Table 4, and a porosity comparison between the analytical prediction 
+and numerical simulations (semi-analytical) is illustrated in Fig. 5 (a). 
+The findings of porosity in Fig. 5 (a) demonstrate a high level of 
+agreement between the results from mechanical FE simulations and the 
+results from the relative density method. Therefore, based on the ob￾tained stress-strain curve in Fig. 3 (a), the connection between the 
+applied calendering pressure and the associated porosity can be built, as 
+seen in Fig. 5 (b). The porosity experiences a significant drop during the 
+initial stages, characterised by relatively low stress, due to the self￾arrangement of AM particles, which is consistent with experimental 
+observations in Refs. [18,43]. The volume of the pore phase reduced 
+gradually as stress levels grew, primarily attributed to the compaction of 
+the AM particles. 
+Using the open source programme Taufactor [64], Fig. 5 (c) reveals 
+the correlation between increased tortuosity factor and reduced porosity 
+across the uncalended and calendered electrodes. This relationship 
+suggests that elongation in the pathways available for ion movement 
+inherently increased the ion transport resistance, which will be vali￾dated by our electrochemical simulations presented in the following 
+subsection. In contrast, calendering electrode reduces thickness, nar￾rowing the scope of long-distance ionic interactions and subtly miti￾gating ionic transport resistance. Consequently, it highlights the 
+complex balance between microstructural changes and their effects on 
+ionic transport, underscoring the implications for electrode design and 
+optimisation. 
+3.3. Electrochemical performance of electrode during the calendering 
+process 
+3.3.1. The performance of gravimetric and volumetric capacities 
+To explore the impact of calendering on electrochemical perfor￾mance, the reconstructed 3D microstructures of both uncalendered and 
+calendered electrodes were adopted to conduct the simulations in half 
+cells (NMC532 against lithium) in COMSOL Multiphysics. Fig. 6 (a-e) 
+illustrate the simulated specific discharge capacities (gravimetric ca￾pacities) of the uncalendered and calendered electrodes at various C￾rates, determined based on the mass of AM particles in the electrode. 
+Fig. 6 (f) summarises the specific capacities at different C rates and 
+different % calendaring from the results in Fig. 6 (a-e). 
+The specific capacities reveal a slight increase in specific capacity for 
+the 10 % calendered electrode, potentially due to the compaction of AM 
+particles in the upper region, thereby improving electrical connectivity 
+and the utilisation of these particles. However, further calendering leads 
+to a consistent decline in specific capacity. It is apparent that when 
+operating at 0.5C, most electrodes exhibited a maximum capacity of 150 
+mAh g− 1
+. Notably, electrodes with 40 % calendering and a porosity of 
+0.13 exhibit a specific capacity of around 146 mAh g− 1
+. This discovery 
+indicates that the specific capacity performance of LIB is not constrained 
+by lithium ion diffusion in the electrolyte media in the pore phase, but is 
+constrained by the lithium diffusion into the solid AM particles at low C 
+rates such as 0.5C. 
+Elevated C-rates exacerbate capacity reductions across all electrode 
+configurations. At 1C, specific capacities were 132–138 mAh g− 1
+, 
+approximately 78–88 % of the maximum specific capacity at 0.5C. At 
+3C, specific capacities dropped to 60–70 % of the maximum capacity. A 
+pronounced decline at 5C for all calendering levels was attributed to 
+Table 4 
+Variation of volume fraction of AM particles, CBD and pore during the calendering process using analytical method. 
+Calendering degrees 0 0.05 0.1 0.15 0.2 0.25 0.3 0.35 0.4 0.45 
+Thickness (μm) 104.8 99.6 94.3 89.1 83.8 78.6 73.4 68.1 62.9 57.6 
+Vpore 0.48 0.45 0.42 0.39 0.35 0.31 0.26 0.20 0.13 0.06 
+Vpore sim 0.48 0.45 0.42 0.38 0.34 0.30 0.25 0.19 0.13 0.05 
+VAM sim 0.41 0.43 0.46 0.48 0.51 0.55 0.59 0.63 0.68 0.74 
+VCBD sim 0.11 0.12 0.12 0.14 0.15 0.15 0.16 0.18 0.19 0.21 
+W. Sun and C. Huang 
+
+[PDF PAGE 8]
+Journal of Power Sources 611 (2024) 234774
+8
+significant overvoltage impacts and increased ionic transport resistance. 
+Specifically, uncalendered and mildly calendered (up to 20 %) elec￾trodes retained around 58 % of the maximum capacity at this rate. 
+Contrastingly, electrodes with 40 % calendering exhibited a dramatic 
+reduction to 44 mAh g− 1
+, or half the capacity of their uncalendered 
+counterparts (88 mAh g− 1
+), underscoring the adverse effects of reduced 
+porosity on ionic transport, particularly under high C-rate conditions. 
+The comparative analysis revealed modest capacity differences between 
+uncalendered and calendered electrodes, with approximately 9 and 15 
+mAh g− 1 discrepancies at 2 and 3C rates, respectively. These results 
+show at at faster C rates (e.g. 3 and 5C), lithium ion diffusion of elec￾trolyte in the pore phase also influences capacities significantly. In 
+particular, above 30 % calendering (below 25 % porosity), the capacities 
+became limited. 
+In this study, the impact of electrode calendering on the volumetric 
+capacity of LIBs was further investigated because volumetric capacity is 
+also an important performance metric, as depicted in Fig. 6 (g), with 
+specific data on the changing volume provided in Table S1 in SI. Fig. 6 
+(g) illustrates the relationship between volumetric capacity and elec￾trode porosity under various C-rates, ranging from 0.5 to 5C. 
+Fig. 6 (g) reveals as porosity decreased, volumetric capacity 
+increased for all C rates, down to 25 % porosity (30 % calendering). In 
+particular, under low C-rates (below 2C), the volumetric capacity of 
+electrodes exhibited an almost linear increase with decreasing porosity, 
+from 0.48 to 0.13 (cf. Table 3), suggesting a favourable balance under 
+equilibrium conditions. However, overvoltage phenomena predomi￾nated as C-rates increased, leading to a predicted decline in volumetric 
+capacity with increased calendering. Notably, below 25 % porosity, the 
+volumetric capacity decreased as porosity decreases at 5C, and at a 
+porosity of 25 vol% and a discharge rate of 5C, a peak volumetric ca￾pacity of approximately 209 mAh cm− 3 was observed. The analysis 
+considers the dual effects of calendering: while it compacts the elec￾trode, limiting ionic transport, it simultaneously reduces the electrode 
+volume, presenting a critical trade-off in battery performance 
+optimisation. 
+The gravimetric and volumetric Ragone plots, illustrated in Fig. 6 (h, 
+i), underscore these findings. Gravimetrically, as the C rate increased, 
+specific energy decreased while specific power increased for both 
+uncalendered and calendered electrodes; only the 10 % calendered 
+electrode slightly increased specific energy compared with the unca￾lendered electrode at all C rates, all the other calendered electrodes 
+decreased specific energy compared with the uncalendered electrode, 
+and more calendering decreased specific energy further. However, 
+volumetrically, energy and power densities increased with calendering 
+at 0.5–3 C, the increase rate of energy density was the highest at 0.5C 
+while the increase rate of power density was the highest at 3C. The in￾flection point is above 30 % calendering and at 5C, the power density 
+decreased. 
+These observations highlight the role of calendering in optimising 
+battery performance, indicating a 30 % calendering degree at a 25 vol% 
+porosity and 16 vol% CBD as potentially optimal for balancing specific 
+energy and energy density at elevated C rates. Such insights contribute 
+to refining manufacturing processes in the battery industry, aiming for 
+enhanced performance. 
+3.3.2. State of lithiation in AM particles and lithium ion concentration 
+distributions in the electrolyte 
+Examining the spatial distribution of the state of lithiation (SOL) in 
+AM particles and lithium ion concentration in the medium of electrolyte 
+using present 3D models further explained the aforementioned capacity 
+performance. As illustrated in Fig. 7 (a-h), both uncalendered and 
+calendered electrodes across various discharge rates (0.5, 2, 3, and 5C) 
+under fully discharged conditions were analysed. Our simulation results 
+below take into account that electrolyte transport properties for lithium 
+ions are depend on the lithium ion concentration in the medium of the 
+electrolyte, as provided in Fig. S5 (a-d). 
+Fig. 7 (a) shows that the lithiation levels within AM particles in 
+uncalendered and calendered electrodes were approximately uniform 
+throughout the electrodes and similar among the different calendered 
+electrodes at 0.5C. However, it is noteworthy that some larger AM 
+particles display a diminished level of lithiation, indicating that at 0.5C, 
+the limiting factor is solid-state lithium diffusion inside the AM particles. 
+Fig. 5. Characterisation of the electrode during the calendering process: (a) variation of porosity against strain, (b) relationship between porosity and calendering 
+stress, (c) variation of tortuosity factor against porosity. 
+W. Sun and C. Huang 
+
+[PDF PAGE 9]
+Journal of Power Sources 611 (2024) 234774
+9
+Fig. 7 (e) shows an approximately even distribution of lithium ion 
+concentration in the medium of the electrolyte in the pore phase across 
+both uncalendared and calendered electrodes at 0.5C which supports 
+comparable lithium ion diffusivity and lithium ion conductivity at 0.5C. 
+Fig. 7 (f-h) shows at elevated discharge rates, such as 3C and 5C, a 
+gradient in lithium ion concentration in the pore phase emerges, 
+particularly in calendered electrodes. This gradient, notably severe at 
+5C, results in reduced ionic transport efficiency within the electrolyte 
+due to decreased electrolyte transport properties, adversely affecting 
+electrode utilisation and capacity. This is also reflected in a discernible 
+decline in lithiation across AM particles in calendered electrodes from 
+2C in Fig. 7(b–d). This trend is evident at 5C, where lithiation is pri￾marily observed near the surface, leaving the deeper regions less 
+affected or unlithiated in electrodes experiencing 40 % calendering. 
+Fig. 7 (i) quantifies the SOL distribution of AM particles as a function 
+of normalised distance from the current collector (dis)charged at 5C at 
+the end of discharge for the uncalendared, 30 % and 40 % calendered 
+electrodes, showing a relatively uniform SOL distribution in the 
+uncalendered and 30 % calendered electrodes. In contrast, the 40 % 
+calendered electrode exhibits significant lower SOL of AM particles in 
+the electrode region closest to the current collector at the end of 
+discharge under a 5C. The corresponding lithium ion concentration as a 
+function of normalised distance from the current collector for the 
+uncalendered, 30 % and 40 % calendered electrodes are presented in 
+Fig. 7 (j). All the three electrodes exhibit similarly high lithium ion 
+concentration levels (approximately 1600 mol m− 3
+) near the separator 
+region, but the lithium ion concentration decreases rapidly to 850, 520, 
+and 0 mol m− 3 adjacent to the current collector for the uncalendered, 30 
+% and 40 % calendered electrodes, respectively. While the uncalendered 
+and 30 % calendered electrodes show a relatively modest gradient, a 
+steep gradient and pronounced drop in lithium ion concentration are 
+observed at normalised distances of 0.4–1.0 from the current collector in 
+the 40 % calendered electrode. This marked gradient can be attributed 
+to the decreased porosity of 40 % calendered electrodes, which likely 
+leads to sluggish diffusion in the electrolyte or diminished ionic trans￾port properties. Overall, the degree of calendering in an electrode 
+Fig. 6. Simulation results of the half-cell using 3D microstructure at different C-rates. Comparison of specific discharge performance of electrode at different 
+calendering degrees: (a) uncalendered, (b) 10 % calendered, (c) 20 % calendered, (d) 30 % calendered, (e) 40 % calendered, (g) comparison of the simulated rated 
+volumetric capacity of the electrode against the porosity. (h) Ragone plots: energy-power curves for (h) gravimetric and (i) volumetric analysis at different C-rates 
+and calendering degrees. Note: specific capacity is calculated by considering the mass of AM particles in the electrode, while the volumetric capacity is determined by 
+including the volume of the electrode (AM particles, macropore and CBD phases). 
+W. Sun and C. Huang 
+
+[PDF PAGE 10]
+Journal of Power Sources 611 (2024) 234774
+10
+Fig. 7. Electrochemical parameters obtained at fully discharged conditions at different calendered degrees. Spatial distribution of SOL in AM particles at (a) 0.5C, (b) 
+2C, (c) 3C, (d) 5C; spatial distribution of lithium ion concentrations in the electrolyte at (a) 0.5C, (b) 2C, (g) 3C, (h) 5C; (i) SOL of all AM particles and (j) lithium ion 
+concentration in the electrolyte in the pores of electrodes as a function of normalised distance from the current collector for the uncalendered, 30 % and 40 % 
+calendered electrodes at the end of discharge at 5C. 
+W. Sun and C. Huang 
+
+[PDF PAGE 11]
+Journal of Power Sources 611 (2024) 234774
+11
+significantly affects the heterogeneity of lithium ion concentration 
+within the electrolyte and the corresponding ion transport capabilities, 
+thereby impacting battery capacity and AM utilisation under different 
+charge and discharge rates. 
+3.4. Optimisation of the electrode microstructure 
+Based on the discussion in sections 3.1 to 3.3, the 30 % calendered 
+electrode is considered as the optimal calendering condition for elec￾trodes with a thickness of 73.4 μm after calendering, corresponding to 
+VAM sim = 0.59, Vpore sim = 0.25, VCBD sim = 0.16. This led to a subsequent 
+investigation exploring the interplay between electrode thickness and 
+porosity. Increasing electrode thickness can increase the proportion of 
+AM and hence, increase energy density at the battery cell level in theory. 
+However, the increased electrode thickness may also lead to a longer 
+and more tortuous lithium ion transport pathway, restricting ion diffu￾sion and energy storage performance in practice [7–9]. Therefore, an 
+optimised balance is investigated below between how high the electrode 
+thickness can be increased and what the corresponding porosity can be. 
+The methodology involved adjusting the solid CBD phase percentage 
+within the lumped pore and CBD phase (cf. Fig. 2 (b)), which has a 
+volume fraction of 0.41 (Vpore sim + VCBD sim) and encapsulates both the 
+electronic conductive phase of CBD and the ionic transport phase of 
+electrolyte. Following this, the electrode thickness was increased using a 
+mirroring technique. Consequently, the benchmark electrode, calen￾dered at 30 % with 25 vol% Vpore sim and thickness of 73.4 μm, under￾went modifications to explore porosity levels of 15 vol% and 35 vol%. 
+These changes led to adjustments in the volume fraction of the CBD to 
+26 vol% and 6 vol%, respectively. As discussed in section 2.4, this 
+adjustment can effectively control the electrode porosity without 
+altering the microstructure of the pores and AM particles, and conse￾quently affect the effective electronic and ionic transport properties 
+within the lumped pore and CBD phase via Bruggeman equation. After 
+the porosity or CBD content adjustment, the thickness of the specimen 
+was doubled to 146.8 μm through mirroring. Throughout these modi￾fication processes, the geometry of AM particles was preserved. The 
+modified electrodes with the above geometric configuration were dis￾charged at 0.5, 1, 2, 3, and 5C. 
+Fig. 8 (a, b) illustrate the discharge curve of the electrode with varied 
+porosity for a thickness of 73.4 μm and 146.8 μm, respectively. As shown 
+in Fig. 8 (a) for a 73.4 μm electrode, the specific capacity is less sensitive 
+to the varied porosity, i.e. the volume fraction of the electrolyte phase in 
+the porous conductive domain (εpore sim). However, the capacity 
+decreased from 82 mAh g− 1 to 64 mAh g− 1 at the 5C discharge rate when 
+the porosity decreased from 35 to 15 vol%. The above phenomenon can 
+be attributed to the underutilised AM particles at the end of discharge 
+presented in Fig. 8 (d), in which a homogeneous SOL in AM particles was 
+changed to a preferential distribution in the separator when the porosity 
+was decreased to 15 vol%. In addition, the corresponding distribution of 
+lithium ion concentration is shown in Fig. 8 (e). A steeper gradient of 
+lithium ion concentration was obtained at the porosity of 15 vol%, 
+indicating a significant electrolyte polarisation and, hence, lower ionic 
+transport properties of the electrolyte. 
+Fig. 8 (b) presents the discharge curves of a double-thickness 
+Fig. 8. Microstructure optimisation of the 30 % calendered electrode: (a) simulated rated specific capacity of 30 % calendered electrodes (73.4 μm) at the porosities 
+of 0.15, 0.25 and 0.35; (b) specific capacity performance of 30 % calendered electrodes with a double thickness (146.8 μm) at the porosities of 0.15, 0.25 and 0.35; 
+(c) dual-variation of porosity and thickness for 30 % calendered electrodes; (d) and (e) SOL and lithium ion distribution of 30 % calendered with different porosities; 
+(f) and (g) SOL and lithium ion distribution of 30 % calendered with double thickness and different porosities. Note: electrochemical performance in (d), (e), (f) and 
+(g) is obtained at a complete discharge state and 5C discharge rate. 
+W. Sun and C. Huang 
+
+[PDF PAGE 12]
+Journal of Power Sources 611 (2024) 234774
+12
+electrode using mirror operation (146.8 μm) at different C-rates and 
+porosities. As shown in Fig. 8 (b), the capacity difference increased with 
+an increased C-rate when the porosity was decreased from 35 to 15 vol 
+%, and this difference became even more evident at 3 and 5C discharge 
+rates. Furthermore, by observing the results in Fig. 8 (f), a significant 
+amount of AM particles remained underutilised, illustrated with a 
+distinct SOL in Fig. 8 (g), which is in sharp contrast to the electrode 
+without doubling thickness (73.4 μm). Furthermore, a more significant 
+preferential lithiation adjacent to the separator was observed, and the 
+AM particles in the vicinity of the current collector were not fully uti￾lised when the porosity decreased to 15 vol%. The utilisation of AM 
+particles was improved by increasing the porosity of the electrode, 
+which could increase the electrolyte effective conductivity and diffu￾sivity at the initial discharge state. As a result, as shown in Fig. 8 (g), the 
+polarisation of lithium ion concentration was deferred, and the gradient 
+of lithium ion concentration could be less steep. The observation pro￾vides meaningful insights into the microstructural design for a thick 
+electrode at an optimal 30 % calendering, showing that the electrolyte 
+fraction and connectivity of the pore are important to maintaining rate 
+performance, especially at a higher C rates. 
+To illustrate the complex relationship between electrode thickness, 
+porosity and C rate, Fig. 8 (c) summarises the results of the parametric 
+study in Fig. 8 (a, b). Compared with the thin electrode, the capacities 
+between the normal thickness and double-thickness electrodes are 
+relatively similar at lower C-rate (≤2C), but the double-thickness elec￾trode shows a severe reduction in discharge capacity at a higher C-rate 
+(≥2C) which can be attributed to the increase in ionic transport path 
+length. This increased path length results in a higher concentration 
+gradient as the lithium ion preferentially accumulates closer to the 
+separator shown in Fig. 8 (g). This accumulation results from higher 
+resistance to ion movement in thicker electrodes, which slows the ionic 
+transport within the electrolyte. Consequently, the non-uniform distri￾bution of lithium ions, exacerbated by the extended transport path, re￾sults in a higher lithium ion concentration near the separator due to 
+easier access. It also implies that a balance exists between the reaction 
+kinetics, solid diffusion within the AM particles and the transport of 
+charge carriers within the electrolyte. For example, when the charge 
+transfer reactions at the particle-electrolyte interface occur at a 5C 
+discharge rate, there is insufficient time for the lithium ions to diffuse 
+into the lower region of the electrode in the vicinity of the current col￾lector, which significantly increases overall cell resistance and under￾utilisation of the AM particles, causing a lower capacity. In contrast, the 
+thin electrode presents a homogeneous lithium ion concentration within 
+the electrode shown in Fig. 8 (e), indicating improved utilisation of AM 
+particles and, hence, a higher capacity. Therefore, it infers that 
+designing or optimising the pore/electrolyte phase morphology for thick 
+electrodes is critical to improving the battery performance, which can be 
+achieved by novel manufacturing techniques, such as ice templating [7, 
+8], magnetic templating [65] to achieve aligned pore structures in the 
+electrode. 
+4. Conclusions 
+This study virtually replicates the microstructure evolution of the 
+electrode throughout the calendering process and the corresponding 
+impact on the electrochemical performance of LIB, using 3D image￾based mechanical and electrochemical FE modelling, respectively. The 
+relationship between the microstructure of the electrode and its elec￾trochemical performance at different calendering degrees is elucidated. 
+The microstructural evolution of the electrode involves spatial self￾arrangement, elastic and plastic deformation of the AM particles, and 
+the stress concentration inside of the AM particles during the calen￾dering. For the fabricated electrode consisting of 90 wt% NMC532, 5 wt 
+% carbon black, 5 wt% PVDF binder, the 30 % calendering degree with a 
+corresponding porosity of 25 vol% and carbon binder domain (CBD) of 
+16 vol% was regarded as the critical point due to less plastic deformation 
+inside of AM particles and starting to compaction. In addition, the 
+electrode variations of porosity and tortuosity and electrical connec￾tivity during the calendering process were obtained, which can support 
+the determination of the optimal electrochemical performance of the 
+electrode. 
+For electrodes above 30 % calendering at faster C rates (above 2C), 
+the specific capacity performance is heavily influenced by lithium ion 
+diffusion restriction in the electrolyte media in the pore phase. 
+Furthermore, this study recommends the adoption of a calendering de￾gree of around 30 % to optimise both the gravimetric and volumetric 
+performance of the electrodes. 
+The electrochemical performance of the 30 % calendered electrode is 
+further investigated when the electrode thickness is doubled from 73.4 
+to 146.8 μm. The thickened electrode could impair capacity perfor￾mance due to the increased length of lithium ion transport path, espe￾cially at the higher C-rate; the higher porosity can increase the capacity 
+performance for the thick electrode at a higher C-rate to facilitate the 
+transport of lithium ion in the electrolyte. 
+The proposed method and obtained results can be further adopted to 
+investigate the electrode performance by considering the varied thick￾ness and porosity at the different calendering stages, which will facili￾tate the understanding of the electrode microstructure design. 
+CRediT authorship contribution statement 
+Wei Sun: Writing – original draft, Investigation. Chun Huang: 
+Writing – review & editing, Writing – original draft, Supervision, 
+Funding acquisition, Conceptualization. 
+Declaration of competing interest 
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper. 
+Data availability 
+Data will be made available on request. 
+Acknowledgements 
+The authors acknowledge that NREL operated for the US Department 
+of Energy (DOE) by the Alliance for Sustainable Energy, LLC (“Alliance”) 
+for opening their XCT image electrode data. In addition, the authors 
+would also like to acknowledge the High Performance Computing pro￾vided by Imperial College London for simulation support. CH ac￾knowledges funding from the ERC Starting Grant (converted to UKRI 
+funding EP/Y009908/1), the Faraday Institution research programme 
+grants FIRG060 and FIRG066, the Faraday Institution Industry Fellow￾ship FIIF015, Imperial College London UKRI Impact Acceleration Ac￾count EP/X52556X/1, and UKRI EPSRC UKRI Innovation Fellowship 
+EP/S001239/1, EP/S001239/2. 
+W. Sun and C. Huang 
+
+[PDF PAGE 13]
+Journal of Power Sources 611 (2024) 234774
+13
+Appendix A. Supplementary data 
+Supplementary data to this article can be found online at https://doi.org/10.1016/j.jpowsour.2024.234774. 
+Nomenclatures in electrochemical simulation. 
+Parameter Description and unit 
+Jp Lithium flux (A m− 2
+) 
+Je Lithium ion flux (A m− 2
+) 
+ip AM particles current density (A m− 2
+) 
+ie Electrolyte current density (A m− 2
+) 
+iC CBD current density (A m− 2
+) 
+n Unit vector pointing 
+φp AM particles potential (V) 
+φe Electrolyte potential (V) 
+φC CBD potential (V) 
+cp Lithium concentration (mol m− 3
+) 
+cp0 Initial lithium concentration (mol m− 3
+) 
+cp,max Maximum lithium concentration (mol m− 3
+) 
+ce Lithium ion concentration (mol m− 3
+) 
+ce0 Initial lithium ion concentration (mol m− 3
+) 
+ce,ref Reference lithium ion concentration (mol m− 3
+) 
+iBV Charge transfer current density at the interface between AM particle and electrolyte (A m− 2
+) 
+iBV,Li Charge transfer current density at lithium metal surface (A m− 2
+) 
+i0 Exchange current density at the interface between AM particle and electrolyte (A m− 2
+) 
+i0,Li Exchange current density at lithium metal surface (A m− 2
+) 
+i0,Li,ref Reference exchange current density at lithium metal surface (A m− 2
+) 
+iapp,1C Applied current at current collector surface determined at 1 C-rate (A m− 2
+) 
+VAM sim Volume fraction of AM particles within the electrode obtained from the simulation 
+VCBD sim Volume fraction of CBD within the electrode obtained from the simulation 
+Vpore sim Volume fraction of pore within the electrode obtained from the simulation 
+Vpore Volume fraction of pore within the electrode 
+εpore sim Volume fraction of pore within the lumped pore and CBD phase 
+εCBD sim Volume fraction of CBD within the lumped pore and CBD phase 
+De Intrinsic electrolyte diffusion coefficient (m2 s
+− 1
+) 
+De,eff Effective electrolyte diffusion coefficient (m2 s
+− 1
+) 
+Dp Diffusion coefficient in AM particle (m2 s
+− 1
+) 
+η Overpotential (V) 
+ka, kc Anodic and cathodic reaction rate constants (m s
+− 1
+) 
+αa, αc Anodic and cathodic transfer coefficients 
+U Open circuit voltage (V) 
+∂ln f
+∂ce 
+Activity dependence 
+t Time (s) 
+te Thickness of the electrode (m) 
+t+ Transference number of lithium ion 
+Kp AM particles conductivity (m s
+− 1
+) 
+KCBD Intrinsic CBD conductivity (m s
+− 1
+) 
+KCBD,eff Effective CBD conductivity (m s
+− 1
+) 
+Ke Intrinsic electrolyte conductivity (m s
+− 1
+) 
+Ke,eff Effective electrolyte conductivity (m s
+− 1
+) 
+SOLmin Minimal state of lithiation for AM particles 
+SOLmax Maximal state of lithiation for AM particles 
+F Faraday constant (C mol− 1
+) 
+R Gas constant (J K− 1 mol− 1
+) 
+T Temperature (K) 
+References 
+[1] J.-M. Tarascon, M. Armand, Nature 414 (2011) 359–367. 
+[2] R. Schmuch, R. Wagner, G. Horpel, ¨ T. Placke, M. Winter, Nat. Energy 3 (2018) 
+267–278. 
+[3] T. Kim, W. Song, D.-Y. Son, L.K. Ono, Y. Qi, J. Mater. Chem. A 7 (2019) 
+2942–2964. 
+[4] H. Xu, J. Zhu, D.P. Finegan, H. Zhao, X. Lu, W. Li, N. Hoffman, A. Bertei, 
+P. Shearing, M.Z. Bazant, Adv. Energy Mater. 11 (2021) 2003908. 
+[5] A.M. Boyce, D.J. Cumming, C. Huang, S.P. Zankowski, P.S. Grant, D.J.L. Brett, P. 
+R. Shearing, ACS Nano 15 (2021) 18624–18632. 
+[6] S.K. Sharma, G. Sharma, A. Gaur, A. Arya, F.S. Mirsafi, R. Abolhassani, H.- 
+G. Rubahn, J.-S. Yu, Y.K. Mishra, Energy Adv 1 (2022) 457–510. 
+[7] C. Huang, M. Dontigny, K. Zaghib, P.S. Grant, J. Mater. Chem. A 7 (2019) 
+21421–21431. 
+[8] C. Huang, P.S. Grant, J. Mater. Chem. A 6 (2018) 14689–14699. 
+[9] C. Huang, C.L.A. Leung, P. Leung, P.S. Grant, Adv. Energy Mater. 11 (2020) 
+2002387. 
+[10] C. Huang, N.P. Young, J. Zhang, H.J. Snaith, P.S. Grant, Nano Energy 31 (2017) 
+377–385. 
+[11] R. Chen, C.L.A. Leung, C. Huang, Adv. Funct. Mater. (2024) 1–26, 2308165. 
+[12] Y. Chen, C. Huang, RSC Adv. 13 (2023). 
+[13] A.K. Haridas, C. Huang, Mater. Today Energy 32 (2023) 101228. 
+[14] B.-R. Koo, Y.-G. Lee, S.H. Lee, G.-H. An, C. Huang, Batteries 8 (2022) 181. 
+[15] H. Liu, X. Cheng, Y. Chong, H. Yuan, J.-Q. Huang, Q. Zhang, Particuology 57 
+(2021) 56–71. 
+[16] E.N. Primo, M. Chouchane, M. Touzin, P. Vazquez, A.A. Franco, J. Power Sources 
+488 (2021) 229361. 
+[17] M. Abdollahifar, H. Cavers, S. Scheffler, A. Diener, M. Lippke, A. Kwade, Adv. 
+Energy Mater. (2023) 2300973. 
+[18] D. Schmidt, M. Kamlah, V. Knoblauch, J. Energy Storage 17 (2018) 213–223. 
+[19] H. Zheng, L. Tan, G. Liu, X. Song, V.S. Battaglia, J. Power Sources 208 (2012) 
+52–57. 
+[20] P. Zhu, P.R. Slater, E. Kendrick, Mater. Des. 223 (2022) 111208. 
+[21] H. Zheng, G. Liu, X. Song, P. Ridgway, S. Xun, V.S. Battaglia, J. Electrochem. Soc. 
+157 (2010) A1060. 
+W. Sun and C. Huang 
+
+[PDF PAGE 14]
+Journal of Power Sources 611 (2024) 234774
+14
+[22] A. Kwade, W. Haselrieder, R. Leithoff, A. Modlinger, F. Dietrich, K. Droeder, Nat. 
+Energy 3 (2018) 290–300. 
+[23] W. Lu, A. Jansen, D. Dees, G. Henriksen, J. Mater. Res. 25 (2010) 1656–1660. 
+[24] A. van Bommel, R. Divigalpitiya, J. Electrochem. Soc. 159 (2012) A1791–A1795. 
+[25] F. Huttner, A. Diener, T. Heckmann, J.C. Eser, T. Abali, J.K. Mayer, P. Scharfer, 
+W. Schabel, A. Kwade, J. Electrochem. Soc. 168 (2021) 090539. 
+[26] P. Smyrek, J. Proll, ¨ H.J. Seifert, W. Pfleging, J. Electrochem. Soc. 163 (2015) 
+A19–A26. 
+[27] H. Zhou, F. Xin, B. Pei, M.S. Whittingham, ACS Energy Lett. 4 (2019) 1902–1906. 
+[28] J. Hu, B. Wu, X. Cao, Y. Bi, S. Chae, C. Niu, B. Xiao, J. Tao, J. Zhang, J. Xiao, 
+J. Power Sources 454 (2020) 227966. 
+[29] R. Ge, A.M. Boyce, Y. Shui Zhang, P.R. Shearing, D.J. Cumming, R.M. Smith, Chem. 
+Eng. J. 465 (2023) 142749. 
+[30] X. Lu, S.R. Daemi, A. Bertei, M.D.R. Kok, K.B. O’Regan, L. Rasha, J. Park, G. Hinds, 
+E. Kendrick, D.J.L. Brett, P.R. Shearing, Joule 4 (2020) 2746–2768. 
+[31] M. Ebner, F. Geldmacher, F. Marone, M. Stampanoni, V. Wood, Adv. Energy Mater. 
+3 (2013) 845–850. 
+[32] A.M. Boyce, E. Martínez-Paneda, ˜ A. Wade, Y.S. Zhang, J.J. Bailey, T.M.M. Heenan, 
+D.J.L. Brett, P.R. Shearing, J. Power Sources 526 (2022) 231119. 
+[33] C. Huang, M.D. Wilson, K. Suzuki, E. Liotti, T. Connolley, O.V. Magdysyuk, 
+S. Collins, F. Van Assche, M.N. Boone, M.C. Veale, A. Lui, R.-M. Wheater, C.L. 
+A. Leung, Adv. Sci. 9 (2022) 1–12. 
+[34] C.L.A. Leung, M.D. Wilson, T. Connolley, S.P. Collins, O.V. Magdysyuk, M. 
+N. Boone, K. Suzuki, M.C. Veale, E. Liotti, F. Van Assche, A. Lui, C. Huang, Mater. 
+Today Energy 31 (2023) 101224. 
+[35] X. Lu, A. Bertei, D.P. Finegan, C. Tan, S.R. Daemi, J.S. Weaving, K.B. O’Regan, T.M. 
+M. Heenan, G. Hinds, E. Kendrick, D.J.L. Brett, P.R. Shearing, Nat. Commun. 11 
+(2020) 2079. 
+[36] A.M. Boyce, X. Lu, D.J. Brett, P.R. Shearing, J. Power Sources 542 (2022) 231779. 
+[37] X. Lu, X. Zhang, C. Tan, T.M.M. Heenan, M. Lagnoni, K. O’Regan, S. Daemi, 
+A. Bertei, H.G. Jones, G. Hinds, J. Park, E. Kendrick, D.J.L. Brett, P.R. Shearing, 
+Energy Environ. Sci. 14 (2021) 5929–5946. 
+[38] S.R. Daemi, X. Lu, D. Sykes, J. Behnsen, C. Tan, A. Palacios-Padros, J. Cookson, 
+E. Petrucco, P.J. Withers, D.J.L. Brett, P.R. Shearing, Mater. Horiz. 6 (2019) 
+612–617. 
+[39] M. Ghadban, M. Sabharwal, C. Rea, X. Li, A.E. Goode, M. Smith, C. Murphy, 
+M. Secanell, J. Power Sources 562 (2023) 232745. 
+[40] H. Kang, C. Lim, T. Li, Y. Fu, B. Yan, N. Houston, V. De Andrade, F. De Carlo, 
+L. Zhu, Electrochim. Acta 232 (2017) 431–438. 
+[41] K. Kuchler, B. Prifling, D. Schmidt, H. Markotter, I. Manke, T. Bernthaler, 
+V. Knoblauch, V. Schmidt, J. Microsc. 272 (2018) 96–110. 
+[42] C. Sangros ´ Gim´enez, B. Finke, C. Schilde, L. Frobose, ¨ A. Kwade, Powder Technol. 
+349 (2019) 1–11. 
+[43] A.C. Ngandjong, T. Lombardo, E.N. Primo, M. Chouchane, A. Shodiev, O. Arcelus, 
+A.A. Franco, J. Power Sources 485 (2021) 229320. 
+[44] D. Schreiner, J. Lindenblatt, R. Daub, G. Reinhart, Energy Technol. 11 (2022) 
+2200442. 
+[45] S. Lee, W. Li, A. Dolocan, H. Celio, H. Park, J.H. Warner, A. Manthiram, Adv. 
+Energy Mater. 11 (2021) 2100858. 
+[46] R. Sim, S. Lee, W. Li, A. Manthiram, ACS Appl. Mater. Interfaces 13 (2021) 
+42898–42908. 
+[47] F.L.E. Usseglio-Viretta, A. Colclasure, A.N. Mistry, K.P.Y. Claver, F. Pouraghajan, 
+D.P. Finegan, T.M.M. Heenan, D. Abraham, P.P. Mukherjee, D. Wheeler, 
+P. Shearing, S.J. Cooper, K. Smith, J. Electrochem. Soc. 165 (2018) A3403–A3426. 
+[48] J.J. Bailey, A. Wade, A.M. Boyce, Y.S. Zhang, D.J.L. Brett, P.R. Shearing, J. Power 
+Sources 557 (2023) 232503. 
+[49] S. Berg, D. Kutra, T. Kroeger, C.N. Straehle, B.X. Kausler, C. Haubold, M. Schiegg, 
+J. Ales, T. Beier, M. Rudy, K. Eren, J.I. Cervantes, B. Xu, F. Beuttenmueller, 
+A. Wolny, C. Zhang, U. Koethe, F.A. Hamprecht, A. Kreshuk, Nat. Methods 16 
+(2019) 1226–1232. 
+[50] A.H.S. Iyer, P. Gupta, P. Gudmundson, A. Kulachenko, Mater. Sci. Eng. A 881 
+(2023) 145352. 
+[51] R. Xu, H. Sun, L.S. de Vasconcelos, K. Zhao, J. Electrochem. Soc. 164 (2017) 
+A3333–A3341. 
+[52] J.C. Stallard, L. Wheatcroft, S.G. Booth, R. Boston, S.A. Corr, M.F.L. De Volder, B. 
+J. Inkson, N.A. Fleck, Joule 6 (2022) 984–1007. 
+[53] L.S. de Vasconcelos, N. Sharma, R. Xu, K. Zhao, Exp. Mech. 59 (2018) 337–347. 
+[54] T.-T. Nguyen, B. Delobel, M. Berthe, B. Fleutot, A. Demorti`ere, C. Delacourt, 
+J. Electrochem. Soc. 169 (2022) 040546. 
+[55] W. Sun, Q.M. Li, Int. J. Mech. Sci. 216 (2022) 106976. 
+[56] A. Verma, K. Smith, S. Santhanagopalan, D. Abraham, K.P. Yao, P.P. Mukherjee, 
+J. Electrochem. Soc. 164 (2017) A3380–A3392. 
+[57] D. Lindqvist, Simulation of Intermittent Current Interruption Measurements on 
+NMC-Based Lithium-Ion Batteries, 2017. 
+[58] B. Tjaden, S.J. Cooper, D.J.L. Brett, D. Kramer, P.R. Shearing, Curr. Opin. Chem. 
+Eng. 12 (2016) 44–51. 
+[59] A. Nyman, M. Behm, G. Lindbergh, Electrochim. Acta 53 (2008) 6356–6365. 
+[60] G. Liu, H. Zheng, S. Kim, Y. Deng, A. Minor, X. Song, V.S. Battaglia, J. Electrochem. 
+Soc. 155 (2008) A887. 
+[61] H.-J. Noh, S. Youn, C.S. Yoon, Y.-K. Sun, J. Power Sources 233 (2013) 121–130. 
+[62] R. Xu, Y. Yang, F. Yin, P. Liu, P. Cloetens, Y. Liu, F. Lin, K. Zhao, J. Mech. Phys. 
+Solid. 129 (2019) 160–183. 
+[63] T. Günther, D. Schreiner, A. Metkar, C. Meyer, A. Kwade, G. Reinhart, Energy 
+Technol. 8 (2019) 1900026. 
+[64] S.J. Cooper, A. Bertei, P.R. Shearing, J.A. Kilner, N.P. Brandon, SoftwareX 5 (2016) 
+203–210. 
+[65] J.S. Sander, R.M. Erb, L. Li, A. Gurijala, Y.M. Chiang, Nat. Energy 1 (2016) 16099. 
+W. Sun and C. Huang 

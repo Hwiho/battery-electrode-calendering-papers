@@ -1,0 +1,1782 @@
+[PDF PAGE 1]
+ScienceDirect
+Available online at www.sciencedirect.com
+www.elsevier.com/locate/procedia 
+Procedia CIRP 104 (2021) 91–97
+2212-8271 © 2021 The Authors. Published by Elsevier B.V.
+This is an open access article under the CC BY-NC-ND license (https://creativecommons.org/licenses/by-nc-nd/4.0)
+Peer-review under responsibility of the scientific committee of the 54th CIRP Conference on Manufacturing System
+10.1016/j.procir.2021.11.016
+© 2021 The Authors. Published by Elsevier B.V. 
+This is an open access article under the CC BY-NC-ND license (https://creativecommons.org/licenses/by-nc-nd/4.0)
+Peer-review under responsibility of the scientific committee of the 54th CIRP Conference on Manufacturing System
+Keywords: lithium-ion battery; electrode production; calendering; process modeling; discrete element method (DEM)
+1. Introduction
+High-performance, low-cost batteries have become a key 
+feature in various applications critical for reaching climate 
+protection goals. To achieve energy density and cost targets, 
+significant improvements in lithium-ion batteries are required 
+along the battery value chain.[1] The battery production 
+process chain comprises a large number of consecutive process 
+steps that are significantly influenced by the material properties 
+and electrode compositions. Therefore, it is important to gain 
+an in-depth understanding of how the production processes 
+affect the battery cell and to find out what special requirements 
+the battery production processes have to fulfill.[2]
+The calendering process is the last step in electrode 
+production and significantly influences the electrical, 
+mechanical, and electrochemical properties of the electrodes
+[3]. During calendering, a composite coating on a thin (6–
+20 µm) metallic foil is compacted between two (heated) rollers 
+at speeds up to 100 m/min [2].
+Most state-of-the-art cathode active material particles have 
+a spherical particle shape in common but differ in particle size 
+and density. Modern anode active materials are carbonaceous 
+and have either a flake-like or spherical particle shape. [1]
+In this paper, a framework for the parameterization of a
+modeled electrode material is presented. This enables further 
+investigations and predictions about the calendering process.
+First, the state of the art of calendering is introduced. Then the 
+DEM and the parameterization framework are presented. The 
+results and discussion concerning the parameterization of the 
+particle bed are presented based on a comprehensive sensitivity 
+analysis. Subsequently, the results of the paper are concluded 
+and an outlook for future work is given.
+2. State of the art of calendering
+Depending on the area of application and composition of the 
+battery electrode, the electrodes are calendered from an initial 
+porosity of 45–60 % to 18–35 % [2,4-6]. Meyer et al. [7] 
+investigated the correlation between electrode density and 
+54th CIRP Conference on Manufacturing Systems
+DEM Simulations of the Calendering Process: Parameterization of the 
+Electrode Material of Lithium-Ion Batteries
+David Schreinera,*, Johannes Lindenblatta
+, Florian J. Güntera
+, Gunther Reinharta
+a
+Institute for Machine Tools and Industrial Management, Technical University of Munich, Boltzmannstr. 15, 85748 Garching, Germany
+* Corresponding author. Tel.: +49-89-289-15593; fax: +49-89-289-15555; david.schreiner@tum.de
+Abstract
+During the manufacturing of lithium-ion batteries, calendering is the final step in electrode production. It is a crucial process, which significantly 
+influences the mechanical and electrochemical properties of the electrodes and is decisive in defining the volumetric energy density of lithium￾ion batteries. To predict the calendering parameters, a particle model using the discrete element method (DEM) is calibrated based on a 
+parameterization framework. The parameterization methodology for calibration applied in this paper is universally valid, applicable to various 
+material systems and based on a one-factor-at-a-time variation to reduce the number of parameters. With this reduced parameter set, an automatic 
+parametrization using optimization algorithms is feasible.
+This is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.
+
+[PDF PAGE 2]
+92 David Schreiner et al. / Procedia CIRP 104 (2021) 91–97
+applied line load for the compaction of NMC and graphite 
+electrodes. Among other things, the compaction behavior of 
+cathodes and anodes differs due to the different crystalline
+densities of the particles. For example, NMC-622 particles 
+(BASF, 4.74 g∙cm-3) have twice the initial density of graphite 
+particles (SGL Carbon SE, 2.26 g∙cm-3). Therefore, cathodes 
+have a greater resistance to compaction because more force is 
+required for the densification process in which particle 
+rearrangements occur, and due to friction between particles 
+within the electrodes. Furthermore, bulk materials such as 
+binder and conductive additives influence the calendering 
+process. [7]
+Experiments with different roll diameters and roll
+temperatures show that both influence the adhesive strength of 
+electrodes [8,9]. Günther et. al. [10] describe three compaction
+phases starting from the initial state of the electrode: particle 
+rearrangement to the maximum packing density, plastic 
+deformation of the particles and finally particle fragmentation.
+[10]
+In general, the relationship between electrode density and 
+required line load can be described as an exponential function
+[7]. Friction, mainly affected by the particle size distribution 
+and particle surface area, decisively influences the necessary 
+line load for compaction of electrodes with spherical particles.
+The application of various active materials in battery 
+production leads to varying inter-particulate friction during 
+rearrangement in the early compaction state. [11]
+During compaction, a shift towards smaller pore sizes and 
+specific volumes can be observed by using mercury 
+porosimetry measurements and scanning electron microscope
+(SEM) images [12]. The shift explains the increasing inter￾particular resistance to compaction with increasing 
+densification [7]. Moderate compaction strongly influences 
+pores belonging to the larger size range of pores [13]. The 
+resulting pore structure of the electrode determines the 
+electrochemical performance of battery cells [11]. Cycle 
+stability is increased by high compaction of NMC cathodes [14]
+and moderate compaction of graphite anodes [15]. Due to 
+calendering the enhanced contact between the carbon black 
+binder matrix and the active material particles increases the
+electrical conductivity of cathodes. [13]
+The line load required for calendering can be reduced by 
+tempering the rolls. An increase in roll temperature from 23°C 
+to 40°C decreases the necessary line load. A further increase in
+temperature of the rollers from 40°C to 90°C results in a 
+decreased line load reduction for the same target density. [9]
+Sangrós et al. [16] investigated the thermal behavior of 
+electrodes using DEM by studying the influence of porosity, 
+particle size and electrode thickness of spherical graphite 
+particles. Results show that with lower porosity, larger particles 
+and thinner electrodes, the electrodes heat up more quickly. [16]
+By developing a bond-contact model based on the Hertz 
+contact model, the microstructural and mechanical properties of 
+graphite electrodes can be reproduced in the simulation. A 
+comparison of the force-displacement curve of experimental 
+and modeled nanoindentation shows promising results. [17]
+Sangrós et al. [18] stated that the calendering roll can be 
+represented in a DEM simulation as a horizontal plate because 
+the biggest force between the electrode and the roller surface 
+for the investigated electrode thicknesses, the deployed roller 
+diameter and the applied compaction speed is in the vertical 
+direction [18] The generated NMC electrodes were investigated 
+in a follow-up publication regarding their mechanical, electrical 
+and ionic properties for different degrees of calendering. [19]
+The present paper displays a method for the 
+parameterization of the DEM-internal models based on 
+measurements at the real electrode. The aim is to obtain an in￾depth understanding of the dependencies within the contact 
+models Edinburgh Elasto-Plastic Adhesion (EEPA) [23] and 
+Bonding [24] of the DEM simulation used and to identify 
+essential parameters for the simulative replica of NMC-622 
+electrodes. For this purpose, an iterative analysis was
+performed to investigate the parameter space via sensitivity 
+analysis. The knowledge gained from the parameters of the 
+contact models enables the prediction of the calendering
+process parameters. 
+3. DEM overview and parameterization framework
+To compute the behavior of the electrode, a DEM soft￾sphere approach was used, which was originally developed by 
+Cundall and Strack [20]. The calculation methodology is based 
+on solving the following two equations for each particle: 
+𝑚𝑚𝑚𝑚𝑖𝑖𝑖𝑖
+𝑑𝑑𝑑𝑑𝜈𝜈𝜈𝜈𝑖𝑖𝑖𝑖
+𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 = ��𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑛𝑛𝑛𝑛 + 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑡𝑡𝑡𝑡 � + 𝑚𝑚𝑚𝑚𝑖𝑖𝑖𝑖 𝑔𝑔𝑔𝑔
+𝑖𝑖𝑖𝑖
+(1)
+𝐼𝐼𝐼𝐼𝑖𝑖𝑖𝑖
+𝑑𝑑𝑑𝑑𝜔𝜔𝜔𝜔𝑖𝑖𝑖𝑖
+𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 = �(𝑅𝑅𝑅𝑅𝑖𝑖𝑖𝑖 𝑥𝑥𝑥𝑥 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑡𝑡𝑡𝑡 − 𝜏𝜏𝜏𝜏𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑟𝑟𝑟𝑟 )
+𝑖𝑖𝑖𝑖
+(2) 
+where mi, g, Ii, 𝜈𝜈𝜈𝜈i and ωi are respectively the mass, the 
+gravity vector, the moment of Inertia, translational velocity and 
+rotational velocity of the particle i. 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑛𝑛𝑛𝑛 and 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑡𝑡𝑡𝑡 are the 
+calculated normal and tangential forces resulting from the 
+interaction between particles i and j at each time step. 𝑅𝑅𝑅𝑅𝑖𝑖𝑖𝑖 is the 
+vector between the center of particle i and the contact point 
+where the force 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑡𝑡𝑡𝑡 occurs. 𝜏𝜏𝜏𝜏𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑟𝑟𝑟𝑟 is the torque in the particle bed 
+resulting from rolling friction. [21] 
+As described in Schreiner et al. [22], the modeling of the 
+interaction between the particles in an electrode model was
+implemented as a combination of the two contact models EEPA 
+and parallel Bonding. Table 1 lists the electrode specifications 
+used as material input parameters for the simulation. 
+Table 1. Mass fractions and crystalline density of the coating materials: 
+Cathode Active Material (CAM), Binder, Conductive Carbon Black (CCB) 
+and Conductive Graphite (CG) selected for the simulation
+Description Material Crystalline density 
+in g∙cm-3
+Mass fraction 
+in %
+CAM NMC-622 4.74 95.50
+Binder PVdF5130 1.70 2.25
+CCB C65 1.66 1.50
+CG SFG6L 2.33 0.75
+Since the density or porosity of the electrode is a decisive 
+evaluation criterion for the calendering process, in this paper 
+the porosity (𝜀𝜀𝜀𝜀𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑐𝑐𝑐𝑐 ) is defined as the target value of the 
+electrode density. To calculate the theoretical volume of the 
+electrode, the volumes of the individual electrode components
+David Schreiner, et al. / Procedia CIRP 00 (2021) 000–000 3
+(Vi) was determined. For this purpose, the measured mass was
+multiplied by the corresponding material content of the coating 
+and divided by its density. Based on the values in Table 1, the 
+measured one-sided coating thickness (dcoating) of 56μm and the 
+area of the respective electrode sheet (Asheet), the porosity can 
+be calculated according to equation (3). [25]
+𝜀𝜀𝜀𝜀𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑐𝑐𝑐𝑐 = 1 − � 𝑉𝑉𝑉𝑉 𝑖𝑖𝑖𝑖
+𝑛𝑛𝑛𝑛
+𝑖𝑖𝑖𝑖=1
+𝐴𝐴𝐴𝐴𝑠𝑠𝑠𝑠ℎ𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒 ⋅ 𝑑𝑑𝑑𝑑𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑐𝑐𝑐𝑐
+ (3) 
+The particle size distribution of NMC-622 particles 
+measured by static laser scattering analysis (SLS) had a 
+logarithmic normal distribution with a median particle size d50
+of 7.19µm. Since the smallest particle has a decisive influence 
+on the simulation time, the smallest particle diameter was 
+defined as 3.4µm. The volume fraction of the neglected 
+particles was less than 2% and showed a negligible influence 
+on the density of the electrode in preliminary tests. The upper 
+particle diameter limit in the simulation was 20µm.
+This paper addresses the parameterization of the modeled 
+electrode and proposes a methodical framework (Fig. 1) for the 
+parameterization of new electrode materials.
+Fig. 1. Method overview for the parameterization of electrodes as input for a 
+simulation-based process design of calendering battery electrodes. 
+The electrode model created by Schreiner et al. [22] serves 
+as a basis for the parameterization shown in the present paper. 
+The particle bed was created randomized with predefined 
+particle properties. In the next step, the particle bed was cut off 
+at the height to be simulated and temporary damping reduced 
+the residual stresses. Before the bonds were generated, the 
+residual velocities were frozen to eliminate existing 
+movements in the particle bed and to ensure that the bonds are 
+first loaded during compaction. The bonded particle bed is the 
+simulation input deck for parameterization with 
+nanoindentation. With nanoindentation, the elasto-mechanical 
+properties of materials were determined by penetrating material 
+surface using a test indenter. [26]
+The parameterization was performed in an iterative 
+approach. To illustrate the sensitivity of each parameter (Tables 
+2–5) a Design of Experiments (DoE) with one-factor-at-a-time 
+(OFAT) variation was executed. A parameter sweep was
+performed for each parameter to identify the relevant parameter
+space as well as to determine the sensitivity of the respective 
+parameters to reduce both the number of parameters and their 
+space for later optimization. The sensitivity analysis was
+performed by Hammersley sampling [27] for each parameter 
+presented in the Tables 2–5 in the specified range. The 
+evaluation and identification of the most influential parameters 
+were carried out using Bravais-Pearson [28] and Spearman [29]
+coefficients. The initial values listed in the Tables 2–5 are the 
+values of each parameter before the parameterization and 
+reflect the values used for the simulation in Fig. 2. The step 
+width was calculated from the parameter range and the number 
+of simulations. The initial values of the pull-off force f0 were 
+defined as zero and, therefore, lie outside the range in the 
+Tables 3–4. 
+Table 2. Particle-particle interaction-parameters with initial values, step width 
+and range for Binder-Binder (BB), NMC-Binder (NB), NMC-NMC (NN), 
+NMC-Foil (NF), Binder-Foil (BF), NMC-Plate (NP) and Binder-Plate (BP). 
+Parameter 
+(step width) Particle-particle Unit Initial Range
+Static friction 
+coefficient µs
+(0.15)
+BB, NN, FB, FN - 1.5 0–1.5
+NB - 0.5 0–1.5
+PB, PN - 0.2 0–1.5
+Rolling friction 
+coefficient µR
+(0.03)
+BB, NB, NN, 
+FB, FN, PB, PN - 0.01 0–0.3
+Restitution 
+coefficient e
+(0.10) 
+BB, NN, FB, FN - 0.5 0–1.0
+NB, PB, PN - 0.2 0–1.0
+Table 3. Particle-particle EEPA-parameters with initial values, step width and 
+range for Binder-Binder (BB), NMC-Binder (NB) and NMC-NMC (NN). 
+Parameter
+(step width)
+Particle￾particle Unit Initial Range
+Plasticity ratio λp
+(0.01) BB, NB, NN - 0.985 0.805–0.995
+Surface 
+energy Δγ (5)
+BB J∙m-
+² 60 2.5–197.5
+NB J∙m-
+² 20 2.5–197.5
+NN J∙m-
+² 5 2.5–197.5
+Pull-off 
+force f0 (1∙10-5) BB, NB, NN N 0 -(0.5–9.5)∙10-5
+Tensile exponent Χ
+(2.5) BB, NB, NN - 2.5 1.25–48.75
+Tangential stiffness 
+multiplier ζtm (0.5) BB, NB, NN - 0.4 0.25–19.75
+The post-analysis was performed in Python. The following
+simulation sequence was continued dependent on the DoE. 
+During the DoE, all other parameters were kept constant. The 
+Model Creation
+Model Parameterization
+Cutting at desired
+height
+Creation of the
+particle bed
+Damping of residual
+stresses
+Freezing of residual
+velocities
+Bonding
+Iterative Approach:
+(1) Design of Experiment
+(2) Optimization
+DEM-Simulation Input
+Deck
+Change of parameters
+Simulation
+Post-analysis
+(in Python)
+Calibrated
+DEM-model
+This is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.
+
+[PDF PAGE 3]
+David Schreiner et al. / Procedia CIRP 104 (2021) 91–97 93
+2 David Schreiner, et al. / Procedia CIRP 00 (2021) 000–000
+applied line load for the compaction of NMC and graphite 
+electrodes. Among other things, the compaction behavior of 
+cathodes and anodes differs due to the different crystalline
+densities of the particles. For example, NMC-622 particles 
+(BASF, 4.74 g∙cm-3) have twice the initial density of graphite 
+particles (SGL Carbon SE, 2.26 g∙cm-3). Therefore, cathodes 
+have a greater resistance to compaction because more force is 
+required for the densification process in which particle 
+rearrangements occur, and due to friction between particles 
+within the electrodes. Furthermore, bulk materials such as 
+binder and conductive additives influence the calendering 
+process. [7]
+Experiments with different roll diameters and roll
+temperatures show that both influence the adhesive strength of 
+electrodes [8,9]. Günther et. al. [10] describe three compaction
+phases starting from the initial state of the electrode: particle 
+rearrangement to the maximum packing density, plastic 
+deformation of the particles and finally particle fragmentation.
+[10]
+In general, the relationship between electrode density and 
+required line load can be described as an exponential function
+[7]. Friction, mainly affected by the particle size distribution 
+and particle surface area, decisively influences the necessary 
+line load for compaction of electrodes with spherical particles.
+The application of various active materials in battery 
+production leads to varying inter-particulate friction during 
+rearrangement in the early compaction state. [11]
+During compaction, a shift towards smaller pore sizes and 
+specific volumes can be observed by using mercury 
+porosimetry measurements and scanning electron microscope
+(SEM) images [12]. The shift explains the increasing inter￾particular resistance to compaction with increasing 
+densification [7]. Moderate compaction strongly influences 
+pores belonging to the larger size range of pores [13]. The 
+resulting pore structure of the electrode determines the 
+electrochemical performance of battery cells [11]. Cycle 
+stability is increased by high compaction of NMC cathodes [14]
+and moderate compaction of graphite anodes [15]. Due to 
+calendering the enhanced contact between the carbon black 
+binder matrix and the active material particles increases the
+electrical conductivity of cathodes. [13]
+The line load required for calendering can be reduced by 
+tempering the rolls. An increase in roll temperature from 23°C 
+to 40°C decreases the necessary line load. A further increase in
+temperature of the rollers from 40°C to 90°C results in a 
+decreased line load reduction for the same target density. [9]
+Sangrós et al. [16] investigated the thermal behavior of 
+electrodes using DEM by studying the influence of porosity, 
+particle size and electrode thickness of spherical graphite 
+particles. Results show that with lower porosity, larger particles 
+and thinner electrodes, the electrodes heat up more quickly. [16]
+By developing a bond-contact model based on the Hertz 
+contact model, the microstructural and mechanical properties of 
+graphite electrodes can be reproduced in the simulation. A 
+comparison of the force-displacement curve of experimental 
+and modeled nanoindentation shows promising results. [17]
+Sangrós et al. [18] stated that the calendering roll can be 
+represented in a DEM simulation as a horizontal plate because 
+the biggest force between the electrode and the roller surface 
+for the investigated electrode thicknesses, the deployed roller 
+diameter and the applied compaction speed is in the vertical 
+direction [18] The generated NMC electrodes were investigated 
+in a follow-up publication regarding their mechanical, electrical 
+and ionic properties for different degrees of calendering. [19]
+The present paper displays a method for the 
+parameterization of the DEM-internal models based on 
+measurements at the real electrode. The aim is to obtain an in￾depth understanding of the dependencies within the contact 
+models Edinburgh Elasto-Plastic Adhesion (EEPA) [23] and 
+Bonding [24] of the DEM simulation used and to identify 
+essential parameters for the simulative replica of NMC-622 
+electrodes. For this purpose, an iterative analysis was
+performed to investigate the parameter space via sensitivity 
+analysis. The knowledge gained from the parameters of the 
+contact models enables the prediction of the calendering
+process parameters. 
+3. DEM overview and parameterization framework
+To compute the behavior of the electrode, a DEM soft￾sphere approach was used, which was originally developed by 
+Cundall and Strack [20]. The calculation methodology is based 
+on solving the following two equations for each particle: 
+𝑚𝑚𝑚𝑚𝑖𝑖𝑖𝑖
+𝑑𝑑𝑑𝑑𝜈𝜈𝜈𝜈𝑖𝑖𝑖𝑖
+𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 = ��𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑛𝑛𝑛𝑛 + 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑡𝑡𝑡𝑡 � + 𝑚𝑚𝑚𝑚𝑖𝑖𝑖𝑖 𝑔𝑔𝑔𝑔
+𝑖𝑖𝑖𝑖
+(1)
+𝐼𝐼𝐼𝐼𝑖𝑖𝑖𝑖
+𝑑𝑑𝑑𝑑𝜔𝜔𝜔𝜔𝑖𝑖𝑖𝑖
+𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 = �(𝑅𝑅𝑅𝑅𝑖𝑖𝑖𝑖 𝑥𝑥𝑥𝑥 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑡𝑡𝑡𝑡 − 𝜏𝜏𝜏𝜏𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑟𝑟𝑟𝑟 )
+𝑖𝑖𝑖𝑖
+(2) 
+where mi, g, Ii, 𝜈𝜈𝜈𝜈i and ωi are respectively the mass, the 
+gravity vector, the moment of Inertia, translational velocity and 
+rotational velocity of the particle i. 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑛𝑛𝑛𝑛 and 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑡𝑡𝑡𝑡 are the 
+calculated normal and tangential forces resulting from the 
+interaction between particles i and j at each time step. 𝑅𝑅𝑅𝑅𝑖𝑖𝑖𝑖 is the 
+vector between the center of particle i and the contact point 
+where the force 𝐹𝐹𝐹𝐹𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑡𝑡𝑡𝑡 occurs. 𝜏𝜏𝜏𝜏𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+𝑟𝑟𝑟𝑟 is the torque in the particle bed 
+resulting from rolling friction. [21] 
+As described in Schreiner et al. [22], the modeling of the 
+interaction between the particles in an electrode model was
+implemented as a combination of the two contact models EEPA 
+and parallel Bonding. Table 1 lists the electrode specifications 
+used as material input parameters for the simulation. 
+Table 1. Mass fractions and crystalline density of the coating materials: 
+Cathode Active Material (CAM), Binder, Conductive Carbon Black (CCB) 
+and Conductive Graphite (CG) selected for the simulation
+Description Material Crystalline density 
+in g∙cm-3
+Mass fraction 
+in %
+CAM NMC-622 4.74 95.50
+Binder PVdF5130 1.70 2.25
+CCB C65 1.66 1.50
+CG SFG6L 2.33 0.75
+Since the density or porosity of the electrode is a decisive 
+evaluation criterion for the calendering process, in this paper 
+the porosity (𝜀𝜀𝜀𝜀𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑐𝑐𝑐𝑐 ) is defined as the target value of the 
+electrode density. To calculate the theoretical volume of the 
+electrode, the volumes of the individual electrode components
+ 
+(Vi) was determined. For this purpose, the measured mass was
+multiplied by the corresponding material content of the coating 
+and divided by its density. Based on the values in Table 1, the 
+measured one-sided coating thickness (dcoating) of 56μm and the 
+area of the respective electrode sheet (Asheet), the porosity can 
+be calculated according to equation (3). [25]
+𝜀𝜀𝜀𝜀𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑐𝑐𝑐𝑐 = 1 − � 𝑉𝑉𝑉𝑉 𝑖𝑖𝑖𝑖
+𝑛𝑛𝑛𝑛
+𝑖𝑖𝑖𝑖=1
+𝐴𝐴𝐴𝐴𝑠𝑠𝑠𝑠ℎ𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒 ⋅ 𝑑𝑑𝑑𝑑𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑐𝑐𝑐𝑐
+ (3) 
+The particle size distribution of NMC-622 particles 
+measured by static laser scattering analysis (SLS) had a 
+logarithmic normal distribution with a median particle size d50
+of 7.19µm. Since the smallest particle has a decisive influence 
+on the simulation time, the smallest particle diameter was 
+defined as 3.4µm. The volume fraction of the neglected 
+particles was less than 2% and showed a negligible influence 
+on the density of the electrode in preliminary tests. The upper 
+particle diameter limit in the simulation was 20µm.
+This paper addresses the parameterization of the modeled 
+electrode and proposes a methodical framework (Fig. 1) for the 
+parameterization of new electrode materials.
+Fig. 1. Method overview for the parameterization of electrodes as input for a 
+simulation-based process design of calendering battery electrodes. 
+The electrode model created by Schreiner et al. [22] serves 
+as a basis for the parameterization shown in the present paper. 
+The particle bed was created randomized with predefined 
+particle properties. In the next step, the particle bed was cut off 
+at the height to be simulated and temporary damping reduced 
+the residual stresses. Before the bonds were generated, the 
+residual velocities were frozen to eliminate existing 
+movements in the particle bed and to ensure that the bonds are 
+first loaded during compaction. The bonded particle bed is the 
+simulation input deck for parameterization with 
+nanoindentation. With nanoindentation, the elasto-mechanical 
+properties of materials were determined by penetrating material 
+surface using a test indenter. [26]
+The parameterization was performed in an iterative 
+approach. To illustrate the sensitivity of each parameter (Tables 
+2–5) a Design of Experiments (DoE) with one-factor-at-a-time 
+(OFAT) variation was executed. A parameter sweep was
+performed for each parameter to identify the relevant parameter
+space as well as to determine the sensitivity of the respective 
+parameters to reduce both the number of parameters and their 
+space for later optimization. The sensitivity analysis was
+performed by Hammersley sampling [27] for each parameter 
+presented in the Tables 2–5 in the specified range. The 
+evaluation and identification of the most influential parameters 
+were carried out using Bravais-Pearson [28] and Spearman [29]
+coefficients. The initial values listed in the Tables 2–5 are the 
+values of each parameter before the parameterization and 
+reflect the values used for the simulation in Fig. 2. The step 
+width was calculated from the parameter range and the number 
+of simulations. The initial values of the pull-off force f0 were 
+defined as zero and, therefore, lie outside the range in the 
+Tables 3–4. 
+Table 2. Particle-particle interaction-parameters with initial values, step width 
+and range for Binder-Binder (BB), NMC-Binder (NB), NMC-NMC (NN), 
+NMC-Foil (NF), Binder-Foil (BF), NMC-Plate (NP) and Binder-Plate (BP). 
+Parameter 
+(step width) Particle-particle Unit Initial Range
+Static friction 
+coefficient µs
+(0.15)
+BB, NN, FB, FN - 1.5 0–1.5
+NB - 0.5 0–1.5
+PB, PN - 0.2 0–1.5
+Rolling friction 
+coefficient µR
+(0.03)
+BB, NB, NN, 
+FB, FN, PB, PN - 0.01 0–0.3
+Restitution 
+coefficient e
+(0.10) 
+BB, NN, FB, FN - 0.5 0–1.0
+NB, PB, PN - 0.2 0–1.0
+Table 3. Particle-particle EEPA-parameters with initial values, step width and 
+range for Binder-Binder (BB), NMC-Binder (NB) and NMC-NMC (NN). 
+Parameter
+(step width)
+Particle￾particle Unit Initial Range
+Plasticity ratio λp
+(0.01) BB, NB, NN - 0.985 0.805–0.995
+Surface 
+energy Δγ (5)
+BB J∙m-
+² 60 2.5–197.5
+NB J∙m-
+² 20 2.5–197.5
+NN J∙m-
+² 5 2.5–197.5
+Pull-off 
+force f0 (1∙10-5) BB, NB, NN N 0 -(0.5–9.5)∙10-5
+Tensile exponent Χ
+(2.5) BB, NB, NN - 2.5 1.25–48.75
+Tangential stiffness 
+multiplier ζtm (0.5) BB, NB, NN - 0.4 0.25–19.75
+The post-analysis was performed in Python. The following
+simulation sequence was continued dependent on the DoE. 
+During the DoE, all other parameters were kept constant. The 
+Model Creation
+Model Parameterization
+Cutting at desired
+height
+Creation of the
+particle bed
+Damping of residual
+stresses
+Freezing of residual
+velocities
+Bonding
+Iterative Approach:
+(1) Design of Experiment
+(2) Optimization
+DEM-Simulation Input
+Deck
+Change of parameters
+Simulation
+Post-analysis
+(in Python)
+Calibrated
+DEM-model
+This is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.
+
+[PDF PAGE 4]
+94 David Schreiner et al. / Procedia CIRP 104 (2021) 91–97
+evaluation of the sensitivity of the EEPA and Bonding 
+interactions was performed using the referred post-analysis 
+script in Python. The Python script extracts the required results 
+for the force-displacement curve from the simulation, 
+compares it with experimental results (Fig. 2), and calculates 
+an error. The error is calculated by subtracting the integrated 
+area under the respective curves and has the unit Nm-1. 
+Table 4. Particle-geometry EEPA-parameters with initial values, step width 
+and range for NMC-Foil (NF), Binder-Foil (BF), NMC-Plate (NP) and 
+Binder-Plate (BP). 
+Parameter
+(step width)
+Particle￾geometry
+Unit Initial Range
+Plasticity ratio λp 
+(0.05) 
+NF - 0.05 0.025–0.975
+BF - 0.1 0.025–0.975
+NP, BP - 0 0.025–0.975
+Surface energy
+Δγ (5)
+NF, NP J∙m-
+² 0 2.5–197.5
+BF J∙m-
+² 20 2.5–197.5
+BP J∙m-
+² 5 2.5–197.5
+Pull-off
+force f0 (1∙10-5) 
+NF N -6∙10-6 -(0.5–9.5)∙10-5
+BF N -2.5∙10-6 -(0.5–9.5)∙10-5
+NP, BP N 0 -(0.5–9.5)∙10-5
+Tensile exponent Χ
+(2.5)
+NF - 2.5 1.25–48.75
+BF - 1 1.25–48.75
+NP, BP - 20 1.25–48.75
+Tangential stiffness 
+multiplier ζtm (0.5)
+NF, BF, 
+NP, BP - 0.4 0.25-19.75
+Table 5. Bonding parameters with initial values, step width and range for 
+Binder-Binder (BB), NMC-Binder (NB) and NMC-NMC (NN). 
+Parameter 
+(step width)
+Particle￾particle Unit Initial Range
+Normal stiffness kn
+(6.6∙1013) BB, BN, NN N∙m-3 1∙1014 1∙1013–1∙1015
+Shear stiffness kt
+(6.6∙1013) BB, BN, NN N∙m-3 1∙1014 1∙1013–1∙1015
+Critical normal 
+stress σmax (6.6∙107
+) BB, BN, NN Pa 1∙108 1∙107
+–1∙109
+Critical shear
+stress τmax (6.6∙107
+) BB, BN, NN Pa 1∙108 1∙107
+–1∙109
+Bonded Disk 
+Radius Rb
+BB, BN, m 1.5∙10-6 -
+NN m 6.5∙10-6 -
+4. Results and Discussion
+The particle bed was parameterized by comparing the load￾displacement diagram for simulation and the experimental 
+nanoindentation results. This allows a quantitative evaluation 
+of the influence of the respective parameters. Fig. 2 shows a 
+load-displacement curve for the experiment and simulation.
+The experimental load-displacement curve (black), was
+obtained from nanoindentation measurements with a flat punch 
+and a constant indentation velocity of 5µm∙s-1 for loading and 
+unloading. The plotted load-displacement for the simulation 
+(blue) is a representative curve before parameterization. The 
+results are achieved with inertial scaling [30] to obtain a 
+significantly faster compression speed and thus a shorter 
+simulation time.
+Fig. 2. Comparison of the load-displacement curve for the simulation and the 
+experiment. The two areas reflect the loading (I) and the unloading (II) 
+section. 
+By integrating the areas between the resulting plots for the 
+experimental and simulation results, the influence on the 
+loading and unloading of the electrodes can be determined.
+The integration in section I between 0µm and 29.25µm 
+indentation depth corresponds to the loading-error. The 
+integration of section II between 29.25µm and 0µm 
+corresponds to the unloading-error. In the initial simulation of
+the loading in Fig. 2, the system does not absorb enough force. 
+For the unloading, the simulation of the electrode predicts a 
+more elastic behavior. To move the simulation closer to the 
+measured data, more energy has to remain in the system. For a 
+reduction of the uncertainty in the model parameters and to 
+determine the sensitive model parameters, an OFAT analysis 
+for each parameter was performed in the range using the step 
+width given in Tables 2–5.
+To distinguish the correlation between the features, the 
+Bravais-Pearson and Spearman coefficients are determined for 
+each parameter. A dimensionless number between -1 and +1 
+represents both correlation coefficients. While the Bravais￾Pearson coefficient is a metric for a linear relationship between 
+the observed values, the Spearman coefficient acts as a metric 
+for the linear relationship between the ranks of the feature 
+values and thus, has a lower sensitivity to extreme feature 
+values (higher robustness against outliers). Furthermore, the 
+Spearman coefficient also maps non-linear monotonous 
+gradients. [31]
+For negative correlation coefficients, the values are located 
+along a line with a negative gradient. If the results are located 
+on a line with a positive gradient, the coefficients will be
+positive (positive correlation). The closer the values are to the 
+line, the closer the coefficient is to one. [28,29,32]
+The Bravais-Pearson (r) and Spearman (rsp) coefficients for 
+particle-particle and particle-geometry interaction parameters 
+which are unequal to zero are displayed in Fig. 3. To be sure 
+that any meaningful relationships are considered, all 
+parameters are checked in scatterplots before the selection to 
+investigate the shape of the relationship.
+David Schreiner, et al. / Procedia CIRP 00 (2021) 000–000 5
+In the literature [28], for the case |r| = 1 complete correlation 
+(linear dependence) is assumed, for the case 0 < |r| < 0.5 mainly
+weak correlation, for 0.5 ≤ |r| < 0.8 moderate correlation and 
+for values 0.8 ≤ |r| < 1 strong correlation is assumed. Within 
+the scope of this paper, a parameter is considered as sensitive 
+if either the Bravais-Pearson or the Spearman coefficient or 
+both are equal to or greater than 0.8.
+Fig. 3. Correlation coefficients for the interaction parameters static friction μs, 
+rolling friction μr, and restitution e for Binder-Binder (BB), NMC-Binder
+(NB), NMC-NMC (NN), NMC-Foil (NF), Binder-Foil (BF), NMC-Plate 
+(NP) and Binder-Plate (BP) split in their effects on the loading and unloading 
+area.
+During the loading, the particle-particle interactions, in 
+particular, the static and rolling friction coefficients μS and μR
+influence the simulation results. In contrast, the coefficient of 
+restitution e is hardly relevant. While the correlations for μS and 
+μR are negative in the loading case, the correlations between the 
+errors are positive in the unloading case. This means that an 
+increase of the parameter leads to an increase in the error value 
+in the unloading case. On the one hand, an increase in μS and 
+μR reduces the error value in the loading case, and on the other 
+hand, higher parameter values increase the error value in the 
+unloading case. Overall, the geometry-particle interaction 
+parameters are less influential than in the particle-particle case 
+in both, the loading and unloading cases.
+The Bravais-Pearson and Spearman coefficients of all 
+particle-particle EEPA-parameters for the loading and 
+unloading are plotted in Fig. 4. The Bravais-Pearson (r) and 
+Spearman (rsp) coefficients that are unequal to zero for particle￾geometry parameters are displayed in Fig. 5. 
+The coefficients in the loading part of Fig. 4 show that the 
+plasticity ratio λp of Binder-Binder, the meso-contact energy 
+adhesion Δγ of all the particle-particle interaction parameters 
+(Binder-Binder, NMC-Binder and NMC-NMC), the constant 
+pull-off force f0 (Binder-Binder and NMC-NMC) and the 
+tangential stiffness multiplier ζtm of NMC-Binder have values 
+equal to or greater than 0.8. Therefore, these parameters are 
+particularly relevant for the loading range in the particle￾particle interaction. The other parameters play a minor role in 
+the loading because in the investigated range their Bravais￾Pearson and Spearman coefficients are below 0.8.
+Fig. 4. Correlation coefficients for the particle-particle EEPA-parameters 
+plasticity ratio λp, meso-contact energy adhesion Δγ, constant pull-off force f0, 
+tensile exponent Χ and tangential stiffness multiplier ζtm for Binder-Binder
+(BB), NMC-Binder (NB) and NMC-NMC (NN) interactions split in their 
+effects on the loading and unloading area. 
+While unloading, all plasticity ratios λp and all meso-contact 
+adhesion energies Δγ (Binder-Binder, NMC-Binder and NMC￾NMC), as well as the tensile exponent Χ and the tangential 
+stiffness ζtm for NMC-Binder are particularly relevant because 
+the Bravais-Pearson and Spearman coefficient values are equal 
+to or greater than 0.8. The other parameters have a minor 
+influence in the investigated range. The influences of the 
+respective parameters on the loading and unloading areas are
+inverted (positive correlation in loading leads to negative 
+correlation in unloading). Nevertheless, the magnitude of the 
+correlation coefficient is different.
+During the loading, particles should adhere together in the 
+simulation of the loading. Furthermore, the particles adhere 
+more strongly to each other with increasing compaction. It is 
+likely that the plasticity ratio λp of the binder is crucial in 
+enabling plastic deformation of the binder, which is expressed 
+in the simulation by an overlap of the particles.
+For the unloading, the plasticity ratio λp between the 
+particles is particularly significant. The energy introduced by 
+the compaction retains as plastic deformation in the electrode 
+as the plasticity ratio defines the unloading to loading stiffness.
+The amount of plastic deformation determines the elastic 
+spring-back of the electrode. The electrode spring-back is 
+caused by the recovery of elastically deformed particles and 
+trapped air in the pores [33]. The pull-off forces f0 are constant 
+forces that remain in the system and do not change during 
+compaction.
+The interaction parameters between particle and geometry 
+in the loading range (Fig. 5) have no significant influence in the 
+investigated range. In the unloading range, only the plasticity 
+ratios λp between NMC-Foil, NMC-Plate and Binder-Plate play
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Loading
+µBB
+s
+-
+µBN
+s µNN
+s µBB
+r µBN
+r µNN
+r eBBeBNeNNµFB
+s µFN
+s µFB
+r µFN
+r µPB
+r eFBeFN µPN
+r ePBePN
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Pearson-coefficient
+Spearman-coefficient
+-
+Unloading
+µBB
+s µBN
+s µNN
+s µBB
+r µBN
+r µNN
+r eBBeBNeNNµFB
+s µFN
+s µFB
+r µFN
+r µPB
+r eFBeFN µPN
+r ePBePN
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Loading
+λBB
+p ∆γΒΒ f
+BB
+0 ΧΒΒ ζBB λ tm BN
+p λNN
+p ∆γΝΝ f
+BN
+0 f
+NN
+0 ΧΒΝ ζBN ∆γ tm ΒΝ ΧΝΝ ζNN
+tm
+Pearson-coefficient
+Spearman-coefficient
+-
+λBB
+p ∆γΒΒ f
+BB
+0 ΧΒΒ ζBB λ tm BN
+p λNN
+p ∆γΝΝ f
+BN
+0 f
+NN
+0 ΧΒΝ ζBN ∆γ tm ΒΝ ΧΝΝ ζNN
+tm
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Unloading
+-
+This is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.
+
+[PDF PAGE 5]
+David Schreiner et al. / Procedia CIRP 104 (2021) 91–97 95
+4 David Schreiner, et al. / Procedia CIRP 00 (2021) 000–000
+evaluation of the sensitivity of the EEPA and Bonding 
+interactions was performed using the referred post-analysis 
+script in Python. The Python script extracts the required results 
+for the force-displacement curve from the simulation, 
+compares it with experimental results (Fig. 2), and calculates 
+an error. The error is calculated by subtracting the integrated 
+area under the respective curves and has the unit Nm-1. 
+Table 4. Particle-geometry EEPA-parameters with initial values, step width 
+and range for NMC-Foil (NF), Binder-Foil (BF), NMC-Plate (NP) and 
+Binder-Plate (BP). 
+Parameter
+(step width)
+Particle￾geometry
+Unit Initial Range
+Plasticity ratio λp 
+(0.05) 
+NF - 0.05 0.025–0.975
+BF - 0.1 0.025–0.975
+NP, BP - 0 0.025–0.975
+Surface energy
+Δγ (5)
+NF, NP J∙m-
+² 0 2.5–197.5
+BF J∙m-
+² 20 2.5–197.5
+BP J∙m-
+² 5 2.5–197.5
+Pull-off
+force f0 (1∙10-5) 
+NF N -6∙10-6 -(0.5–9.5)∙10-5
+BF N -2.5∙10-6 -(0.5–9.5)∙10-5
+NP, BP N 0 -(0.5–9.5)∙10-5
+Tensile exponent Χ
+(2.5)
+NF - 2.5 1.25–48.75
+BF - 1 1.25–48.75
+NP, BP - 20 1.25–48.75
+Tangential stiffness 
+multiplier ζtm (0.5)
+NF, BF, 
+NP, BP - 0.4 0.25-19.75
+Table 5. Bonding parameters with initial values, step width and range for 
+Binder-Binder (BB), NMC-Binder (NB) and NMC-NMC (NN). 
+Parameter 
+(step width)
+Particle￾particle Unit Initial Range
+Normal stiffness kn
+(6.6∙1013) BB, BN, NN N∙m-3 1∙1014 1∙1013–1∙1015
+Shear stiffness kt
+(6.6∙1013) BB, BN, NN N∙m-3 1∙1014 1∙1013–1∙1015
+Critical normal 
+stress σmax (6.6∙107
+) BB, BN, NN Pa 1∙108 1∙107
+–1∙109
+Critical shear
+stress τmax (6.6∙107
+) BB, BN, NN Pa 1∙108 1∙107
+–1∙109
+Bonded Disk 
+Radius Rb
+BB, BN, m 1.5∙10-6 -
+NN m 6.5∙10-6 -
+4. Results and Discussion
+The particle bed was parameterized by comparing the load￾displacement diagram for simulation and the experimental 
+nanoindentation results. This allows a quantitative evaluation 
+of the influence of the respective parameters. Fig. 2 shows a 
+load-displacement curve for the experiment and simulation.
+The experimental load-displacement curve (black), was
+obtained from nanoindentation measurements with a flat punch 
+and a constant indentation velocity of 5µm∙s-1 for loading and 
+unloading. The plotted load-displacement for the simulation 
+(blue) is a representative curve before parameterization. The 
+results are achieved with inertial scaling [30] to obtain a 
+significantly faster compression speed and thus a shorter 
+simulation time.
+Fig. 2. Comparison of the load-displacement curve for the simulation and the 
+experiment. The two areas reflect the loading (I) and the unloading (II) 
+section. 
+By integrating the areas between the resulting plots for the 
+experimental and simulation results, the influence on the 
+loading and unloading of the electrodes can be determined.
+The integration in section I between 0µm and 29.25µm 
+indentation depth corresponds to the loading-error. The 
+integration of section II between 29.25µm and 0µm 
+corresponds to the unloading-error. In the initial simulation of
+the loading in Fig. 2, the system does not absorb enough force. 
+For the unloading, the simulation of the electrode predicts a 
+more elastic behavior. To move the simulation closer to the 
+measured data, more energy has to remain in the system. For a 
+reduction of the uncertainty in the model parameters and to 
+determine the sensitive model parameters, an OFAT analysis 
+for each parameter was performed in the range using the step 
+width given in Tables 2–5.
+To distinguish the correlation between the features, the 
+Bravais-Pearson and Spearman coefficients are determined for 
+each parameter. A dimensionless number between -1 and +1 
+represents both correlation coefficients. While the Bravais￾Pearson coefficient is a metric for a linear relationship between 
+the observed values, the Spearman coefficient acts as a metric 
+for the linear relationship between the ranks of the feature 
+values and thus, has a lower sensitivity to extreme feature 
+values (higher robustness against outliers). Furthermore, the 
+Spearman coefficient also maps non-linear monotonous 
+gradients. [31]
+For negative correlation coefficients, the values are located 
+along a line with a negative gradient. If the results are located 
+on a line with a positive gradient, the coefficients will be
+positive (positive correlation). The closer the values are to the 
+line, the closer the coefficient is to one. [28,29,32]
+The Bravais-Pearson (r) and Spearman (rsp) coefficients for 
+particle-particle and particle-geometry interaction parameters 
+which are unequal to zero are displayed in Fig. 3. To be sure 
+that any meaningful relationships are considered, all 
+parameters are checked in scatterplots before the selection to 
+investigate the shape of the relationship.
+ 
+In the literature [28], for the case |r| = 1 complete correlation 
+(linear dependence) is assumed, for the case 0 < |r| < 0.5 mainly
+weak correlation, for 0.5 ≤ |r| < 0.8 moderate correlation and 
+for values 0.8 ≤ |r| < 1 strong correlation is assumed. Within 
+the scope of this paper, a parameter is considered as sensitive 
+if either the Bravais-Pearson or the Spearman coefficient or 
+both are equal to or greater than 0.8.
+Fig. 3. Correlation coefficients for the interaction parameters static friction μs, 
+rolling friction μr, and restitution e for Binder-Binder (BB), NMC-Binder
+(NB), NMC-NMC (NN), NMC-Foil (NF), Binder-Foil (BF), NMC-Plate 
+(NP) and Binder-Plate (BP) split in their effects on the loading and unloading 
+area.
+During the loading, the particle-particle interactions, in 
+particular, the static and rolling friction coefficients μS and μR
+influence the simulation results. In contrast, the coefficient of 
+restitution e is hardly relevant. While the correlations for μS and 
+μR are negative in the loading case, the correlations between the 
+errors are positive in the unloading case. This means that an 
+increase of the parameter leads to an increase in the error value 
+in the unloading case. On the one hand, an increase in μS and 
+μR reduces the error value in the loading case, and on the other 
+hand, higher parameter values increase the error value in the 
+unloading case. Overall, the geometry-particle interaction 
+parameters are less influential than in the particle-particle case 
+in both, the loading and unloading cases.
+The Bravais-Pearson and Spearman coefficients of all 
+particle-particle EEPA-parameters for the loading and 
+unloading are plotted in Fig. 4. The Bravais-Pearson (r) and 
+Spearman (rsp) coefficients that are unequal to zero for particle￾geometry parameters are displayed in Fig. 5. 
+The coefficients in the loading part of Fig. 4 show that the 
+plasticity ratio λp of Binder-Binder, the meso-contact energy 
+adhesion Δγ of all the particle-particle interaction parameters 
+(Binder-Binder, NMC-Binder and NMC-NMC), the constant 
+pull-off force f0 (Binder-Binder and NMC-NMC) and the 
+tangential stiffness multiplier ζtm of NMC-Binder have values 
+equal to or greater than 0.8. Therefore, these parameters are 
+particularly relevant for the loading range in the particle￾particle interaction. The other parameters play a minor role in 
+the loading because in the investigated range their Bravais￾Pearson and Spearman coefficients are below 0.8.
+Fig. 4. Correlation coefficients for the particle-particle EEPA-parameters 
+plasticity ratio λp, meso-contact energy adhesion Δγ, constant pull-off force f0, 
+tensile exponent Χ and tangential stiffness multiplier ζtm for Binder-Binder
+(BB), NMC-Binder (NB) and NMC-NMC (NN) interactions split in their 
+effects on the loading and unloading area. 
+While unloading, all plasticity ratios λp and all meso-contact 
+adhesion energies Δγ (Binder-Binder, NMC-Binder and NMC￾NMC), as well as the tensile exponent Χ and the tangential 
+stiffness ζtm for NMC-Binder are particularly relevant because 
+the Bravais-Pearson and Spearman coefficient values are equal 
+to or greater than 0.8. The other parameters have a minor 
+influence in the investigated range. The influences of the 
+respective parameters on the loading and unloading areas are
+inverted (positive correlation in loading leads to negative 
+correlation in unloading). Nevertheless, the magnitude of the 
+correlation coefficient is different.
+During the loading, particles should adhere together in the 
+simulation of the loading. Furthermore, the particles adhere 
+more strongly to each other with increasing compaction. It is 
+likely that the plasticity ratio λp of the binder is crucial in 
+enabling plastic deformation of the binder, which is expressed 
+in the simulation by an overlap of the particles.
+For the unloading, the plasticity ratio λp between the 
+particles is particularly significant. The energy introduced by 
+the compaction retains as plastic deformation in the electrode 
+as the plasticity ratio defines the unloading to loading stiffness.
+The amount of plastic deformation determines the elastic 
+spring-back of the electrode. The electrode spring-back is 
+caused by the recovery of elastically deformed particles and 
+trapped air in the pores [33]. The pull-off forces f0 are constant 
+forces that remain in the system and do not change during 
+compaction.
+The interaction parameters between particle and geometry 
+in the loading range (Fig. 5) have no significant influence in the 
+investigated range. In the unloading range, only the plasticity 
+ratios λp between NMC-Foil, NMC-Plate and Binder-Plate play
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Loading
+µBB
+s
+-
+µBN
+s µNN
+s µBB
+r µBN
+r µNN
+r eBBeBNeNNµFB
+s µFN
+s µFB
+r µFN
+r µPB
+r eFBeFN µPN
+r ePBePN
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Pearson-coefficient
+Spearman-coefficient
+-
+Unloading
+µBB
+s µBN
+s µNN
+s µBB
+r µBN
+r µNN
+r eBBeBNeNNµFB
+s µFN
+s µFB
+r µFN
+r µPB
+r eFBeFN µPN
+r ePBePN
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Loading
+λBB
+p ∆γΒΒ f
+BB
+0 ΧΒΒ ζBB λ tm BN
+p λNN
+p ∆γΝΝ f
+BN
+0 f
+NN
+0 ΧΒΝ ζBN ∆γ tm ΒΝ ΧΝΝ ζNN
+tm
+Pearson-coefficient
+Spearman-coefficient
+-
+λBB
+p ∆γΒΒ f
+BB
+0 ΧΒΒ ζBB λ tm BN
+p λNN
+p ∆γΝΝ f
+BN
+0 f
+NN
+0 ΧΒΝ ζBN ∆γ tm ΒΝ ΧΝΝ ζNN
+tm
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Unloading
+-
+This is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.
+
+[PDF PAGE 6]
+96 David Schreiner et al. / Procedia CIRP 104 (2021) 91–97
+a decisive role. The other parameters play a subordinate role in 
+the interaction between particle and geometry because the
+Bravais-Pearson and Spearman coefficients are below 0.8 in 
+the investigated range. The Bravais-Pearson and Spearman 
+coefficients not presented in Fig. 4 such as meso-contact 
+energy adhesion Δγ for NMC-Plate and Binder-Plate as well as 
+the tensile exponent Χ and tangential stiffness multiplier ζtm for 
+NMC-Plate and Binder-Plate are zero in the investigated range. 
+Fig. 5. Correlation coefficients for the particle-geometry EEPA-parameters 
+plasticity ratio λp, meso-contact energy adhesion Δγ, constant pull-off force f0, 
+tensile exponent Χ and tangential stiffness multiplier ζtm for NMC-Foil (NF), 
+Binder-Foil (BF), NMC-Plate (NP) and Binder-Plate (BP) interactions split in
+their effects on the loading and unloading area. 
+Despite more possible adjustable parameters, the particle￾geometry interactions for electrode compaction have less
+sensitive parameters than the particle-particle interactions. This 
+can be explained by the occurrence of significantly more 
+particle-particle interactions compared to particle-geometry 
+interactions within the particle bed. As for particle-particle 
+interactions, the plasticity ratio λp in the unloading area is 
+especially relevant for the particle to geometry interactions.
+Under high compaction, the particles near the plate deform 
+plastically and the NMC particles are pressed into the substrate 
+foil. [9,34]
+The sensitivity analysis of the bonding model parameters in 
+the loading and unloading (Fig. 6) shows that the normal 
+stiffness kn for NMC-Binder and NMC-NMC, the tangential 
+stiffness kt for NMC-NMC, and the critical normal stress σmax
+for NMC-NMC are the sensitive parameters in the range shown 
+in Table 4. Since the tangential stiffness kt and the critical shear 
+stress τmax correlate in the bonding model, the critical shear 
+stress τmax should be considered for NMC-NMC as well, 
+although the correlation coefficients are below 0.8.
+The NMC-NMC bonds absorb a large proportion of the total 
+force of the Bonding model. The force absorption of the 
+Binder-NMC and Binder-Binder bonds is comparatively 
+negligible. Therefore, it is necessary to adjust the NMC-NMC 
+parameters of the Bonding model accordingly. Furthermore, 
+the critical stresses are crucial for the force absorption of the 
+Bonding model. Higher values for the critical tangential stress 
+and the critical normal stress lead to a higher force absorption 
+of the Bonding model. The breakage of the bonds is 
+irreversible, which means that the bonds can absorb a force. 
+Once that force is exceeded, the bonds break irreversibly. To 
+further reduce the difference in the loading range, especially 
+the one shown in Fig. 2, the bonds could absorb more energy
+to absorb more force at the beginning of the load range.
+Fig. 6. Correlation coefficients for the bonding parameters normal stiffness kn, 
+tangential stiffness kt, critical normal stress σmax and critical shear stress τmax
+for Binder-Binder (BB), NMC-Binder (NB) and NMC-NMC (NN) split in
+their effects on the loading and unloading area. 
+5. Conclusion
+Enhanced battery technology is important in achieving
+improvements in the respective process steps. This paper
+proposes a framework for parameterization of the modeled 
+electrode using an iterative approach. To determine the 
+sensitivity of the individual parameter, a parameter sweep 
+across the parameter space with a one-factor-at-a-time based 
+approach using the Hammersley sampling method was
+performed in a DoE. The evaluation and identification of the 
+most influential parameters were conducted with both Bravais￾Pearson and Spearman correlation coefficients. For this 
+purpose, the load-displacement curve (Fig. 2) was divided into 
+two parts, the loading, and the unloading, to permit 
+investigation of the influence of particle-particle and particle￾geometry interactions and the Bonding model parameters on 
+the loading and the unloading.
+Through the sensitivity study, the parameters required for 
+the optimization were identified. Thus, instead of the initial 78
+parameters, the following nine ones are required for the 
+optimization: the static friction for Binder-NMC 𝜇𝜇𝜇𝜇𝑠𝑠𝑠𝑠
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵and for
+NMC-NMC 𝜇𝜇𝜇𝜇𝑠𝑠𝑠𝑠
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵, the plasticity ratio for NMC-NMC 𝜆𝜆𝜆𝜆𝑝𝑝𝑝𝑝
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵, for 
+Foil-NMC 𝜆𝜆𝜆𝜆𝑝𝑝𝑝𝑝
+𝐹𝐹𝐹𝐹𝐵𝐵𝐵𝐵 and for Plate-NMC 𝜆𝜆𝜆𝜆𝑝𝑝𝑝𝑝
+𝑃𝑃𝑃𝑃𝐵𝐵𝐵𝐵as well as the Bonding 
+parameters normal and tangential stiffness 𝑘𝑘𝑘𝑘𝑛𝑛𝑛𝑛
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵 and 𝑘𝑘𝑘𝑘𝑡𝑡𝑡𝑡
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵, the 
+critical normal stress 𝜎𝜎𝜎𝜎𝑚𝑚𝑚𝑚𝑐𝑐𝑐𝑐𝑚𝑚𝑚𝑚
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵 and the critical shear stress 𝜏𝜏𝜏𝜏𝑚𝑚𝑚𝑚𝑐𝑐𝑐𝑐𝑚𝑚𝑚𝑚
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵
+for NMC-NMC. Further investigations should deal with the 
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Loading
+λFN
+p ∆γFN f
+FN
+0 ζFN λ tm
+FB
+p λPN λ p
+PB
+p ∆γFB f
+FB
+0 f
+PN
+0 f
+PB
+0 ΧFB ζFB
+tm
+ Pearson-coefficient
+ Spearman-coefficient -
+λFN
+p ∆γFN f
+FN
+0 ζFN λ tm
+FB
+p λPN λ p
+PB
+p ∆γFB f
+FB
+0 f
+PN
+0 f
+PB
+0 ΧFB ζFB
+tm
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Unloading
+-
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Loading
+kBB
+n kNB
+n kNN
+n kBB
+t kNB
+t kNN
+t σBB
+max σBN
+max σNN
+max τBB
+max τBN
+max τNN
+max
+-
+kBB
+n kNB
+n kNN
+n kBB
+t kNB
+t kNN
+t σBB
+max σBN
+max σNN
+max τBB
+max τBN
+max τNN
+max
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Unloading
+-
+Pearson-coefficient
+Spearman-coefficient
+David Schreiner, et al. / Procedia CIRP 00 (2021) 000–000 7
+coupling and interaction of the two contact models EEPA and 
+Bonding to increase the influence of the Bonding model at the 
+beginning of the compaction phase. Subsequently, the 
+interactions between the sensitive parameters should be 
+investigated with a reduced number of parameters. This will 
+generate a possible input for the algorithm-based optimization 
+to calibrate the electrode material model with nanoindentation 
+measurements. First optimizations demonstrated very 
+promising results and reduced the difference between 
+experiment and simulation considerably. The optimization and 
+a comprehensive comparison between process simulation and 
+experimental results will be analyzed in a follow-up article.
+Acknowledgements
+The authors thank the Federal Ministry of Education and 
+Research (Bundesministerium für Bildung und Forschung) for 
+funding our research. The results presented in this article were
+achieved within the scope of the project “MiKal” (grant 
+number 03XP0240C). Many thanks to Moritz Kupec for the 
+various simulations during the generation of the particle bed.
+The authors’ special gratitude for their time and their valuable 
+input goes to David Curry, Callum Bruce, and Stefan Pantaleev 
+from Altair EDEM®. Many thanks to Susanne Vernim for 
+valuable discussion and proof reading of the manuscript.
+References
+[1] Schmuch, R., Wagner, R., Hörpel, G., Placke, T. et al., 2018. Performance 
+and cost of materials for lithium-based rechargeable automotive batteries.
+[2] Kwade, A., Haselrieder, W., Leithoff, R., Modlinger, A. et al., 2018. 
+Current status and challenges for automotive battery production 
+technologies.
+[3] Haselrieder, W., 2016. Kalandrierung zur gezielten Einstellung der 
+Batterieelektroden-Performance, 1st edn.
+[4] Jossen, A., Weydanz, W., 2019. Moderne Akkumulatoren richtig einsetzen, 
+2nd edn. Cuvillier, Göttingen.
+[5] Andre, D., Kim, S.-J., Lamp, P., Lux, S.F. et al., 2015. Future generations 
+of cathode materials: an automotive industry perspective.
+[6] Schmidt, D., Kamlah, M., Knoblauch, V., 2018. Highly densified NCM￾cathodes for high energy Li-ion batteries: Microstructural evolution during 
+densification and its influence on the performance of the electrodes.
+[7] Meyer, C., Bockholt, H., Haselrieder, W., Kwade, A., 2017. 
+Characterization of the calendering process for compaction of electrodes 
+for lithium-ion batteries.
+[8] Billot, N., Günther, T., Schreiner, D., Stahl, R. et al., 2019. Investigation of 
+the Adhesion Strength along the Electrode Manufacturing Process for 
+Improved Lithium-Ion Anodes.
+[9] Schreiner, D., Oguntke, M., Günther, T., Reinhart, G., 2019. Modelling of 
+the Calendering Process of NMC-622 Cathodes in Battery Production 
+Analyzing Machine/Material-Process-Structure Correlations.
+[10] Günther, T., Schreiner, D., Metkar, A., Meyer, C. et al., 2019. 
+Classification of Calendering-Induced Electrode Defects and Their 
+Influence on Subsequent Processes of Lithium-Ion Battery Production.
+[11] Meyer, C., Kosfeld, M., Haselrieder, W., Kwade, A., 2018. Process 
+modeling of the electrode calendering of lithium-ion batteries regarding 
+variation of cathode active materials and mass loadings.
+[12] Schreiner, D., Zünd, T., Günter, F.J., Kraft, L. et al., 2021. Comparative 
+Evaluation of LMR-NCM and NCA Cathode Active Materials in 
+Multilayer Lithium-Ion Pouch Cells: Part I. Production, Electrode 
+Characterization, and Formation. 
+[13] Dreger, H., Haselrieder, W., Kwade, A., 2019. Influence of dispersing 
+by extrusion and calendering on the performance of lithium-ion battery 
+electrodes.
+[14] Loeffler, N., Zamory, J. von, Laszczynski, N., Doberdo, I. et al., 2014. 
+Performance of LiNi1/3Mn1/3Co1/3O2 graphite batteries based on aqueous 
+binder.
+[15] Haselrieder, W., Ivanov, S., Christen, D.K., Bockholt, H. et al., 2013. 
+Impact of the Calendering Process on the Interfacial Structure and the 
+Related Electrochemical Performance of Secondary Lithium-Ion Batteries.
+[16] Sangrós, C., Schilde, C., Kwade, A., 2016. Effect of Microstructure on 
+Thermal Conduction within Lithium-Ion Battery Electrodes using Discrete 
+Element Method Simulations.
+[17] Sangrós Giménez, C., Finke, B., Nowak, C., Schilde, C. et al., 2018. 
+Structural and mechanical characterization of lithium-ion battery electrodes 
+via DEM simulations.
+[18] Sangrós Giménez, C., Finke, B., Schilde, C., Froböse, L. et al., 2019. 
+Numerical simulation of the behavior of lithium-ion battery electrodes 
+during the calendaring process via the discrete element method. 
+[19] Sangrós Giménez, C., Schilde, C., Froböse, L., Ivanov, S. et al., 2019. 
+Mechanical, Electrical, and Ionic Behavior of Lithium ‐ Ion Battery 
+Electrodes via Discrete Element Method Simulations.
+[20] Cundall, P.A., Strack, O., 1979. Discrete numerical model for granular 
+assemblies.
+[21] Yan, Z., Wilkinson, S.K., Stitt, E.H., Marigo, M., 2015. Discrete 
+element modelling (DEM) input parameters: understanding their impact on 
+model predictions using statistical analysis.
+[22] Schreiner, D., Klinger, A., Reinhart, G., 2020. Modeling of the 
+Calendering Process for Lithium-Ion Batteries with DEM Simulation.
+[23] Thakur, S.C., Morrissey, J.P., Sun, J., Chen, J.F. et al., 2014. 
+Micromechanical analysis of cohesive granular materials using the discrete 
+element method with an adhesive elasto-plastic contact model.
+[24] Potyondy, D.O., Cundall, P.A., 2004. A bonded-particle model for rock.
+[25] Gulbinska, M.K., 2014. Lithium-ion Battery Materials and Engineering. 
+Springer, London.
+[26] Wang, H., Zhu, L., Xu, B., 2018. Residual Stresses and Nanoindentation 
+Testing of Films and Coatings. Springer, Singapore.
+[27] Hammersley, J.M., Handscomb, D.C., 1964. Monte Carlo Methods. 
+Springer, Dordrecht.
+[28] Siebertz, K., van Bebber, D., Hochkirchen, T., 2017. Statistische 
+Versuchsplanung. Springer, Berlin.
+[29] Cleff, T., 2015. Deskriptive Statistik und Explorative Datenanalyse. 
+Gabler, Wiesbaden.
+[30] Thakur, S.C., Ooi, J.Y., Ahmadian, H., 2016. Scaling of discrete 
+element model parameters for cohesionless and cohesive solid.
+[31] Artusi, R., Verderio, P., Marubini, E., 2002. Bravais-Pearson and 
+Spearman Correlation Coefficients: Meaning, Test of Hypothesis and 
+Confidence Interval.
+[32] Mittag, H.-J., Schüller, K., 2020. Statistik. Springer, Berlin,
+[33] Pietsch, W., 1987. Roll pressing, 2nd edn., London.
+[34] Tran, H.Y., Greco, G., Täubert, C., Wohlfahrt-Mehrens, M. et al., 2012. 
+Influence of electrode preparation on the electrochemical performance of 
+LiNi0.8Co0.15Al0.05O2 composite electrodes for lithium-ion batteries.
+This is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.
+
+[PDF PAGE 7]
+David Schreiner et al. / Procedia CIRP 104 (2021) 91–97 97
+6 David Schreiner, et al. / Procedia CIRP 00 (2021) 000–000
+a decisive role. The other parameters play a subordinate role in 
+the interaction between particle and geometry because the
+Bravais-Pearson and Spearman coefficients are below 0.8 in 
+the investigated range. The Bravais-Pearson and Spearman 
+coefficients not presented in Fig. 4 such as meso-contact 
+energy adhesion Δγ for NMC-Plate and Binder-Plate as well as 
+the tensile exponent Χ and tangential stiffness multiplier ζtm for 
+NMC-Plate and Binder-Plate are zero in the investigated range. 
+Fig. 5. Correlation coefficients for the particle-geometry EEPA-parameters 
+plasticity ratio λp, meso-contact energy adhesion Δγ, constant pull-off force f0, 
+tensile exponent Χ and tangential stiffness multiplier ζtm for NMC-Foil (NF), 
+Binder-Foil (BF), NMC-Plate (NP) and Binder-Plate (BP) interactions split in
+their effects on the loading and unloading area. 
+Despite more possible adjustable parameters, the particle￾geometry interactions for electrode compaction have less
+sensitive parameters than the particle-particle interactions. This 
+can be explained by the occurrence of significantly more 
+particle-particle interactions compared to particle-geometry 
+interactions within the particle bed. As for particle-particle 
+interactions, the plasticity ratio λp in the unloading area is 
+especially relevant for the particle to geometry interactions.
+Under high compaction, the particles near the plate deform 
+plastically and the NMC particles are pressed into the substrate 
+foil. [9,34]
+The sensitivity analysis of the bonding model parameters in 
+the loading and unloading (Fig. 6) shows that the normal 
+stiffness kn for NMC-Binder and NMC-NMC, the tangential 
+stiffness kt for NMC-NMC, and the critical normal stress σmax
+for NMC-NMC are the sensitive parameters in the range shown 
+in Table 4. Since the tangential stiffness kt and the critical shear 
+stress τmax correlate in the bonding model, the critical shear 
+stress τmax should be considered for NMC-NMC as well, 
+although the correlation coefficients are below 0.8.
+The NMC-NMC bonds absorb a large proportion of the total 
+force of the Bonding model. The force absorption of the 
+Binder-NMC and Binder-Binder bonds is comparatively 
+negligible. Therefore, it is necessary to adjust the NMC-NMC 
+parameters of the Bonding model accordingly. Furthermore, 
+the critical stresses are crucial for the force absorption of the 
+Bonding model. Higher values for the critical tangential stress 
+and the critical normal stress lead to a higher force absorption 
+of the Bonding model. The breakage of the bonds is 
+irreversible, which means that the bonds can absorb a force. 
+Once that force is exceeded, the bonds break irreversibly. To 
+further reduce the difference in the loading range, especially 
+the one shown in Fig. 2, the bonds could absorb more energy
+to absorb more force at the beginning of the load range.
+Fig. 6. Correlation coefficients for the bonding parameters normal stiffness kn, 
+tangential stiffness kt, critical normal stress σmax and critical shear stress τmax
+for Binder-Binder (BB), NMC-Binder (NB) and NMC-NMC (NN) split in
+their effects on the loading and unloading area. 
+5. Conclusion
+Enhanced battery technology is important in achieving
+improvements in the respective process steps. This paper
+proposes a framework for parameterization of the modeled 
+electrode using an iterative approach. To determine the 
+sensitivity of the individual parameter, a parameter sweep 
+across the parameter space with a one-factor-at-a-time based 
+approach using the Hammersley sampling method was
+performed in a DoE. The evaluation and identification of the 
+most influential parameters were conducted with both Bravais￾Pearson and Spearman correlation coefficients. For this 
+purpose, the load-displacement curve (Fig. 2) was divided into 
+two parts, the loading, and the unloading, to permit 
+investigation of the influence of particle-particle and particle￾geometry interactions and the Bonding model parameters on 
+the loading and the unloading.
+Through the sensitivity study, the parameters required for 
+the optimization were identified. Thus, instead of the initial 78
+parameters, the following nine ones are required for the 
+optimization: the static friction for Binder-NMC 𝜇𝜇𝜇𝜇𝑠𝑠𝑠𝑠
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵and for
+NMC-NMC 𝜇𝜇𝜇𝜇𝑠𝑠𝑠𝑠
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵, the plasticity ratio for NMC-NMC 𝜆𝜆𝜆𝜆𝑝𝑝𝑝𝑝
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵, for 
+Foil-NMC 𝜆𝜆𝜆𝜆𝑝𝑝𝑝𝑝
+𝐹𝐹𝐹𝐹𝐵𝐵𝐵𝐵 and for Plate-NMC 𝜆𝜆𝜆𝜆𝑝𝑝𝑝𝑝
+𝑃𝑃𝑃𝑃𝐵𝐵𝐵𝐵as well as the Bonding 
+parameters normal and tangential stiffness 𝑘𝑘𝑘𝑘𝑛𝑛𝑛𝑛
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵 and 𝑘𝑘𝑘𝑘𝑡𝑡𝑡𝑡
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵, the 
+critical normal stress 𝜎𝜎𝜎𝜎𝑚𝑚𝑚𝑚𝑐𝑐𝑐𝑐𝑚𝑚𝑚𝑚
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵 and the critical shear stress 𝜏𝜏𝜏𝜏𝑚𝑚𝑚𝑚𝑐𝑐𝑐𝑐𝑚𝑚𝑚𝑚
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵
+for NMC-NMC. Further investigations should deal with the 
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Loading
+λFN
+p ∆γFN f
+FN
+0 ζFN λ tm
+FB
+p λPN λ p
+PB
+p ∆γFB f
+FB
+0 f
+PN
+0 f
+PB
+0 ΧFB ζFB
+tm
+ Pearson-coefficient
+ Spearman-coefficient -
+λFN
+p ∆γFN f
+FN
+0 ζFN λ tm
+FB
+p λPN λ p
+PB
+p ∆γFB f
+FB
+0 f
+PN
+0 f
+PB
+0 ΧFB ζFB
+tm
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Unloading
+-
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Loading
+kBB
+n kNB
+n kNN
+n kBB
+t kNB
+t kNN
+t σBB
+max σBN
+max σNN
+max τBB
+max τBN
+max τNN
+max
+-
+kBB
+n kNB
+n kNN
+n kBB
+t kNB
+t kNN
+t σBB
+max σBN
+max σNN
+max τBB
+max τBN
+max τNN
+max
+-1,0
+-0,8
+-0,6
+-0,4
+-0,2
+0,0
+0,2
+0,4
+0,6
+0,8
+1,0
+Unloading
+-
+Pearson-coefficient
+Spearman-coefficient
+ 
+coupling and interaction of the two contact models EEPA and 
+Bonding to increase the influence of the Bonding model at the 
+beginning of the compaction phase. Subsequently, the 
+interactions between the sensitive parameters should be 
+investigated with a reduced number of parameters. This will 
+generate a possible input for the algorithm-based optimization 
+to calibrate the electrode material model with nanoindentation 
+measurements. First optimizations demonstrated very 
+promising results and reduced the difference between 
+experiment and simulation considerably. The optimization and 
+a comprehensive comparison between process simulation and 
+experimental results will be analyzed in a follow-up article.
+Acknowledgements
+The authors thank the Federal Ministry of Education and 
+Research (Bundesministerium für Bildung und Forschung) for 
+funding our research. The results presented in this article were
+achieved within the scope of the project “MiKal” (grant 
+number 03XP0240C). Many thanks to Moritz Kupec for the 
+various simulations during the generation of the particle bed.
+The authors’ special gratitude for their time and their valuable 
+input goes to David Curry, Callum Bruce, and Stefan Pantaleev 
+from Altair EDEM®. Many thanks to Susanne Vernim for 
+valuable discussion and proof reading of the manuscript.
+References
+[1] Schmuch, R., Wagner, R., Hörpel, G., Placke, T. et al., 2018. Performance 
+and cost of materials for lithium-based rechargeable automotive batteries.
+[2] Kwade, A., Haselrieder, W., Leithoff, R., Modlinger, A. et al., 2018. 
+Current status and challenges for automotive battery production 
+technologies.
+[3] Haselrieder, W., 2016. Kalandrierung zur gezielten Einstellung der 
+Batterieelektroden-Performance, 1st edn.
+[4] Jossen, A., Weydanz, W., 2019. Moderne Akkumulatoren richtig einsetzen, 
+2nd edn. Cuvillier, Göttingen.
+[5] Andre, D., Kim, S.-J., Lamp, P., Lux, S.F. et al., 2015. Future generations 
+of cathode materials: an automotive industry perspective.
+[6] Schmidt, D., Kamlah, M., Knoblauch, V., 2018. Highly densified NCM￾cathodes for high energy Li-ion batteries: Microstructural evolution during 
+densification and its influence on the performance of the electrodes.
+[7] Meyer, C., Bockholt, H., Haselrieder, W., Kwade, A., 2017. 
+Characterization of the calendering process for compaction of electrodes 
+for lithium-ion batteries.
+[8] Billot, N., Günther, T., Schreiner, D., Stahl, R. et al., 2019. Investigation of 
+the Adhesion Strength along the Electrode Manufacturing Process for 
+Improved Lithium-Ion Anodes.
+[9] Schreiner, D., Oguntke, M., Günther, T., Reinhart, G., 2019. Modelling of 
+the Calendering Process of NMC-622 Cathodes in Battery Production 
+Analyzing Machine/Material-Process-Structure Correlations.
+[10] Günther, T., Schreiner, D., Metkar, A., Meyer, C. et al., 2019. 
+Classification of Calendering-Induced Electrode Defects and Their 
+Influence on Subsequent Processes of Lithium-Ion Battery Production.
+[11] Meyer, C., Kosfeld, M., Haselrieder, W., Kwade, A., 2018. Process 
+modeling of the electrode calendering of lithium-ion batteries regarding 
+variation of cathode active materials and mass loadings.
+[12] Schreiner, D., Zünd, T., Günter, F.J., Kraft, L. et al., 2021. Comparative 
+Evaluation of LMR-NCM and NCA Cathode Active Materials in 
+Multilayer Lithium-Ion Pouch Cells: Part I. Production, Electrode 
+Characterization, and Formation. 
+[13] Dreger, H., Haselrieder, W., Kwade, A., 2019. Influence of dispersing 
+by extrusion and calendering on the performance of lithium-ion battery 
+electrodes.
+[14] Loeffler, N., Zamory, J. von, Laszczynski, N., Doberdo, I. et al., 2014. 
+Performance of LiNi1/3Mn1/3Co1/3O2 graphite batteries based on aqueous 
+binder.
+[15] Haselrieder, W., Ivanov, S., Christen, D.K., Bockholt, H. et al., 2013. 
+Impact of the Calendering Process on the Interfacial Structure and the 
+Related Electrochemical Performance of Secondary Lithium-Ion Batteries.
+[16] Sangrós, C., Schilde, C., Kwade, A., 2016. Effect of Microstructure on 
+Thermal Conduction within Lithium-Ion Battery Electrodes using Discrete 
+Element Method Simulations.
+[17] Sangrós Giménez, C., Finke, B., Nowak, C., Schilde, C. et al., 2018. 
+Structural and mechanical characterization of lithium-ion battery electrodes 
+via DEM simulations.
+[18] Sangrós Giménez, C., Finke, B., Schilde, C., Froböse, L. et al., 2019. 
+Numerical simulation of the behavior of lithium-ion battery electrodes 
+during the calendaring process via the discrete element method. 
+[19] Sangrós Giménez, C., Schilde, C., Froböse, L., Ivanov, S. et al., 2019. 
+Mechanical, Electrical, and Ionic Behavior of Lithium ‐ Ion Battery 
+Electrodes via Discrete Element Method Simulations.
+[20] Cundall, P.A., Strack, O., 1979. Discrete numerical model for granular 
+assemblies.
+[21] Yan, Z., Wilkinson, S.K., Stitt, E.H., Marigo, M., 2015. Discrete 
+element modelling (DEM) input parameters: understanding their impact on 
+model predictions using statistical analysis.
+[22] Schreiner, D., Klinger, A., Reinhart, G., 2020. Modeling of the 
+Calendering Process for Lithium-Ion Batteries with DEM Simulation.
+[23] Thakur, S.C., Morrissey, J.P., Sun, J., Chen, J.F. et al., 2014. 
+Micromechanical analysis of cohesive granular materials using the discrete 
+element method with an adhesive elasto-plastic contact model.
+[24] Potyondy, D.O., Cundall, P.A., 2004. A bonded-particle model for rock.
+[25] Gulbinska, M.K., 2014. Lithium-ion Battery Materials and Engineering. 
+Springer, London.
+[26] Wang, H., Zhu, L., Xu, B., 2018. Residual Stresses and Nanoindentation 
+Testing of Films and Coatings. Springer, Singapore.
+[27] Hammersley, J.M., Handscomb, D.C., 1964. Monte Carlo Methods. 
+Springer, Dordrecht.
+[28] Siebertz, K., van Bebber, D., Hochkirchen, T., 2017. Statistische 
+Versuchsplanung. Springer, Berlin.
+[29] Cleff, T., 2015. Deskriptive Statistik und Explorative Datenanalyse. 
+Gabler, Wiesbaden.
+[30] Thakur, S.C., Ooi, J.Y., Ahmadian, H., 2016. Scaling of discrete 
+element model parameters for cohesionless and cohesive solid.
+[31] Artusi, R., Verderio, P., Marubini, E., 2002. Bravais-Pearson and 
+Spearman Correlation Coefficients: Meaning, Test of Hypothesis and 
+Confidence Interval.
+[32] Mittag, H.-J., Schüller, K., 2020. Statistik. Springer, Berlin,
+[33] Pietsch, W., 1987. Roll pressing, 2nd edn., London.
+[34] Tran, H.Y., Greco, G., Täubert, C., Wohlfahrt-Mehrens, M. et al., 2012. 
+Influence of electrode preparation on the electrochemical performance of 
+LiNi0.8Co0.15Al0.05O2 composite electrodes for lithium-ion batteries.
+This is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.

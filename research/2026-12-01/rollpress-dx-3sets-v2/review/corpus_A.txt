@@ -1,0 +1,412 @@
+Rollpress DX: 첫 37편 변수 중심 본문 재검토
+검토일: 2026-12-01
+실제 보유 PDF 74편을 paper_id 순서로 나눈 첫 37편(P001–P038, P029 제외). 비보유 원문은 이 근거 표에 포함하지 않음.
+사용자 최신 설명: 서로 다른 롤 세트 3개를 순서대로 통과. 3개 개별 롤 또는 동일 장비 3회 반복과 구분.
+원문 PDF의 기존 PDFium 페이지 텍스트로 전체 검색 후 초록·실험 방법·변수 관련 결과를 표적 검토. 카드에 옮길 정량값을 새로 확정하지 않았고 도표 전수 시각 검수는 하지 않음.
+
+P001 | Insights into Influencing Electrode Calendering on the Battery Performance
+DOI: 10.1002/aenm.202300973
+재료: 액계 리튬이온 양극·음극 종합 리뷰
+확인 위치: PDF p1, 4, 5, 7
+상태: targeted_excerpt_review
+기록 변수: 설정·실제 조건, 초기 상태, 밀도·기공, 접착·결함, 전기화학 성능
+확인 내용: 압연은 두께만 바꾸는 공정이 아니며 입자·기공·접착·전하 이동·균일성의 변화를 함께 평가해야 한다. 기계 거동과 재료별 반응을 구분하는 기존 연구를 정리한다.
+적용 한계: 리뷰의 종합 관점이다. 개별 인과·최적 조건은 원 실험과 재료를 확인해야 한다. 황화물계 건식 공정 효과의 직접 실증은 아니다.
+3세트 관련성: 다단 기록 범위의 배경 근거이며 3세트 구조의 직접 검증은 아니다.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P002 | Modelling of the Calendering Process of NMC-622 Cathodes in Battery Production Analyzing Machine/Material–Process–Structure Correlations
+DOI: 10.1002/ente.201900840
+재료: 습식 NMC622 양극, 서로 다른 압연기
+확인 위치: PDF p1, 2, 4, 6, 8, 9
+상태: selected_sections_detailed
+기록 변수: 장비·롤, 설정·실제 간격, 좌우 변위·하중, 온도·속도, 초기 두께, 접착
+확인 내용: 동일 재료도 장비 강성·베어링·롤 휨에 따라 변위가 달라졌다. 롤 온도·압연 속도·도포 두께와 접착을 함께 조사했다.
+적용 한계: 3개의 압연기 모델을 비교한 연구이며 3세트 직렬 압연 실험이 아니다. 힘과 폭의 정의를 장비별로 확인해야 한다.
+3세트 관련성: 세트마다 장비·롤 ID, 실제 변위·하중을 구분해 남기는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P003 | Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production
+DOI: 10.1002/batt.202500133
+재료: 상용 양면 NMC622 양극, 연속 압연
+확인 위치: PDF p1, 2, 3, 4
+상태: selected_sections_detailed
+기록 변수: 연결 번호, 길이·폭 위치, 설정·센서 로그, 초기·최종 두께, 결함·접착
+확인 내용: 표식으로 전극 구간을 정의하고 해당 구간의 장비·센서 데이터와 압연 후 두께·기공·집전체 자국·접착 측정을 연결했다.
+적용 한계: 한 전극의 구간별 가압 수준을 바꾼 연구이다. 모든 단계를 동시에 보정한 인과 효과나 독립 3세트 검증을 뜻하지 않는다.
+3세트 관련성: 각 세트의 같은 재료 위치를 시간·이동 거리로 추적하는 기록 구조에 가장 직접적인 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P004 | Design of experiments for optimizing the calendering process in Li-ion battery manufacturing
+DOI: 10.1016/j.jpowsour.2023.233091
+재료: 습식 NMC622 양극, 액계 반전지
+확인 위치: PDF p1, 2, 3, 4, 11
+상태: selected_sections_detailed
+기록 변수: 실험 설계, 롤 온도, 초기 면적당 무게, 기공률, C-rate, 용량 정규화
+확인 내용: 롤 온도·압연 후 기공률·면적당 무게의 조합 실험과 회귀 분석으로 사용 조건에 따른 성능 차이를 다뤘다. 고정 속도·유압 조건과 용량 계산 기준도 명시한다.
+적용 한계: 논문의 기공률은 설계된 목표/측정 결과이다. 실제 압연 전 추천 모델에 미래 측정값을 입력할 근거가 아니다. 논문의 무작위 분할은 다른 제조 묶음·날짜 검증을 대체하지 않는다.
+3세트 관련성: 3세트를 모두 함께 변경하지 말고 조건 조합과 영향을 분리하자는 설계의 배경 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P005 | Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering
+DOI: 10.1002/ente.202101033
+재료: 리튬이온 NMC 계열 양극
+확인 위치: PDF p1, 2, 3, 4
+상태: selected_sections_detailed
+기록 변수: 직접·간접 간격, 센서 위치, 하중, 빠른 두께 회복, 측정 시점, 초기 두께·배합
+확인 내용: 직접 롤 간격 측정으로 장비 변위와 압연 직후 회복을 구분하려 했다. 직접 간격을 하중 중 전극 두께로 보는 가정에도 롤 접촉부 탄성 변형의 한계가 있다고 명시한다.
+적용 한계: 센서 간격은 완벽한 접촉부 두께가 아니다. 빠른 회복과 대기 후 두께 변화는 측정 정의·시간을 구분해야 한다.
+3세트 관련성: 각 세트 사이 중간 두께와 시간 기록의 근거. 독립 3세트의 최적 시간은 제시하지 않는다.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P006 | Towards efficient ramp-up: A material-guided parameterization and process control setup for electrode calendering
+DOI: 10.1016/j.est.2026.121286
+재료: 리튬이온 전극, 재료별 압연 제어
+확인 위치: PDF p1, 2, 3, 4
+상태: targeted_excerpt_review
+기록 변수: 초기 재료 특성, 실시간 두께, 간격·가압, 동특성, 제어 방식, 램프업·폐기
+확인 내용: 재료별 단계 압축 특성화와 실시간 두께를 결합해 사전 설정 및 피드백 제어를 구성했다. 두께 회복과 실제 공정 상태가 제어 설정에 들어간다.
+적용 한계: 해당 장비·재료의 제어 검증이다. 센서 없는 세트의 힘·두께를 직접 관측한 것으로 취급할 수 없다.
+3세트 관련성: 3세트별 제어 채널과 공유 제어 관계를 먼저 등록해야 한다는 전이 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P007 | Preheating of Lithium-Ion Battery Electrodes as Basis for Heated Calendering—A Numerical Approach
+DOI: 10.3390/pr10081667
+재료: NMC622·PVDF 양극 열전달 수치 모델
+확인 위치: PDF p1, 2, 6, 10
+상태: selected_sections_detailed
+기록 변수: 롤·재료 온도, 이동 속도, 접촉 시간, 초기 두께·면적당 무게, 조성
+확인 내용: 열전도 모델에서 전극 구조와 열전달 시간을 함께 고려한다. 빠른 이송에서는 롤과의 접촉 시간만으로 전극 전체가 롤 온도에 도달한다고 보기 어렵다.
+적용 한계: 열전달 수치 모델이며 사용자 설비의 단계 사이 실제 온도를 측정한 연구는 아니다. 황화물계 재료와 열물성도 다르다.
+3세트 관련성: 세트 입구 실제 재료 온도, 이동·대기 시간을 별도 기록하는 근거. 구체 센서 위치·주기는 설계 제안.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P008 | Modelling of lithium-ion battery electrode calendering: A critical review
+DOI: 10.1016/j.est.2025.116702
+재료: 리튬이온 압연 경험식·DEM·FEM·기계학습 리뷰
+확인 위치: PDF p1, 2, 4, 7
+상태: targeted_excerpt_review
+기록 변수: 재료·입자 특성, 미세구조, 기계 물성, 측정·모델 보정, 검증 범위
+확인 내용: 경험식·입자/연속체 모델·데이터 모델의 장단점과 실험 보정 필요성을 비교한다. 공정·구조·성능의 관계를 한 숫자로 대체하기 어렵다는 배경을 제공한다.
+적용 한계: 리뷰이며 개별 실험의 원자료를 새로 제공하지 않는다. 모델마다 가정과 보정 재료가 달라 통합 효과 크기를 뽑을 수 없다.
+3세트 관련성: 세트별 상태 전파 모델의 범위·가정을 명시하는 배경 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P009 | Calendering of Li(Ni0.33Mn0.33Co0.33)O2-Based Cathodes: Analyzing the Link Between Process Parameters and Electrode Properties by Advanced Statistics
+DOI: 10.1002/batt.202000324
+재료: 습식 NMC111 양극, 액계 셀
+확인 위치: PDF p1, 2, 3, 8
+상태: targeted_excerpt_review
+기록 변수: 가압·롤 온도·속도, 기공률, 경도·탄성, 전자 전도, C-rate, 통계 분석
+확인 내용: 가압·온도·속도를 함께 바꾸고 기공·기계 특성·전도·성능을 통계적으로 분석했다. 설명력이 낮은 경우 추가 변수가 필요하며 장비가 달라지면 조건도 달라질 수 있다고 명시한다.
+적용 한계: 해당 재료와 장비의 관계이다. 논문 최적 압력·온도 숫자를 황화물계 3세트에 직접 적용하면 안 된다.
+3세트 관련성: 세트별 조건의 공동 변화·상호작용을 검토해야 한다는 방법론 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P010 | Characterization of the calendering process for compaction of electrodes for lithium-ion batteries
+DOI: 10.1016/j.jmatprotec.2017.05.031
+재료: 흑연 음극과 NCM 양극, 액계 전극
+확인 위치: PDF p1, 3, 7
+상태: targeted_excerpt_review
+기록 변수: 선하중, 폭, 속도, 초기·최종 밀도, 기공 측정 방법
+확인 내용: 연속 압연에서 하중과 속도를 추적하고 밀도·기공 구조를 비교했다. 서로 다른 재료의 밀도가 같거나 달라도 기공 상태는 별도로 보아야 한다.
+적용 한계: 기하학적 기공률과 수은 침투 측정은 보는 기공이 다르다. 모델 계수와 최대 압축값의 전이는 별도 검증 필요.
+3세트 관련성: 세트별 하중·초기 상태를 남기되 최종 밀도 하나로 공정 이력을 대체하지 않게 하는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P011 | Process modeling of the electrode calendering of lithium-ion batteries regarding variation of cathode active materials and mass loadings
+DOI: 10.1016/j.est.2018.05.018
+재료: NCM111/622/811·NCA 계열 양극
+확인 위치: PDF p1, 2, 3, 5
+상태: targeted_excerpt_review
+기록 변수: 재료 입도·형상, 초기 기공, 면적당 무게, 조성, 하중·폭
+확인 내용: 서로 다른 활물질·입도 및 면적당 무게에서 압축 저항을 비교했다. 초기 입자 배열과 크기 분포가 압축 거동의 배경 조건이 된다.
+적용 한계: 습식 액계 전극의 모델이다. 특정 입도 효과 방향·계수는 황화물계 혼합물에 그대로 적용할 수 없다.
+3세트 관련성: 각 세트 입구 상태의 차이를 기록할 이유를 제공한다.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P012 | Heated Calendering of Cathodes for Lithium-Ion Batteries with Varied Carbon Black and Binder Contents
+DOI: 10.1002/ente.201900175
+재료: NMC·PVDF·카본블랙 습식 양극
+확인 위치: PDF p1, 2, 3, 10
+상태: targeted_excerpt_review
+기록 변수: 바인더·도전재 실제 비율, 분산·혼합, 롤 온도, 면적당 무게, 접착
+확인 내용: 첨가제 함량과 분포, 롤 온도, 면적당 무게가 압축·접착의 관계를 함께 바꿨다. 바인더의 온도 반응을 고려해 해석한다.
+적용 한계: 열가소성 PVDF의 결과를 PTFE·황화물계에 같은 방향·크기로 적용하지 않는다. 향후 다른 바인더의 적합성 확인 필요를 논문도 언급한다.
+3세트 관련성: 세트별 온도만 아니라 앞선 배합·분산 이력을 연결해야 하는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P013 | Influence of Cathode Calendering Density on the Cycling Stability of Li-Ion Batteries Using NMC811 Single or Poly Crystalline Particles
+DOI: 10.1149/1945-7111/ad6378
+재료: 단결정·다결정 NMC811 습식 양극
+확인 위치: PDF p1, 2, 3, 6
+상태: targeted_excerpt_review
+기록 변수: 입자 종류, 초기 두께·무게, 압연 후 기공, 방향, 사이클·파손
+확인 내용: 단결정과 다결정 입자를 동일한 기공 목표군으로 비교하고 순·역방향 압연 이력을 명시한다. 같은 밀도 목표에서도 입자 종류와 구조가 성능 해석에 중요하다.
+적용 한계: 액계 NMC811 연구이며 사용자 NCM+SE의 최적 밀도·입자 파손 한계를 정해 주지 않는다.
+3세트 관련성: 세트별 방향과 재료 결정 형태를 기록하는 전이 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P014 | Calendering of Silicon-Containing Electrodes and Their Influence on the Mechanical and Electrochemical Properties
+DOI: 10.3390/batteries8050046
+재료: 흑연 및 Si-탄소 복합 음극, 액계
+확인 위치: PDF p1, 2, 3, 4
+상태: targeted_excerpt_review
+기록 변수: Si 함량, 초기 두께·면적당 무게, 하중, 접착·기계 물성, 셀 성능
+확인 내용: Si 함량이 다른 전극을 비교하면서 면적당 무게를 맞춰 압연·물성·전기화학 영향을 분석했다. 동일 압연 조건의 의미는 원료와 초기 상태에 따라 달라진다.
+적용 한계: Si–Gr+황화물 SE 건식 음극과 다른 재료·바인더·전해질이다. 하중 또는 밀도 권장값은 옮기지 않는다.
+3세트 관련성: 음극을 양극과 별도 제조 묶음으로 분석하고 중간·최종 구조를 남길 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P015 | Dry Electrode Manufacturing in a Calender: The Role of Powder Premixing for Electrode Quality and Electrochemical Performance
+DOI: 10.1021/acsaem.2c03755
+재료: 건식 NMC622·PVDF 양극, 액계 셀
+확인 위치: PDF p1, 2, 3, 6, 11
+상태: selected_sections_detailed
+기록 변수: 혼합 순서·강도, 분말 흐름, 각 롤 속도, 성막·접합 단계, 두께 균일성
+확인 내용: 혼합 강도에 따른 분산과 분말 흐름을 비교했으며 롤 속도 차이·절대 속도가 성막 두께에 연결됐다. 막 만들기와 집전체 접합의 후속 압연 조건은 서로 다르다.
+적용 한계: PVDF 기반의 건식 성막 연구다. PTFE 섬유화·황화물 전해질에 동일 처방으로 확대하지 않는다.
+3세트 관련성: 각 세트의 목적(막 만들기/압축/접합)을 등록하고 속도 차이를 보존하는 직접적인 공정 설계 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P016 | A multi-scale road map for dry electrode technology from microstructural control to large-scale manufacturing
+DOI: 10.1016/j.xcrp.2026.103259
+재료: PTFE 건식 흑연 음극, 액계 LFP 완전지
+확인 위치: PDF p1, 2, 3, 4, 8, 9
+상태: selected_sections_detailed
+기록 변수: 각 롤 속도·속도비, 구간별 간격, 가압·실제 간격 편차, 사전 섬유화, 단계별 구조
+확인 내용: R1–R6의 6롤과 D1–D5의 5개 구간을 갖는 시스템을 조사했다. 초기 성막과 후속 압축을 구분하고 과도한 전단의 구조 손상도 논의한다.
+적용 한계: 6롤=3개 독립 롤 세트가 아니다. 액계 흑연의 특정 온도·속도비·가압 조건을 사용자 3세트에 직접 적용하지 않는다.
+3세트 관련성: 다단에서 구간별 역할·조건·이력을 별도로 남기는 강한 근거. 사용자 구조와 동일한 직접 검증은 아님.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P017 | Impact of Extrusion and Direct Calendering on Dry-Coated Cathodes for Sulfidic All-Solid-State Batteries
+DOI: 10.1002/aenm.202506443
+재료: NCM85·Li6PS5Cl·PTFE 건식 황화물계 전고체 양극
+확인 위치: PDF p1, 2, 3, 10, 11
+상태: selected_sections_detailed
+기록 변수: 혼합·압출 온도·속도·토크, 롤 온도·선하중·속도차, 노출, 파손, 이온전도, 셀 가압
+확인 내용: 상류 압출 및 단일 고전단 압연 조건을 바꾸고 섬유화·입자 파손·이온 이동·성능을 평가했다. 습식 비교군의 바인더 종류와 양이 다른 점 및 기공률 측정 불확실성도 설명한다.
+적용 한계: 사용자 재료계에 가까우나 단일 압연 구간 연구다. 온도를 바꿀 때 압출 속도도 달라졌으므로 모든 차이를 온도 단독 인과로 말하면 안 된다.
+3세트 관련성: 3세트의 열·전단 누적 이력, 상류 상태와 별도 셀 평가 조건을 연결할 우선 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P018 | Strategies for optimizing dry battery electrode performance
+DOI: 10.1016/j.cej.2026.176987
+재료: PTFE 건식 NMC622 양극, 액계 셀
+확인 위치: PDF p1, 2, 7, 8
+상태: selected_sections_detailed
+기록 변수: 집전체 표면 처리, 단계별 가압·롤 속도차, 면적당 무게, 접착·접촉 저항, 바인더
+확인 내용: 집전체 전처리·바인더 함량·비대칭 압연을 조사한다. 후속 단계의 속도 차이를 바꿔 최종 전극 무게와 두께를 조절하며 실험실 자립막과 연속 생산 경로의 차이도 밝힌다.
+적용 한계: 실험실의 여러 차례 압연이 사용자 3개 독립 세트 직렬 운전과 같은 것은 아니다. 액계 결과를 황화물계로 직접 일반화하지 않는다.
+3세트 관련성: 단계 순서와 그 단계의 상대 속도·가압 및 재료가 붙는 롤을 기록해야 하는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P019 | Edge wrinkling in lithium-ion battery electrode calendering: mechanism and process-parameter effects
+DOI: 10.1016/j.jmapro.2026.06.086
+재료: NCMA 양극 압연 FE 모델과 실험 보정
+확인 위치: PDF p1, 2, 4, 10
+상태: targeted_excerpt_review
+기록 변수: 입출구 당기는 힘, 코팅·무도포 폭, 집전체 항복 특성, 주름 위치·크기
+확인 내용: 코팅·집전체 변형 불일치와 당기는 힘의 차이를 고려해 가장자리 주름을 분석한다. 주름 감소만 보고 이송 안정성을 무시하면 안 된다고 설명한다.
+적용 한계: 수치 모델의 변수 범위 및 국부 모형 한계가 있다. 주름이 적다는 이유만으로 연속 공정의 안정성을 보장하지 않는다.
+3세트 관련성: 세트 사이 당기는 힘과 지지/안내 롤·무도포 폭을 조건부로 기록하는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P020 | Temperature evolution during heated calendering process via electromagnetic induction heating of current collector for Li-ion battery electrode
+DOI: 10.1016/j.tsep.2026.104662
+재료: NMC 양극·Al 집전체 가열, 열/입자 모델
+확인 위치: PDF p1, 2, 5, 6
+상태: targeted_excerpt_review
+기록 변수: 가열 방식, 집전체·전극 온도 분포, 코일 조건, 입자 크기, 단계별 두께·기공
+확인 내용: 집전체 유도 가열과 롤 가열의 열전달 경로를 비교하고 폭 방향·두께 방향 온도 차이를 다뤘다. 롤 설정 온도 하나로 재료 열 상태를 설명하지 못할 수 있다.
+적용 한계: 유도 가열 장치를 사용하지 않으면 코일 전류·형상은 기록 필수가 아니다. 3세트 사이 실제 냉각·가열 값은 현장 측정 필요.
+3세트 관련성: 세트 사이 재료 온도·가열 방식·이동 시간을 남기는 보조 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P021 | Binder Modeling Techniques and Applications for Lithium-Ion Batteries: A Review
+DOI: 10.1007/s42493-026-00157-1
+재료: 리튬이온 전극 바인더 DEM 모델 리뷰
+확인 위치: PDF p1, 2, 10, 11
+상태: targeted_excerpt_review
+기록 변수: 바인더 기계 물성, 접촉·마찰, 압축·회복, 모델 보정, 미세구조
+확인 내용: 바인더를 결합 또는 입자로 표현하는 모델의 장단점과 보정 방법을 정리한다. 모델용 미시 변수와 실제 공정 센서값을 구분할 필요가 있다.
+적용 한계: 리뷰의 모형 변수 전부를 일상 생산 수기 기록으로 요구할 근거는 없다. 대표 시편의 연구 측정으로 우선순위를 둔다.
+3세트 관련성: 세트 간 회복·누적 변형 모델의 보정 후보를 제공하나 사용자 설비 직접 검증은 아니다.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P022 | A Comparative Study of Uniaxial Flat-Plate and Roller-Based Calendering in Battery Electrode Manufacturing Using Discrete Element Modelling
+DOI: 10.1002/batt.70302
+재료: 리튬이온 양극 DEM, 평판·롤 압축 비교
+확인 위치: PDF p1, 2, 4, 5
+상태: targeted_excerpt_review
+기록 변수: 가압 방식, 롤 기하, 하중 단위, 입자·접촉 모델, 기공·전도 검증
+확인 내용: 평판과 롤의 정상·전단 응력 경로가 달라 같은 구조 변화에 필요한 가압 수준도 달랐다. 모델을 문헌 실험 데이터와 비교해 보정·검증한다.
+적용 한계: 평판 압력과 롤 선하중을 같은 양으로 비교하지 않는다. 모형 가정·보정 데이터의 범위 밖에 자동 전이할 수 없다.
+3세트 관련성: 3세트 조건과 후공정 평판 가압을 다른 공정 단계·단위로 보존하는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P023 | Assessment of Power-Limiting Processes in LiFePO4-Based Composite Electrodes: Linking Design and Electrochemical Performance
+DOI: 10.1149/1945-7111/ae9b72
+재료: LFP 복합 양극, 액계 반전지
+확인 위치: PDF p1, 2, 4, 6
+상태: targeted_excerpt_review
+기록 변수: 입도·응집, 조성, 면적당 무게·기공, 임피던스, 전류·C-rate
+확인 내용: 입자 구조·조성·무게·기공과 전기화학 제한 요인을 함께 다룬다. 임피던스 성분 해석과 전극 조건을 연결한다.
+적용 한계: LFP 액계 전극의 속도 제한 해석은 NCM+SE와 다르다. 특정 주파수나 최적 기공을 그대로 정하지 않는다.
+3세트 관련성: 최종 품질을 밀도만으로 판단하지 말고 시험 조건·원시 곡선을 연결하는 배경 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P024 | Identification of Cause–Effect Relationships between Process Parameters and the Film Formation in the Semidry Electrode Production for Lithium-Ion Batteries
+DOI: 10.1002/ente.202401759
+재료: 반건식 흑연 음극 성막
+확인 위치: PDF p1, 2, 6, 7
+상태: targeted_excerpt_review
+기록 변수: 용매·고형분, 과립 크기, 롤 간격·속도, 건조, 박리지, 접촉·이온 저항
+확인 내용: 반건식 공정에서 간격·속도·과립 상태가 성막량에 연결됐다. 해당 조건에서는 롤 속도 차이가 불균일과 집전체 찢김을 유발했고 박리지 잔류물도 관찰했다.
+적용 한계: 건식에서 도움이 된 속도 차이가 모든 공정에 유리하지 않음을 보여 준다. 반건식 재료·건조 제한을 사용자 건식 시스템과 구분해야 한다.
+3세트 관련성: 세트의 공정 목적과 캐리어·박리지·분말/막 투입 상태를 기록하는 반례 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P025 | Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries
+DOI: 10.1016/j.est.2025.118172
+재료: NMC82·Li6PS5Cl·PTFE 양극 및 황화물 분리막
+확인 위치: PDF p1, 2, 3, 4, 10
+상태: selected_sections_detailed
+기록 변수: SE 종류·입도, 배합, 섬유화·분쇄, 환경 노점, 롤 속도차·갭, 토크·공급, 성막·접합
+확인 내용: 재료·배합·사전 섬유화와 전단 비율·갭에 따른 성막 가능 영역을 조사했다. 2롤 배치와 3롤 연속 구성을 구분하며 3롤에는 성막과 접합의 두 구간이 있다.
+적용 한계: 3롤은 사용자의 3세트와 다르다. 논문 전단 비율 정의는 단순 속도비와 다르므로 원래 두 롤 속도·공식도 보존해야 한다.
+3세트 관련성: 사용자 황화물계에 가까운 우선 근거. 세트별 역할·속도·힘과 성공/실패·토크 정지를 함께 남긴다.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P026 | Analysis of wrinkles and corrugations in the electrode calendering process
+DOI: 10.1080/10426914.2024.2419136
+재료: 습식 양면 NMC523 양극
+확인 위치: PDF p1, 4, 6, 7
+상태: targeted_excerpt_review
+기록 변수: 입출구 당기는 힘, 코팅·무도포 폭, 압축 정도, 3D 주름·굴곡, 잘라낸 상태
+확인 내용: 압연 조건과 전극 기하를 명시하고 절단 시편의 3D 형상으로 주름·굴곡을 평가했다. 측정 시편 크기·방향·센서 조건도 제시한다.
+적용 한계: 잘라낸 시편의 형상은 연속 이송 중 형상과 동일하지 않을 수 있다. 재료·기하가 다른 사용자 장치의 최적 힘을 정하지 않는다.
+3세트 관련성: 각 세트 뒤 결함 위치와 측정 당시 지지·장력/무장력 상태를 기록하는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P027 | Elimination of electrode corrugations via a two-step calendering process
+DOI: 10.1016/j.ijmecsci.2025.110525
+재료: 리튬이온 양극·집전체, 2단 압연 실험/모델
+확인 위치: PDF p1, 2, 9, 10
+상태: selected_sections_detailed
+기록 변수: 단계 역할·순서, 롤 형상, 집전체 연신, 가압, 입출구 힘, 주름·굴곡
+확인 내용: 집전체 사전 연신과 전극 압축을 분리한 두 압연기를 직렬 배치해 변형 불일치와 굴곡을 줄이는 방법을 검토했다.
+적용 한계: 첫 구간은 특수 형상의 롤로 집전체를 사전 연신한다. 일반적인 세 번 압축과 같지 않으며 논문 개선율을 사용자 설비의 기대값으로 제시하지 않는다.
+3세트 관련성: 독립 압연기 직렬 구성의 관련 근거이지만 세트의 목적·롤 형상이 다름을 표시해야 한다.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P028 | Exploring the influence of calendering and coating line conditions on the microstructure of cathode electrode in lithium-ion batteries: Ultrasonic testing insights
+DOI: 10.1016/j.jpowsour.2025.237111
+재료: 습식 NMC622 양극, 초음파 검사
+확인 위치: PDF p1, 2, 4, 5
+상태: targeted_excerpt_review
+기록 변수: 도포·건조 이력, 면적당 무게, 압연 간격·속도, 초음파 원신호, 샘플 위치
+확인 내용: 도포와 압연 조건, 전후 물리량을 초음파 신호와 연결한다. 시험 시편 표식과 전후 비교를 통해 검사 신호의 변화를 해석한다.
+적용 한계: 초음파 신호는 두께·구조·접촉 조건의 복합 반응이며 보정 없이 품질의 직접 정답으로 취급하지 않는다. 논문 명목 갭에 받침 두께가 포함될 수 있어 정의 확인 필요.
+3세트 관련성: 각 세트 전후 동일 위치 측정과 센서 설정·원신호 보존의 보조 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P030 | Impact of binder content on particle fracture and microstructure of solvent-free electrodes for Li-ion batteries
+DOI: 10.1039/d5ta01950h
+재료: PTFE·NMC622 건식 양극, 액계 셀
+확인 위치: PDF p1, 2, 3, 4, 8
+상태: selected_sections_detailed
+기록 변수: 바인더 함량·분포, 혼합·예열, 가압, 입자 파손, 기계·전자·이온 특성
+확인 내용: 바인더 함량에 따라 섬유화·응집·기계 응답·입자 파손 및 성능이 함께 달라졌다. 최종 두께와 밀도만으로 건식 구조를 대표하기 어렵다.
+적용 한계: 특정 PTFE/NMC622 배합 연구다. 바인더를 줄이면 언제나 좋다는 보편 규칙으로 만들면 안 된다. PDF 텍스트의 μm가 mm로 보이는 부분은 수치 전용 금지.
+3세트 관련성: 구간별 압축/전단과 상류 섬유화 상태를 연결해 구조 손상 여부를 확인할 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P031 | Low porosity NMC622 and NMC811 electrodes made by severe calendering
+DOI: 10.1016/j.est.2024.114559
+재료: 습식 NMC622 단결정·NMC811 다결정, 액계 셀
+확인 위치: PDF p1, 2, 3, 6
+상태: targeted_excerpt_review
+기록 변수: 입자 종류, 높은 압축, 기공·파손, 전자·이온 저항, 반전지·완전지 성능
+확인 내용: 강한 압연으로 입자 파손이 있어도 해당 조건의 저기공 전극은 높은 기공 전극보다 성능이 좋을 수 있다고 보고한다.
+적용 한계: 파손=항상 성능 저하 또는 저기공=항상 나쁨이라는 단순 규칙의 반례다. 이 결과도 황화물계에 보편 적용하지 않는다.
+3세트 관련성: 3세트 조건의 성공 기준을 밀도·결함·성능의 다중 지표로 두는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P032 | 10 mAh cm−2 Cathode by Roll-to-Roll Process for Low Cost and High Energy Density Li-Ion Batteries
+DOI: 10.1002/aenm.202303455
+재료: PTFE 건식 NCA 양극, 액계 셀
+확인 위치: PDF p1, 4, 7, 10
+상태: selected_sections_detailed
+기록 변수: 섬유화 온도, 도전재, 1·2차 가압 분배, 입자 파손, 단면별 구조, 이온 저항
+확인 내용: 첫 압연의 가압 조건과 두 번째 압연을 구분해 입자 재배열·균일성·파손을 비교했다. 두꺼운 전극은 깊이에 따른 반응 차이도 평가한다.
+적용 한계: 세부 실험법은 별도 보충자료로 안내돼 있어 본 PDF만으로 모든 운전값을 검증하지 못했다. 두 단계 연구는 사용자 3세트 최적 가압 분배를 정해 주지 않는다.
+3세트 관련성: 최종 두께가 같아도 단계별 가압 경로와 구조가 다를 수 있다는 강한 관련 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P033 | Construction and verification of simulation model for multi-roll rolling of dry electrode composite powder
+DOI: 10.1016/j.est.2024.113106
+재료: SiO·PTFE 건식 음극, 다롤 모델/실험
+확인 위치: PDF p1, 2, 3, 4, 5, 6, 7
+상태: selected_sections_detailed
+기록 변수: 초기 기공, 롤별 침입량·갭, 속도·온도, 입자·바인더 물성, 거칠기·저항
+확인 내용: 초기 기공과 롤별 압축 조건으로 입자 재배열·파손·바인더 거동을 모델링하고 표면 거칠기·저항 분포를 검증 지표로 사용했다.
+적용 한계: SiO/PTFE는 Si–Gr+SE와 다르다. 완전 혼합 가정·저항과 기공의 대리 관계를 직접 측정으로 혼동하지 않는다. 일부 문장·수치 표현은 추가 원문 그림 검토 필요.
+3세트 관련성: 세트별 간격/변형과 중간 구조 기록의 관련 근거, 세트 수 자체의 실증은 아님.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P034 | Development of a feasible and scalable manufacturing method for PTFE-based solvent-free lithium-ion battery electrodes
+DOI: 10.1016/j.cej.2024.151957
+재료: PTFE 건식 단결정 NCM811 양극
+확인 위치: PDF p1, 2, 5, 8, 9
+상태: selected_sections_detailed
+기록 변수: 공정 단계·중간물, 바인더 등급·함량, 혼합·반죽·분쇄, 토크, 성막·접합, 전도
+확인 내용: 과립 형성·성막·압축·접합을 구분하고 PTFE 종류와 함량에 따른 중간물 상태를 조사했다. 반죽 토크와 구조·성능의 관계도 다룬다.
+적용 한계: 황화물 SE 없는 액계 전극이다. 특정 등급이나 최적 배합을 그대로 채택할 근거는 아니다.
+3세트 관련성: 각 세트 입구 물질 상태와 단계 목적을 따로 등록하고 중간물 번호를 연결하는 강한 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P035 | Dry Manufacturing of Lithium-ion Battery Cathodes by Direct Powder Compaction in a Two-roll Calender
+DOI: 10.5445/ir/1000170189
+재료: 건식 NMC622·여러 바인더, 박사학위 논문
+확인 위치: PDF p1, 7, 9, 62, 63, 65, 73
+상태: selected_sections_detailed
+기록 변수: 분말 준비, 절대·상대 롤 속도, 초기 갭, 가압·온도, 성막·접합, 균일성·셀 평가
+확인 내용: 직접 분말 성막의 속도 차이·가압·온도·혼합을 체계적으로 조사하고 후속 접합 압연을 별도 조건으로 기술한다.
+적용 한계: 141페이지 전체 정독이 아니라 변수 관련 요약·방법·결과 구간 검토다. 일부 표지/빈/도판 페이지 추출 경고가 있고 표의 단위는 시각 확인 후 사용해야 한다. P015와 연구가 겹치므로 독립 반복 근거로 중복 계산하지 않는다.
+3세트 관련성: 각 세트 목적·조건·분말 배치와 후속 접합을 연결하는 근거.
+추출 주의: 추출 엔진 경고 페이지 2,4,16,18,19,20,140; 변수 근거 페이지는 별도 표기. 빈 페이지/도판 여부도 가능.
+
+P036 | Analysis of longitudinal wrinkle formation during calendering of NMC811 cathodes under variation of different process parameters
+DOI: 10.1007/s11740-023-01258-8
+재료: 습식 양면 NMC811 양극
+확인 위치: PDF p1, 2, 3, 5
+상태: targeted_excerpt_review
+기록 변수: 밀도·온도, 당기는 힘, 무도포 폭, 안내 롤, 주름 형상, 연신
+확인 내용: 밀도·온도·당기는 힘을 바꾸며 길이 방향 주름과 변형을 분석했다. 안내 롤의 접촉과 당기는 힘도 결함 발생에 관여한다.
+적용 한계: 선택된 조건 범위의 결과이며 변형 분석 데이터 수가 적다는 제한을 명시한다. 주름 최적값을 다른 장치로 옮기지 않는다.
+3세트 관련성: 세트 사이 안내 롤·지지 형상·당기는 힘을 기록하는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P037 | Concepts for the Reduction of Longitudinal Wrinkles During Calendering of Battery Electrodes
+DOI: 10.1016/j.procir.2024.10.114
+재료: NMC811 양극, 주름 저감 부가 장치
+확인 위치: PDF p1, 4, 6
+상태: targeted_excerpt_review
+기록 변수: 안내·보조 롤, 각도·위치, 장력, 롤 온도, 주름 발생·형상
+확인 내용: 압연 이후 지지·보조 롤과 접촉 배치를 바꾸어 길이 방향 주름을 줄이는 개념을 실험했다.
+적용 한계: 장치와 전극 폭·무도포부가 정해진 검증이다. 모든 3세트 설비에 같은 보조 롤이 필요하다는 뜻은 아니다.
+3세트 관련성: 압연 롤만 아니라 세트 사이 재료 경로·보조 롤 설정의 버전을 보존하는 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.
+
+P038 | Investigation of calendaring parameters on the microstructure of graphite anodes within lithium-ion batteries: Insights from ultrasonic testing
+DOI: 10.1016/j.jpowsour.2024.235063
+재료: CMC/SBR 습식 흑연 음극, 초음파 검사
+확인 위치: PDF p1, 2, 3, 4, 5
+상태: targeted_excerpt_review
+기록 변수: 초기·최종 두께·무게, 간격·속도, 초음파 원신호, 프로브 위치·조건, 시편 연결
+확인 내용: 두께가 다른 전극의 압연 전후 초음파 반응을 비교하고 같은 규격·표식 위치에서 무게·두께와 파형을 연결한다.
+적용 한계: 초음파 특징 변화는 곧바로 전기화학 성능 또는 기공의 직접 측정이 아니다. 사용자 건식·황화물계에서 별도 보정 필요.
+3세트 관련성: 세트별 동일 위치 측정, 원시 파형과 센서 조건 보존의 방법 근거.
+추출 주의: 추출 엔진의 OCR 경고는 없으나 표 열·수식·기호·마이크로 단위는 시각 대조 전 숫자 재사용 금지.

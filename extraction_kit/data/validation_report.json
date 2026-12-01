@@ -1,0 +1,99 @@
+{
+  "errors": [],
+  "paper_count": 137,
+  "field_count": 162,
+  "source_pdf_count": 40,
+  "observation_count": 512,
+  "complete_papers": 0,
+  "negative_tests": 6,
+  "pdf_hashes_checked": 40,
+  "limitations": [
+    "Integrity checks do not establish scientific correctness.",
+    "Pilot records are partial; numeric transcription/full review remain unfinished.",
+    "P053 has machine OCR pending visual verification; 97 papers lack local PDFs."
+  ],
+  "schema_errors": [],
+  "summary": {
+    "papers": 137,
+    "fields": 162,
+    "local_pdfs": 40,
+    "pdf_pages": 685,
+    "new_pdfs": 6,
+    "remaining_pdfs": 97,
+    "remote_pdf_papers": 3,
+    "extraction_papers": 15,
+    "source_evidence": 500,
+    "search_index_candidates": 12,
+    "observations_total": 512,
+    "new_observations": 458,
+    "applications": 96,
+    "complete_papers": 0,
+    "ocr_pages": 16,
+    "new_literature": 63,
+    "literature_updated_on": "2026-12-01"
+  },
+  "expansion": {
+    "date": "2026-12-01",
+    "previous_papers": 74,
+    "added_papers": 63,
+    "total_papers": 137,
+    "local_pdfs": 40,
+    "download_needed": 97,
+    "new_categories": {
+      "AX·데이터·최적화": 12,
+      "건식·전고체": 18,
+      "공정·장비": 5,
+      "모델링·제어": 13,
+      "소재·구조·성능": 15
+    },
+    "new_relationships": {
+      "직접": 49,
+      "인접": 14
+    },
+    "new_oa_status": {
+      "closed": 20,
+      "gold": 6,
+      "hybrid": 23,
+      "diamond": 5,
+      "bronze": 5,
+      "green": 4
+    },
+    "new_types": {
+      "연구논문": 50,
+      "학술대회 논문": 7,
+      "데이터 논문": 2,
+      "리뷰": 2,
+      "학술대회 논문집 챕터": 2
+    },
+    "duplicates_removed": [],
+    "observations_unchanged": 512,
+    "new_pdf_downloads": 0
+  },
+  "browser_qa": {
+    "new": 63,
+    "manual": 97,
+    "catalog": 137,
+    "javascriptErrors": []
+  },
+  "extraction_browser_qa": {
+    "passed": true,
+    "counts": {
+      "all": 137,
+      "pdf": 40,
+      "missing": 97,
+      "pilot": 15,
+      "ocr": 1
+    },
+    "fields": 162,
+    "evidence": 512,
+    "fulltext": "21쪽 일치 · 최대 80개 표시",
+    "localLinks": 314,
+    "javascriptErrors": []
+  },
+  "workbook": {
+    "sheets": 6,
+    "cell_errors": [],
+    "zip_integrity": true
+  },
+  "old_ids_and_records_preserved": true
+}

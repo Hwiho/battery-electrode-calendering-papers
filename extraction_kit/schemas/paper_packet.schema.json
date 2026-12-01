@@ -1,0 +1,1155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rollpress-extraction-packet-1.0",
+  "title": "Rollpress literature extraction packet",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "paper_id",
+    "review_status",
+    "sources",
+    "material_systems",
+    "conditions",
+    "observations",
+    "applications",
+    "field_review",
+    "review_scope"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "paper_id": {
+      "type": "string",
+      "pattern": "^P[0-9]{3}$"
+    },
+    "review_status": {
+      "enum": [
+        "not_started",
+        "pilot_partial",
+        "in_progress",
+        "complete_main_text",
+        "complete_with_supplement",
+        "needs_source"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "material_systems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "material_id",
+          "description"
+        ],
+        "properties": {
+          "material_id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "composition_basis": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "parent_lot": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "condition_id",
+          "material_id",
+          "stage",
+          "description"
+        ],
+        "properties": {
+          "condition_id": {
+            "type": "string"
+          },
+          "material_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "stage": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "parent_condition_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "post_processing": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "replicate_hierarchy": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "observation_id",
+          "paper_id",
+          "field_id",
+          "status",
+          "evidence_kind",
+          "claim_ko",
+          "source",
+          "condition_id",
+          "value_original",
+          "value_number",
+          "unit_original",
+          "review_status",
+          "value_kind",
+          "comparison_operator",
+          "approximate"
+        ],
+        "properties": {
+          "observation_id": {
+            "type": "string"
+          },
+          "paper_id": {
+            "type": "string",
+            "pattern": "^P[0-9]{3}$"
+          },
+          "field_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "reported",
+              "not_reported",
+              "not_applicable",
+              "not_reviewed",
+              "source_unavailable",
+              "unreadable",
+              "ambiguous"
+            ]
+          },
+          "evidence_kind": {
+            "enum": [
+              "reported_value",
+              "reported_relation",
+              "method",
+              "author_interpretation",
+              "review_citation",
+              "derived_by_us"
+            ]
+          },
+          "claim_ko": {
+            "type": "string"
+          },
+          "source": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "pdf_page",
+              "section",
+              "figure_table",
+              "extraction_method",
+              "visual_check"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "pdf_page": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1
+              },
+              "printed_page": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "section": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "figure_table": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "extraction_method": {
+                "enum": [
+                  "body_text",
+                  "table_read",
+                  "figure_digitized",
+                  "ocr",
+                  "equation_transcribed",
+                  "web_text"
+                ]
+              },
+              "visual_check": {
+                "enum": [
+                  "not_needed_body_text",
+                  "pending",
+                  "verified"
+                ]
+              }
+            }
+          },
+          "material_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "condition_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "process_stage": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "value_original": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "value_number": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "value_lower": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "value_upper": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "unit_original": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "value_normalized": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "unit_normalized": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "conversion_formula": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "normalization_basis": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "uncertainty_type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "SD",
+              "SE",
+              "CI",
+              "range",
+              "instrument",
+              "not_reported",
+              null
+            ]
+          },
+          "uncertainty_value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "n_value": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "n_kind": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "independent_batch",
+              "specimen",
+              "cell",
+              "technical_measurement",
+              "ambiguous",
+              null
+            ]
+          },
+          "control_or_comparator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "available_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "before_recommendation",
+              "during_process",
+              "after_process",
+              "after_cell_test",
+              null
+            ]
+          },
+          "review_status": {
+            "enum": [
+              "extracted_unreviewed",
+              "pilot_checked",
+              "verified",
+              "needs_check"
+            ]
+          },
+          "review_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "value_kind": {
+            "enum": [
+              "exact",
+              "approximate",
+              "range",
+              "censored",
+              "categorical",
+              "unreviewed"
+            ]
+          },
+          "comparison_operator": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "=",
+              "<",
+              "<=",
+              ">",
+              ">=",
+              null
+            ]
+          },
+          "approximate": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "lower_inclusive": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "upper_inclusive": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "confidence_level": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0,
+            "maximum": 1
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "review_status": {
+                  "const": "verified"
+                }
+              },
+              "required": [
+                "review_status"
+              ]
+            },
+            "then": {
+              "properties": {
+                "source": {
+                  "properties": {
+                    "visual_check": {
+                      "not": {
+                        "const": "pending"
+                      }
+                    }
+                  }
+                },
+                "value_kind": {
+                  "not": {
+                    "const": "unreviewed"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "application_id",
+          "paper_id",
+          "evidence_ids",
+          "proposal_ko",
+          "transfer_limit",
+          "local_validation",
+          "adoption_status"
+        ],
+        "properties": {
+          "application_id": {
+            "type": "string"
+          },
+          "paper_id": {
+            "type": "string"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ax_lanes": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "AX-1",
+                "AX-2",
+                "AX-3",
+                "AX-4",
+                "AX-5"
+              ]
+            }
+          },
+          "gates": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "G0",
+                "G1",
+                "G2",
+                "G3",
+                "G4",
+                "G5",
+                "G7"
+              ]
+            }
+          },
+          "roadmap_reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "proposal_ko": {
+            "type": "string"
+          },
+          "transfer_limit": {
+            "type": "string"
+          },
+          "local_validation": {
+            "type": "string"
+          },
+          "adoption_status": {
+            "enum": [
+              "proposal_only",
+              "needs_local_validation",
+              "adopted",
+              "rejected"
+            ]
+          }
+        }
+      }
+    },
+    "field_review": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "field_id",
+          "status",
+          "note"
+        ],
+        "properties": {
+          "field_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "not_reviewed",
+              "partial",
+              "reviewed",
+              "not_reported",
+              "not_applicable",
+              "source_unavailable"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "review_scope": {
+      "type": "object",
+      "required": [
+        "main_text",
+        "tables",
+        "figures",
+        "supplement",
+        "numeric_values_checked"
+      ],
+      "properties": {
+        "main_text": {
+          "type": "boolean"
+        },
+        "tables": {
+          "type": "boolean"
+        },
+        "figures": {
+          "type": "boolean"
+        },
+        "supplement": {
+          "type": "boolean"
+        },
+        "numeric_values_checked": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "observation": {
+      "type": "object",
+      "required": [
+        "observation_id",
+        "paper_id",
+        "field_id",
+        "status",
+        "evidence_kind",
+        "claim_ko",
+        "source",
+        "condition_id",
+        "value_original",
+        "value_number",
+        "unit_original",
+        "review_status",
+        "value_kind",
+        "comparison_operator",
+        "approximate"
+      ],
+      "properties": {
+        "observation_id": {
+          "type": "string"
+        },
+        "paper_id": {
+          "type": "string",
+          "pattern": "^P[0-9]{3}$"
+        },
+        "field_id": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "reported",
+            "not_reported",
+            "not_applicable",
+            "not_reviewed",
+            "source_unavailable",
+            "unreadable",
+            "ambiguous"
+          ]
+        },
+        "evidence_kind": {
+          "enum": [
+            "reported_value",
+            "reported_relation",
+            "method",
+            "author_interpretation",
+            "review_citation",
+            "derived_by_us"
+          ]
+        },
+        "claim_ko": {
+          "type": "string"
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "source_id",
+            "pdf_page",
+            "section",
+            "figure_table",
+            "extraction_method",
+            "visual_check"
+          ],
+          "properties": {
+            "source_id": {
+              "type": "string"
+            },
+            "pdf_page": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            },
+            "printed_page": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "section": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "figure_table": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "extraction_method": {
+              "enum": [
+                "body_text",
+                "table_read",
+                "figure_digitized",
+                "ocr",
+                "equation_transcribed",
+                "web_text"
+              ]
+            },
+            "visual_check": {
+              "enum": [
+                "not_needed_body_text",
+                "pending",
+                "verified"
+              ]
+            }
+          }
+        },
+        "material_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "condition_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "process_stage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value_original": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value_number": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "value_lower": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "value_upper": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit_original": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value_normalized": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit_normalized": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conversion_formula": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "normalization_basis": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "uncertainty_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "SD",
+            "SE",
+            "CI",
+            "range",
+            "instrument",
+            "not_reported",
+            null
+          ]
+        },
+        "uncertainty_value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "n_value": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "n_kind": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "independent_batch",
+            "specimen",
+            "cell",
+            "technical_measurement",
+            "ambiguous",
+            null
+          ]
+        },
+        "control_or_comparator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "available_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "before_recommendation",
+            "during_process",
+            "after_process",
+            "after_cell_test",
+            null
+          ]
+        },
+        "review_status": {
+          "enum": [
+            "extracted_unreviewed",
+            "pilot_checked",
+            "verified",
+            "needs_check"
+          ]
+        },
+        "review_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value_kind": {
+          "enum": [
+            "exact",
+            "approximate",
+            "range",
+            "censored",
+            "categorical",
+            "unreviewed"
+          ]
+        },
+        "comparison_operator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "=",
+            "<",
+            "<=",
+            ">",
+            ">=",
+            null
+          ]
+        },
+        "approximate": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "lower_inclusive": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "upper_inclusive": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "confidence_level": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "review_status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "review_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "visual_check": {
+                    "not": {
+                      "const": "pending"
+                    }
+                  }
+                }
+              },
+              "value_kind": {
+                "not": {
+                  "const": "unreviewed"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "application": {
+      "type": "object",
+      "required": [
+        "application_id",
+        "paper_id",
+        "evidence_ids",
+        "proposal_ko",
+        "transfer_limit",
+        "local_validation",
+        "adoption_status"
+      ],
+      "properties": {
+        "application_id": {
+          "type": "string"
+        },
+        "paper_id": {
+          "type": "string"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ax_lanes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "AX-1",
+              "AX-2",
+              "AX-3",
+              "AX-4",
+              "AX-5"
+            ]
+          }
+        },
+        "gates": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "G0",
+              "G1",
+              "G2",
+              "G3",
+              "G4",
+              "G5",
+              "G7"
+            ]
+          }
+        },
+        "roadmap_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "proposal_ko": {
+          "type": "string"
+        },
+        "transfer_limit": {
+          "type": "string"
+        },
+        "local_validation": {
+          "type": "string"
+        },
+        "adoption_status": {
+          "enum": [
+            "proposal_only",
+            "needs_local_validation",
+            "adopted",
+            "rejected"
+          ]
+        }
+      }
+    },
+    "condition": {
+      "type": "object",
+      "required": [
+        "condition_id",
+        "material_id",
+        "stage",
+        "description"
+      ],
+      "properties": {
+        "condition_id": {
+          "type": "string"
+        },
+        "material_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "stage": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "parent_condition_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "post_processing": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "replicate_hierarchy": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "review_status": {
+            "enum": [
+              "complete_main_text",
+              "complete_with_supplement"
+            ]
+          }
+        },
+        "required": [
+          "review_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sources": {
+            "minItems": 1
+          },
+          "observations": {
+            "minItems": 1
+          },
+          "review_scope": {
+            "properties": {
+              "main_text": {
+                "const": true
+              },
+              "tables": {
+                "const": true
+              },
+              "figures": {
+                "const": true
+              },
+              "numeric_values_checked": {
+                "const": true
+              }
+            }
+          },
+          "field_review": {
+            "items": {
+              "properties": {
+                "status": {
+                  "enum": [
+                    "reviewed",
+                    "not_reported",
+                    "not_applicable"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "review_status": {
+            "const": "complete_with_supplement"
+          }
+        },
+        "required": [
+          "review_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "review_scope": {
+            "properties": {
+              "supplement": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "action": "Added only files absent from fresh clone; all preexisting repository files preserved after comparison. Original ZIP remains unchanged.",
+  "new_files": 319,
+  "preserved_files": [
+    "catalog.json",
+    "DOWNLOAD_NEEDED.html",
+    "download_status.json",
+    "NEW_PAPERS.html",
+    "papers.ris",
+    "START_HERE.html"
+  ],
+  "navigation_issues": [],
+  "handoff_ris_note": "Handoff papers.ris uses old file:///D paths. The cloned repository RIS was preserved; its L1 paths are relative."
+}

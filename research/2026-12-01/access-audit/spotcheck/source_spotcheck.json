@@ -1,0 +1,105 @@
+{
+  "audit_date": "2026-12-01",
+  "scope": "Bounded source spot check: 2 papers, 3 rendered PDF pages, 4 selected observations. No full-paper or full-corpus semantic verification.",
+  "environment": "Actual PDFs accessed on local Windows host D:. This spot check does not establish hosted cloud access or PC-independent availability.",
+  "handoff_read_first": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\CLOUD_HANDOFF.txt",
+  "methods": [
+    "Read handoff, paper records, selected observations and corresponding saved corpus pages.",
+    "Rendered P053 PDF page 4 and P060 PDF pages 3 and 6 with pypdfium2 at scale 2.4 (1429x2021).",
+    "Visually inspected the complete selected rendered pages via image display.",
+    "Compared pypdf extraction against visible pages and stored corpus, without modifying source records."
+  ],
+  "visual_display_note": "view_image returned Windows sandbox error 1385; approved shell file read and direct image emission were used to inspect the same rendered JPEGs. Full-resolution PNGs retained.",
+  "verified": [
+    {
+      "paper_id": "P053",
+      "observation_id": "P053-R008",
+      "pdf_page": 4,
+      "printed_page": "4 of 16",
+      "location": "Section 2 Experimental Section; Table 1",
+      "result": "limited_claim_supported",
+      "finding_ko": "코팅 로딩 2수준, 롤온도 3수준, 목표 공극률 3수준의 18조건 설계가 본문 및 Table 1과 일치한다.",
+      "limits": "This confirms the stated design only; it does not establish 18 independent manufacturing batches."
+    },
+    {
+      "paper_id": "P053",
+      "observation_id": "P053-R010",
+      "pdf_page": 4,
+      "printed_page": "4 of 16",
+      "location": "Table 1: Target porosity [%]",
+      "result": "limited_claim_supported",
+      "finding_ko": "목표 공극률 39.4, 33.8, 28.2%가 Table 1에 표시되어 저장 관측과 일치한다.",
+      "limits": "These are target set levels, not measured porosity results."
+    },
+    {
+      "paper_id": "P060",
+      "observation_id": "P060-D009",
+      "pdf_page": 6,
+      "printed_page": "96",
+      "location": "Section 5 Conclusion, lower-right column",
+      "result": "limited_claim_supported",
+      "finding_ko": "초기 모델 매개변수 78개 중 후속 최적화를 위한 9개를 선별했다는 서술이 확인된다.",
+      "limits": "The nine refer to DEM contact/bond model parameters, not nine rollpress operating controls or independently validated production predictors."
+    },
+    {
+      "paper_id": "P060",
+      "observation_id": "P060-D013",
+      "pdf_page": 3,
+      "printed_page": "93",
+      "location": "Page footer",
+      "result": "notice_presence_supported",
+      "finding_ko": "2023년 3월 재공급본이며 원본 출판 템플릿 오류를 수정했고 논문 내용은 영향을 받지 않았다는 발행본 고지가 실제로 보인다.",
+      "limits": "Verified the presence and wording of the publisher notice, not an independent comparison between original and corrected editions."
+    }
+  ],
+  "extraction_findings": [
+    {
+      "paper_id": "P053",
+      "pdf_page": 4,
+      "pypdf_text_characters": 0,
+      "stored_ocr_characters": 6116,
+      "stored_engine": "RapidOCR 1.4.4 / ONNX Runtime",
+      "result": "visually_readable_but_native_text_absent_on_selected_page",
+      "finding_ko": "원문 페이지는 화면에서 읽을 수 있다. 저장 OCR에는 표의 실험번호와 온도·공극률 값이 이어붙고 두 단 본문이 섞여 있어 표 행·열을 OCR 순서만으로 복원하면 안 된다.",
+      "example": "Saved OCR includes experiment-number sequence '1234' and target-porosity sequence '39.433.828.239.4'; rendered Table 1 shows separate columns.",
+      "scope": "Selected page only; not an OCR accuracy rate for the paper."
+    },
+    {
+      "paper_id": "P060",
+      "pdf_page": 3,
+      "pypdf_text_characters": 11760,
+      "result": "text_layer_contains_nonvisible_template_material",
+      "finding_ko": "PDF 3쪽 추출문과 저장 corpus 모두 실제 화면 머리말 뒤에 구 'Procedia CIRP 00 (2021) 000–000' 머리말과 화면에 없는 Table 1 등 본문을 포함한다. 화면의 실제 본문은 (Vi) was determined...에서 시작한다.",
+      "scope": "Confirmed inconsistency between extraction and rendered page. Exact hidden-layer PDF implementation and all-page extent not exhaustively analyzed."
+    }
+  ],
+  "uncertain_or_not_reviewed": [
+    "All unselected observations, numeric values, figures, equations, tables, supplements, and full-paper conclusions remain outside this spot check.",
+    "P053 experiment matrix carries a legacy visual_check='verified' flag; this audit confirms only the selected design/target claims, not every matrix cell or every attached constant.",
+    "P060 raw extracted text must not be treated as a reliable page-level evidence source without a visible-page check or a deduplicated/cleaned extraction that preserves provenance.",
+    "The P060 assertion that article content was unaffected is publisher-reported; edition-to-edition equivalence was not independently checked.",
+    "No original Rollpress AX roadmap document was examined by this subtask; AX mappings remain proposals pending the user's actual roadmap and process constraints."
+  ],
+  "recommendations": [
+    "Retain original observations and add a separate review record with observation_id, verified PDF page, location, image path, date and scope.",
+    "For P053 tables, visually transcribe column associations and keep target settings separate from measured outcomes.",
+    "For P060, retain raw extraction, create a separately versioned cleaned view, and validate page boundaries against rendered pages before evidence search or training-data preparation.",
+    "Do not increase the full-paper-completed count based on this limited spot check."
+  ],
+  "source_paths": {
+    "papers": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\extraction_kit\\data\\papers.json",
+    "observations": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\extraction_kit\\data\\observations.json",
+    "P053_pdf": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\repository\\pdfs\\2022_The_Impact_of_Calendering_Process_Variables_on_the_Impedance_and_Capacity_Fade_of_Lit_ente_202200893.pdf",
+    "P060_pdf": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\repository\\pdfs\\P060_10.1016_j.procir.2021.11.016.pdf",
+    "P053_corpus": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\extraction_kit\\corpus\\P053_pages.json",
+    "P060_corpus": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\extraction_kit\\corpus\\P060_pages.json",
+    "P053_experiment_matrix": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\work\\handoff\\extraction_kit\\data\\P053_experiment_matrix.json"
+  },
+  "images": [
+    "P053_pdfpage_004.png",
+    "P060_pdfpage_003.png",
+    "P060_pdfpage_006.png"
+  ],
+  "full_paper_semantic_verification_completed": 0,
+  "source_files_modified": false
+}

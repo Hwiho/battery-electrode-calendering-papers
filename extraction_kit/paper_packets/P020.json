@@ -1,0 +1,1931 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P020",
+  "bibliography": {
+    "title": "Temperature evolution during heated calendering process via electromagnetic induction heating of current collector for Li-ion battery electrode",
+    "doi": "10.1016/j.tsep.2026.104662",
+    "year": 2026,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P020-PDF",
+      "paper_id": "P020",
+      "kind": "pdf",
+      "file": "../pdfs/P020_10.1016_j.tsep.2026.104662.pdf",
+      "sha256": "6519ca00dc7308f2f9920322fc7f9a8325559c2a993693a8fe43323909f2a852",
+      "page_count": 12,
+      "version": "사용자 제공 출판사 PDF",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2451904926001885"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P020-M001",
+      "description": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P020-C001",
+      "material_id": "P020-M001",
+      "stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P020-D001",
+      "paper_id": "P020",
+      "field_id": "current_collector",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "유도가열 Al 포일은 폭900 mm·두께20 μm였다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "900 mm;20 μm",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D001",
+        "paper_id": "P020",
+        "field_id": "current_collector",
+        "claim_ko": "유도가열 Al 포일은 폭900 mm·두께20 μm였다.",
+        "pdf_page": 3,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "900 mm;20 μm",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D002",
+      "paper_id": "P020",
+      "field_id": "line_speed",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "코일 치수900×440 mm, 포일과 거리10 mm, 이송속도6 m/min 조건을 사용했다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "900×440 mm;10 mm;6 m/min",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D002",
+        "paper_id": "P020",
+        "field_id": "line_speed",
+        "claim_ko": "코일 치수900×440 mm, 포일과 거리10 mm, 이송속도6 m/min 조건을 사용했다.",
+        "pdf_page": 3,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "900×440 mm;10 mm;6 m/min",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D003",
+      "paper_id": "P020",
+      "field_id": "thermal_state",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "전원 정격21.5 kW·출력전류500~1500 A이며 IR 카메라와 표면 열전대로 온도를 측정했다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "21.5 kW;500–1500 A;IR+thermocouples",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D003",
+        "paper_id": "P020",
+        "field_id": "thermal_state",
+        "claim_ko": "전원 정격21.5 kW·출력전류500~1500 A이며 IR 카메라와 표면 열전대로 온도를 측정했다.",
+        "pdf_page": 3,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "21.5 kW;500–1500 A;IR+thermocouples",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D004",
+      "paper_id": "P020",
+      "field_id": "model_family",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "DEM은 EEPA 접촉법칙을 사용하며 바인더는 독립 입자로 표현하지 않고 접착력에 반영했다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "EEPA;implicit binder adhesion",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D004",
+        "paper_id": "P020",
+        "field_id": "model_family",
+        "claim_ko": "DEM은 EEPA 접촉법칙을 사용하며 바인더는 독립 입자로 표현하지 않고 접착력에 반영했다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "EEPA;implicit binder adhesion",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D005",
+      "paper_id": "P020",
+      "field_id": "initial_thickness",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "DEM의 코팅 목표두께는 압연 전75 μm,압연 후65 μm로 설정했다. 실험166→119 μm와 별도 조건이다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "DEM75→65 μm;experiment166→119 μm",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "um",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D005",
+        "paper_id": "P020",
+        "field_id": "initial_thickness",
+        "claim_ko": "DEM의 코팅 목표두께는 압연 전75 μm,압연 후65 μm로 설정했다. 실험166→119 μm와 별도 조건이다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "DEM75→65 μm;experiment166→119 μm",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "um",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D006",
+      "paper_id": "P020",
+      "field_id": "roll_temperature",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "PVDF 열손상을 피하려는 모델의 열원 온도는140°C이며 반대쪽27°C 경계조건과 구별한다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "heat source140°C;opposite side27°C",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "degC",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D006",
+        "paper_id": "P020",
+        "field_id": "roll_temperature",
+        "claim_ko": "PVDF 열손상을 피하려는 모델의 열원 온도는140°C이며 반대쪽27°C 경계조건과 구별한다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "heat source140°C;opposite side27°C",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "degC",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D007",
+      "paper_id": "P020",
+      "field_id": "thermal_state",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "전류·주파수가 높으면 출구온도뿐 아니라 중앙-가장자리 온도차도 커졌다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "higher current/frequency increase transverse gradients",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D007",
+        "paper_id": "P020",
+        "field_id": "thermal_state",
+        "claim_ko": "전류·주파수가 높으면 출구온도뿐 아니라 중앙-가장자리 온도차도 커졌다.",
+        "pdf_page": 5,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "higher current/frequency increase transverse gradients",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D008",
+      "paper_id": "P020",
+      "field_id": "thermal_state",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "500 A·1000 Hz에서120° 굽힘 코일은 중앙-가장자리 온도차를5°C 이내로 제한했다. 이는 두께 균일도 직접 측정값이 아니다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "TypeIII120°;500 A;1000 Hz;ΔT within5°C",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D008",
+        "paper_id": "P020",
+        "field_id": "thermal_state",
+        "claim_ko": "500 A·1000 Hz에서120° 굽힘 코일은 중앙-가장자리 온도차를5°C 이내로 제한했다. 이는 두께 균일도 직접 측정값이 아니다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "TypeIII120°;500 A;1000 Hz;ΔT within5°C",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D009",
+      "paper_id": "P020",
+      "field_id": "post_press",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "별도 열압축 실험은22/80/140°C에서5분 예열 후 수행했다. 이5분을 롤 접촉시간으로 사용하면 안 된다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "22/80/140°C;5 min preheat",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D009",
+        "paper_id": "P020",
+        "field_id": "post_press",
+        "claim_ko": "별도 열압축 실험은22/80/140°C에서5분 예열 후 수행했다. 이5분을 롤 접촉시간으로 사용하면 안 된다.",
+        "pdf_page": 7,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "22/80/140°C;5 min preheat",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D010",
+      "paper_id": "P020",
+      "field_id": "density_result",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "같은 압력에서 고온일수록 더 얇고 조밀해지는 결과가 나왔다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "higher temperature→lower thickness at equal pressure",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D010",
+        "paper_id": "P020",
+        "field_id": "density_result",
+        "claim_ko": "같은 압력에서 고온일수록 더 얇고 조밀해지는 결과가 나왔다.",
+        "pdf_page": 7,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "higher temperature→lower thickness at equal pressure",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D011",
+      "paper_id": "P020",
+      "field_id": "electronic_transport",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "같은 두께에서 고온일수록 입자·집전체 접촉이 좋아져 저항이 낮아졌다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "lower resistance at equal thickness",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D011",
+        "paper_id": "P020",
+        "field_id": "electronic_transport",
+        "claim_ko": "같은 두께에서 고온일수록 입자·집전체 접촉이 좋아져 저항이 낮아졌다.",
+        "pdf_page": 7,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "lower resistance at equal thickness",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D012",
+      "paper_id": "P020",
+      "field_id": "thermal_transport",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "140°C 열원이어도 계산된 코팅 최종 평균온도는 포일가열82.23°C,롤가열84.5°C로 달랐다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "82.23°C foil heating;84.5°C roll heating",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "degC",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D012",
+        "paper_id": "P020",
+        "field_id": "thermal_transport",
+        "claim_ko": "140°C 열원이어도 계산된 코팅 최종 평균온도는 포일가열82.23°C,롤가열84.5°C로 달랐다.",
+        "pdf_page": 8,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "82.23°C foil heating;84.5°C roll heating",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "degC",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D013",
+      "paper_id": "P020",
+      "field_id": "particle_size",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "큰 입자는 포일과 열접촉저항이 낮아도 내부 접촉망이 희박해 코팅 전체 가열은 더 느렸다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "large particles:lower interface resistance but slower bulk heating",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D013",
+        "paper_id": "P020",
+        "field_id": "particle_size",
+        "claim_ko": "큰 입자는 포일과 열접촉저항이 낮아도 내부 접촉망이 희박해 코팅 전체 가열은 더 느렸다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "large particles:lower interface resistance but slower bulk heating",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P020-D014",
+      "paper_id": "P020",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "구형 NMC에 대한 모델이며 흑연과 상세 CBD에는 비구형 표현이 필요하다고 명시한다.",
+      "source": {
+        "source_id": "P020-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P020-M001",
+      "condition_id": "P020-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "sphericalNMC;graphite/CBD need nonspherical treatment",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P020-D014",
+        "paper_id": "P020",
+        "field_id": "model_domain",
+        "claim_ko": "구형 NMC에 대한 모델이며 흑연과 상세 CBD에는 비구형 표현이 필요하다고 명시한다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.tsep.2026.104662",
+        "source_kind": "local_pdf",
+        "condition_description": "Al 유도가열 실험·전자기/열 모델·EEPA DEM·22/80/140°C 열압축",
+        "material_system": "NMC/CB/PVDF 습식 양극·알루미늄 집전체",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "sphericalNMC;graphite/CBD need nonspherical treatment",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P020-AS001",
+      "paper_id": "P020",
+      "evidence_ids": [
+        "P020-D001",
+        "P020-D002",
+        "P020-D003",
+        "P020-D004",
+        "P020-D005",
+        "P020-D006",
+        "P020-D007",
+        "P020-D008",
+        "P020-D009",
+        "P020-D010",
+        "P020-D011",
+        "P020-D012",
+        "P020-D013",
+        "P020-D014"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4"
+      ],
+      "gates": [
+        "G1",
+        "G3"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "상하 롤 설정·실측온도,입구 웹온도,출구 웹온도를 구분해 기록한다.",
+      "transfer_limit": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "local_validation": "열평형 전후와 속도변경 구간에서 온도·실측갭·두께 동기 측정",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P020-AS002",
+      "paper_id": "P020",
+      "evidence_ids": [
+        "P020-D001",
+        "P020-D002",
+        "P020-D003",
+        "P020-D004",
+        "P020-D005",
+        "P020-D006",
+        "P020-D007",
+        "P020-D008",
+        "P020-D009",
+        "P020-D010",
+        "P020-D011",
+        "P020-D012",
+        "P020-D013",
+        "P020-D014"
+      ],
+      "ax_lanes": [
+        "AX-3",
+        "AX-4"
+      ],
+      "gates": [
+        "G3",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "온도 확장은 자체 SE·바인더 열안정성과 저항 결과로 제한한다.",
+      "transfer_limit": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+      "local_validation": "온도 블록별 무노출 저항·접착·셀 검증",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "line_speed",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "본문 방법·결과·결론 중심; 전 페이지 텍스트 추출, 개별 그림 수치화 및 보충자료 미완료",
+      "observations_added": 14,
+      "pages_with_observations": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        11
+      ]
+    }
+  ]
+}

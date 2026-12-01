@@ -1,0 +1,899 @@
+[PDF PAGE 1]
+Journal of Power Sources 580 (2023) 233367
+Available online 6 July 2023
+0378-7753/© 2023 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+Impact of the manufacturing process on graphite blend electrodes with 
+silicon nanoparticles for lithium-ion batteries 
+Diana Zapata Dominguez a,b
+, Brinti Mondal a,b
+, Miran Gaberscek e
+, Mathieu Morcrette a,b,c
+, 
+Alejandro A. Franco a,b,c,d,* 
+a Laboratoire de R´eactivite et Chimie des Solides (LRCS), UMR CNRS 7314, Universit´e de Picardie Jules Verne, Hub de l’Energie, 15, rue Baudelocque, 80039, Amiens 
+Cedex, France b R´eseau sur le Stockage Electrochimique de l’Energie (RS2E), FR CNRS 3459, Hub de L’Energie, 15, rue Baudelocque, 80039, Amiens Cedex, France c ALISTORE-European Research Institute, FR CNRS 3104, Hub de l’Energie, 15, rue Baudelocque, 80039, Amiens Cedex, France d Institut Universitaire de France, 103 Boulevard Saint Michel, 75005, Paris, France e Department of Materials Chemistry, National Institute of Chemistry, Hajdrihova 19, 1000, Ljubljana, Slovenia 
+HIGHLIGHTS GRAPHICAL ABSTRACT 
+• The parameter relation for fabricating 
+silicon/graphite blend anodes was 
+studied. 
+• The quantity of graphite influences the 
+rheology, coating adhesion, and 
+cyclability. 
+• A calendering threshold is essential for 
+the output electrode properties. 
+ARTICLE INFO 
+Keywords: 
+Li-ion batteries 
+Silicon nanoparticles 
+Graphite 
+Slurry 
+Negative electrodes 
+Calendering 
+ABSTRACT 
+Correlating the input/output parameters of the manufacturing process aims to understand the link between the 
+different steps of the Lithium-Ion Battery (LiB) electrode-making process. Fostering the interrelation of the 
+properties in silicon/graphite blends for fabricating negative electrodes benefits the comprehension, quantifi￾cation, and prediction of LiB output properties. Here, we report the impact of the manufacturing parameters 
+during mixing, coating, and calendering on the properties of silicon/graphite blend negative electrodes. The 
+mixing process was evaluated depending on the graphite content, where the viscosity increases with its per￾centage. Moreover, the slurry rheology directly impacts the electrode stability when the coating is done by using 
+broader comma gaps. The calendering step evidences a porosity threshold necessary for adequate ionic resis￾tance, tortuosity factor, and cycling life. Strong calendering increased the current collector adhesion, ionic 
+resistance, tortuosity factor, and high cycling instability. On the other hand, better cyclabilities are obtained at 
+moderate calendered electrodes, exhibiting the lowest ionic resistances and tortuosity factors. 
+1. Introduction 
+The utilization of lithium-ion batteries (LiBs) has increased over the 
+last three decades, being today the best choice for energy storage due to 
+their cyclability, larger capacity, and high power. Numerous challenges 
+must be tackled given the increasing use of electric vehicle applications, 
+* Corresponding author. Laboratoire de R´eactivite et Chimie des Solides (LRCS), UMR CNRS 7314, Universit´e de Picardie Jules Verne, Hub de l’Energie, 15, rue 
+Baudelocque, 80039, Amiens Cedex, France. 
+E-mail address: alejandro.franco@u-picardie.fr (A.A. Franco). 
+Contents lists available at ScienceDirect 
+Journal of Power Sources 
+journal homepage: www.elsevier.com/locate/jpowsour 
+https://doi.org/10.1016/j.jpowsour.2023.233367 
+Received 28 April 2023; Received in revised form 10 June 2023; Accepted 25 June 2023 
+
+[PDF PAGE 2]
+Journal of Power Sources 580 (2023) 233367
+2
+such as achieving higher energy density and power densities. [1–3] 
+Active materials that accommodate further Li-ions could improve the 
+LiB energy density. Silicon is a promising active material due to its 
+almost ten times higher theoretical capacity (3576 mAh/g, corre￾sponding with the formation of Li15Si4) than commercial graphite (372 
+mAh/g). Nevertheless, silicon undergoes a significant volume change 
+upon cycling, provoking electric connectivity loss from the current 
+collector, increased strain, and reduced cycle life. Improving silicon 
+cycling issues has become crucial for advanced electric vehicles LiBs. [4, 
+5] Several strategies can improve silicon cycling problematics, such as 
+carbon-coated nanostructured electrodes, which have demonstrated a 
+better-cycled life and improved pulverization by avoiding direct contact 
+with the electrolyte and forming a well-behaved solid electrolyte 
+interphase (SEI). [6–9] Furthermore, mixing silicon with graphite to 
+develop composites has improved aging behavior and capacity retention 
+by creating a conductive matrix that sustains silicon volume expansion. 
+[10–12] 
+A growing interest in improving LiBs cycle life is also linked to 
+optimizing the battery manufacturing process. This process includes 
+multiple steps, such as the slurry preparation and the coating, solvent 
+drying, electrode calendering, and cell assembly. Studying the effect of 
+fabrication steps aims to improve energy density, cycling rate, and sta￾bility. Today, much of the silicon added in advanced batteries for elec￾tric vehicles is combined with graphite (Gr). In particular, Si is added in 
+low contents (<10 wt%) to boost the negative electrode capacity while 
+buffering silicon volume expansion and benefiting from the well￾behaved graphite cycling. [3] Another graphite function is to improve 
+the electrode conductivity since silicon nanoparticles are distributed in 
+the cavities between graphite flakes, providing a conductive matrix. 
+[13] 
+The influence of the fabrication parameters in the slurry and its 
+rheology properties on electrode production has led to a better under￾standing of binder effects in silicon-graphite blends. For instance, elec￾trode slurries that utilize polyacrylic acid (PAA) as a binder lead to good 
+dispersion but the poorest cycling compared with lithium polyacrylic 
+acid (LiPAA). [14] Comparably, Karkar et al. demonstrated the effect of 
+binder content for carboxymethyl cellulose (CMC) and PAA in Si-carbon 
+nanoplatelets in viscosity. It appeared that CMC blends led to higher 
+viscosity than PAA. They attributed this to higher CMC molecular mass 
+(700 K vs. 450 K for PAA) because of the more rigid CMC polymeric 
+backbone and poorer charge density that unbalanced the attractive 
+interparticle force. [15] Nevertheless, studies on the effect of rheology 
+properties in interdependent manufacturing steps where fabrication 
+parameters are varied systematically are still necessary. 
+Regarding calendering and porosity investigation, Jeschull et al. 
+have focused on the graphite particle size impact on the capacity 
+retention and coulombic efficiency of graphite-silicon blends, leading to 
+improved electrochemical efficiency when using smaller graphite par￾ticles. [11] Karkar et al. demonstrated that calendering decreases the 
+cycle stability in Si/Carbon nanoplatelets/CMC electrodes due to the 
+break of particle-binder bridges, decreasing the electrode’s mechanical 
+strength. [16] Other calendering studies suggest that porous structures 
+collapse under high pressure. [17] 
+Since silicon has recently been added to advanced batteries, few 
+studies have addressed the correlation between different manufacturing 
+parameters on the output electrode and battery cycling properties. We 
+aim to study the co-interaction between different manufacturing pa￾rameters during mixing, coating, and calendering in the resulting slurry 
+rheology, electrode microstructure, current collector adhesion, imped￾ance, and electrochemical cyclability of silicon nanoparticles and 
+graphite blends (Si/Gr). Our paper examines the correlation of the 
+graphite content on the slurry rheology, the comma gap effect on the 
+electrode microstructure, and the calendering percentage on the ionic 
+resistance and cycling stability. These results are intended to be used to 
+validate the manufacturing process physics-based and machine-learning 
+models developed in our ARTISTIC project, providing guidelines for 
+electrode manufacturing. [18–21] 
+2. Experimental Section 
+The electrodes were prepared with silicon nanoparticles (Si Nps). We 
+employed C-NERGYTM super C45 carbon black (CB) supplied by 
+IMERYS. Na-CMC (molecular weight ~250 K and degree of substitution 
+~ 0.7) was used as a binder and purchased from Sigma-Aldrich. All the 
+slurry components (8, 11, 15 wt% Si Nps, 83, 80, and 76 wt% graphite, 
+2 wt% CB, and 7 wt% Na-CMC) were premixed with a Turbula® mixer. 
+Afterward, water was added until a 26 wt% solid content (SC) was 
+reached. SC is the ratio between the solid components and the solvent. 
+The mixture was performed in a Dispermat CV3-PLUS high-shear mixer 
+for 2 h 30 min a water-bath cooled recipient at 25 ◦C and 3000 rpm. The 
+viscosity curves were acquired by applying a shear rate ramp (0.17–700 
+Hz) immediately after the slurry preparation by using a rheometer 
+(Kinexus lab+, Netzsh) at a constant height between the down and 
+upper plate (1 mm). In the frequency sweep, the tests were carried out 
+between 0.1 and 31 Hz, while the deformation amplitude was kept 
+constant at 0.25 Pa. This value corresponds to the median of LVE-region 
+obtained. All rheological measurements were performed at 25 ◦C. 
+The slurry was coated over a 16 μm copper current collector using a 
+comma-coater prototype-grade machine (PDL250, People & Technol￾ogy, Korea), fixing the gap at 100, 200, and 300 μm and the coating 
+speed at 0.3 m/min. The electrodes were dried in a built-in two-part 
+oven at 60 and 65 ◦C, corresponding with previously optimized tem￾peratures for aqueous slurries in our pilot line. The calculated shear rates 
+were calculated according to the following Equation (1): 
+Applied Shear rate = coating line speed
+comma gap
+(1) 
+Porosities were calculated according to the following Equation (2): 
+ε = 1 − mel (
+XSi/ρSi + XGr/ρGr + XCB/
+ρCB + XNa− CMC/ρNa− CMC)
+Vel
+(2) 
+where X and ρ are the mass fractions in the electrode and densities of the 
+three solid components Si/Gr/CB/Na-CMC and mel and Vel correspond to 
+the electrode mass and volume, respectively. The electrode mass loading 
+and thickness were measured in different areas on the electrode film. 
+The porosity for the calendered electrodes was calculated using Equa￾tion (2) for ten different electrodes cut from the electrode. The proper￾ties of the electrodes are presented in Table 1, showing the resulting 
+electrode properties when coating using 0.3 m/min line speed. The shear 
+rates and porosities were calculated using Equations (1) and (2). 
+The electrodes were calendered with a prototype-grade lap press 
+calendar (BPN250, People & Technology, Korea). The latter consists of a 
+two-roll compactor of 25 cm in diameter. The gap between the rolls was 
+set to reach 10%, 20%, and 30% of compression. The calendering was 
+performed at constant line speed (0.54 m/min) and 60 ◦C. The porosity 
+for the calendered electrodes was calculated using Equation (2) for ten 
+different electrodes cut from the electrode. 
+The SEM images were acquired with a SEM-FEG Zeiss crossbeam 
+Neon40 using a voltage of 5 kV. The electrodes were polished through 
+ionic cryo-polishing under a high vacuum to obtain a smoother surface 
+for 5 h. Leica EM TIC 3X Ion Beam Slope was used with three broad 
+convergent beams of Ar+ on a static tungsten carbide mask. 
+Table 1 
+Main characteristics of the dried electrodes when using a comma gap of 100, 
+200, and 300 μm: compositions, porosity, thickness, and mass loading. 
+Comma gap [μm] 100 200 300 
+Calculated shear rate [Hz] 50 25 16 
+Porosity [%] 62 ± 2 59 ± 3 57 ± 2 
+Thickness [μm] 54 ± 1 82 ± 2 101 ± 3 
+Mass loading [mg/cm2
+] 2.9 ± 0.5 5.3 ± 0.4 7.3 ± 0.5 
+D. Zapata Dominguez et al. 
+
+[PDF PAGE 3]
+Journal of Power Sources 580 (2023) 233367
+3
+The peel strength between the coating and the copper foil was 
+measured by using a tensile test machine (LIYI 1065). A double-faced 
+adhesive tape (3 M, 35 mm width) was adhered by pressing it on a 
+stainless plate, and then the electrode strip was fixed (2 mm width). The 
+electrode was peeled off at an angle of 90◦ and 50 mm/min speed. The 
+force and the displacement were recorded. 
+Electrochemical Impedance Electrochemistry (EIS) tests in symmet￾ric cells were performed in 2035 coin cells assembled in a dry room 
+(H2O < 15 ppm). The coin cells (both on the positive and negative side) 
+were assembled using Celgard 2500 as separator (thickness = 25 μm, 
+porosity = 55%), Si/Gr blends (diameter = 13 mm, see mass loading in 
+Table S2). The electrolyte was a 10 mM TBAClO4 solution prepared in a 
+1:1 wt% mixture of ethylene carbonate: dimethyl carbonate (volume =
+100 μL). The EIS tests were performed with an MTZ-35 impedance 
+analyzer (BioLogic, Seyssinet-Pariset, France) in 10− 1 – 107 Hz with a 
+potential perturbation of 5 mV for five different symmetric cells per 
+calendering condition. An example of the obtained fit parameters is 
+shown in Table S1. All measurements were carried out at 25 ± 1 ◦C. The 
+electrolyte conductivity and geometric area were 3.12 ×10− 4 S/cm at 
+25 ◦C. and 1.33 ×10− 3 cm2
+, respectively. From the determined ionic 
+resistance values Rion, the ionic conductivity σ, the geometric area A, the 
+electrode porosity ε, and thickness d, we calculate the trough-plane 
+tortuosity factor from the following Equation (3): [22,23] 
+τ = RionσAε
+2d (3) 
+Rion and tortuosity were found for the five different symmetric cells 
+per condition, and their average and other properties of the electrodes 
+are completely presented in Table S2. 
+Electrochemical characterization was performed in 2032 coin cells in 
+a half-cell configuration with a Li counter/reference electrode. A 1 M 
+LiPF6 solution in ethylene carbonate: dimethyl carbonate (1:1 wt%) +
+10% FEC was used as the electrolyte. The half-cells were assembled in a 
+glovebox (Braun) with H2O and O2 content lower than 0.1 ppm. The 
+galvanostatic charge/discharge experiments were carried out using a 
+BCS-810 series battery cycler (BioLogic, Seyssinet-Pariset, France) in the 
+1.5–0.01 V voltage range. The half-cells were cycled three times at C/10, 
+with a floating current at the end of lithiation corresponding to C/50. 
+The following cycles were performed C/5 with a floating current at C/ 
+20 at the end of lithiation. 
+3. Results and discussion 
+Electrodes containing silicon nanoparticles (Nps) and graphite were 
+prepared for rheological, morphology, and electrochemical investiga￾tion to study the effect of silicon on the electrode properties particularly. 
+3.1. Slurry rheology dependency with Si content and particle shape 
+The rheological study of the slurry gives an insight into the slurry’s 
+stability and processability when coating. When measuring its viscosity 
+vs. the applied shear rate, an ideal slurry must have a shear-thinning 
+behavior. High viscosities are preferable at lower shear rates for pre￾venting sedimentation. While for coating processability, lower viscos￾ities are desirable since the shear rates for the electrode coating process 
+range from 1 to 102 Hz. [24] The rheology behavior highly depends on 
+the stirrer and slurry preparation methodology. 
+We compared the impact of silicon content on the rheological 
+properties of slurries containing blends of 8 wt% silicon Nps and 83 wt% 
+graphite (8% Si/83% Gr), 11 wt% silicon Nps and 80 wt% graphite (11% 
+Si/80% Gr), and 15 wt% silicon Nps and 76 wt% graphite (15% Si/76% 
+Gr). The carbon black C45, binder Na-CMC, and solid content (SC) were 
+kept constant at 7 wt%, 2 wt%, and 26 wt%, respectively. We also 
+prepared a pure graphite formulation containing 91 wt% graphite to 
+compare the viscosity. The binder was not pre-dissolved in water, as is 
+usually done when preparing anode electrodes. This was done 
+intentionally to keep constant the solid content when comparing 
+different formulations since SC can highly impact the rheology behavior. 
+Fig. 1a shows the shear viscosity vs. shear rate for the slurry for￾mulations containing 8% Si/83% Gr, 11% Si/80% Gr, and 15% Si/76% 
+Gr, compared to 91 wt% Gr. The slurries generally present shear thin￾ning behavior, and their viscosities depend on the graphite content. 
+At lower shear rates, the viscosity decreases when decreasing 
+graphite content from 91 to 76 wt%. The slurry 91 wt% Gr with SC 26 wt 
+% is at least 50 times more viscous than the slurry containing 8% Si/83% 
+Gr. In comparison, the viscosity at high shear rates varies slightly be￾tween slurries with different Si/Gr content. Adding water in the 91 wt% 
+Gr formulation was necessary to reach a solid content of 21 wt% to 
+decrease the viscosity for appropriate coating processability. These solid 
+contents were chosen to coat the electrodes properly. The resulting high 
+viscosity at such low solid contents could come from the specific slurry 
+preparation. 
+The difference in viscosity for the blends with silicon and graphite 
+compared with pure graphite can be explained by considering that an 
+irregular particle surface or shape like the one found in graphite presents 
+higher viscosity because of more contact points (see Fig. S1a), thus 
+additional inter-particle friction [25] (see scheme in Fig. 1c). Graphite 
+inter-particle friction points seem to dominate the viscosity behavior, 
+explaining the higher viscosity at lower shear rates when graphite 
+content increases (see scheme in Fig. 1d). In contrast, when increasing 
+silicon content as Si particles (mostly spherical) present sizes ranging 
+from 70 to 90 nm (see Fig. S1b), lower shear rates influence them to a 
+lower degree than the irregular-platelet-shaped graphite. As silicon 
+nanoparticles are very small, the viscosity may be dominated by a more 
+arbitrary fluctuation [26]. At higher shear rates, the viscosity curves 
+have mostly similar values, most probably resulting from graphite 
+orientation along with the rheometer plates, as illustrated in the scheme 
+in Fig. 1d. 
+Furthermore, one can notice the effect of Si Nps content on the vis￾cosity by comparing the overall change along the shear rate. The vis￾cosity variations along the shear rate for silicon-containing slurries 
+change more smoothly than the viscosity for 91 wt% Gr. This result 
+shows that silicon withstands the applied shear rate, probably due to its 
+smaller size and more random motion. [26] Even though these viscosity 
+variations depending on silicon or graphite content could be interpreted 
+as counter-intuition because silicon has a bigger specific surface area 
+than graphite (BET surface = 33 and 4.7 m2 g− 1
+, respectively), giving 
+higher viscosity for formulations with higher Si content. The effect that 
+seems to dominate in the viscosity tendency is the graphite particle 
+shape, provoking an increase in the viscosity, especially at lower shear 
+rates. In addition, our viscosity variation results coherently change 
+depending on the graphite content. For instance, the overall viscosity for 
+pure graphite (91 wt% graphite) is higher than for the 15% Si/76% Gr, 
+and the viscosity for intermediate graphite content formulation 
+sequentially and coherently changes depending on the Gr content. We 
+found reproducible results since each formulation slurry was repeated at 
+least five times, giving a standard deviation as high as 1%. 
+The viscoelastic response dependency in the slurry rheology is not 
+often used for characterizing cathodes or anode slurries for LiBs. [27,28] 
+The frequency sweeps give information on the storage (G′) and loss (G") 
+modulus, also known as elastic and viscous modulus, respectively, 
+which is a measure of the amount of energy that is absorbed in the slurry 
+or dissipated by heat. [24,29] 
+The viscoelastic behavior variation vs. frequency of the slurry may 
+indicate the coating and slurry stability. Furthermore, the tendency of G′ 
+and G" seems to depend on aqueous and organic-based slurry greatly. A 
+mildly elastic behavior (G’ ≳ G") in the coating frequency window seems 
+to extend the operational use of slurries when using PVdF organic-based 
+systems, which appears to be ruled by the reduction of the absorption of 
+CB to NMC particles. [29–31] On the other hand, water-based 
+CMC-containing slurries show mostly a viscous behavior (G" > G′), 
+suggesting that CMC dominates the rheology water-CMC-based Gr 
+D. Zapata Dominguez et al. 
+
+[PDF PAGE 4]
+Journal of Power Sources 580 (2023) 233367
+4
+anodes. [31,32] 
+Fig. 1b shows the frequency sweep by maintaining the strain con￾stant as the applied frequency increases for the slurries with a solid 
+content of 26 wt% and different graphite content. All the slurries present 
+a visco-elastic liquid behavior, where G′ has lower values than G" at 
+lower frequencies, but the former dominates at higher frequencies. 
+For the pure graphite, after 0.88 Hz, the viscous-like tendency (G" >
+G′) changes to an elastic response (G’ > G"). Generally, when adding Si 
+Nps, G′ and G" are lower than the pure graphite. Additionally, the change 
+to an elastic response happens at higher frequencies when increasing the 
+silicon content from 17, 26, and 31 Hz for 8/83, 11/90, and 15/76 wt% 
+Si/Gr, respectively. These results could indicate that the slurry has a 
+viscous-like behavior at rest (lower frequencies) that will change to an 
+elastic-like behavior at higher frequencies. When increasing Si content, 
+this elastic behavior will be shifted to higher frequencies, yet the most 
+dominant behavior over the entire frequency range will be viscous-like. 
+Typically, there are two types of G′ and G" viscoelastic tendencies 
+over frequency for anode CMC slurry behavior. CMC slurries with G" >
+G′ probably signify that the graphite particle adsorption forms an 
+entangled polymer network. [31] After increasing the frequency, one 
+can also observe G’ > G" behavior after adding an agent that promotes 
+agglomeration, such as SBR. This latter tendency appears to characterize 
+a bimodal polymer distribution where large solid agglomerates domi￾nate after increasing the frequency. [31] Considering this to understand 
+our results, Si-containing slurries probably tend to be ruled by the CMC 
+effect (G" > G′) along the frequency since smaller particles seem to act 
+against the applied frequency. [26] On the other hand, pure Gr possibly 
+will tend to form large agglomerates (G’ > G") from 0.88 Hz. 
+Differences in the Gr content formulation influence the slurry 
+rheology behavior, as shown by us and other studies. [33] For instance, 
+Andersson et al. have reported that depending on the dominant Gr or Si 
+weight percentage material, the slurry viscoelastic behavior was close to 
+pure silicon or graphite when adding bulk silicon to graphite. For 
+instance, slurries with higher graphite content also present a viscous-like 
+behavior in all frequencies, like pure graphite. With graphite contents 
+between 60 wt% and 80 wt%, the viscoelastic behavior of the corre￾sponding slurries is elastic-like throughout all the frequencies (G’ > G"), 
+with an intermediate tendency between Si and Gr pure G′ and G". [33] 
+Since manufacturing parameters are interdependent, expecting a 
+universal or ideal rheology behavior is complicated. The rheology must 
+be evaluated considering the other manufacturing steps for anode 
+preparation. 
+3.2. Coating gap and slurry rheology effect on the electrode 
+macrostructure 
+Next, we study the effect of the coating gap on the electrode 
+microstructure. The relationship between the coating comma gap, 
+electrode thickness, mass loading, and porosity are now assessed for the 
+8% Si/83% Gr slurry blend. 
+When coating the 8% Si/83% Gr slurry blend, the comma gap and 
+the resulting electrode’s mass loading vary linearly. The porosity is 
+nearly independent of the mass loading and the casting gap used. Fig. 2 
+shows a top-view and cross-sectional SEM images of the electrode 
+Fig. 1. (a) Rotational viscosity and (b) oscillatory frequency sweep measurements of slurries with different Si and Gr contents (91 wt% Gr, 8% Si/83% Gr, 11% Si/ 
+80% Gr, and 15% Si/76% Gr) with 2 wt% CB45, and 7 wt% Na-CMC and solid content of 26 wt%. Markers ■ and ○ refer to G" (viscous modulus) and G’ (elastic 
+modulus), respectively. (c) and (d) scheme that illustrates the inter-particle friction effect in viscosity and the shear rate. 
+D. Zapata Dominguez et al. 
+
+[PDF PAGE 5]
+Journal of Power Sources 580 (2023) 233367
+5
+morphology coated at different comma gaps of 100, 200, and 300 μm. 
+Top-view SEM images show a surface without fissures where the 
+graphite grains are distributed over the electrode and surrounded by 
+lighter grey particles (see Fig. 2a and (c)). The electrode coated at 300 
+μm comma gap presents cracks in the surface (see Fig. 2e). The cross￾sectional images evidence the contact between the electrode with the 
+current collector; for the comma gap of 100 and 200 μm(see Fig. 2b and 
+(d)), the electrode has solid contact with the copper foil. In contrast, 
+Fig. 2f shows a cavity between the current collector and the electrode 
+coated at 300 μm. This lack of good contact between the electrode and 
+the current collector may produce instabilities in the electrode, gener￾ating a fractured interface. High surface tension in the slurry could 
+induce poor wettability of the copper foil, leading to insufficient elec￾trode adhesion. [24] The surface tension can be decreased by oxidizing 
+or texturizing the copper to improve the interaction between the slurry 
+and the correct collector. In this case, the oxide groups in the current 
+collector could bind more effectively with the CMC binder, and the 
+rough-surface Cu foil could have a higher surface area and tighter con￾tact between Si and Gr. [34] Another solution could be to add a cosol￾vent, such as isopropanol, to reduce the contact angle between the slurry 
+and the current collector. [24] 
+The viscosity, storage, and loss modulus indicate an appropriate 
+slurry for coating thicker electrodes. [24] The calculated shear rate for 
+the electrode coated at 300 μm corresponds to ~ 16 Hz (see Table 1). At 
+this deformation rate, we can observe higher viscosity values and a 
+viscous-like behavior (G"> G′) (see Fig. 1a and (b), respectively), 
+compared with the calculated shear rate of 50 and 25 Hz, for the elec￾trodes coated at 100 and 200 μm, respectively (see Table 1). This 
+viscous-like behavior may render a slurry that could not be suitable for 
+thicker electrode preparation. Graphite slurry with SC21 shows a higher 
+viscosity at 16 Hz with an elastic behavior, and the resulting graphite 
+electrode presents better adhesion properties when coated at 300 μm 
+(see Fig. S2). Therefore, an appropriate viscosity at the given coating 
+shear rate and a more elastic-like behavior would seem to improve a 
+thicker electrode fabrication with good adhesion. 
+3.3. Calendering, porosity, and tortuosity factor relation with the 
+electrode microstructure and electrochemical performance 
+Calendering improves energy density and optimizes electron trans￾port through the electrode bulk. Generally, the contact between the 
+electrode components is improved when the electrode thickness during 
+calendering is decreased, depending on the electrode compression de￾gree. [24] We characterize the calendering effect in electrodes using two 
+different Si contents on electrodes coated at a comma gap of 200 μm. The 
+coated electrodes using this comma gap have good adhesion to the 
+current collector, and the mass loading is suited for prototype electro￾chemical applications. We prepared a graphite electrode using a comma 
+gap of 250 μm that produces the same mass loading as the Si/Gr blend 
+electrodes for appropriately comparing the microstructure, the electrode 
+adhesion to the current collector, tortuosity factor, and electrochemical 
+performance. 
+The electrodes were calendered at 10%, 20%, and 30% of their initial 
+thickness. The porosity was calculated using Equation (2) (see Experi￾mental Section). The porosity of the pristine electrodes corresponds to 
+59 ± 3% and 55 ± 1%, for 8% Si/83% Gr and 15% Si/76% Gr, 
+respectively, in agreement with precedent studies where the Si/Gr 
+blends present a porosity between 50 and 70% (see Table S2). [10,11, 
+16] The porosity decreases when decreasing the calendered percentage, 
+impacting the electrode microstructure, adhesion to the current collec￾tor, tortuosity factor, and electrochemical performance that will be 
+evaluated hereafter. 
+Typical ion-polished cross-sectional SEM images of the pristine 
+blended Si/Gr electrodes are shown in Fig. 3a, (e), and (i) for the 8 wt% 
+Si, 15 wt% Si, and pure 91 wt% graphite composition, respectively. 
+These images evidence a porous structure comprising graphite grains 
+with internal porosity and particle size from a few 5 μm up to approxi￾mately 20 μm. The electrodes with silicon nanoparticles (see Fig. 3a and 
+(e)) show a connecting network of porous silicon nanoparticles. Partic￾ularly, the electrode organization with 15 wt% Si composition shows 
+more apparent particles in the intricate continuous silicon nanoparticle 
+network between the graphite grains than the electrode organization 
+Fig. 2. Top-view and cross-sectional SEM images of the 8% Si/83% Gr blend coated using a comma gap of 100 μm (a) and (b), 200 μm (c) and (d), and 300 μm (e) 
+and (f), respectively. 
+D. Zapata Dominguez et al. 
+
+[PDF PAGE 6]
+Journal of Power Sources 580 (2023) 233367
+6
+with 8 wt% Si, filling the electrode porosity more effectively. Moreover, 
+the two compositions of Si seem to differ in the porous shape. For 
+instance, the appearance of the pores in the Si 8 wt% is mainly rounded, 
+arranged vertically, and larger. In contrast, the pores present in the Si 15 
+wt% are oriented horizontally with a scratch-like shape and are smaller. 
+After calendering, the ellipsoidal graphite grains tend to be more 
+oriented adjacently to the current collector and clustered at the elec￾trode surface and bottom, similar to other studies when calendering with 
+a roll press. [35,36] Furthermore, the electrode’s initially available 
+porosity decreases, showing smaller cavities when the electrode 
+thickness decreases. Once calendered 30% and 40% of the initial 
+thickness, there is no apparent particle fracture, even with the decreased 
+graphite grain internal porosity. 
+The calendering effect on the adhesion between the bulk film and the 
+current collector was evaluated using the peel test on the three different 
+Gr formulations. The peel test helps to understand the electrode 
+microstructure and may give hints about interfacial electronic contact 
+resistance. [37] Fig. 4 compares the maximal tensile forces for the three 
+Gr electrode formulations. 
+The trend in the peel test shows a clear correlation between the 
+Fig. 3. Ion polished cross-sectional SEM images for the formulation 8%Si/83%Gr (a) pristine, calendered (b) 10%, (c) 20%, (d) 30% of the thickness, for the 
+formulation 15%Si/76%Gr (e) pristine, calendered (f) 10%, (g) 20%, (h) 30% of the thickness, and for the formulation 91%Gr (i) pristine, calendered (j) 10%, (k) 
+30%, (l) 40% of the thickness. 
+D. Zapata Dominguez et al. 
+
+[PDF PAGE 7]
+Journal of Power Sources 580 (2023) 233367
+7
+adhesion strength and the calendering degree, which is improved with 
+higher compression. The best adhesion properties were obtained for the 
+91% graphite formulation at all calendering degrees, compared to 8%Si/ 
+83%Gr and 15%Si/76%Gr. The latter shows the lowest peel strength 
+among the formulations, even after calendering 30% of the pristine 
+thickness. The formulation’s active material size and percentage could 
+explain these striking differences. Graphite particle size ranges from 6 to 
+20 μm, which may be more effectively bridged and networked with the 
+binder backbone (250 K kg/mol) as the number of cross-links and 
+polymer-particle connections is improved contrary to the silicon particle 
+range 70–90 nm. [32] In addition, as has been seen in Fig. 1b and 15% 
+Si/76%Gr formulation has a G"> G′ behavior, dominated by the CMC 
+effect. The stiffness of the polymer bridging may probably explain a 
+decrease in the adhesion strength. [15,32] Further work is necessary to 
+understand the relationship between binder bridging, current collector 
+adhesion, and slurry rheology. 
+Symmetric cell EIS studies under blocking conditions provide infor￾mation on the internal pore resistance without interference from a 
+counter electrode (lithium metal) and decreased charge-transfer re￾actions (lithium intercalation). [22,38–41] The EIS measurements were 
+performed to get more insight into the porous ionic resistance in the 
+electrodes using the 8% Si/83% Gr, 15% Si/76%Gr, and 91 wt% Gr 
+formulations calendered at different thickness percentages, assembled at 
+a 0% state of charge (see Fig. 5). Details on the EIS measurement con￾ditions are presented in the Experimental Section. 
+The experimental Nyquist plots for the three formulations present 
+mainly a typical electrical blocking behavior with a slope of 45◦ from the 
+real axis at intermediate frequencies corresponding to the ionic resis￾tance (Rion) in the pores. Generally, the EIS curves with higher values in 
+the real axis correspond to the electrodes calendered at 30% or 40% for 
+the different formulations with 18%–33% porosities. Particularly, the 
+lowest ionic resistance values were obtained for 40% and 60% 
+porosities. 
+We fit the Nyquist plots with a transmission-line constant phase 
+element model consisting of a simplified transmission-line open element 
+(TLMqo) in RelaxIS software with constant phase elements instead of 
+ideal capacitors. [22,42] The nonideality of capacitors does not affect 
+the property we are interested in Rion. The EIS data fit well with the 
+transmission model chosen that considers the ionic resistance of the 
+electrolyte within the active material pores (see Fig. 6 (a)). Examples of 
+the fitted results are given in Table S1. 
+The determined tortuosity factor against the electrode porosity is 
+shown in Fig. 6 (b) and (c) (see Experimental section). These results 
+generally indicate that the tortuosity factor increases while decreasing 
+the porosity or at higher calendered degrees, i.e., at a 30% thickness 
+decrease of the pristine electrodes (~< 45% porosities) for the three 
+different formulations, confirming previous studies. [22,43,44] 
+The tortuosity factor values increase when graphite quantity in￾creases, yielding tortuosity factor ranges from 12 ± 2% to 18 ± 3% for 
+Fig. 4. Adhesion test of the three formulations containing (a) 8%Si/83%Gr, 
+15%Si/76%Gr, and (b) 91%Gr, with similar 7 wt% Na-CMC binder and 2 wt% 
+CB. Average and standard deviation data per configuration were estimated from 
+five different zones of the electrode foil. 
+Fig. 5. Nyquist plots for symmetric cells using two negative electrodes for the (a) 8%Si/83%Gr, (b) 15%Si/76%Gr, and (c) 91 wt% Gr formulations at the pristine, 
+calendered: 10%, 20%, and 30% of the thickness in 10 mM TBAClO4 in 1:1 wt% EC: DMC at 25 ◦C. Na-CMC and carbon black were kept constant at 7 and 2 wt%, 
+respectively. The determined porosity for each calendered percentage is reported in the legend. Average and standard deviation data per configuration are presented 
+in solid lines and shade regions. The EIS spectra are shifted to the origin for better comparability. (For interpretation of the references to color in this figure legend, 
+the reader is referred to the Web version of this article.) 
+D. Zapata Dominguez et al. 
+
+[PDF PAGE 8]
+Journal of Power Sources 580 (2023) 233367
+8
+the 91 wt% Gr formulation with 7 wt% Na-CMC and 2 wt% C45. 
+Comparable high tortuosity factor values have been observed for 
+graphite formulations prepared with CMC binder. [23,43] A possible 
+reason for these high graphite tortuosity factors is still poorly under￾stood. It may be probable that graphite’s pronounced high tortuosity 
+factor values could be attributed to the high Na-CMC percentage and its 
+platelet shape that tends to align along the current collector, as shown in 
+Fig. 3l for the most calendered electrode. A quantitive comparison of the 
+tortuosity factor values and their pronounced relation with the output 
+electrode properties must be treated cautiously. 
+In summary, the dependence of the tortuosity factor with the 
+porosity was shown for graphite and silicon content by keeping constant 
+the binder and carbon black (7 wt% CMC and 2 wt% C45). Lower tor￾tuosity factors are obtained between 45% and 55% porosities. We 
+believe the observed tortuosity factor trend could give notions on the 
+macrostructure and electrochemical impact, yet direct comparison and 
+judgment between the different formulation tortuosities must be inter￾preted with caution. 
+The influence of the electrode porosity on the electrochemical 
+cycling stability at C/5 was obtained for the three formulations (see 
+Fig. 6. (a) Nyquist plots for the 8%Si/83%Gr,15% 
+Si/76%Gr, and 91 wt% Gr electrode formulations at 
+the calendered 10% and 30% (40% for graphite 
+formulation) of the thickness with their respective 
+porosities in blue and magenta. Na-CMC and carbon 
+black were kept constant at 7 and 2 wt%, respec￾tively. The red dot curves showed the fit of the data 
+with the transmission-line open element (TLMqo) in 
+RelaxIS software. Tortuosity factor against porosity 
+of the (b) 8%Si/83%Gr and 15%Si/76%Gr, and (c) 
+91 wt% Gr electrode formulations and their stan￾dard deviations. The dotted line is a guide for the 
+eye. (For interpretation of the references to color in 
+this figure legend, the reader is referred to the Web 
+version of this article.) 
+Fig. 7. Specific charge capacities of half cells normalized with the mass of active material at constant C-rate (C/5) for the different cases of calendering thickness 
+percentage and porosity when using (a) 8% Si/83% graphite, (b) 15% Si/76% graphite, and (c) 91 wt% graphite in the formulation. The determined porosity for each 
+calendered percentage is reported in the legend. Average and standard deviation data per configuration are presented in solid lines and shade regions. (For inter￾pretation of the references to color in this figure legend, the reader is referred to the Web version of this article.) 
+D. Zapata Dominguez et al. 
+
+[PDF PAGE 9]
+Journal of Power Sources 580 (2023) 233367
+9
+Fig. 7). Extremely low porosities highly influence cycling stability 
+because there may be insufficient space for standing the volume varia￾tions from silicon. The electrodes with approximately 30% porosities 
+had the worst cycling stabilities (calendered 30% of thickness). In 
+comparison, the best cycling stabilities were obtained at mild calen￾dering degrees. For instance, the 8% Si/83% Gr formulation, the 51% 
+porosity electrode, had the best cycling stability (see Fig. 7a). For the 
+formulation with 15 wt% Si, the pristine, 47%, and 40% porosities had 
+similar specific capacities with a rapid capacity loss after 25 cycles (see 
+Fig. 7b). This rapid loss for electrodes containing 15 wt% Si has been 
+observed in other studies. [45,46] Due to Si expansion, authors attribute 
+the rapid loss related to graphite isolation from the electrical network. 
+[46] 
+In contrast, the specific charge capacity obtained for graphite is 
+mostly constant over 80 cycles for 58%, 52%, and 45% electrode po￾rosities, showing that moderate calendered to achieve low porosities as 
+45% does not seem unfavorable to cycling performance. [47,48] How￾ever, a considerable calendered degree (lower porosities, e.g., ~30%) 
+causes detriment to the cycling performance after 60 cycles, even in 
+graphite electrodes without silicon, as other authors have shown. [43, 
+49] 
+Cycling stability could be associated with both EIS curve tendencies 
+and porosity. The specific charge capacity tendencies are mostly 
+consistent with the obtained EIS data and calculated tortuosity factor. 
+Correspondingly, the 8 wt% Si formulation with 51% porosity has the 
+lowest tortuosity factor and better cycling stability. Appropriate 
+porosity will lead to suitable void spaces for silicon volume expansion 
+while assuring a gain in the volumetric capacity and good mechanical 
+properties. 
+According to other studies, adding graphite to silicon electrodes 
+while calendering the electrodes seems to improve capacity retention 
+compared to pure silicon electrodes. Graphite is a lubricous material 
+that allows the particles to glide against each other instead of fracturing 
+after pressing the electrode, providing a matrix to silicon nanoparticles 
+distributed in the cavities between graphite flakes. [50] Nevertheless, 
+when increasing the Si content to 15 wt% in the formulation, poor 
+cycling stability is observed even at lower tortuosity factors and higher 
+porosities. The specific charge capacity decreases by ~50% during the 
+25 cycles. This result may indicate that other parameters must be 
+considered to improve the cycle life when using higher silicon contents, 
+such as prelithiation or engineering the matrix electrode structure to 
+contain the silicon cycling problematics when incrementing its content. 
+[51–54] Prelithiation has shown that cycling performances are 
+increased for more than 1500 cycles at C/2 for 100% depth of discharge 
+with less than 11% capacity loss for engineered silicon/graphite com￾posites. [52] 
+However, this manuscript is not focused on the optimization of 
+performance but on understanding the relation between input and 
+output electrode properties. The performance results need to be 
+improved significantly for high silicon percentage, and this may come 
+from several reasons. Significant engineering progress is ongoing in 
+developing and incorporating this silicon in a composite material that 
+will lead to better cyclability, for instance, by developing a conductive 
+matrix to sustain a higher silicon percentage and its cycling problem￾atics. Therefore, the silicon we used here is a starting point and is 
+planned to be improved. Nevertheless, our objective is to study the 
+impact of manufacturing parameters on the output properties of the 
+electrode rather than optimizing the cyclability of electrodes, giving 
+hints on how they are interconnected and feeding our physical models 
+developed in the ARTISTIC project. 
+Fig. 8 schematizes and summarizes in an easy-to-read and color￾coded way the tendencies observed in this experimental work, where 
+the green or red circles represent a direct or inverse correlation, 
+respectively. To summarize, we have observed that manufacturing 
+parameter variations directly influences viscosity, electrode robustness, 
+and cycling stability. For instance, coating gaps (i.e., >300 μm) are 
+correlated with lower viscosity and electrode adhesion. Additionally, a 
+dramatic diminution in calendered porosity directly degenerates the 
+cyclability, producing opposite tendencies in the electrode adhesion and 
+tortuosity factors. 
+The effect of porosity was tested by impedance and cycling stability. 
+Electrodes with porosities of around 30% perform poorly in terms of 
+cyclability and tortuosity factors among the different formulations. 
+Previous works in Si/carbon black blend electrodes reported that an 
+increased calendered pressure leads to poor electrochemical perfor￾mance due to the break of particles and particle-binder bonds. [16,55] 
+Additionally, substantial calendered degrees decrease the porosity and 
+the electrolyte volume within the electrode, exacerbating the electrode 
+wetting and stable SEI formation. [11,56] Finally, prototyping produc￾tion machines, protocol, and experience can likely influence the direc￾t/inverse correlations found in this study. Nevertheless, the relation of 
+the input/output manufacturing parameters for negative electrodes is a 
+complex trade-off preparation. Further research to implement these 
+experimental results into the ARTISTIC physics-based process and ma￾chine learning models for optimization guidance is ongoing and will be 
+the core of further studies by our group. 
+4. Conclusion 
+Through a systematic variation on the influence of the 
+manufacturing parameters in silicon-graphite blend formulations, we 
+analyzed the processability of these electrodes, considering the effects of 
+mixing, coating and calendering on the electrode morphology and 
+cyclability. Particularly, we evaluated the silicon content dependency on 
+the slurry rheology. The formulations with lower and without Si content 
+were more viscous due to a more significant presence of graphite with an 
+irregular particle shape, increasing the interparticle friction and domi￾nating the viscosity tendency. The slurry rheology impact on the coating 
+was studied through different comma gaps. While coating at a 300 μm 
+comma gap resulted in electrodes detached from the current collector, 
+those coated at a lower comma gap showed appropriate adhesion 
+properties. Focusing on a calendering onset optimum, where a 
+compromise between thickness and cycling stability is reached, we 
+studied the impact of electrode calendering, resulting in porosities of 
+approximately ~50%, 40%, and 30%. Regarding the electrode micro￾structure effect, the electrode’s initial voids decreased when the elec￾trode thickness decreased, and graphite particles aligned at the top and 
+bottom of the electrode, without noticeable particle rupture, even at low 
+porosity of 20%. Calendering of electrodes had a noticeable impact on 
+the current collector adhesion, which increased while decreasing the 
+porosity. In addition, the ionic resistance and tortuosity factor de￾pendency increases at strong calendering, leading to high cycling 
+Fig. 8. Interdependencies between the manufacturing parameters, such as 
+graphite (Gr) content, coating gap, and calendered porosity (ε), with the output 
+electrodes properties, such as viscosity (η), electrode adhesion, tortuosity factor 
+(τ, and cycling stability. Green and red colors indicate direct and inverse re￾lations, respectively. (For interpretation of the references to color in this figure 
+legend, the reader is referred to the Web version of this article.) 
+D. Zapata Dominguez et al. 
+
+[PDF PAGE 10]
+Journal of Power Sources 580 (2023) 233367
+10
+instability. Moderate calendered exhibited lower ionic resistance and 
+tortuosity factor besides better cyclabilities, as could be expected. It is 
+plausible that the manufacturing conditions for preparing these formu￾lations depend considerably on the active material properties, mixing 
+process, and techniques for electrode production. Therefore, the opti￾mum fabrication parameters could change in the case of an adaptation 
+for production applications. Further adjustment is needed to extend the 
+manufacturing of novel anodes with optimum conditions since battery 
+cell engineering is an interlinked procedure. Finally, we believe that 
+these manufacturing process data and parameter correlations are very 
+useful for calibrating and validating physical and machine learning 
+manufacturing models, as we have evidence in the ARTISTIC project. 
+[18] 
+CRediT authorship contribution statement 
+Diana Zapata Dominguez: Conceptualization, Methodology, 
+Formal analysis, Investigation, Data Treatment, Writing – original draft, 
+Writing – review & editing, Visualization. Brinti Mondal: Formal 
+analysis, Data Treatment, Writing – review & editing. Miran Gaber￾scek: Writing, Writing – review & editing. Mathieu Morcrette: Writing, 
+Methodology, Writing – review & editing. Alejandro A. Franco: 
+Conceptualization, Writing, Methodology, Writing – review & editing, 
+Supervision, Resources, Project administration, Funding acquisition. 
+Declaration of competing interest 
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper. 
+Data availability 
+Data will be made available on request. 
+Acknowledgments 
+A.A.F. and D.Z.D. acknowledge the European Union’s Horizon 2020 
+research and innovation program for funding support through the Eu￾ropean Research Council (grant agreement 772873, "ARTISTIC" proj￾ect). A.A.F. acknowledge the Institut Universitaire de France for the 
+support. We thankfully acknowledge Im`ene Esteve and St´ephanie Del￾brel from the Institut de Min´eralogie, de Physique des Mat´eriaux et de 
+Cosmochimie (IMPMC, UMR 7590) facilities, in which the ionic pol￾ishing supported by R´egion ˆIle-de-France (grant SESAME 2006 NOI-07- 
+593/R, INSU-CNRS, INP-CNRS, UPMC) and the French National 
+Research Agency (ANR) (grant ANR-07-BLAN-0124-01). We thanked 
+Arash Jamali and Arnauld Demorti`ere from our laboratory for their 
+assistance in the performed SEM experiments. 
+Appendix A. Supplementary data 
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.jpowsour.2023.233367. 
+References 
+[1] S. Chu, A. Majumdar, Opportunities and challenges for a sustainable energy future, 
+Nature 488 (2012) 294–303, https://doi.org/10.1038/nature11475. 
+[2] J.B. Goodenough, K.-S. Park, The Li-ion rechargeable battery: a perspective, J. Am. 
+Chem. Soc. 135 (2013) 1167–1176, https://doi.org/10.1021/ja3091438. 
+[3] J. Duan, X. Tang, H. Dai, Y. Yang, W. Wu, X. Wei, Y. Huang, Building safe lithium￾ion batteries for electric vehicles: a review, Electrochem. Energy Rev. 3 (2020) 
+1–42, https://doi.org/10.1007/s41918-019-00060-4. 
+[4] M.T. McDowell, S.W. Lee, W.D. Nix, Y. Cui, 25th anniversary article: understanding 
+the lithiation of silicon and other alloying anodes for lithium-ion batteries, Adv. 
+Mater. 25 (2013) 4966–4985, https://doi.org/10.1002/adma.201301795. 
+[5] M.N. Obrovac, V.L. Chevrier, Alloy negative electrodes for Li-ion batteries, Chem. 
+Rev. 114 (2014) 11444–11502, https://doi.org/10.1021/cr500207g. 
+[6] F.M. Hassan, V. Chabot, A.R. Elsayed, X. Xiao, Z. Chen, Engineered Si electrode 
+nanoarchitecture: a scalable postfabrication treatment for the production of next￾generation Li-ion batteries, Nano Lett. 14 (2014) 277–283, https://doi.org/ 
+10.1021/nl403943g. 
+[7] P. Bernard, J.P. Alper, C. Haon, N. Herlin-Boime, M. Chandesris, Electrochemical 
+analysis of silicon nanoparticle lithiation – effect of crystallinity and carbon coating 
+quantity, J. Power Sources 435 (1–9) (2019), 226769, https://doi.org/10.1016/j. 
+jpowsour.2019.226769. 
+[8] J. Sourice, A. Quinsac, Y. Leconte, O. Sublemontier, W. Porcher, C. Haon, 
+A. Bordes, E. De Vito, A. Boulineau, S. Jouanneau Si Larbi, N. Herlin-Boime, 
+C. Reynaud, One-step synthesis of Si@C nanoparticles by laser pyrolysis: high￾capacity anode material for lithium-ion batteries, ACS Appl. Mater. Interfaces 7 
+(2015) 6637–6644, https://doi.org/10.1021/am5089742. 
+[9] J. Sourice, A. Bordes, A. Boulineau, J.P. Alper, S. Franger, A. Quinsac, A. Habert, 
+Y. Leconte, E. De Vito, W. Porcher, C. Reynaud, N. Herlin-Boime, C. Haon, Core￾shell amorphous silicon-carbon nanoparticles for high-performance anodes in 
+lithium-ion batteries, J. Power Sources 328 (2016) 527–535, https://doi.org/ 
+10.1016/j.jpowsour.2016.08.057. 
+[10] M. Wetjen, D. Pritzl, R. Jung, S. Solchenbach, R. Ghadimi, H.A. Gasteiger, 
+Differentiating the degradation phenomena in silicon-graphite electrodes for 
+lithium-ion batteries, J. Electrochem. Soc. 164 (2017) A2840–A2852, https://doi. 
+org/10.1149/2.1921712jes. 
+[11] F. Jeschull, Y. Surace, S. Zürcher, G. Lari, M.E. Spahr, P. Novak, ´ S. Trabesinger, 
+Graphite particle-size induced morphological and performance changes of 
+graphite–silicon electrodes, J. Electrochem. Soc. 167 (2020), 100535, https://doi. 
+org/10.1149/1945-7111/ab9b9a. 
+[12] F. Jeschull, Y. Surace, S. Zürcher, M.E. Spahr, P. Novak, ´ S. Trabesinger, 
+Electrochemistry and morphology of graphite negative electrodes containing 
+silicon as capacity-enhancing electrode additive, Electrochim. Acta 320 (2019), 
+134602, https://doi.org/10.1016/j.electacta.2019.134602. 
+[13] S. Chae, S. Choi, N. Kim, J. Sung, J. Cho, Integration of graphite and silicon anodes 
+for the commercialization of high-energy lithium-ion batteries, Angew. Chem., Int. 
+Ed. 59 (2020) 110–135, https://doi.org/10.1002/anie.201902085. 
+[14] B.L. Armstrong, K.A. Hays, R.E. Ruther, W.B. Hawley, A. Rogers, I. Greeley, K. 
+A. Cavallaro, G.M. Veith, Role of silicon-graphite homogeneity as promoted by low 
+molecular weight dispersants, J. Power Sources 517 (2022), 230671, https://doi. 
+org/10.1016/j.jpowsour.2021.230671. 
+[15] Z. Karkar, D. Guyomard, L. Rou´e, B. Lestriez, A comparative study of polyacrylic 
+acid (PAA) and carboxymethyl cellulose (CMC) binders for Si-based electrodes, 
+Electrochim. Acta 258 (2017) 453–466, https://doi.org/10.1016/j. 
+electacta.2017.11.082. 
+[16] Z. Karkar, T. Jaouhari, A. Tranchot, D. Mazouzi, D. Guyomard, B. Lestriez, L. Rou´e, 
+How silicon electrodes can Be calendered without altering their mechanical 
+strength and cycle life, J. Power Sources 371 (2017) 136–147, https://doi.org/ 
+10.1016/j.jpowsour.2017.10.042. 
+[17] Y. Son, N. Kim, T. Lee, Y. Lee, J. Ma, S. Chae, J. Sung, H. Cha, Y. Yoo, J. Cho, 
+Calendering-compatible macroporous architecture for silicon–graphite composite 
+toward high-energy lithium-ion batteries, Adv. Mater. 32 (2020), 2003286, 
+https://doi.org/10.1002/adma.202003286. 
+[18] A.A. Franco, ARTISTIC Web Page, 2018. http://www.erc-artistic.eu/. (Accessed 5 
+April 2023). 
+[19] C. Liu, O. Arcelus, T. Lombardo, H. Oularbi, A.A. Franco, Towards a 3D-resolved 
+model of Si/Graphite composite electrodes from manufacturing simulations, 
+J. Power Sources 512 (2021), 230486, https://doi.org/10.1016/j. 
+jpowsour.2021.230486. 
+[20] A.C. Ngandjong, T. Lombardo, E.N. Primo, M. Chouchane, A. Shodiev, O. Arcelus, 
+A.A. Franco, Investigating electrode calendering and its impact on electrochemical 
+performance by means of a new discrete element method model: towards a digital 
+twin of Li-Ion battery manufacturing, J. Power Sources 485 (2021), 229320, 
+https://doi.org/10.1016/j.jpowsour.2020.229320. 
+[21] T. Lombardo, F. Caro, A.C. Ngandjong, J. Hoock, M. Duquesnoy, J.C. Delepine, 
+A. Ponchelet, S. Doison, A.A. Franco, The ARTISTIC online calculator: exploring 
+the impact of lithium-ion battery electrode manufacturing parameters interactively 
+through your browser, Batter. Supercaps. 5 (2022), https://doi.org/10.1002/ 
+batt.202100324. 
+[22] J. Landesfeind, J. Hattendorff, A. Ehrl, W.A. Wall, H.A. Gasteiger, Tortuosity 
+determination of battery electrodes and separators by impedance spectroscopy, 
+J. Electrochem. Soc. 163 (2016) A1373–A1387, https://doi.org/10.1149/ 
+2.1141607jes. 
+[23] J. Landesfeind, A. Eldiven, H.A. Gasteiger, Influence of the binder on lithium ion 
+battery electrode tortuosity and performance, J. Electrochem. Soc. 165 (2018) 
+A1122–A1128, https://doi.org/10.1149/2.0971805jes. 
+[24] J. Li, J. Fleetwood, W.B. Hawley, W. Kays, From materials to cell: state-of-the-art 
+and prospective technologies for lithium-ion battery electrode processing, Chem. 
+Rev. 122 (2022) 903–956, https://doi.org/10.1021/acs.chemrev.1c00565. 
+[25] H. Brenner, Rheology of a dilute suspension of axisymmetric brownian particles, 
+Int. J. Multiphas. Flow 1 (1974) 195–341, https://doi.org/10.1016/0301-9322 
+(74)90018-4. 
+[26] M.J. Perrin, Brownian Movement and Molecular Reality, Taylor & Francis, London, 
+1910. 
+[27] R.P. Cunha, T. Lombardo, E.N. Primo, A.A. Franco, Artificial intelligence 
+investigation of NMC cathode manufacturing parameters interdependencies, 
+Batter. Supercaps. 3 (2020) 60–67, https://doi.org/10.1002/batt.201900135. 
+D. Zapata Dominguez et al. 
+
+[PDF PAGE 11]
+Journal of Power Sources 580 (2023) 233367
+11
+[28] Z. Veliscek, L.S. Perse, R. Dominko, E. Kelder, M. Gaberscek, Preparation, 
+characterisation and optimisation of lithium battery anodes consisting of silicon 
+synthesised using Laser assisted Chemical Vapour Pyrolysis, J. Power Sources 273 
+(2015) 380–388, https://doi.org/10.1016/j.jpowsour.2014.09.111. 
+[29] W.B. Hawley, J. Li, Electrode manufacturing for lithium-ion batteries—analysis of 
+current and next generation processing, J. Energy Storage 25 (2019), 100862, 
+https://doi.org/10.1016/j.est.2019.100862. 
+[30] W.B. Hawley, J. Li, Beneficial rheological properties of lithium-ion battery cathode 
+slurries from elevated mixing and coating temperatures, J. Energy Storage 26 
+(2019), 100994, https://doi.org/10.1016/j.est.2019.100994. 
+[31] C.D. Reynolds, S.D. Hare, P.R. Slater, M.J.H. Simmons, E. Kendrick, Rheology and 
+structure of lithium-ion battery electrode slurries, Energy Technol. 10 (2022), 
+2200545, https://doi.org/10.1002/ente.202200545. 
+[32] F. Jeschull, D. Brandell, M. Wohlfahrt-Mehrens, M. Memm, Water-soluble binders 
+for lithium-ion battery graphite electrodes: slurry rheology, coating adhesion, and 
+electrochemical performance, Energy Technol. 5 (2017) 2108–2118, https://doi. 
+org/10.1002/ente.201700200. 
+[33] R. Andersson, G. Hernandez, ´ K. Edstrom, ¨ J. Mindemark, Micro versus nano: impact 
+of particle size on the flow characteristics of silicon anode slurries, Energy Technol. 
+8 (2020), 2000056, https://doi.org/10.1002/ente.202000056. 
+[34] Y. Yang, W. Yuan, X. Zhang, Y. Ke, Z. Qiu, J. Luo, Y. Tang, C. Wang, Y. Yuan, 
+Y. Huang, A review on structuralized current collectors for high-performance 
+lithium-ion battery anodes, Appl. Energy 276 (2020), 115464, https://doi.org/ 
+10.1016/j.apenergy.2020.115464. 
+[35] A. Etiemble, A. Tranchot, T. Douillard, H. Idrissi, E. Maire, L. Rou´e, Evolution of 
+the 3D microstructure of a Si-based electrode for Li-ion batteries investigated by 
+FIB/SEM tomography, J. Electrochem. Soc. 163 (2016) A1550–A1559, https://doi. 
+org/10.1149/2.0421608jes. 
+[36] A. Etiemble, N. Besnard, A. Bonnin, J. Adrien, T. Douillard, P. Tran-Van, L. Gautier, 
+J.-C. Badot, E. Maire, B. Lestriez, Multiscale morphological characterization of 
+process induced heterogeneities in blended positive electrodes for lithium–ion 
+batteries, J. Mater. Sci. 52 (2017) 3576–3596, https://doi.org/10.1007/s10853- 
+016-0374-x. 
+[37] J.E. Vogel, J.G. Sederholm, E.M. Shumway, G.J. Abello, S.E. Trask, D.R. Wheeler, 
+B.A. Mazzeo, Li-ion battery electrode contact resistance estimation by mechanical 
+peel test, J. Electrochem. Soc. 169 (2022), 080508, https://doi.org/10.1149/1945- 
+7111/ac8504. 
+[38] N. Ogihara, S. Kawauchi, C. Okuda, Y. Itou, Y. Takeuchi, Y. Ukyo, Theoretical and 
+experimental analysis of porous electrodes for lithium-ion batteries by 
+electrochemical impedance spectroscopy using a symmetric cell, J. Electrochem. 
+Soc. 159 (2012) A1034–A1039, https://doi.org/10.1149/2.057207jes. 
+[39] N. Ogihara, Y. Itou, Impedance analysis using symmetric cells for understanding 
+electrochemical behaviour of porous electrodes for lithium-ion batteries, R&D Rev. 
+Toyota CRDL. 48 (2017) 17–24. https://www.tytlabs.com/review/issue/vol48-3. 
+html. 
+[40] S. Malifarge, B. Delobel, C. Delacourt, Determination of tortuosity using impedance 
+spectra analysis of symmetric cell, J. Electrochem. Soc. 164 (2017) E3329–E3334, 
+https://doi.org/10.1149/2.0331711jes. 
+[41] A. Shodiev, E.N. Primo, M. Chouchane, T. Lombardo, A.C. Ngandjong, A. Rucci, A. 
+A. Franco, 4D-resolved physical model for Electrochemical Impedance 
+Spectroscopy of Li(Ni1-x-yMnxCoy)O2-based cathodes in symmetric cells: 
+consequences in tortuosity calculations, J. Power Sources 454 (2020), 227871, 
+https://doi.org/10.1016/j.jpowsour.2020.227871. 
+[42] Software RelaxIS - Impedance Spectrum Analysis, 2014. 
+[43] L. Hille, H.-C. Toepper, C. Schriever, J. Kriegler, J. Keilhofer, M.P. Noecker, M. 
+F. Zaeh, Influence of laser structuring and calendering of graphite anodes on 
+electrode properties and cell performance, J. Electrochem. Soc. 169 (2022), 
+060518, https://doi.org/10.1149/1945-7111/ac725c. 
+[44] J. Kim, H.I. Cho, Y.S. Cho, S.H. Lee, C.R. Park, New insights into the effects of 
+available space characteristics within graphite-based anodes on the accessibility of 
+solvated Li-ions under fast charging conditions, Carbon N. Y. 203 (2023) 152–160, 
+https://doi.org/10.1016/j.carbon.2022.11.032. 
+[45] W.M. Dose, V.A. Maroni, M.J. Piernas-Munoz, ˜ S.E. Trask, I. Bloom, C.S. Johnson, 
+Assessment of Li-inventory in cycled Si-graphite anodes using LiFePO 4 as a 
+diagnostic cathode, J. Electrochem. Soc. 165 (2018) A2389–A2396, https://doi. 
+org/10.1149/2.1271810jes. 
+[46] S. Son, L. Cao, T. Yoon, A. Cresce, S.E. Hafner, J. Liu, M. Groner, K. Xu, C. Ban, 
+Interfacially induced cascading failure in graphite-silicon composite anodes, Adv. 
+Sci. 6 (2019), 1801007, https://doi.org/10.1002/advs.201801007. 
+[47] P. Nov´
+ak, W. Scheifele, M. Winter, O. Haas, Graphite electrodes with tailored 
+porosity for rechargeable ion-transfer batteries, J. Power Sources 68 (1997) 
+267–270, https://doi.org/10.1016/S0378-7753(96)02561-X. 
+[48] J. Shim, K.A. Striebel, Effect of electrode density on cycle performance and 
+irreversible capacity loss for natural graphite anode in lithium-ion batteries, 
+J. Power Sources 119–121 (2003) 934–937, https://doi.org/10.1016/S0378-7753 
+(03)%0A00235-0. 
+[49] D. Antartis, S. Dillon, I. Chasiotis, Effect of porosity on electrochemical and 
+mechanical properties of composite Li-ion anodes, J. Compos. Mater. 49 (2015) 
+1849–1862, https://doi.org/10.1177/0021998314568653. 
+[50] Z. Du, R.A. Dunlap, M.N. Obrovac, High energy density calendered Si alloy/ 
+graphite anodes, J. Electrochem. Soc. 161 (2014) A1698–A1705, https://doi.org/ 
+10.1149/2.0941410jes. 
+[51] P. Kumar, C.L. Berhaut, D. Zapata-Dominguez, E. De Vito, S. Tardif, S. Pouget, 
+S. Lyonnard, P. Jouneau, Nano-architectured composite anode enabling long-term 
+cycling stability for high-capacity lithium-ion batteries, Small 16 (1–14) (2020), 
+1906812, https://doi.org/10.1002/smll.201906812. 
+[52] C.L. Berhaut, D. Zapata-Dominguez, D. Tomasi, C. Vincens, C. Haon, Y. Reynier, 
+W. Porcher, N. Boudet, N. Blanc, G.A. Chahine, S. Tardif, S. Pouget, S. Lyonnard, 
+Prelithiation of silicon/graphite composite anodes: benefits and mechanisms for 
+long-lasting Li-Ion batteries, Energy Storage Mater. 29 (2020) 190–197, https:// 
+doi.org/10.1016/j.ensm.2020.04.008. 
+[53] C.L. Berhaut, D. Zapata-Dominguez, P. Kumar, P.-H. Jouneau, W. Porcher, 
+D. Aradilla, S. Tardif, S. Pouget, S. Lyonnard, Multiscale multiphase lithiation and 
+delithiation mechanisms in a composite electrode unraveled by simultaneous 
+operando small-angle and wide-angle X-ray scattering, ACS Nano 13 (2019) 
+11538–11551, https://doi.org/10.1021/acsnano.9b05055. 
+[54] P. Li, H. Kim, S.-T. Myung, Y.-K. Sun, Diverting exploration of silicon anode into 
+practical way: a review focused on silicon-graphite composite for lithium ion 
+batteries, Energy Storage Mater. 35 (2021) 550–576, https://doi.org/10.1016/j. 
+ensm.2020.11.028. 
+[55] B.P.N. Nguyen, S. Chazelle, M. Cerbelaud, W. Porcher, B. Lestriez, Manufacturing 
+of industry-relevant silicon negative composite electrodes for lithium ion-cells, 
+J. Power Sources 262 (2014) 112–122, https://doi.org/10.1016/j. 
+jpowsour.2014.03.119. 
+[56] J.D. McBrayer, M.-T.F. Rodrigues, M.C. Schulze, D.P. Abraham, C.A. Apblett, 
+I. Bloom, G.M. Carroll, A.M. Colclasure, C. Fang, K.L. Harrison, G. Liu, S. 
+D. Minteer, N.R. Neale, G.M. Veith, C.S. Johnson, J.T. Vaughey, A.K. Burrell, 
+B. Cunningham, Calendar aging of silicon-containing batteries, Nat. Energy 6 
+(2021) 866–872, https://doi.org/10.1038/s41560-021-00883-w. 
+D. Zapata Dominguez et al. 

@@ -1,0 +1,1935 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P041",
+  "bibliography": {
+    "title": "Discrete modeling of the calendering process for positive electrodes of Li-ion batteries",
+    "doi": "10.1016/j.powtec.2024.119891",
+    "year": 2024,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P041-PDF",
+      "paper_id": "P041",
+      "kind": "pdf",
+      "file": "../pdfs/P041_10.1016_j.powtec.2024.119891.pdf",
+      "sha256": "65e4bb69a4fd618a613fedf50ca4abc6b2381b8933fc04c0b2bb35f752b97eee",
+      "page_count": 13,
+      "version": "사용자 제공 출판사 PDF",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0032591024005345"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P041-M001",
+      "description": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P041-C001",
+      "material_id": "P041-M001",
+      "stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P041-D001",
+      "paper_id": "P041",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "NMC811/CB/PVDF의질량비96/2/2,초기공극률44.5%,총두께194 μm(각87+Al20)를사용했다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "96:2:2wt%;44.5%;87+20+87μm",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D001",
+        "paper_id": "P041",
+        "field_id": "composition_fractions",
+        "claim_ko": "NMC811/CB/PVDF의질량비96/2/2,초기공극률44.5%,총두께194 μm(각87+Al20)를사용했다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "96:2:2wt%;44.5%;87+20+87μm",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "verified",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D002",
+      "paper_id": "P041",
+      "field_id": "particle_size",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "입도d10/d50/d90는6.1/12.1/21.8 μm이고로그정규분포를사용했다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "6.1/12.1/21.8",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "um",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D002",
+        "paper_id": "P041",
+        "field_id": "particle_size",
+        "claim_ko": "입도d10/d50/d90는6.1/12.1/21.8 μm이고로그정규분포를사용했다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "6.1/12.1/21.8",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "um",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D003",
+      "paper_id": "P041",
+      "field_id": "roll_geometry",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "실험롤직경은20 cm이며모델도회전롤접촉을명시했다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "20 cm;explicitrotatingcylinder",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "cm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D003",
+        "paper_id": "P041",
+        "field_id": "roll_geometry",
+        "claim_ko": "실험롤직경은20 cm이며모델도회전롤접촉을명시했다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "20 cm;explicitrotatingcylinder",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "cm",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D004",
+      "paper_id": "P041",
+      "field_id": "factor_levels",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "실험한면목표두께65/62.5/60 μm와속도1/1.5/2 m/min을교차했다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Table1",
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "65/62.5/60 μm×1/1.5/2m/min",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D004",
+        "paper_id": "P041",
+        "field_id": "factor_levels",
+        "claim_ko": "실험한면목표두께65/62.5/60 μm와속도1/1.5/2 m/min을교차했다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "65/62.5/60 μm×1/1.5/2m/min",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Table1",
+        "visual_check": "verified",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D005",
+      "paper_id": "P041",
+      "field_id": "post_thickness",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "목표65 μm·1 m/min에서실측66.5 μm·공극률27.5%·연신1.11%였다. 목표두께를실측갭으로취급하면안된다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Table1",
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "target65;measured66.5;porosity27.5%;elongation1.11%",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D005",
+        "paper_id": "P041",
+        "field_id": "post_thickness",
+        "claim_ko": "목표65 μm·1 m/min에서실측66.5 μm·공극률27.5%·연신1.11%였다. 목표두께를실측갭으로취급하면안된다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "target65;measured66.5;porosity27.5%;elongation1.11%",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Table1",
+        "visual_check": "verified",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D006",
+      "paper_id": "P041",
+      "field_id": "set_gap",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "시뮬레이션hg는롤-집전체사이한면갭이며50~75 μm의7값과0.5/1/2/5 m/min을조합한28조건이다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "7gapvalues50–75μm×0.5/1/2/5m/min",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D006",
+        "paper_id": "P041",
+        "field_id": "set_gap",
+        "claim_ko": "시뮬레이션hg는롤-집전체사이한면갭이며50~75 μm의7값과0.5/1/2/5 m/min을조합한28조건이다.",
+        "pdf_page": 6,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "7gapvalues50–75μm×0.5/1/2/5m/min",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D007",
+      "paper_id": "P041",
+      "field_id": "springback_result",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "설정감육률과최종감육률의차이약2.5%를탄성회복으로설명했다. 다른분모의회복률과통합하지않는다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "shift~2.5%betweentargetandmeasuredreduction",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D007",
+        "paper_id": "P041",
+        "field_id": "springback_result",
+        "claim_ko": "설정감육률과최종감육률의차이약2.5%를탄성회복으로설명했다. 다른분모의회복률과통합하지않는다.",
+        "pdf_page": 6,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "shift~2.5%betweentargetandmeasuredreduction",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D008",
+      "paper_id": "P041",
+      "field_id": "elongation_result",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "최종두께·공극률의속도의존성은작았지만MD연신은속도가높을수록줄었고실험도같은방향이었다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "speedup→elongationdown;thickness/porositylittlechange",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D008",
+        "paper_id": "P041",
+        "field_id": "elongation_result",
+        "claim_ko": "최종두께·공극률의속도의존성은작았지만MD연신은속도가높을수록줄었고실험도같은방향이었다.",
+        "pdf_page": 7,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "speedup→elongationdown;thickness/porositylittlechange",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D009",
+      "paper_id": "P041",
+      "field_id": "phase_distribution",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "압연후수직인장접촉과수평압축접촉이우세해져전체공극률하나로접촉망을설명할수없었다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "verticaltension;horizontalcompression",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D009",
+        "paper_id": "P041",
+        "field_id": "phase_distribution",
+        "claim_ko": "압연후수직인장접촉과수평압축접촉이우세해져전체공극률하나로접촉망을설명할수없었다.",
+        "pdf_page": 9,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "verticaltension;horizontalcompression",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D010",
+      "paper_id": "P041",
+      "field_id": "electronic_transport",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "FFT전자전도도는압밀에따라약30%증가했고속도영향은작았다. 이는수치계산결과다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "~30%gain;weak speedsensitivity",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D010",
+        "paper_id": "P041",
+        "field_id": "electronic_transport",
+        "claim_ko": "FFT전자전도도는압밀에따라약30%증가했고속도영향은작았다. 이는수치계산결과다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "~30%gain;weak speedsensitivity",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D011",
+      "paper_id": "P041",
+      "field_id": "ionic_transport",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "액계모델의이온전도도는감육률이높아질수록감소하고속도에는거의의존하지않았다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "ionicconductivitydecreaseswithreduction",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D011",
+        "paper_id": "P041",
+        "field_id": "ionic_transport",
+        "claim_ko": "액계모델의이온전도도는감육률이높아질수록감소하고속도에는거의의존하지않았다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "ionicconductivitydecreaseswithreduction",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D012",
+      "paper_id": "P041",
+      "field_id": "model_parameters",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "FFT수렴을위해일부매우작은상전도도를조정하고10^-7~10^-3 mS/cm범위감도검토를했다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "low-conductivityphaseadjustmentforFFT",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D012",
+        "paper_id": "P041",
+        "field_id": "model_parameters",
+        "claim_ko": "FFT수렴을위해일부매우작은상전도도를조정하고10^-7~10^-3 mS/cm범위감도검토를했다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "low-conductivityphaseadjustmentforFFT",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D013",
+      "paper_id": "P041",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "강압밀에서실험공극률은모델보다빨리줄며불균일바인더분포·입자변형/파쇄미포함을원인으로논의한다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": "highcompressionmissingbinderheterogeneity/fracture",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D013",
+        "paper_id": "P041",
+        "field_id": "model_domain",
+        "claim_ko": "강압밀에서실험공극률은모델보다빨리줄며불균일바인더분포·입자변형/파쇄미포함을원인으로논의한다.",
+        "pdf_page": 7,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": "highcompressionmissingbinderheterogeneity/fracture",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P041-D014",
+      "paper_id": "P041",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "50 cm초과롤·100 m/min급속도는향후확장대상이며현검증영역이아니다.",
+      "source": {
+        "source_id": "P041-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P041-M001",
+      "condition_id": "P041-C001",
+      "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+      "value_original": ">50cm andupto100m/minfutureextension",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P041-D014",
+        "paper_id": "P041",
+        "field_id": "model_domain",
+        "claim_ko": "50 cm초과롤·100 m/min급속도는향후확장대상이며현검증영역이아니다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1016/j.powtec.2024.119891",
+        "source_kind": "local_pdf",
+        "condition_description": "회전롤을 명시한 DEM+FFT;실험1/1.5/2 m/min·한면목표두께60/62.5/65 μm;시뮬레이션28조건",
+        "material_system": "NMC811:CB:PVDF=96:2:2 wt% 습식 양면양극",
+        "process_stage": "습식 전극 치밀화 모델 및 해당 실험; 조건별 시뮬레이션/실측 구분 필요",
+        "value_original": ">50cm andupto100m/minfutureextension",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P041-AS001",
+      "paper_id": "P041",
+      "evidence_ids": [
+        "P041-D001",
+        "P041-D002",
+        "P041-D003",
+        "P041-D004",
+        "P041-D005",
+        "P041-D006",
+        "P041-D007",
+        "P041-D008",
+        "P041-D009",
+        "P041-D010",
+        "P041-D011",
+        "P041-D012",
+        "P041-D013",
+        "P041-D014"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4"
+      ],
+      "gates": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "속도를 바꿀 때 두께뿐 아니라 MD 연신과 결함을 확인한다.",
+      "transfer_limit": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "local_validation": "동일 최종 두께로 맞춘 속도 대조실험을 수행한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P041-AS002",
+      "paper_id": "P041",
+      "evidence_ids": [
+        "P041-D001",
+        "P041-D002",
+        "P041-D003",
+        "P041-D004",
+        "P041-D005",
+        "P041-D006",
+        "P041-D007",
+        "P041-D008",
+        "P041-D009",
+        "P041-D010",
+        "P041-D011",
+        "P041-D012",
+        "P041-D013",
+        "P041-D014"
+      ],
+      "ax_lanes": [
+        "AX-2",
+        "AX-3",
+        "AX-4"
+      ],
+      "gates": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "전자저항·SE 이온전도·접촉망을 각각 응답으로 둔다.",
+      "transfer_limit": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+      "local_validation": "자체 SE 시스템에서 수송 방향과 구속압을 고정해 검증한다.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "본문 방법·결과·결론 중심; 전 페이지 텍스트 추출, 개별 그림 수치화 및 보충자료 미완료",
+      "observations_added": 14,
+      "pages_with_observations": [
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

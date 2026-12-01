@@ -1,0 +1,37 @@
+카드뉴스 v2 디자인 근거와 편집 규칙
+
+새로 확인한 GitHub 디자인
+1. Quarto Pressmark
+https://github.com/skriptum/quarto-pressmark
+실제 확인 파일: https://github.com/skriptum/quarto-pressmark/blob/main/pressmark.scss
+설명: https://github.com/skriptum/quarto-pressmark/blob/main/README.md
+라이선스: https://github.com/skriptum/quarto-pressmark/blob/main/LICENSE (MIT)
+참고한 원리: 신문·잡지식 명조 제목, 차분한 종이색, 제목·본문·보조 정보의 역할 구분, 가는 구분선.
+
+2. Tufte CSS
+https://github.com/edwardtufte/tufte-css
+실제 확인 파일: https://github.com/edwardtufte/tufte-css/blob/gh-pages/tufte.css
+라이선스: https://github.com/edwardtufte/tufte-css/blob/gh-pages/LICENSE (MIT)
+참고한 원리: 도해와 설명을 가까이 두기, 작은 근거 설명을 본문과 구분, 장식보다 읽기 순서 우선.
+
+이번 제작
+위 저장소는 디자인 원리를 참고했습니다. HTML/CSS와 공정 도해는 새로 작성했으며 코드·로고·기존 이미지를 복제하지 않았습니다.
+색상: 종이색 #f8f5ee, 잉크색 #193b4a, 강조색 #9c3c36, 보조색 #e3ebe9.
+규격: 1080×1350 px, 총 12장. 좌우 여백 72px.
+제목: 고운바탕 Bold 76px, 줄간격 1.23. 표지 83px.
+본문: Pretendard 28–32px. 보조 설명 23–25px. 출처 표기 18px.
+장마다 세트 도해·표·시간축·비교문·검토 결과를 내용에 맞춰 배치합니다.
+
+글꼴
+고운바탕: https://github.com/google/fonts/tree/main/ofl/gowunbatang
+원저작자: The Gowun Batang Project Authors / https://github.com/yangheeryu/Gowun-Batang
+라이선스: SIL Open Font License 1.1. 파일 assets/GowunBatang-OFL.txt 포함.
+Pretendard: https://github.com/orioncactus/pretendard
+라이선스: SIL Open Font License 1.1. 파일 assets/Pretendard-LICENSE.txt 포함.
+
+표현 규칙
+'실제로 넣은 재료별 무게', '재료 생산번호', '일정 넓이당 전극 무게', '당기는 힘', '두께가 되돌아오는 정도'처럼 현장에서 이해할 수 있는 말로 씁니다. 단위·계산식·근거 위치는 별도 기록 항목 설명에서 정확하게 보존합니다.
+숫자는 확인된 개수·규격·단위에만 사용합니다. 가정 경로나 구조는 개념도라고 표시합니다.
+'검토한 논문 수'를 '공정 효과를 검증한 논문 수'로 바꾸어 쓰지 않습니다.
+'센서가 없는 값'을 '자동 수집 완료'로 표현하지 않습니다.
+'서로 다른 롤 세트 3개'와 '같은 장비 3회 통과'를 혼동하지 않습니다.

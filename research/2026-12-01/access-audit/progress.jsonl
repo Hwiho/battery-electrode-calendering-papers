@@ -1,0 +1,13 @@
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "handoff_read", "status": "complete", "detail": "Read CLOUD_HANDOFF.txt before analysis; saved prior-task ZIP used; current upload identity unverified"}
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "zip_integrity", "status": "complete", "detail": "324 manifest entries verified; all325 entries readable; two ZIP payloads identical"}
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "git_clone", "status": "complete", "detail": "Local HTTPS clone main22d4abba; connector API404"}
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "pdf_access", "status": "complete", "detail": "74 unique PDF hashes;1094 pages opened and rendered; zero errors; local only"}
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "analysis_structure", "status": "complete", "detail": "138 papers;1107 observations/candidates;197 proposals;162 fields;6 Excel sheets readable"}
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "working_copy_assembly", "status": "complete", "detail": "319 new files added;6 preexisting repo files retained; no remote push"}
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "roadmap_recovery", "status": "complete", "detail": "Two source docs copied;current approved version not established"}
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "cloud_runtime_verification", "status": "not_completed", "detail": "Only local Windows tools/host available; no actual cloud folder verified"}
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "full_semantic_review", "status": "not_completed", "detail": "0 full-paper complete status;16 prior numeric holds;12 search-index candidates"}
+{"recorded_at_utc": "2026-12-01T05:15:52.326141+00:00", "action": "artifact_saved", "status": "complete", "detail": "Report/provenance/JSON audit and progress records saved on physical D drive"}
+{"recorded_at_utc": "2026-12-01T06:18:10.438629+00:00", "action": "spotcheck", "status": "complete", "detail": "P053/P060:3 visual pages and4 observations checked within limited scope; source review statuses unchanged"}
+{"recorded_at_utc": "2026-12-01T06:18:10.438629+00:00", "action": "report_readback", "status": "complete", "detail": "Saved report read back, desktop visually inspected, mobile document width390/390"}
+{"recorded_at_utc": "2026-12-01T06:18:10.438629+00:00", "action": "resume", "status": "complete", "detail": "User requested continuation after transient automatic-review usage-limit failure; retry succeeded"}

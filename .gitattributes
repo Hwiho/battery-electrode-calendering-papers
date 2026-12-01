@@ -4,3 +4,12 @@
 *.md text eol=lf
 *.ris text eol=lf
 *.url text eol=lf
+
+# Preserve evidence and artifact hashes; do not normalize these archived bytes.
+research/2026-12-01/** -text
+extraction_kit/** -text
+ANALYSIS_2026-12-01.html -text
+CLOUD_HANDOFF.txt -text
+CLOUD_SOURCE_MANIFEST.json -text
+GITHUB_IMPLEMENTATIONS.json -text
+GITHUB_IMPLEMENTATIONS_2026-12-01.html -text

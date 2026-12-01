@@ -1,0 +1,2543 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P072",
+  "bibliography": {
+    "title": "Calendering effects on the physical and electrochemical properties of Li[Ni1/3Mn1/3Co1/3]O2 cathode",
+    "doi": "10.1016/j.jpowsour.2012.02.001",
+    "year": 2012,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P072-PDF",
+      "paper_id": "P072",
+      "kind": "pdf",
+      "file": "../pdfs/P072_10.1016_j.jpowsour.2012.02.001.pdf",
+      "sha256": "7b81f3da479ee53adf792763b02bdf9dd67e3ff1bc4029681616f2bd456c53f5",
+      "page_count": 6,
+      "version": "사용자 제공 출판사 PDF",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378775312003023"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P072-M001",
+      "description": "습식 NMC111/PVDF/AB 액계 양극",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P072-C001",
+      "material_id": "P072-M001",
+      "stage": "건조 후 치밀화",
+      "description": "논문 내부 조건; 액계 셀",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P072-C002",
+      "material_id": "P072-M001",
+      "stage": "건조 후 치밀화",
+      "description": "논문의 계측 보고 범위",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P072-C003",
+      "material_id": "P072-M001",
+      "stage": "건조 후 치밀화",
+      "description": "코팅 단독 전자전도",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P072-C004",
+      "material_id": "P072-M001",
+      "stage": "건조 후 치밀화",
+      "description": "계산 공극률과 영상 공극의 차이",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P072-C005",
+      "material_id": "P072-M001",
+      "stage": "건조 후 치밀화",
+      "description": "기계 특성",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P072-D001",
+      "paper_id": "P072",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "NMC111 85%, PVDF 8%, acetylene black 7%를 NMP에 혼합했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "85:8:7",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "wt%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D001",
+        "field_id": "composition_fractions",
+        "pdf_page": 2,
+        "claim_ko": "NMC111 85%, PVDF 8%, acetylene black 7%를 NMP에 혼합했다.",
+        "value_original": "85:8:7",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "wt%",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D002",
+      "paper_id": "P072",
+      "field_id": "areal_loading",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "활물질 로딩은 약 30 mg cm−2로 압연 효과를 관찰하기 위해 높게 설정했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "30",
+      "value_number": 30,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mg cm−2",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D002",
+        "field_id": "areal_loading",
+        "pdf_page": 2,
+        "claim_ko": "활물질 로딩은 약 30 mg cm−2로 압연 효과를 관찰하기 위해 높게 설정했다.",
+        "value_original": "30",
+        "value_number": 30,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_scalar",
+        "unit_original": "mg cm−2",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D003",
+      "paper_id": "P072",
+      "field_id": "mixing_sequence",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "슬러리를 4000 rpm에서 2시간 혼합하고 Al foil 위에 doctor blade 코팅했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "4000 rpm; 2 h",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D003",
+        "field_id": "mixing_sequence",
+        "pdf_page": 2,
+        "claim_ko": "슬러리를 4000 rpm에서 2시간 혼합하고 Al foil 위에 doctor blade 코팅했다.",
+        "value_original": "4000 rpm; 2 h",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D004",
+      "paper_id": "P072",
+      "field_id": "porosity_method",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "집전체를 뺀 코팅 두께·면적 질량·각 구성재 진밀도로 공극률을 계산했다. 공정 중 질량분율과 진밀도가 불변이라고 가정했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "Eq.1",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "ε=1−WΣ(Ci/Di)/L",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D004",
+        "field_id": "porosity_method",
+        "pdf_page": 2,
+        "claim_ko": "집전체를 뺀 코팅 두께·면적 질량·각 구성재 진밀도로 공극률을 계산했다. 공정 중 질량분율과 진밀도가 불변이라고 가정했다.",
+        "value_original": "ε=1−WΣ(Ci/Di)/L",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "Eq.1",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D005",
+      "paper_id": "P072",
+      "field_id": "true_density",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "NMC111/PVDF/AB 진밀도는 각각 4.68/1.78/1.95 g cm−3이다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "4.68/1.78/1.95",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "g cm−3",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D005",
+        "field_id": "true_density",
+        "pdf_page": 2,
+        "claim_ko": "NMC111/PVDF/AB 진밀도는 각각 4.68/1.78/1.95 g cm−3이다.",
+        "value_original": "4.68/1.78/1.95",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "g cm−3",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D006",
+      "paper_id": "P072",
+      "field_id": "factor_levels",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "목표 공극률 50/40/30/20/10/0%와 대응 실제값 49.5/40.7/29.2/20.3/9.0/0.3%를 비교했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "Table1",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "49.5/40.7/29.2/20.3/9.0/0.3",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D006",
+        "field_id": "factor_levels",
+        "pdf_page": 2,
+        "claim_ko": "목표 공극률 50/40/30/20/10/0%와 대응 실제값 49.5/40.7/29.2/20.3/9.0/0.3%를 비교했다.",
+        "value_original": "49.5/40.7/29.2/20.3/9.0/0.3",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "figure_table": "Table1",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D007",
+      "paper_id": "P072",
+      "field_id": "post_thickness",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "Table1의 두께는 188/161/137/124/119/100 μm이다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "Table1",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "188/161/137/124/119/100",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "μm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 공극률 계산은 집전체 제외 두께 정의. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D007",
+        "field_id": "post_thickness",
+        "pdf_page": 2,
+        "claim_ko": "Table1의 두께는 188/161/137/124/119/100 μm이다.",
+        "value_original": "188/161/137/124/119/100",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "μm",
+        "figure_table": "Table1",
+        "section": "2 Experimental",
+        "limitations": "공극률 계산은 집전체 제외 두께 정의.",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D008",
+      "paper_id": "P072",
+      "field_id": "thickness_method",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "갭을 통과시켜 목표 두께로 압축했지만 롤 설정 갭·선속도·선하중의 수치는 이 실험 절에 없다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C002",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 최종 두께를 실제 롤 갭으로 대체할 수 없다. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D008",
+        "field_id": "thickness_method",
+        "pdf_page": 2,
+        "claim_ko": "갭을 통과시켜 목표 두께로 압축했지만 롤 설정 갭·선속도·선하중의 수치는 이 실험 절에 없다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "최종 두께를 실제 롤 갭으로 대체할 수 없다.",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문의 계측 보고 범위",
+        "evidence_type": "method",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D009",
+      "paper_id": "P072",
+      "field_id": "cohesion_tensile",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "집전체를 제거한 2.5×5 cm 필름을 0.00127 mm s−1로 인장하고 각 시료를 최소 5회 측정했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "Fig1",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "2.5×5 cm; 0.00127 mm s−1; n≥5",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 기술 반복이며 독립 제조 배치 수로 해석하지 않는다. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D009",
+        "field_id": "cohesion_tensile",
+        "pdf_page": 2,
+        "claim_ko": "집전체를 제거한 2.5×5 cm 필름을 0.00127 mm s−1로 인장하고 각 시료를 최소 5회 측정했다.",
+        "value_original": "2.5×5 cm; 0.00127 mm s−1; n≥5",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "Fig1",
+        "section": "2 Experimental",
+        "limitations": "기술 반복이며 독립 제조 배치 수로 해석하지 않는다.",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D010",
+      "paper_id": "P072",
+      "field_id": "resistance_test",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "Al 제거 필름을 절연 유리 위에 두고 JANDEL RM3-AR 4점 탐침으로 전도도를 측정했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C003",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 집전체 계면 저항 측정이 아니다. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D010",
+        "field_id": "resistance_test",
+        "pdf_page": 2,
+        "claim_ko": "Al 제거 필름을 절연 유리 위에 두고 JANDEL RM3-AR 4점 탐침으로 전도도를 측정했다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "집전체 계면 저항 측정이 아니다.",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "코팅 단독 전자전도",
+        "evidence_type": "method",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D011",
+      "paper_id": "P072",
+      "field_id": "cell_architecture",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "직경 12.7 mm 전극을 130°C 진공 16시간 건조해 Li 상대전극/Celgard2400/1 M LiPF6 EC:DEC 1:1 코인셀을 만들었다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "12.7 mm; 130°C; 16 h",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D011",
+        "field_id": "cell_architecture",
+        "pdf_page": 2,
+        "claim_ko": "직경 12.7 mm 전극을 130°C 진공 16시간 건조해 Li 상대전극/Celgard2400/1 M LiPF6 EC:DEC 1:1 코인셀을 만들었다.",
+        "value_original": "12.7 mm; 130°C; 16 h",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D012",
+      "paper_id": "P072",
+      "field_id": "formation_protocol",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "303 K에서 C/10 3회 화성, 3.0–4.5 V vs Li/Li+ 범위를 사용했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "303 K; C/10×3; 3.0–4.5 V",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D012",
+        "field_id": "formation_protocol",
+        "pdf_page": 2,
+        "claim_ko": "303 K에서 C/10 3회 화성, 3.0–4.5 V vs Li/Li+ 범위를 사용했다.",
+        "value_original": "303 K; C/10×3; 3.0–4.5 V",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D013",
+      "paper_id": "P072",
+      "field_id": "rate_test",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "마지막 화성 방전용량으로 각 셀의 C-rate를 정하고 C/10 충전 후 C/10–10C 방전을 비교했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "C/10,C/5,C/2,1C,2C,5C,10C",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D013",
+        "field_id": "rate_test",
+        "pdf_page": 2,
+        "claim_ko": "마지막 화성 방전용량으로 각 셀의 C-rate를 정하고 C/10 충전 후 C/10–10C 방전을 비교했다.",
+        "value_original": "C/10,C/5,C/2,1C,2C,5C,10C",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D014",
+      "paper_id": "P072",
+      "field_id": "impedance_model",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "3전극 Swagelok에서 4.2 V, 100 kHz–10 mHz, 5 mV EIS를 측정했다. −15~30°C 각 온도에서 최소 3시간 평형시켰다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "2 Experimental",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "4.2 V; 100 kHz–10 mHz; 5 mV; −15~30°C",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D014",
+        "field_id": "impedance_model",
+        "pdf_page": 2,
+        "claim_ko": "3전극 Swagelok에서 4.2 V, 100 kHz–10 mHz, 5 mV EIS를 측정했다. −15~30°C 각 온도에서 최소 3시간 평형시켰다.",
+        "value_original": "4.2 V; 100 kHz–10 mHz; 5 mV; −15~30°C",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2 Experimental",
+        "limitations": "",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D015",
+      "paper_id": "P072",
+      "field_id": "porosity_result",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "계산상 0% 공극률 시편에도 SEM상 작은 공극이 남았다. 저자는 압연 중 횡방향 팽창이 없다는 계산 가정을 원인으로 설명한다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig2",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C004",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 0%를 실제 완전 무공극 정답으로 사용하지 않는다. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D015",
+        "field_id": "porosity_result",
+        "pdf_page": 3,
+        "claim_ko": "계산상 0% 공극률 시편에도 SEM상 작은 공극이 남았다. 저자는 압연 중 횡방향 팽창이 없다는 계산 가정을 원인으로 설명한다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "Fig2",
+        "section": "3 Results",
+        "limitations": "0%를 실제 완전 무공극 정답으로 사용하지 않는다.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "계산 공극률과 영상 공극의 차이",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D016",
+      "paper_id": "P072",
+      "field_id": "modulus_yield",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "공극률이 낮아지면 인장 파단강도와 Young 탄성률이 모두 증가해 강도와 취성 사이의 상충이 생겼다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig3",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C005",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D016",
+        "field_id": "modulus_yield",
+        "pdf_page": 4,
+        "claim_ko": "공극률이 낮아지면 인장 파단강도와 Young 탄성률이 모두 증가해 강도와 취성 사이의 상충이 생겼다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "Fig3",
+        "section": "3 Results",
+        "limitations": "",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "기계 특성",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D017",
+      "paper_id": "P072",
+      "field_id": "electronic_transport",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "4점법 전자 전도도는 약 0.28 S cm−1로 공극률 변화에 따라 크게 달라지지 않았다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig4",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "0.28",
+      "value_number": 0.28,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "S cm−1",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 도전재 7% 조성의 결과이며 압연이 항상 전도도를 올린다는 단조 prior에 반례. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D017",
+        "field_id": "electronic_transport",
+        "pdf_page": 4,
+        "claim_ko": "4점법 전자 전도도는 약 0.28 S cm−1로 공극률 변화에 따라 크게 달라지지 않았다.",
+        "value_original": "0.28",
+        "value_number": 0.28,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_scalar",
+        "unit_original": "S cm−1",
+        "figure_table": "Fig4",
+        "section": "3 Results",
+        "limitations": "도전재 7% 조성의 결과이며 압연이 항상 전도도를 올린다는 단조 prior에 반례.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D018",
+      "paper_id": "P072",
+      "field_id": "specific_capacity",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "20–50% 공극률에서 약 175 mAh g−1를 보였으나 10% 미만에서 용량이 감소했고 계산 0%는 30% 대비 약 10% 낮았다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig5",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "~175; ~10% lower",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mAh g−1",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D018",
+        "field_id": "specific_capacity",
+        "pdf_page": 4,
+        "claim_ko": "20–50% 공극률에서 약 175 mAh g−1를 보였으나 10% 미만에서 용량이 감소했고 계산 0%는 30% 대비 약 10% 낮았다.",
+        "value_original": "~175; ~10% lower",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "mAh g−1",
+        "figure_table": "Fig5",
+        "section": "3 Results",
+        "limitations": "",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D019",
+      "paper_id": "P072",
+      "field_id": "cycle_life",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "C/10 25회에서 모든 조건의 초기 용량 손실은 5% 이하로 공극률별 수명 차가 작았다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig6",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "≤5% loss;25 cycles",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 장기 수명 또는 고율 충전 안전성 검증으로 확대하지 않는다. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D019",
+        "field_id": "cycle_life",
+        "pdf_page": 4,
+        "claim_ko": "C/10 25회에서 모든 조건의 초기 용량 손실은 5% 이하로 공극률별 수명 차가 작았다.",
+        "value_original": "≤5% loss;25 cycles",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "Fig6",
+        "section": "3 Results",
+        "limitations": "장기 수명 또는 고율 충전 안전성 검증으로 확대하지 않는다.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D020",
+      "paper_id": "P072",
+      "field_id": "rate_test",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "C/2에서 30% 공극률 전극은 초기 용량의 95%, 계산 0% 전극은 50%만 유지했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig7",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "95% vs 50%",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D020",
+        "field_id": "rate_test",
+        "pdf_page": 5,
+        "claim_ko": "C/2에서 30% 공극률 전극은 초기 용량의 95%, 계산 0% 전극은 50%만 유지했다.",
+        "value_original": "95% vs 50%",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "Fig7",
+        "section": "3 Results",
+        "limitations": "",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D021",
+      "paper_id": "P072",
+      "field_id": "interface_resistance",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "50→30% 압연에서는 입자 간 접촉 저항이 감소했으나 더 치밀하게 하면 Rct와 확산 저항이 증가했다. Rct는 50→0%에서 거의 2배였다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig8",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "~2-fold Rct",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. EIS 피크 귀속은 저자 해석이며 고체전해질 계면과 동일하지 않다. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D021",
+        "field_id": "interface_resistance",
+        "pdf_page": 5,
+        "claim_ko": "50→30% 압연에서는 입자 간 접촉 저항이 감소했으나 더 치밀하게 하면 Rct와 확산 저항이 증가했다. Rct는 50→0%에서 거의 2배였다.",
+        "value_original": "~2-fold Rct",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "Fig8",
+        "section": "3 Results",
+        "limitations": "EIS 피크 귀속은 저자 해석이며 고체전해질 계면과 동일하지 않다.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P072-D022",
+      "paper_id": "P072",
+      "field_id": "author_limitations",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "저자는 30–40% 최적 공극률이 본 활·비활물질 종류와 조성에 특이적이라고 명시했다.",
+      "source": {
+        "source_id": "P072-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "4 Conclusion",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P072-M001",
+      "condition_id": "P072-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "30–40",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 고체전해질 함유 건식 전극의 목표 공극률로 직접 이전 금지. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P072",
+        "evidence_id": "P072-D022",
+        "field_id": "author_limitations",
+        "pdf_page": 6,
+        "claim_ko": "저자는 30–40% 최적 공극률이 본 활·비활물질 종류와 조성에 특이적이라고 명시했다.",
+        "value_original": "30–40",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "figure_table": "",
+        "section": "4 Conclusion",
+        "limitations": "고체전해질 함유 건식 전극의 목표 공극률로 직접 이전 금지.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2012.02.001",
+        "material_system": "습식 NMC111/PVDF/AB 액계 양극",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "논문 내부 조건; 액계 셀",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P072-AS001",
+      "paper_id": "P072",
+      "evidence_ids": [
+        "P072-D001",
+        "P072-D002",
+        "P072-D003",
+        "P072-D004",
+        "P072-D005",
+        "P072-D006",
+        "P072-D007",
+        "P072-D008",
+        "P072-D009",
+        "P072-D010",
+        "P072-D011",
+        "P072-D012",
+        "P072-D013",
+        "P072-D014",
+        "P072-D015",
+        "P072-D016",
+        "P072-D017",
+        "P072-D018",
+        "P072-D019",
+        "P072-D020",
+        "P072-D021",
+        "P072-D022"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3"
+      ],
+      "gates": [
+        "G1",
+        "G3"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "밀도 하나로 최적화하지 말고 전자 전도·이온 수송·파단강도·탄성률을 동시 응답으로 둔다.",
+      "transfer_limit": "액계·고로딩·도전재 7%/PVDF 8% 조성으로 건식 SE 복합체에 숫자 직접 이전 불가. 25회 C/10 수명은 장기 내구성 검증이 아니다. 설정 갭·속도·하중 수치와 독립 제조 반복은 불명확.",
+      "local_validation": "우리 조성별 동일 로딩·동일 셀 조건에서 갭 수준을 비교하고 성능 상충을 재검증.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P072-AS002",
+      "paper_id": "P072",
+      "evidence_ids": [
+        "P072-D001",
+        "P072-D002",
+        "P072-D003",
+        "P072-D004",
+        "P072-D005",
+        "P072-D006",
+        "P072-D007",
+        "P072-D008",
+        "P072-D009",
+        "P072-D010",
+        "P072-D011",
+        "P072-D012",
+        "P072-D013",
+        "P072-D014",
+        "P072-D015",
+        "P072-D016",
+        "P072-D017",
+        "P072-D018",
+        "P072-D019",
+        "P072-D020",
+        "P072-D021",
+        "P072-D022"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4"
+      ],
+      "gates": [
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "질량/두께 계산 공극률과 영상 공극률을 별개 필드로 저장하고 MD/TD 연신을 질량보존식에 반영한다.",
+      "transfer_limit": "액계·고로딩·도전재 7%/PVDF 8% 조성으로 건식 SE 복합체에 숫자 직접 이전 불가. 25회 C/10 수명은 장기 내구성 검증이 아니다. 설정 갭·속도·하중 수치와 독립 제조 반복은 불명확.",
+      "local_validation": "압연 전후 면적·질량·두께와 영상으로 계산 편향 평가.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "rate_test",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "PDF 1–6 주본문 전체; Table1 및 방법 페이지 시각 확인; SI 없음/미검토",
+      "observations_added": 22,
+      "pages_with_observations": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

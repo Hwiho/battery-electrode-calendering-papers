@@ -1,0 +1,1298 @@
+[
+  {
+    "field_id": "publication_version",
+    "category": "01_출처와범위",
+    "label_ko": "출판본·저자원고·사전원고 및 버전",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "study_type",
+    "category": "01_출처와범위",
+    "label_ko": "실험·리뷰·모델·학위논문 구분",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "research_question",
+    "category": "01_출처와범위",
+    "label_ko": "연구 질문과 비교 대상",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "source_scope",
+    "category": "01_출처와범위",
+    "label_ko": "실제로 읽은 본문·초록·보충자료 범위",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "supplement_availability",
+    "category": "01_출처와범위",
+    "label_ko": "보충자료와 데이터·코드 접근 상태",
+    "unit_or_type": "URL/상태",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "primary_or_cited",
+    "category": "01_출처와범위",
+    "label_ko": "직접 수행한 결과와 인용된 타 연구 구분",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "funding_conflicts",
+    "category": "01_출처와범위",
+    "label_ko": "연구비·이해관계·기업 장비 지원",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "correction_retraction",
+    "category": "01_출처와범위",
+    "label_ko": "정정·철회 확인 상태와 확인일",
+    "unit_or_type": "상태/날짜",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "electrode_polarity",
+    "category": "02_소재와조성",
+    "label_ko": "양극·음극·전해질막 구분",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "battery_system",
+    "category": "02_소재와조성",
+    "label_ko": "액계·황화물·산화물·고분자 전고체",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "active_material",
+    "category": "02_소재와조성",
+    "label_ko": "활물질 화학식·등급·공급처",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "particle_morphology",
+    "category": "02_소재와조성",
+    "label_ko": "단결정·다결정·입자형상",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "particle_size",
+    "category": "02_소재와조성",
+    "label_ko": "입도 D10/D50/D90·분포·측정법",
+    "unit_or_type": "um",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "solid_electrolyte",
+    "category": "02_소재와조성",
+    "label_ko": "SE 화학식·입도·등급",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "binder_identity",
+    "category": "02_소재와조성",
+    "label_ko": "바인더 종류·분자량·등급",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "composition_fractions",
+    "category": "02_소재와조성",
+    "label_ko": "활물질·SE·도전재·바인더 비율과 기준",
+    "unit_or_type": "wt%/vol%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "conductive_additive",
+    "category": "02_소재와조성",
+    "label_ko": "도전재 종류와 함량",
+    "unit_or_type": "텍스트/%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "true_density",
+    "category": "02_소재와조성",
+    "label_ko": "구성재 진밀도와 측정·문헌 출처",
+    "unit_or_type": "g/cm3",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "current_collector",
+    "category": "02_소재와조성",
+    "label_ko": "집전체 재질·두께·표면처리·경도",
+    "unit_or_type": "um/텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "coating_sides",
+    "category": "02_소재와조성",
+    "label_ko": "단면·양면 및 각 면 기준",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "areal_loading",
+    "category": "02_소재와조성",
+    "label_ko": "압연 전후 면적당 질량·용량과 분모",
+    "unit_or_type": "mg/cm2/mAh/cm2",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "initial_thickness",
+    "category": "02_소재와조성",
+    "label_ko": "압연 전 코팅·총두께 구분",
+    "unit_or_type": "um",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "initial_density_porosity",
+    "category": "02_소재와조성",
+    "label_ko": "압연 전 밀도·공극률·계산기준",
+    "unit_or_type": "g/cm3/%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "material_lot",
+    "category": "02_소재와조성",
+    "label_ko": "소재·혼합·전극 배치 식별자",
+    "unit_or_type": "ID",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "process_route",
+    "category": "03_상류공정과보관",
+    "label_ko": "습식·건식·반건식 공정 경로",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "mixing_sequence",
+    "category": "03_상류공정과보관",
+    "label_ko": "투입 순서·장비·혼합시간·속도",
+    "unit_or_type": "min/rpm",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "fibrillation_history",
+    "category": "03_상류공정과보관",
+    "label_ko": "섬유화·압출 온도·전단·체류 이력",
+    "unit_or_type": "degC/min",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "powder_feed",
+    "category": "03_상류공정과보관",
+    "label_ko": "분말 공급량·응집·과립·벌크밀도",
+    "unit_or_type": "g/min/g/cm3",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "slurry_solvent",
+    "category": "03_상류공정과보관",
+    "label_ko": "용매·고형분·슬러리 특성",
+    "unit_or_type": "wt%/텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "coating_drying",
+    "category": "03_상류공정과보관",
+    "label_ko": "코팅법·건조 구간·온도·속도",
+    "unit_or_type": "degC/m/min",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "residual_content",
+    "category": "03_상류공정과보관",
+    "label_ko": "잔류 수분·용매·측정법",
+    "unit_or_type": "ppm/wt%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "storage_atmosphere",
+    "category": "03_상류공정과보관",
+    "label_ko": "노점·온습도·불활성 환경",
+    "unit_or_type": "degC/%RH",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "exposure_time",
+    "category": "03_상류공정과보관",
+    "label_ko": "제조·압연·측정 사이 노출시간",
+    "unit_or_type": "s/min/h",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "packaging_storage",
+    "category": "03_상류공정과보관",
+    "label_ko": "밀봉·보관 온도·개봉 이력",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "machine_identity",
+    "category": "04_설비와계측",
+    "label_ko": "장비·모델·실험실/파일럿/양산 규모",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "roll_geometry",
+    "category": "04_설비와계측",
+    "label_ko": "롤 직경·폭·재질·경도·거칠기",
+    "unit_or_type": "mm/텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "control_mode",
+    "category": "04_설비와계측",
+    "label_ko": "갭·힘·유압·두께 제어모드",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "setpoint_resolution",
+    "category": "04_설비와계측",
+    "label_ko": "설정 분해능·허용범위·접근방향",
+    "unit_or_type": "um/텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "machine_compliance",
+    "category": "04_설비와계측",
+    "label_ko": "프레임·베어링·롤 변형과 보정법",
+    "unit_or_type": "um/kN",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "roll_bending_crown",
+    "category": "04_설비와계측",
+    "label_ko": "롤휨·크라운·벤딩 제어와 TD 영향",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "thermal_state",
+    "category": "04_설비와계측",
+    "label_ko": "롤 열팽창·예열·열평형 기준",
+    "unit_or_type": "degC/min",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "sensor_identity",
+    "category": "04_설비와계측",
+    "label_ko": "센서 위치·모델·교정·정확도",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "actual_gap_method",
+    "category": "04_설비와계측",
+    "label_ko": "실제갭 직접측정·계산·PLC 값의 의미",
+    "unit_or_type": "um/텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "force_sides",
+    "category": "04_설비와계측",
+    "label_ko": "DS/OS 하중과 합산 방식",
+    "unit_or_type": "N/kN",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "load_width_basis",
+    "category": "04_설비와계측",
+    "label_ko": "선하중 계산에 쓴 코팅·유효 폭",
+    "unit_or_type": "mm",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "sampling_frequency",
+    "category": "04_설비와계측",
+    "label_ko": "신호 주기·필터·시간동기화",
+    "unit_or_type": "Hz/s",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "process_stage",
+    "category": "05_운전조건과이력",
+    "label_ko": "분말성형·치밀화·전사·라미네이션 구분",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "set_gap",
+    "category": "05_운전조건과이력",
+    "label_ko": "설정 갭과 실측 여부",
+    "unit_or_type": "um",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "measured_gap",
+    "category": "05_운전조건과이력",
+    "label_ko": "하중 중 실측 갭·위치",
+    "unit_or_type": "um",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "roll_force",
+    "category": "05_운전조건과이력",
+    "label_ko": "압연력과 유압환산 여부",
+    "unit_or_type": "N/kN",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "line_load",
+    "category": "05_운전조건과이력",
+    "label_ko": "선하중·정의·폭 기준",
+    "unit_or_type": "N/mm",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "contact_pressure",
+    "category": "05_운전조건과이력",
+    "label_ko": "접촉압력·추정모델·접촉길이",
+    "unit_or_type": "MPa",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "hydraulic_pressure",
+    "category": "05_운전조건과이력",
+    "label_ko": "유압 설정값과 힘 환산계수",
+    "unit_or_type": "bar/MPa",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "roll_temperature",
+    "category": "05_운전조건과이력",
+    "label_ko": "상·하 롤 설정/실측/전극온도",
+    "unit_or_type": "degC",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "line_speed",
+    "category": "05_운전조건과이력",
+    "label_ko": "설정·실측 선속도",
+    "unit_or_type": "m/min",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "roll_speed_ratio",
+    "category": "05_운전조건과이력",
+    "label_ko": "상하롤 차속·회전수·전단비 정의",
+    "unit_or_type": "ratio/rpm",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "web_tension",
+    "category": "05_운전조건과이력",
+    "label_ko": "권출·권취·구간 장력",
+    "unit_or_type": "N/N per m",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "pass_sequence",
+    "category": "05_운전조건과이력",
+    "label_ko": "압연 횟수·각 패스 조건·방향",
+    "unit_or_type": "회/순서",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "compression_ratio",
+    "category": "05_운전조건과이력",
+    "label_ko": "감육률·압축률의 계산식과 기준두께",
+    "unit_or_type": "%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "dwell_contact_time",
+    "category": "05_운전조건과이력",
+    "label_ko": "접촉·체류시간과 산출근거",
+    "unit_or_type": "s",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "transition_state",
+    "category": "05_운전조건과이력",
+    "label_ko": "가감속·정지·조건변경·정상구간",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "post_press",
+    "category": "05_운전조건과이력",
+    "label_ko": "후속 일축압축·열처리·라미네이션",
+    "unit_or_type": "MPa/degC/min",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "measurement_clock",
+    "category": "06_측정방법과시간",
+    "label_ko": "압연 후 측정시각·대기시간",
+    "unit_or_type": "s/min/h",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "sample_location",
+    "category": "06_측정방법과시간",
+    "label_ko": "MD/TD·상하·표면/단면 측정위치",
+    "unit_or_type": "mm/ID",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "thickness_method",
+    "category": "06_측정방법과시간",
+    "label_ko": "두께 계측기·측정압·면적·횟수",
+    "unit_or_type": "um/kPa",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "density_method",
+    "category": "06_측정방법과시간",
+    "label_ko": "질량·면적·두께와 집전체 보정",
+    "unit_or_type": "정의/식",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "porosity_method",
+    "category": "06_측정방법과시간",
+    "label_ko": "계산·기체·수은·이미지 공극률 구분",
+    "unit_or_type": "방법/%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "springback_definition",
+    "category": "06_측정방법과시간",
+    "label_ko": "즉시·시간의존 회복과 분모",
+    "unit_or_type": "정의/%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "adhesion_test",
+    "category": "06_측정방법과시간",
+    "label_ko": "박리·인장 방법·속도·면적·파괴위치",
+    "unit_or_type": "N/m/MPa",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "resistance_test",
+    "category": "06_측정방법과시간",
+    "label_ko": "벌크·계면·면내·두께방향 저항 측정법",
+    "unit_or_type": "ohm/ohm cm2",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "microscopy_preparation",
+    "category": "06_측정방법과시간",
+    "label_ko": "SEM/CT 가공·무노출이송·가압 후 촬영",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "imaging_resolution",
+    "category": "06_측정방법과시간",
+    "label_ko": "배율·픽셀크기·분해능·시야 수",
+    "unit_or_type": "nm/um",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "segmentation_protocol",
+    "category": "06_측정방법과시간",
+    "label_ko": "세그멘테이션·정답·검수·오차",
+    "unit_or_type": "방법",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "measurement_uncertainty",
+    "category": "06_측정방법과시간",
+    "label_ko": "분해능·교정·반복성·Gage R&R",
+    "unit_or_type": "원단위/%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "normalization_basis",
+    "category": "06_측정방법과시간",
+    "label_ko": "질량·부피·면적 분모와 시점",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "post_thickness",
+    "category": "07_구조응답",
+    "label_ko": "압연 후 코팅·전체 두께",
+    "unit_or_type": "um",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "thickness_uniformity",
+    "category": "07_구조응답",
+    "label_ko": "MD/TD 두께분포·편차·정의",
+    "unit_or_type": "um/%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "density_result",
+    "category": "07_구조응답",
+    "label_ko": "코팅·복합전극·전체 밀도",
+    "unit_or_type": "g/cm3",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "porosity_result",
+    "category": "07_구조응답",
+    "label_ko": "총공극률·개방공극률·상별 구분",
+    "unit_or_type": "%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "pore_size_tortuosity",
+    "category": "07_구조응답",
+    "label_ko": "공극크기·연결성·굴곡도",
+    "unit_or_type": "um/무차원",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "particle_cracking",
+    "category": "07_구조응답",
+    "label_ko": "입자크랙·파쇄율·분모·임계기준",
+    "unit_or_type": "%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "phase_distribution",
+    "category": "07_구조응답",
+    "label_ko": "활물질·SE·바인더 공간분포",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "active_se_contact",
+    "category": "07_구조응답",
+    "label_ko": "활물질-SE 접촉길이·면적·분모",
+    "unit_or_type": "%/um2",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "collector_indentation",
+    "category": "07_구조응답",
+    "label_ko": "집전체 입자압입·손상·거칠기",
+    "unit_or_type": "um/개수",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "se_layer_uniformity",
+    "category": "07_구조응답",
+    "label_ko": "SE층 두께·결함·균일도",
+    "unit_or_type": "um/%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "springback_result",
+    "category": "08_기계품질",
+    "label_ko": "즉시·시간별 두께회복 결과",
+    "unit_or_type": "%/um",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "elongation_result",
+    "category": "08_기계품질",
+    "label_ko": "MD/TD 연신율과 기준길이",
+    "unit_or_type": "%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "adhesion_result",
+    "category": "08_기계품질",
+    "label_ko": "접착력·박리강도·파괴모드",
+    "unit_or_type": "N/m/MPa",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "cohesion_tensile",
+    "category": "08_기계품질",
+    "label_ko": "응집력·인장강도·연신",
+    "unit_or_type": "MPa/%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "modulus_yield",
+    "category": "08_기계품질",
+    "label_ko": "탄성계수·강성·항복응력",
+    "unit_or_type": "MPa/GPa",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "wrinkle_corrugation",
+    "category": "08_기계품질",
+    "label_ko": "주름·물결 정량지표와 기준",
+    "unit_or_type": "um/등급",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "crack_delamination",
+    "category": "08_기계품질",
+    "label_ko": "균열·파단·탈리 발생조건",
+    "unit_or_type": "등급/비율",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "processable_window",
+    "category": "08_기계품질",
+    "label_ko": "필름형성·운전가능영역·실패영역",
+    "unit_or_type": "범위",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "electronic_transport",
+    "category": "09_수송과화학",
+    "label_ko": "전자 전도도·면내/두께방향",
+    "unit_or_type": "S/cm",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "ionic_transport",
+    "category": "09_수송과화학",
+    "label_ko": "이온 전도도·온도·구속압",
+    "unit_or_type": "S/cm",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "interface_resistance",
+    "category": "09_수송과화학",
+    "label_ko": "접촉·계면 저항과 분리방법",
+    "unit_or_type": "ohm cm2",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "impedance_model",
+    "category": "09_수송과화학",
+    "label_ko": "EIS 주파수·등가회로·피팅",
+    "unit_or_type": "Hz/텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "wetting_result",
+    "category": "09_수송과화학",
+    "label_ko": "액계 젖음·침투·전해액 흡수",
+    "unit_or_type": "s/deg",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "thermal_transport",
+    "category": "09_수송과화학",
+    "label_ko": "열전도·계면열저항",
+    "unit_or_type": "W/m K",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "se_degradation",
+    "category": "09_수송과화학",
+    "label_ko": "SE 상변화·열화·분석법·노출조건",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "cell_architecture",
+    "category": "10_셀과성능",
+    "label_ko": "셀형식·전극구성·N/P·면적",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "cell_loading_basis",
+    "category": "10_셀과성능",
+    "label_ko": "셀용 로딩·활물질질량·부피 정의",
+    "unit_or_type": "mg/cm2",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "stack_pressure",
+    "category": "10_셀과성능",
+    "label_ko": "조립압·운전구속압·시간이력",
+    "unit_or_type": "MPa",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "counterelectrode",
+    "category": "10_셀과성능",
+    "label_ko": "상대전극·기준전극·균형",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "formation_protocol",
+    "category": "10_셀과성능",
+    "label_ko": "화성 전류·전압·온도·사이클",
+    "unit_or_type": "C/V/degC",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "rate_test",
+    "category": "10_셀과성능",
+    "label_ko": "C-rate 정의·전류밀도·전압창",
+    "unit_or_type": "C/mA cm2/V",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "specific_capacity",
+    "category": "10_셀과성능",
+    "label_ko": "비용량과 질량분모",
+    "unit_or_type": "mAh/g",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "areal_capacity",
+    "category": "10_셀과성능",
+    "label_ko": "면적당 용량과 면적기준",
+    "unit_or_type": "mAh/cm2",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "volumetric_capacity",
+    "category": "10_셀과성능",
+    "label_ko": "부피당 용량과 포함층·두께시점",
+    "unit_or_type": "mAh/cm3",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "coulombic_efficiency",
+    "category": "10_셀과성능",
+    "label_ko": "초기·이후 CE 정의",
+    "unit_or_type": "%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "dcir_protocol",
+    "category": "10_셀과성능",
+    "label_ko": "DCIR SOC·온도·휴지·펄스조건",
+    "unit_or_type": "ohm/s",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "cycle_life",
+    "category": "10_셀과성능",
+    "label_ko": "절대용량·유지율·기준cycle·종료기준",
+    "unit_or_type": "mAh/g/%/cycle",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "cell_failure",
+    "category": "10_셀과성능",
+    "label_ko": "단락·중단·조립불량·공정원인 구분",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "gravimetric_energy",
+    "category": "10_셀과성능",
+    "label_ko": "중량당 에너지·방전적분·포함 질량 기준",
+    "unit_or_type": "Wh/kg",
+    "requirement": "해당 정보 또는 사전 밖의 발견을 원문 위치와 함께 보존",
+    "source_rule": "사전 항목이 맞지 않는다고 버리지 않고 원래 지표명과 조건을 기록"
+  },
+  {
+    "field_id": "volumetric_energy",
+    "category": "10_셀과성능",
+    "label_ko": "부피당 에너지·방전적분·포함층과 두께시점",
+    "unit_or_type": "Wh/L",
+    "requirement": "해당 정보 또는 사전 밖의 발견을 원문 위치와 함께 보존",
+    "source_rule": "사전 항목이 맞지 않는다고 버리지 않고 원래 지표명과 조건을 기록"
+  },
+  {
+    "field_id": "power_density",
+    "category": "10_셀과성능",
+    "label_ko": "중량·부피·면적당 출력과 펄스조건",
+    "unit_or_type": "W/kg/W/L/W/cm2",
+    "requirement": "해당 정보 또는 사전 밖의 발견을 원문 위치와 함께 보존",
+    "source_rule": "사전 항목이 맞지 않는다고 버리지 않고 원래 지표명과 조건을 기록"
+  },
+  {
+    "field_id": "factor_roles",
+    "category": "11_실험설계와통계",
+    "label_ko": "조작X·공변량·고정조건·응답Y",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "factor_levels",
+    "category": "11_실험설계와통계",
+    "label_ko": "변수범위·레벨·조합·제약",
+    "unit_or_type": "원단위",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "experiment_design",
+    "category": "11_실험설계와통계",
+    "label_ko": "전요인·DOE·순차·Sobol 등",
+    "unit_or_type": "방법",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "baseline_controls",
+    "category": "11_실험설계와통계",
+    "label_ko": "무압연·기준공정·대조군 정의",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "independent_batches",
+    "category": "11_실험설계와통계",
+    "label_ko": "독립 제조회차·로트수",
+    "unit_or_type": "n",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "replicate_structure",
+    "category": "11_실험설계와통계",
+    "label_ko": "제조반복·셀반복·기술반복 구분",
+    "unit_or_type": "n",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "order_blocking",
+    "category": "11_실험설계와통계",
+    "label_ko": "실행순서·랜덤화·온도블록",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "uncertainty_statistics",
+    "category": "11_실험설계와통계",
+    "label_ko": "SD/SE/CI·오차막대·검정",
+    "unit_or_type": "유형/n",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "failure_missing",
+    "category": "11_실험설계와통계",
+    "label_ko": "실패·탈락·결측 처리·선택편향",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "interaction_effect",
+    "category": "11_실험설계와통계",
+    "label_ko": "교호작용·비선형·비단조 효과",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "model_family",
+    "category": "12_모델과최적화",
+    "label_ko": "Heckel·Kawakita·회귀·GP·DEM·FEM",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "model_equation",
+    "category": "12_모델과최적화",
+    "label_ko": "식 원문·기호·차원·전제·식번호",
+    "unit_or_type": "식",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "model_parameters",
+    "category": "12_모델과최적화",
+    "label_ko": "계수·단위·피팅구간·신뢰구간",
+    "unit_or_type": "원단위",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "boundary_conditions",
+    "category": "12_모델과최적화",
+    "label_ko": "접촉·마찰·재료·열 경계조건",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "inputs_available_when",
+    "category": "12_모델과최적화",
+    "label_ko": "추천전/공정중/평가후 입력가용시점",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "training_data",
+    "category": "12_모델과최적화",
+    "label_ko": "실험·시뮬레이션·문헌 데이터 출처",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "split_validation",
+    "category": "12_모델과최적화",
+    "label_ko": "회차분리·외부검증·누출점검",
+    "unit_or_type": "방법",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "prediction_error",
+    "category": "12_모델과최적화",
+    "label_ko": "MAE/RMSE/R2·단위·평가기준",
+    "unit_or_type": "원단위",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "uncertainty_calibration",
+    "category": "12_모델과최적화",
+    "label_ko": "예측구간·커버리지·보정",
+    "unit_or_type": "%",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "optimization_definition",
+    "category": "12_모델과최적화",
+    "label_ko": "목적함수·하드/응답제약·획득함수",
+    "unit_or_type": "식/텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "baseline_ablation",
+    "category": "12_모델과최적화",
+    "label_ko": "단순모델·prior유무 비교",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "model_domain",
+    "category": "12_모델과최적화",
+    "label_ko": "적용범위·외삽·재학습 조건",
+    "unit_or_type": "범위",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "traceability_keys",
+    "category": "13_데이터와운영",
+    "label_ko": "소재-구간-시편-셀 부모자식ID",
+    "unit_or_type": "키",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "position_alignment",
+    "category": "13_데이터와운영",
+    "label_ko": "시간-MD 변환·엔코더·센서지연",
+    "unit_or_type": "정의",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "source_types",
+    "category": "13_데이터와운영",
+    "label_ko": "설정·실측·계산·예측 구분",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "raw_data_version",
+    "category": "13_데이터와운영",
+    "label_ko": "원자료·정정·코드·데이터 버전",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "throughput_setup",
+    "category": "13_데이터와운영",
+    "label_ko": "속도·세팅시간·교체시간",
+    "unit_or_type": "m/min/min",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "scrap_energy_cost",
+    "category": "13_데이터와운영",
+    "label_ko": "폐기길이·수율·에너지·비용 기준",
+    "unit_or_type": "m/%/Wh",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "scale_transfer",
+    "category": "13_데이터와운영",
+    "label_ko": "설비폭·속도·량산 이전 조건",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "author_limitations",
+    "category": "14_한계와전이",
+    "label_ko": "저자가 명시한 한계",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "confounding",
+    "category": "14_한계와전이",
+    "label_ko": "소재·상류·후처리·구속압 교란",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "negative_results",
+    "category": "14_한계와전이",
+    "label_ko": "효과없음·실패조건·반례",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "liquid_to_solid",
+    "category": "14_한계와전이",
+    "label_ko": "액계에서 전고체 전이의 차이",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "dry_wet_transfer",
+    "category": "14_한계와전이",
+    "label_ko": "바인더·섬유화·건식/습식 차이",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "polarity_transfer",
+    "category": "14_한계와전이",
+    "label_ko": "양극-음극·NCM-SiGr 차이",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "stage_transfer",
+    "category": "14_한계와전이",
+    "label_ko": "성형-치밀화-라미네이션 차이",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "control_transfer",
+    "category": "14_한계와전이",
+    "label_ko": "힘제어-갭제어·설비강성 차이",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "ax_lane",
+    "category": "15_AX적용판단",
+    "label_ko": "AX-1~5 연결",
+    "unit_or_type": "코드",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "gate_risk",
+    "category": "15_AX적용판단",
+    "label_ko": "G0/G1/G2/G3/G4/G5/G7·변수확장⑥·P1~P4 연결",
+    "unit_or_type": "코드",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "proposed_change",
+    "category": "15_AX적용판단",
+    "label_ko": "변수사전·SOP·실험·모델 변경안",
+    "unit_or_type": "제안",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "local_hypothesis",
+    "category": "15_AX적용판단",
+    "label_ko": "우리공정에서 검증할 가설",
+    "unit_or_type": "제안",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "validation_experiment",
+    "category": "15_AX적용판단",
+    "label_ko": "자체 대조·반복·확인 실험",
+    "unit_or_type": "제안",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "adoption_criterion",
+    "category": "15_AX적용판단",
+    "label_ko": "채택·보류 판정에 필요한 근거",
+    "unit_or_type": "제안",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "transfer_class",
+    "category": "15_AX적용판단",
+    "label_ko": "방법참조·가설·보정후사용·직접불가",
+    "unit_or_type": "구분",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "unresolved_question",
+    "category": "15_AX적용판단",
+    "label_ko": "원문 미확보·SI·추가확인 항목",
+    "unit_or_type": "텍스트",
+    "requirement": "해당 분야 적용 여부를 검토한 뒤 추출 또는 미보고/해당없음을 명시",
+    "source_rule": "본문·표·그림·SI 위치 필요. AX 적용판단은 원문 근거 ID와 연결한 제안으로 분리."
+  },
+  {
+    "field_id": "unmapped_finding",
+    "category": "15_AX적용판단",
+    "label_ko": "사전 밖의 발견·원래 지표명·조건·출처 보존",
+    "unit_or_type": "자유기록",
+    "requirement": "해당 정보 또는 사전 밖의 발견을 원문 위치와 함께 보존",
+    "source_rule": "사전 항목이 맞지 않는다고 버리지 않고 원래 지표명과 조건을 기록"
+  }
+]

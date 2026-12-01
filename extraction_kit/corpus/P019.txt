@@ -1,0 +1,1201 @@
+[PDF PAGE 1]
+Edge wrinkling in lithium-ion battery electrode calendering: mechanism 
+and process-parameter effects
+Biao Ge a
+, Wayne Cai b
+, Whitney Poling b
+, Keerthi Manda b
+, Junying Min c,*
+a School of Mechanical Engineering, Tongji University, Shanghai, 201804, China b General Motors Company, 30470 Harley Earl Blvd Warren, MI, 48092-2031, United States of America c College of Automotive and Energy Engineering, Tongji University, Shanghai, 201804, China
+HIGHLIGHTS
+• A calibrated 3D FE model captures NCMA cathode calendering behavior.
+• Edge wrinkling is driven by mismatch-induced shear near the coating edge.
+• Tension difference shows the strongest influence on wrinkle severity.
+• Lower foil yield strength promotes plastic relaxation and wrinkle mitigation.
+• Non-contact width redistributes shear and limits localized wrinkle folding.
+ARTICLE INFO
+Keywords:
+Electrode calendering
+Edge wrinkling
+Lithium-ion batteries
+Finite element modeling
+Defect mitigation
+ABSTRACT
+Edge wrinkling of the current collector is a critical geometric defect in lithium-ion battery electrode calendering, 
+as it reduces web flatness and can disrupt downstream slitting, stacking, packaging, and cell assembly. However, 
+its initiation mechanism remains unclear because coating compaction, roller contact, and web-tension config￾uration are strongly coupled during calendering. In this work, a three-dimensional finite element model was 
+developed to predict edge wrinkling during calendering of a unimodal NCMA (Nickel Cobalt Manganese 
+Aluminum oxide) cathode. The model reproduced the main production-line deformation features, including 
+thickness reduction, longitudinal elongation, and wrinkle localization in the bare-foil region. The simulation 
+results further show that displacement mismatch between the compacted coated region and the unsupported 
+bare current collector induces in-plane shear deformation and a mixed tensile–compressive stress state in the 
+aluminum foil, leading to edge wrinkling. A parametric finite element study combined with an orthogonal 
+sensitivity analysis was conducted by varying the rewind–unwind tension difference, non-contact region width, 
+and current-collector yield strength. The results show that the rewind–unwind tension difference is the most 
+influential factor controlling wrinkle severity, followed by the aluminum foil yield strength and the non-contact 
+region width. Wrinkling is promoted when the rewind tension exceeds the unwind tension, because a larger 
+tension difference enhances the relative displacement between the bare foil and the coated region. Lower foil 
+yield strength, for example through edge annealing, promotes earlier plastic flow and suppresses elastic shear 
+accumulation, whereas a larger non-contact region width redistributes shear deformation more uniformly and 
+mitigates localized wrinkle coalescence or folding near the coating edge. This study provides a process-level 
+mechanics framework for predicting calendering-induced edge wrinkling and offers practical guidelines for 
+tuning web tension, edge contact geometry, and foil properties in electrode manufacturing.
+1. Introduction
+Lithium-ion batteries (LIBs) have become the dominant energy 
+storage technology supporting modern electrification across consumer 
+electronics, electric vehicles, and grid-scale storage [1,2]. Rising de￾mand for LIBs calls for increased manufacturing throughput while 
+* Corresponding author.
+E-mail address: junying.min@tongji.edu.cn (J. Min). 
+Contents lists available at ScienceDirect
+Journal of Manufacturing Processes
+journal homepage: www.elsevier.com/locate/manpro
+https://doi.org/10.1016/j.jmapro.2026.06.086
+Received 27 April 2026; Received in revised form 10 June 2026; Accepted 30 June 2026 
+Journal of Manufacturing Processes 173 (2026) 636–652
+Available online 6 July 2026
+1526-6125/© 2026 The Society of Manufacturing Engineers. Published by Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training,
+and similar technologies.
+
+[PDF PAGE 2]
+maintaining cost efficiency and consistent product quality. This drives 
+continuous improvements in process stability and yield in large-scale 
+LIB manufacturing [3,4]. Electrode fabrication is typically imple￾mented as a roll-to-roll sequence: slurry preparation, coating, drying, 
+calendering, and slitting, followed by cell assembly [5]. Among these 
+steps, calendering is widely regarded as a property-defining operation 
+because it compresses the porous coating to a target thickness and 
+porosity, thereby improving volumetric energy density, electrical/ 
+thermal transport [6,7], and cycling performance [8,9], while also 
+influencing rate capability and overall electrochemical behavior 
+[10–14].
+In calendering, a laminated electrode comprising a metallic current 
+collector (aluminum for cathodes and copper for anodes) and a com￾posite coating of active material, conductive additive, and binder [15] is 
+compacted between counter-rotating rolls under high line loads [16,17]. 
+During calendering, electrode deformation is controlled by roller￾electrode contact conditions and interfacial friction. It is also affected 
+by calendering speed, roller stiffness, and material heterogeneity in the 
+electrode. In industrial roll-to-roll production, web tension is applied to 
+ensure stable transport, maintain flatness, and mitigate large-scale 
+nonplanarity of the coated metallic foil [18]. However, increasing web 
+tension does not uniformly suppress all instability modes. While it could 
+stabilize the coated region, it might intensify edge instability in the 
+uncoated current-collector zone and, in severe cases, lead to tearing and 
+increased scrap [19]. This tension-stability trade-off becomes particu￾larly critical when calendering is pushed toward higher densification 
+levels, where the combination of strong compaction and complex 
+constraint can promote out-of-plane deformation at the foil edges, 
+commonly observed as edge wrinkles [20].
+A key feature of edge wrinkles formed during calendering is that they 
+occur locally near the coating boundary. In practice, wrinkling is usually 
+limited to a short non-contact region close to the coated–uncoated 
+transition, where the bare foil is not supported by the coating and is only 
+weakly constrained at the foil edge by the rollers. In contrast to con￾ventional wrinkling in homogeneous metal strips, which is often asso￾ciated with uniform in-plane compression states or global buckling 
+under simplified boundary conditions [21,22], electrode edge wrinkling 
+arises from the laminated and strongly heterogeneous architecture. At 
+the coating edge, sudden changes in thickness, stiffness, and constraint 
+create deformation mismatch and local stress concentration, which 
+could trigger a buckling-type instability in the edge zone [23]. From a 
+manufacturing perspective, edge wrinkles reduce electrode flatness and 
+dimensional accuracy and can disrupt downstream slitting, welding, and 
+stacking, leading to less stable processing and higher scrap rates [24,25].
+Despite its practical importance, the initiation and evolution of edge 
+wrinkling during electrode calendering remains insufficiently under￾stood. Existing work has primarily approached the problem through 
+post-process assessment and classification of defect morphologies [18], 
+or through process-side mitigation, such as empirical tuning of web 
+tension to reduce visible wrinkles [26]. Such approaches are valuable for 
+monitoring and quality control, yet they are largely phenomenological 
+and do not provide a transferable mechanics-based explanation that 
+links calendering boundary conditions to the onset of edge instability. 
+During roller compression, the porous coating undergoes significant 
+densification and develops in-plane plastic strain, whereas the current 
+collector follows a different deformation response. Near the coat￾ed–uncoated transition, the foil experiences different boundary condi￾tions across the coating edge, leading to deformation mismatch between 
+the coating and the bare foil. This mismatch can generate residual in￾plane stress and trigger localized out-of-plane buckling. Therefore, a 
+clearer mechanism is needed to replace empirical “tension tuning” with 
+predictive guidelines for different materials and processing conditions.
+Recent studies have further examined calendering-induced wrinkles 
+and corrugations from the perspectives of web-tension regulation, 
+process-parameter interaction, and defect mitigation. Fu et al. [26]
+showed that the front/back tension difference can improve coated￾region corrugations. Wurba et al. [27] investigated longitudinal 
+wrinkle formation in NMC811 cathodes and showed that electrode 
+density, web tension, and roller temperature interactively affect wrinkle 
+geometry and electrode deformation. In addition, Deng et al. [28] pro￾posed a pre-extension strategy for the current-collector region to reduce 
+corrugations and wrinkles, while Mayr et al. [29] modified the edge￾zone properties of the current collector foil through induction heating 
+to suppress wrinkles along the uncoated region. These studies provide 
+important experimental evidence and process-control strategies for 
+calendering-induced wrinkling. However, most existing studies focus on 
+post-calendered wrinkle morphology and empirical process-window 
+optimization. The coupled process-scale mechanics among porous 
+coating compaction, roller contact, web-tension imbalance, deformation 
+mismatch at the coated–uncoated transition, and local stress evolution 
+in the current collector remain insufficiently resolved. In particular, the 
+mechanical pathway from tension-induced displacement mismatch to 
+in-plane shear deformation, mixed tensile–compressive principal stress 
+state, and out-of-plane buckling has not been fully clarified.
+Numerical simulation offers a powerful tool to explore this coupled 
+problem by resolving stress and deformation evolution that are difficult 
+to access experimentally during calendering. At the microstructural 
+scale, discrete-element method (DEM) has been employed to study 
+particle rearrangement, contact network development, and coating 
+densification mechanisms [30–34]. These models provide insight into 
+compaction physics for the coating layer only, but do not relate directly 
+to the deformation or wrinkling of the laminated electrodes. Continuum 
+finite-element method (FEM) is therefore more suitable for process-scale 
+investigation of edge wrinkling [35,36], because it can represent the 
+laminated electrode geometry, roll contact, friction, and applied ten￾sions within a consistent mechanical framework. However, building 
+reliable and predictive FE simulations remains challenging. It requires 
+process-consistent boundary conditions, especially near the coated–un￾coated transition, as well as appropriate constitutive models for both the 
+porous composite coating and the metallic current collector under 
+relevant loading paths. These needs motivate mechanics-based 
+modeling frameworks that link process inputs to the onset and devel￾opment of calendering-induced edge wrinkles.
+In this work, high-precision mechanical characterization is inte￾grated with finite-element analysis to establish a calendering simulation 
+framework for investigating electrode edge wrinkling. Building on 
+recent studies on web-tension control and analytical wrinkling models, 
+this framework further examines the development of local deformation 
+mismatch near the coated–uncoated transition during calendering. In 
+particular, the evolution of shear deformation and principal stress in the 
+non-contact region is analyzed to clarify how the deformation mismatch 
+contributes to edge wrinkling formation. An analytical continuum me￾chanics model is further introduced to interpret the simulated wrinkle 
+evolution and provide a mechanics-based explanation of the deforma￾tion mechanism. The simulation results are subsequently verified using 
+production-level observations. Our work provides mechanics-based 
+guidance for process optimization of lithium-ion battery electrodes.
+2. Material characterization
+2.1. Material
+The double-sided unimodal NCMA cathode was fabricated internally 
+at GM. This unimodal NCMA coating was selected as a representative 
+high-Ni cathode, consistent with prior GM studies on NCMA electrode 
+processing and performance [37]. The electrode was fabricated using a 
+dry-processing method, and the coating consisted of NCMA active ma￾terial, carbon black, and PVDF binder with mass fractions of 96%, 2%, 
+and 2%, respectively. The areal loading of the coating was 17.0 
+mg⋅cm− 2
+. The cathode was coated on both sides with a single-sided 
+coating thickness of 78 μm on a 15 μm-thick aluminum current collec￾tor, resulting in a total electrode thickness of 171 μm (Fig. 1).
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+637
+
+[PDF PAGE 3]
+2.2. Uniaxial compression test
+A high-accuracy and high-precision uniaxial compression test was 
+established to characterize the fundamental compressive behavior of 
+battery electrodes [38]. Circular samples were punched from the 
+double-sided NCMA as-coated cathode. The punched samples were 
+stacked in multiple layers for testing to achieve accurate displacement 
+measurement and measure average compression behavior. The nominal 
+engineering strain rate was 0.025 s
+− 1
+. The stack thickness did not 
+change in the 10-min interval after unloading, as measured with a 
+micrometer. The peak stress was set at 200 MPa for separate stacks, with 
+two replicate tests conducted to verify repeatability.
+Fig. 2 presents a representative stress–strain curve obtained from the 
+uniaxial compression tests of the unimodal NCMA cathode coating. At 
+small strains, the stress increases gradually, which is attributed to the 
+progressive consolidation of the loosely packed porous structure. With 
+further compression, the curve becomes steeper, indicating the devel￾opment of a stronger particle contact network and a gradual transition 
+toward a load-bearing regime. Repeated experiments yielded highly 
+consistent stress versus strain responses over the entire strain range.
+2.3. Deshpande-Fleck model and calibration
+2.3.1. Deshpande-Fleck model
+The Deshpande–Fleck (DF) model is a constitutive model originally 
+developed to describe the plastic behavior of metallic foams, which 
+exhibit pressure-sensitive yielding due to their porous structure. It has 
+also been adapted to describe the compaction and hardening behavior of 
+porous electrode coatings [39]. As shown in Fig. 3, the yield surface is 
+represented by an ellipse in the p − q stress plane (where p is hydrostatic 
+pressure and q is the von Mises equivalent stress), and expands as plastic 
+deformation accumulates [40]. The yield criterion depends on hydro￾static pressure.
+The hydrostatic pressure stress p and the Mises equivalent stress q are 
+calculated as: 
+p = − 1
+3
+σii (1) 
+q =
+̅̅̅̅̅̅̅̅̅̅̅̅ 3
+2
+SijSij √
+(2) 
+where σij is the Cauchy stress tensor, sij = σij + pδij is the deviatoric stress 
+tensor, and δijis the Kronecker delta. The yield function of the DF model 
+can be written as 
+F = ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ q2 + α2p2 √ − B = 0 (3) 
+where α controls the shape of the elliptical yield surface in the p −
+q plane and denotes its size. The parameter B is related to the uniaxial 
+and hydrostatic yield strengths, σc and pc, through 
+B = αpc = σc
+̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+1 +
+(α
+3
+)2
+√
+(4) 
+The shape parameter α is determined from the ratio between the initial 
+uniaxial and hydrostatic yield strengths k = σ0
+c /p0
+c , as 
+α = 3k ̅̅̅̅̅̅̅̅̅̅̅̅̅
+9 − k2 √ (5) 
+Since the unimodal NCMA cathode coating is a highly porous, 
+pressure-sensitive material, its strength envelope and volumetric plastic 
+deformation are not uniquely coupled [41]. The Deshpande–Fleck 
+model is therefore implemented with a non-associated flow rule, in 
+which the yield surface F(p, q) controls the strength, while an indepen￾dent plastic potential G(p, q) is used to calibrate the volumetric 
+compaction (plastic Poisson's ratio). This formulation avoids unrealis￾tically large dilatancy predicted by an associated flow rule and enables 
+simultaneous fitting of both the stress–strain response and the densifi￾cation behavior of the electrode during calendering.
+Plastic flow is governed by a separate flow potential: 
+G = ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+q2 + βp2 √ (6) 
+where β controls the dilatational plastic response and is related to the 
+plastic Poisson's ratio νp by 
+Fig. 1. Layered structure and dimensions of the double-sided unimodal NCMA cathode.
+Fig. 2. Uniaxial compression results of the unimodal NCMA cathode.
+Fig. 3. Schematic of the yield surface and flow rule of the Deshpande–￾Fleck model.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+638
+
+[PDF PAGE 4]
+β = 3
+̅̅̅
+2
+√
+̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+1 − 2νp
+1 + νp
+√
+(7) 
+Isotropic hardening is introduced by allowing the uniaxial 
+compressive yield stress σc(and thus the size parameter B) to evolve with 
+the equivalent plastic strain εpl: 
+σc = σc
+(
+εpl) (8) 
+For the present electrode material, εpl is taken as the absolute value of 
+the axial plastic strain in uniaxial compression. The hardening law is 
+specified in ABAQUS in tabular form using the measured stress–plastic 
+strain data from the uniaxial compression tests of the unimodal NCMA 
+coating. This calibration procedure uniquely determines the hardening 
+curve σc
+(
+εpl) and, together with Eqs. (1)–(8), fully defines the DF 
+constitutive model employed in the calendering simulations.
+2.3.2. FE-based parameter identification
+Direct hydrostatic compression tests on the thin porous NCMA 
+coating layer are extremely difficult; therefore, reliable measurements of 
+the hydrostatic yield stress pc are not available. For the isotropic 
+Deshpande-Fleck model, isotropic hardening law σc
+(
+εpl) can be deter￾mined from the uniaxial compression stress-strain curve, while only two 
+additional parameters remain to be identified for the yield surface and 
+flow potential: 
+(i) the strength ratio, k = σ0
+c /p0
+c , which controls the ellipticity 
+parameter α of the yield surface, and
+(ii) the plastic Poisson's ratio νp, which determines the dilatational 
+response through the flow potential parameter β.
+Since these two parameters cannot be obtained directly from ex￾periments, a reverse-engineering and optimization approach was 
+adopted through finite element simulations. According to the ABAQUS 
+implementation of the DF model, the admissible ranges are 0 ≤ k < 3; −
+1 < νp ≤ 0.5 . In this work, the search space was restricted to a physi￾cally reasonable subset (Table 1), corresponding to compaction of 
+porous solids with moderate pressure sensitivity and small plastic 
+dilatancy. Within this domain, a discrete grid of candidate parameter 
+pairs {ki,νp,j} was generated using uniform sampling, and each pair was 
+evaluated by a finite element simulation of the uniaxial compression 
+test.
+The finite element model was developed based on the uniaxial 
+compression tests as shown in Fig. 4. The simulations were performed 
+using ABAQUS/Standard. The mesh size was controlled at 0.05 mm, and 
+three C3D8R elements were employed through the thickness of each 
+material layer, to adequately capture the accurate mechanical response 
+of the electrode. Displacement control was used on the upper plate to 
+impose the same nominal strain range as in the experiments. For each 
+candidate {
+ki, νp,j
+}
+, stress and strain of active material element was 
+recorded yielding a simulated stress–strain curve σsim(
+ε; ki, νp,j
+)
+.
+A Python script was developed to automate the DF calibration 
+workflow, including: 
+(i) generating the Abaqus input files (material definition and anal￾ysis settings) for a given parameter set.
+(ii) submitting the corresponding Abaqus jobs.
+(iii) post-processing the output database (.odb) to extract the 
+stress–strain response; and.
+(iv) quantifying the discrepancy between simulation and experiment.
+For each parameter pair, an objective function was computed in the 
+form: 
+J
+(
+ki, νp,j
+)
+= ∑N
+n=1
+[
+σsim(
+εn; ki, νp,j
+)
+− σexp(εn)
+]2 (9) 
+where εn denotes the sampled engineering strain points, N is the number 
+of sampling points, and σexp(εn) was obtained by interpolating the 
+experimental curve onto {εi}. The optimal combination (
+k*, ν*
+p
+)
+was 
+finally determined as the parameter pair that minimized J and the cor￾responding set of DF parameters and was subsequently used in the 
+calendering simulations.
+A series of parametric FE simulations was performed to calibrate the 
+Deshpande–Fleck (DF) model parameters (k) and (νp) on the uniaxial 
+compression response of the NCMA coating, as summarized in Fig. 5.
+For a fixed νp, increasing k consistently reduced the overall stress 
+level, indicating that the material becomes less pressure sensitive as the 
+ratio of uniaxial to hydrostatic yield strength increases. Conversely, for 
+each chosen value of k, the effect of νp on stress versus strain response 
+was different. When k = 1.0, a larger νp (larger lateral volumetric 
+expansion) produced a noticeably stiffer response and higher stress, 
+whereas for k = 1.66, the influence of νp on the stress-strain curve was 
+minimal, and for k = 2.33 the stress even decreased slightly with 
+increasing νp. These trends can be understood from the different roles of 
+k and νp in the Deshpande-Fleck model. The parameter k sets the ellip￾ticity of the yield surface and thus the degree of pressure sensitivity, 
+whereas νp governs plastic dilatancy, i.e., the partition of plastic strain 
+between axial and lateral directions. For small k (≈ 1.0), changes in νp 
+significantly alter the volumetric plastic strain and make the uniaxial 
+response noticeably stiffer, while for larger k (1.66 and 2.33) the 
+behavior is dominated by pressure sensitivity, so νp has a much weaker 
+influence and may even slightly reduce the axial stress by promoting 
+more lateral deformation. By minimizing the objective function J, the 
+optimal DF model parameters obtained from the inverse calibration 
+were (k = 1.66) and (νp = 0.08), which reproduced the experimental 
+uniaxial compression response with good agreement.
+3. Finite element modeling of the calendering process
+On the production line, the NCMA cathode was compacted between 
+two calendering rollers. The calendering system comprises a pair of 
+central calendering rollers, unwind and rewind rollers positioned at both 
+ends, and a tension control mechanism, as illustrated in Fig. 6. The 
+calendering rollers had a radius of 330 mm, and the angular speed was 
+set to 0.15 rad/s, corresponding to an electrode line speed of approxi￾mately 3 m⋅min− 1
+. The electrode enters the roll gap and passes through 
+the nip under a controlled tension differential between the rewind and 
+unwind sides, set to 0.25 N/mm and 0.20 N/mm, respectively. Roll 
+elastic deformation was neglected due to the large roll stiffness relative 
+to the electrode and the focus on local edge instability. In production, 
+the NCMA cathode width was ~300–400 mm, and the initial thickness 
+was 169–175 μm (two 77–80 μm coatings on a 15 μm Al foil). To meet 
+Table 1 
+Parameter Ranges of the Deshpande-Fleck (DF) Model.
+Parameter Candidate parameter
+k 0 ≤ k < 3 Sampling was performed at an interval of 0.33.
+νp 0 < νp ≤ 0.1 Sampling was performed at an interval of 0.01.
+Fig. 4. Schematic of the Uniaxial Compression Simulation.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+639
+
+[PDF PAGE 5]
+Fig. 5. Effect of the Deshpande-Fleck model parameters on the simulated uniaxial compression response of the NCMA coating.
+Fig. 6. Simplified schematic diagram of electrode calendering.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+640
+
+[PDF PAGE 6]
+the target energy density, the calendering process controlled the final 
+electrode thickness to approximately 138 ± 2 μm.
+Based on the process parameters of the calendering line, a finite 
+element model of the calendering process was developed in ABAQUS/ 
+Explicit to investigate wrinkle formation. The nominal electrode ge￾ometry followed the actual NCMA cathode, with a total thickness of 
+0.171 mm consisting of a 0.015 mm aluminum foil and two 0.078 mm 
+coating layers. Since wrinkling in production was mainly concentrated 
+near the transition between the coated and uncoated regions, the model 
+length and width were not chosen to represent the full web, but rather to 
+capture the local edge behavior efficiently. The modeled cathode had a 
+length of 30 mm and a width of 21 mm, of which 1 mm was coated with 
+the electrode coating layer while the remaining foil represented the bare 
+region. To reduce the computational cost, a half-width model was 
+adopted by applying symmetry boundary conditions along the mid￾plane in the XOZ plane, as shown in Fig. 7 (a).
+The rollers were modeled as analytically rigid surfaces with a radius 
+of 330 mm, and their rotation was controlled by prescribing an angular 
+velocity corresponding to a line speed of 3 m/min. The two coating 
+layers and aluminum foil were discretized using 8-node reduced￾integration brick elements (C3D8R). The mesh was locally refined to 
+an in-plane element size of 0.05 mm in the coated–uncoated transition 
+and non-contact foil regions, where shear deformation and wrinkle 
+initiation mainly occur. Three elements were placed through the 
+thickness of each material layer to capture the bending and local out-of￾plane deformation of the foil. A preliminary mesh check showed that 
+this mesh density was sufficient to resolve the main wrinkle morphology 
+and deformation trend; therefore, the same mesh strategy was used for 
+all baseline and parametric simulations. Since the present model is 
+mainly intended to clarify the wrinkling mechanism and compare rela￾tive parameter effects, the predicted wrinkle amplitude and wavelength 
+are used as semi-quantitative indicators rather than strictly mesh￾independent absolute values. The rigid rolls were meshed with 4-node 
+shell elements (S4R) with a characteristic element size of 0.5 mm 
+along the contact surfaces.
+The interface and contact conditions between different components 
+were defined according to the physical bonding and local contact 
+characteristics, as shown in Fig. 7 (b). Four mechanically distinct re￾gions were identified near the coated–uncoated transition: the tied 
+coating–foil interface, the roller–electrode contact interface, the non￾contact shear region, and the edge-contact/tensioned region. In the 
+coated region, the upper and lower coating layers were assumed to be 
+perfectly bonded to the aluminum current collector. Therefore, tie 
+constraints were applied only to the overlapping coating–foil interfaces, 
+enforcing displacement compatibility in both the normal and tangential 
+directions. At the coated–uncoated transition, the tie constraint termi￾nates at the geometrical end of the coating layer. The unsupported bare 
+foil is therefore no longer constrained by the coating and is divided into 
+a non-contact shear region and an edge-contact/tensioned region.
+The external contact between the rollers and the electrode was 
+modeled using the general contact algorithm in ABAQUS/Explicit. 
+Normal contact behavior was described by a penalty formulation with a 
+scaled contact stiffness, and a small clearance parameter of 1E-6 mm was 
+introduced to ensure stable contact detection. The tangential behavior 
+was defined by a penalty law with a Coulomb friction coefficient of 
+0.318, which was obtained from production-line friction measurements 
+between the NCMA coating surface and the steel roller surface under 
+representative calendering conditions. We recognize that the friction 
+coefficient is a potentially relevant contact parameter in electrode 
+calendering. In the present study, it was kept constant at the measured 
+value because the focus of this work is to explain the mechanical origin 
+of edge wrinkling. The systematic influence of friction coefficient will be 
+investigated in future work.
+To represent the electrode-transport condition during calendering, 
+an equivalent tension-loading scheme was applied to the foil, as illus￾trated in Fig. 8. In the actual calendering line, the electrode web is 
+transported by the combined effects of unwind tension, rewind tension, 
+roller–electrode friction, and partial wrapping around the dancer rollers, 
+as shown in Fig. 8(a). Since the present study focuses on the local edge￾wrinkling mechanism near the coated–uncoated transition, the global 
+web-transport effects were represented by distributed line forces applied 
+to the edge-tensioned regions and the central coated region of the foil 
+(Fig. 8 (b)). The magnitudes of the equivalent line tensions were 
+determined based on the recorded unwind and rewind tension levels 
+from the production calendering line. Accordingly, the simplified line 
+tensions applied on the rewind and unwind sides were set to 0.25 N/mm 
+and 0.20 N/mm, respectively.
+Considering the highly nonlinear roller–electrode contact, large local 
+deformation, and possible out-of-plane buckling of the thin current 
+collector, Abaqus/Explicit was adopted to improve numerical robust￾ness. To maintain a quasi-static response, a controlled mass scaling 
+strategy was used. The mass scaling factor was set to 1E-7, and the 
+resulting artificial mass increase was controlled within 5% during the 
+simulation. Meanwhile, the stable time increment was maintained 
+below 5E-8 s. Therefore, mass scaling was used only to improve 
+computational stability and efficiency, while its influence on the 
+wrinkle-triggering mechanism was limited.
+For clarity, the key simulation parameters and modeling assumptions 
+used in the calendering finite element model are summarized in Table 2.
+4. Mechanism of edge wrinkling
+Finite element simulations of the electrode calendering process were 
+conducted using the calibrated DF material parameters. As shown in 
+Fig. 9, the simulation was evaluated by comparing the predicted 
+deformation features with production-line observations, including edge 
+wrinkles, electrode thickness reduction, and longitudinal elongation. 
+The model predicts a thickness reduction from 171 μm before calen￾dering to 136.8 μm after calendering, which agrees well with the 
+measured production-line thickness change from 172 ± 3 μm to 138 ±
+Fig. 7. Schematic of the finite element model for the cathode calendering process: (a) overall configuration of the electrode calendering system; (b) interface and 
+contact definitions near the coated–uncoated transition region.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+641
+
+[PDF PAGE 7]
+2 μm. In addition, the predicted longitudinal elongation of 0.7% is 
+reasonably close to the production-line measurement of approximately 
+1.0%. The simulated out-of-plane displacement U3 shows that wrinkling 
+is localized in the current collector foil, while the active-material region 
+remains relatively flat, consistent with the production-line image. These 
+agreements in wrinkle location, thickness reduction, and longitudinal 
+elongation indicate that the FE model captures the dominant deforma￾tion characteristics of the electrode calendering process and can there￾fore be used to analyze the mechanism of edge wrinkling.
+To identify the mechanical origin of the localized wrinkling, the 
+shear stress and shear strain fields in the non-contact region of the 
+aluminum foil were further examined. As shown in Fig. 10, the shear 
+stress SXY is not uniformly distributed over the bare foil but is concen￾trated in a series of inclined alternating bands near the coated–uncoated 
+transition, where the wrinkle ridges and valleys are formed. Here, the X￾direction denotes the calendering direction, and the Y-direction denotes 
+the transverse direction of the electrode; therefore, SXY represents the in￾plane shear stress associated with the relative displacement between the 
+coated region and the unsupported bare foil. The corresponding loga￾rithmic shear strain LEXY exhibits a similar banded distribution, con￾firming that the local stress concentration is accompanied by actual 
+shear deformation in the current collector. Therefore, the spatial cor￾respondence among the shear stress concentration, shear strain locali￾zation, and wrinkle morphology provides direct spatial evidence that 
+localized shear deformation is closely associated with the initiation site 
+and morphology of edge wrinkles at the coated–uncoated transition.
+Furthermore, to clarify the dynamic evolution of wrinkle initiation in 
+the shear-localized non-contact region, the shear angle, Z-displacement, 
+and principal stresses were extracted from the same wrinkled region of 
+the aluminum foil, as shown in Fig. 11. The results indicate that the edge 
+wrinkle develops through three coupled stages. In Stage I, before 
+approximately 0.05 s, the foil remains nearly flat, as reflected by the 
+negligible shear angle, almost unchanged Z-displacement, and smooth 
+morphology, whereas the minimum principal stress (σ3) rapidly de￾velops into a strong compressive state. This suggests that a local 
+compressive stress state is first established, while the displacement 
+mismatch has not yet accumulated into an obvious shear angle. In Stage 
+II, from approximately 0.05 s to 0.15 s, the shear angle increases 
+continuously, indicating that the relative in-plane displacement between 
+the compacted coated region and the supported bare-foil edge is pro￾gressively accommodated by shear deformation in the non-contact re￾gion. Meanwhile, the maximum principal stress (σ1) increases and the 
+compressive magnitude of (σ3) gradually decreases, showing stress 
+redistribution as the local foil region approaches the out-of-plane 
+instability condition. In Stage III, after approximately 0.15 s, the Z￾displacement increases rapidly and the wrinkle morphology becomes 
+clearly developed, accompanied by a sharp increase in (σ1) and partial 
+release of the compressive (σ3). These coupled histories demonstrate 
+that edge wrinkling is not triggered by shear angle or peak compressive 
+stress alone, but by the combined evolution of an early-established 
+Fig. 8. Schematic of the tension configuration in the electrode calendering simulation: (a) electrode–roller contact; (b) loading conditions acting on the electrode 
+during calendering.
+Table 2 
+Summary of key simulation parameters and modeling assumptions used in the 
+calendering FE model.
+Category Parameter Value & setting
+Electrode 
+geometry
+Total electrode thickness 0.171 mm
+Al current collector thickness 0.015 mm
+Single-side coating thickness 0.078 mm
+Local model size 30 mm × 21 mm
+Roller and 
+process
+Roller radius 330 mm
+Roller angular velocity 0.15 rad/s
+Target calendered thickness 0.138 mm
+Roller deformation Neglected; rigid rollers used
+Material Coating material model Deshpande–Fleck porous 
+plasticity
+Aluminum foil model Elastic–plastic metal model
+Interaction
+Coating–foil interface Tie constraint
+Roller–electrode contact General contact
+Normal pressure–overclosure 
+behavior
+Scale factor, General Contact, 
+Explicit
+Overclosure measure 1e-6 mm
+Contact stiffness scale factor 1.2
+Coating–roller friction 
+coefficient 0.318
+Mesh and 
+solver
+Electrode element type C3D8R
+In-plane mesh size 0.05 mm
+Through-thickness mesh Three elements through each 
+layer
+Roller surface element type S4R
+Roller surface mesh size 0.5 mm
+Abaqus/Explicit Increment <5.00E-08 s
+Loading 
+condition
+Unwind-side line tension 0.20 N/mm
+Rewind-side line tension 0.25 N/mm
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+642
+
+[PDF PAGE 8]
+compressive principal stress state and subsequent mismatch-induced 
+shear deformation, which together drive the transition from in-plane 
+deformation to out-of-plane buckling.
+To interpret the FE results and quantify the evolution of the edge 
+wrinkles, an analytical model based on the thin-plate bifurcation theory 
+of Wang et al. [42] was adapted to the present electrode situation. In this 
+model (Fig. 12), the uncoated edge region of the aluminum foil is 
+idealized as a rectangular membrane with total bare-foil width L. A 
+portion of width a is in direct contact with the roller and is primarily 
+subjected to tensile loading (region S2), whereas the remaining span, L −
+a, forms the non-contact shear region (S1) in which edge wrinkling 
+develops. The wrinkle direction forms an angle θ with the calendering 
+direction, and a local coordinate system (ξ, η)is introduced, where ξ is 
+parallel and η is perpendicular to the wrinkle direction.
+Under the applied unwind and rewind tensions, the coated central 
+region and the bare-foil edge undergo different in-plane elongations 
+because of their different thicknesses, stiffnesses, and contact con￾straints. As a result, the bare-foil edge develops a slightly larger in-plane 
+displacement than the coated region, which produces a displacement 
+mismatch across the two sides of the non-contact region: 
+δ = xedge − x (10) 
+This mismatch is accommodated over the non-contact width L − a, 
+leading to a shear angle γ (or in-plane shear strain) that can be expressed 
+as: 
+γ = π
+180◦ arctan( δ
+L − a
+)
+(11) 
+in the η–direction. The greater the displacement mismatch δ, or the 
+shorter the non-contact region the larger the shear deformation γ.
+Following Wang's formulation, the out-of-plane deflection in the 
+wrinkled region is represented as a sinusoidal mode: 
+w(ξ, η) = Asin(sinθπξ
+L − a
+)
+sin(πη
+λ
+)
+(12) 
+where λ is the wrinkle wavelength in the η -direction, A is the amplitude. 
+The in-plane tensile stress along the wrinkle direction ξ is composed of a 
+membrane part generated by the shear strain and a bending part asso￾ciated with the curved surface, and can be written as: 
+σξ = Eγ + π2Eh2
+12λ2
+(1 − ν2) (13) 
+where E, ν and h are the Young's modulus, Poisson's ratio and thickness 
+of the foil, respectively. The compressive stress in the η-direction can 
+then be written as 
+ση = − π2
+12λ2
+Eh2
+(1 − ν2) (14) 
+Under this condition, the membrane must be in equilibrium in the 
+Fig. 9. Verification of the FE model using production-line observations: (a) simulated out-of-plane displacement U3; (b) comparison of electrode thickness; (c) 
+observed edge wrinkling on the production line; and (d) comparison of longitudinal elongation.
+Fig. 10. Spatial distributions of shear stress and shear strain in the non-contact region of the aluminum foil: (a) in-plane shear stress, SXY, (b) in-plane logarithmic 
+shear strain, LEXY.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+643
+
+[PDF PAGE 9]
+normal direction, so the following force-balance relation is satisfied: 
+σξkξ + σηkη = 0 (15) 
+where kξand kη are the principal curvatures of the wrinkled membrane 
+which can be determined by Eq. (12). Based on the force-equilibrium 
+condition described above, the wrinkle half-wavelength λ of the rect￾angular bare-foil non-contact region subjected to a transverse in-plane 
+displacement δ (see Fig. 12) can be predicted by Eq. (15): 
+λ =
+̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+(L − a)
+2
+π2h2
+24γ(1 − ν2)sin2
+θ
+[ ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+sin4
+θ
+(L − a)
+4 +
+48γ(1 − ν2)sin2
+θ
+(L − a)
+2
+π2h2
+√
+− sin2
+θ
+(L − a)
+2
+√√ ] √√
+(16) 
+Furthermore, the total strain in the η direction is − γ, while the 
+material strain in this direction is − νγ. The difference between the two 
+is the “geometric strain” εG: 
+εG = − π2A2
+− 4λ2 = − γ(1 − ν) (17) 
+Therefore, the wrinkle amplitude A in the non-contact region of the 
+electrode can be expressed as: 
+A = 2λ
+π
+̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ γ(1 − ν) √ (18) 
+Overall, the analytical model provides a mechanics-based interpre￾tation of the wrinkling mechanism observed in the FEM results. It shows 
+how the displacement mismatch in the non-contact foil region is con￾verted into in-plane shear deformation and a mixed principal stress 
+state, which makes the foil edge susceptible to out-of-plane bifurcation. 
+In this sense, the model clarifies the mechanical pathway from process￾induced mismatch to edge wrinkling and provides the theoretical basis 
+for the subsequent parametric trend analysis.
+5. Parametric study of edge wrinkling
+Although the wrinkling mechanism has been clarified in the pre￾ceding section, practical process control still requires identifying the key 
+factors that govern wrinkle formation. Therefore, a parametric analysis 
+Fig. 11. Temporal evolution of edge wrinkling in the aluminum foil non-contact region: (a) shear angle evolution, (b) Z-displacement time history, (c) principal 
+stress evolution, and (d) representative deformation morphologies.
+Fig. 12. Electrode deformation schematic using thin-plate bifurcation theory. The solid outlines represent the initial, uncalendered electrode geometry, whereas the 
+dashed outlines denote the deformed configuration after calendering.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+644
+
+[PDF PAGE 10]
+was conducted to examine the effects of representative process and 
+material variables on edge wrinkling during calendering. This analysis 
+provides a basis for process optimization and defect mitigation in elec￾trode manufacturing.
+In the following parametric analysis, the analytical model is used to 
+provide trend-level predictions of edge-wrinkling tendency under 
+different process and material conditions. The FEM results are then used 
+to examine whether these analytical trends remain valid in the full three￾dimensional calendering model with roller contact, coating constraint, 
+and foil plasticity. In addition, available production observations are 
+used as horizontal process-level evidence to assess whether the same 
+trends can be observed under practical calendering conditions.
+5.1. Effect of web tension configuration
+To evaluate the influence of web tension on edge wrinkling, three 
+combinations of unwind and rewind tensions were simulated using the 
+calendering model (Table 3).
+The FE simulation results are shown in Fig. 13. When the unwind 
+tension exceeded the rewind tension (S1), the bare-foil edge developed 
+wrinkles inclined opposite to the calendering direction. When the un￾wind and rewind tensions were balanced (S2), the foil edge remained 
+essentially flat, and no edge wrinkles were predicted by the simulation. 
+This is consistent with production experience that balanced tensions can 
+suppress edge wrinkling. When the unwind tension was lower than the 
+rewind tension (S3), the simulation showed pronounced wrinkles along 
+the bare-foil edge. Their orientation closely matches production obser￾vations, indicating that edge wrinkling is promoted when the rewind 
+tension exceeds the unwind tension.
+This asymmetric behavior is related to the different roles of the 
+rewind and unwind tensions during calendering. When the rewind 
+tension is higher than the unwind tension, the rewind-side pulling action 
+works together with the roller-driven transport and draws the unsup￾ported bare-foil edge forward more strongly. Since the coated region is 
+more constrained by roller contact, this forward motion is not fully 
+shared by the coated region. Therefore, the relative displacement is 
+concentrated in the non-contact edge region, which increases local shear 
+deformation and promotes edge wrinkling. In contrast, when the un￾wind tension is higher than the rewind tension, the larger upstream 
+tension acts as a back-tension before the electrode enters the roll gap. 
+This upstream constraint partly reduces the forward displacement 
+mismatch generated during calendering, so the shear concentration 
+becomes weaker and the predicted edge wrinkles are less severe.
+However, the condition with higher unwind tension than rewind 
+tension is not a preferred operating setting in actual production. In a roll￾to-roll calendering line, the rewind side must provide sufficient drawing 
+force to maintain stable web transport after the roll gap. If the rewind 
+tension is too low, the coated region may become unstable and large￾scale corrugations can occur, which cannot be captured by the present 
+local edge-scale model. Therefore, the tension configuration should not 
+be selected solely based on local edge wrinkling. In practice, the oper￾ating window must balance edge quality, coated-region stability, and 
+global web transport stability.
+5.2. Effect of web tension difference
+By keeping the unwind tension constant and increasing the rewind 
+tension, the tension differences between the two sides were varied to 
+conduct parametric study of the calendering conditions. The simulated 
+deformation results are shown in Fig. 14. As the tension difference 
+increased, edge wrinkling along the bare-foil edge became progressively 
+more pronounced. At a small tension difference (Td = 0.02 N/mm), only 
+shallow wrinkles were observed, whereas at a large tension difference, 
+distinct high-amplitude edge wrinkles developed along the entire non￾contact edge. Using the geometric relation given in Eq. (11), the shear 
+angles extracted from the simulations for different tension differences 
+are summarized in Table 4.
+According to the analytical model, the tension difference affects edge 
+wrinkling by changing the displacement mismatch between the bare foil 
+edge and the coated region. A larger tension difference produces a larger 
+relative displacement in the non-contact region, which increases the 
+local shear deformation and raises the wrinkling tendency. The FEM 
+results in Fig. 14 and Table 4 are consistent with this trend. When the 
+tension difference increases from 0.02 to 0.08 N/mm, the extracted 
+shear angle increases from 0.306 to 1.097 rad. Correspondingly, the 
+simulated edge morphology changes from shallow undulations to more 
+pronounced wrinkles. Therefore, the FEM results verify the trend pre￾dicted by the analytical model: a larger tension-induced mismatch leads 
+to stronger shear deformation and more severe edge wrinkling.
+The process observations in Fig. 15 provide process-level supporting 
+evidence for the same trend. Although the images were obtained from a 
+graphite anode, whereas the FE simulations were performed for a 
+unimodal NCMA cathode, both systems show the same process-level 
+response to the tension difference. The electrode edge remains nearly 
+wrinkle-free under a lower tension difference but develops pronounced 
+edge wrinkles under a higher tension difference. This agreement in￾dicates that the tension-difference effect predicted by the analytical 
+model and confirmed by the FEM is also consistent with practical roll-to￾roll calendering observations. In process terms, the rewind tension 
+should therefore be kept only slightly higher than the unwind tension, so 
+that the induced displacement mismatch remains insufficient to trigger 
+edge buckling while the overall web tension is still adequate for stable 
+transport.
+5.3. Effect of non-contact region width
+To clarify how the edge contact condition influences wrinkle for￾mation, additional simulations were carried out by varying non-contact 
+region width (L-a) between the coated region and the bare-foil edge 
+from 3 mm to 20 mm, while all other process parameters were kept 
+constant. The resulting wrinkle patterns are shown in Fig. 16, and the 
+corresponding average shear angles γ extracted from the FE model are 
+summarized in Table 5. According to the analytical model, the non￾contact width controls how the displacement mismatch is accommo￾dated: a shorter (L-a) concentrates the mismatch over a narrow region 
+and increases the local shear deformation, whereas a larger (L-a) dis￾tributes the mismatch over a wider span and reduces the average shear 
+driving force for wrinkling.
+The FE results match the trend explained by the analytical model. 
+When the non-contact width is short (L-a = 3 mm), the displacement 
+mismatch is confined near the coated–uncoated transition, resulting in a 
+high average shear angle of 0.359 rad and dense wrinkles localized close 
+to the coating edge. As (L-a) increases to 6 and 12 mm, the mismatch is 
+distributed over a wider bare-foil region, and the extracted shear angle 
+decreases to 0.206 and 0.159 rad, respectively. The wrinkle pattern also 
+becomes less confined to the immediate coating edge, with wider un￾dulations and local wave coalescence appearing in the bare-foil region. 
+When (L-a) is further increased to 20 mm, the average shear angle drops 
+to zero, and the bare foil remains almost flat. These results confirm that 
+increasing the non-contact span reduces the average shear concentration 
+predicted by the analytical model. The local coalescence or folding 
+observed at intermediate widths is a post-buckling morphology effect 
+captured by the three-dimensional FEM model, rather than a 
+Table 3 
+Simulation parameter settings under different web-tension conditions.
+Simulation Unwind force Rewind force
+N/mm N/mm
+S1 0.20 0.15
+S2 0.20 0.20
+S3 0.20 0.25
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+645
+
+[PDF PAGE 11]
+contradiction of the analytical shear-redistribution trend.
+The process observations in Fig. 17 provide horizontal verification of 
+the same contact-length effect. Different web–roller alignment condi￾tions change the effective edge contact width (a) and therefore change 
+the non-contact width (L-a). When the edge contact width is large, the 
+non-contact span is short, and the imposed mismatch is concentrated 
+near the coated–uncoated transition. In this condition, wrinkles are 
+strongly localized near the coating edge, consistent with the FEM result 
+for small (L-a). As the effective contact width decreases and the non￾contact span becomes larger, the mismatch can be redistributed over a 
+wider bare-foil region, and the wrinkle concentration near the coating 
+edge is reduced. Therefore, the FEM results verify the trend predicted by 
+the analytical model, while the process observations indicate that the 
+same contact-length effect is present under practical calendering 
+conditions.
+5.4. Effect of current collector properties
+The preceding results demonstrate that the tension-induced 
+displacement mismatch is a key factor governing edge wrinkling. 
+However, in industrial operation Td cannot be reduced arbitrarily since a 
+tension difference is required to suppress large-scale corrugations of the 
+coated region and to maintain stable web transport through the calen￾dering gap. As a result, even under optimized tension conditions, re￾sidual edge wrinkles may still occur.
+This limitation motivates a complementary strategy that targets the 
+mechanical properties of the current collector instead of the process 
+tension alone. In the GM manufacturing line, local heat treatment of the 
+Fig. 13. Wrinkling morphology of the bare foil under different tension conditions: (a) Rewind tension < Unwind tension; (b) Rewind tension = Unwind tension; (c) 
+Rewind tension > Unwind tension.
+Fig. 14. Wrinkling of the bare foil under different tension conditions: (a) Tension difference = 0.02 N/mm; (b) Tension difference = 0.04 N/mm; (c) Tension 
+difference = 0.08 N/mm.
+Table 4 
+Shear deformation under varying tension difference.
+Simulation Tension difference (Td) Shear angle (γ)
+N/mm rad
+S4 0.02 0.306
+S5 0.04 0.703
+S6 0.08 1.097
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+646
+
+[PDF PAGE 12]
+foil edge was proposed as a practical approach to tailor the yield 
+strength and plastic deformability of the aluminum foil.
+After annealing heat treatment, the aluminum current collector ex￾hibits an almost unchanged Young's modulus but a markedly reduced 
+yield strength (Fig. 18). To isolate the effect of yield strength on wrin￾kling, four material cases were considered in the simulation by keeping 
+E = 64 GPa constant and varying the yield strength of the foil from 90 to 
+240 MPa, as summarized in Table 6.
+The wrinkling morphologies of the bare foil edge under these four 
+material conditions are shown in Fig. 19. The extracted average shear 
+angle increases only moderately from 0.462 to 0.622 rad as the yield 
+Fig. 15. Process-level observations of electrode-edge wrinkling under relatively lower and higher tension differences: (a) lower tension difference, with a nearly 
+wrinkle-free edge; (b) higher tension difference, with pronounced wrinkles.
+Fig. 16. Wrinkling morphology of the bare foil for different non-contact region widths: (a) non-contact region width = 3 mm, (b) non-contact region width = 6 mm, 
+(c) non-contact region width = 12 mm, (d) non-contact region width = 20 mm.
+Table 5 
+Shear deformation under varying non-contact region width.
+Simulation Non-contact region width (L-a) Shear angle (γ)
+mm rad
+S8 3 0.359
+S9 6 0.206
+S10 12 0.159
+S11 20 0
+Fig. 17. Process-level observations of electrode-edge wrinkling for different non-contact widths: (a) small, (b) medium, and (c) large non-contact width.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+647
+
+[PDF PAGE 13]
+strength increases from 90 to 240 MPa. However, the out-of-plane 
+wrinkle morphology changes much more significantly. For the low￾yield-strength foil, only mild wrinkles appear along the edge. With 
+increasing yield strength, the wrinkles become progressively more 
+pronounced, and the 240 MPa case develops clear high-amplitude 
+wrinkles. This difference indicates that the wrinkle amplitude is not 
+determined solely by the average shear angle. When the foil yield 
+strength is higher, the current collector remains elastic over a larger 
+deformation range, and the imposed deformation mismatch is less 
+effectively relaxed by plastic flow. As a result, more shear-induced 
+compressive stress and elastic strain energy are retained in the non￾contact foil region, providing a stronger driving force for out-of-plane 
+buckling and leading to a larger wrinkle amplitude. Once buckling is 
+triggered, this retained elastic driving force can be released into a much 
+larger out-of-plane wrinkle amplitude.
+This interpretation is further supported by the stress and plastic 
+strain fields in the non-contact region, as shown in Fig. 20. Under the 
+same calendering load and tension condition, the low-yield-strength 
+foils reach plastic flow earlier, which promotes a more distributed ac￾commodation of the mismatch deformation. As a result, the Mises stress 
+in the non-contact region remains relatively low and less concentrated 
+for the 90 MPa and 120 MPa cases. In contrast, for the high-yield￾strength foils, yielding is delayed and a larger fraction of the imposed 
+mismatch is stored elastically as in-plane shear deformation before 
+plastic relaxation occurs. The residual stress concentration therefore 
+becomes more pronounced as the yield strength increases, especially in 
+the 240 MPa case. The PEEQ distributions further indicate the role of 
+plastic accommodation. For the 90 MPa and 120 MPa foils, plastic strain 
+develops more readily near the coated–uncoated transition, allowing 
+part of the mismatch deformation to be released. As the yield strength 
+increases, the plastic strain becomes more localized, and the mismatch is 
+less effectively accommodated before wrinkle growth. Therefore, higher 
+stress remains in the non-contact foil region and promotes larger￾amplitude wrinkling.
+Therefore, lowering the foil yield strength suppresses edge wrinkling 
+by promoting earlier and more distributed plastic relaxation, reducing 
+residual stress concentration, and limiting the elastic driving force for 
+out-of-plane buckling. This is consistent with the process-level obser￾vation in Fig. 21, where the cathode edge shows pronounced wrinkling 
+before annealing but visibly reduced wrinkles after annealing. Hence, 
+the FEM results verify the extended trend predicted from the analytical 
+model, while the annealing observation provides horizontal process￾level validation that local softening of the foil edge can mitigate edge 
+wrinkling when the web-tension window is constrained by transport 
+requirements.
+5.5. Orthogonal sensitivity analysis of key parameters
+After separately examining the effects of tension configuration, non￾contact width, and current-collector yield strength, an L9 orthogonal 
+sensitivity analysis was further performed to quantify the relative 
+Fig. 18. Stress-strain curves of the as-received and annealed aluminum foils.
+Table 6 
+Shear deformation under different foil yield strengths.
+Simulation Yield strength (YS) Shear angle (γ)
+MPa rad
+S12 90 0.462
+S13 120 0.523
+S14 180 0.599
+S15 240 0.622
+Fig. 19. Wrinkling morphology of the bare foil under different material properties. (a) YS = 90 MPa; (b) YS = 120 MPa; (c) YS = 180 MPa; (d) YS = 240 MPa.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+648
+
+[PDF PAGE 14]
+influence of these three factors on edge wrinkling. The three investi￾gated levels were 0.22–0.20, 0.24–0.20, and 0.28–0.20 N/mm for the 
+rewind–unwind tension configuration, 3, 6, and 12 mm for the non￾contact width, and 90, 150, and 210 MPa for the yield strength of the 
+aluminum current collector. The corresponding wrinkling morphologies 
+are shown in Fig. 22.
+The wrinkle severity was quantified by the peak-to-valley out-of￾plane displacement amplitude in the bare-foil wrinkle region, defined as 
+the difference between the maximum and minimum values. The 
+extracted amplitudes for the nine orthogonal simulations are summa￾rized in Table 7. The results show that the D7 condition, corresponding 
+to the highest tension difference, the smallest non-contact width, and the 
+highest yield strength, produced the most severe wrinkling. In contrast, 
+the cases with lower yield strength generally exhibited much smaller 
+out-of-plane amplitudes, indicating that plastic relaxation of the current 
+collector can effectively suppress wrinkle development.
+A range analysis was then conducted to evaluate the sensitivity of 
+wrinkle severity to each parameter, as summarized in Table 8. The range 
+of mean response was 0.071 mm for the tension difference, 0.040 mm 
+for the non-contact region width, and 0.059 mm for the current-collector 
+yield strength. After normalization, the corresponding sensitivity indices 
+were 0.417, 0.235, and 0.348, respectively. Therefore, within the 
+investigated parameter range, the tension difference is the most influ￾ential factor affecting wrinkle severity, followed by the current-collector 
+yield strength and the non-contact region width. This result indicates 
+that the tension-induced displacement mismatch is the primary driving 
+factor for edge wrinkling, while the foil yield strength affects wrinkle 
+development through plastic relaxation and the non-contact region 
+width influences the spatial redistribution of shear deformation.
+6. Conclusions
+This study systematically investigated edge wrinkling in lithium-ion 
+battery cathode calendering by integrating high-precision mechanical 
+testing, constitutive parameter identification, process-scale finite 
+element modeling, and a parametric process analysis. Within this 
+modeling framework, the main conclusions of this study can be sum￾marized as follows: 
+(1) The compressive response of the porous NCMA coating was 
+characterized by high-precision uniaxial compression tests and 
+incorporated into the calendering model through the Deshpan￾de–Fleck porous plasticity framework. The key parameters, 
+including the strength ratio and plastic Poisson's ratio, were 
+Fig. 20. Stress and plastic relaxation behavior of the aluminum current collector under different material properties: (a) von Mises stress fields and (b) equivalent 
+plastic strain (PEEQ) distributions under different foil yield strengths.
+Fig. 21. Process-level observations of cathode-edge wrinkling before and after annealing: (a) before annealing, with pronounced wrinkles; (b) after annealing, with 
+reduced wrinkles.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+649
+
+[PDF PAGE 15]
+identified from the experimental stress–strain response through 
+finite element-based inverse calibration. This calibration pro￾vided a material foundation for representing coating densifica￾tion during calendering, which is essential for analyzing the 
+deformation mismatch between the compacted coating and the 
+current collector.
+(2) A process-scale calendering model was established to simulate 
+the formation and evolution of electrode edge wrinkling. It 
+reproduced the main deformation features observed on the pro￾duction line, including thickness reduction, longitudinal elonga￾tion, and wrinkle localization in the bare-foil region. Based on 
+simulated deformation and stress evolution, edge wrinkling was 
+found to originate from displacement mismatch between the 
+compacted coated region and the unsupported bare foil. This 
+mismatch induces in-plane shear deformation and a local mixed 
+tensile–compressive principal stress state in the non-contact re￾gion. Edge wrinkling is then triggered by the coupled effect of the 
+compressive principal stress and accumulated mismatch-induced 
+shear deformation, which drives out-of-plane buckling of the foil 
+edge.
+(3) The parametric and orthogonal sensitivity analysis showed that 
+edge wrinkling is controlled by the coupled effects of web-tension 
+configuration, edge contact geometry, and foil mechanical 
+properties. Within the investigated parameter range, the 
+orthogonal analysis ranked the sensitivity of wrinkle severity as 
+follows: rewind–unwind tension difference (0.417), aluminum 
+foil yield strength (0.348), and non-contact region width (0.235). 
+Wrinkle severity increases when the rewind tension exceeds the 
+unwind tension, because a larger tension difference enhances the 
+relative displacement between the bare foil and the coated re￾gion. Reducing the aluminum foil yield strength, for example 
+through edge annealing, promotes earlier plastic flow of the 
+current collector and suppresses elastic shear accumulation. 
+Increasing the non-contact region width redistributes the 
+mismatch over a wider span and reduces localized wrinkle coa￾lescence or folding near the coating edge. These results indicate 
+that tension-difference control should be prioritized for wrinkle 
+mitigation, complemented by foil-property tuning and edge￾contact geometry optimization.
+Overall, this work provides a mechanics-based understanding of the 
+edge wrinkling in electrode calendering and relates the defect to 
+controllable manufacturing variables. The findings suggest that edge￾wrinkle control should consider not only web-tension adjustment, but 
+also the effective non-contact width near the coating edge and the 
+plastic relaxation capability of the current collector. It is noted that the 
+present study still has several limitations. The finite element model was 
+simplified as a local edge-scale model with rigid rolls, perfect coat￾ing–foil bonding, homogeneous isotropic material properties, room￾temperature conditions, and a constant friction coefficient. These as￾sumptions are appropriate for isolating the dominant mechanics of 
+displacement mismatch, shear deformation, and local buckling near the 
+coated–uncoated transition, but roll compliance, thermo-mechanical 
+effects, interfacial sliding or debonding, and full-width web transport 
+dynamics were not explicitly included. Future work will extend the 
+present framework by incorporating elastic roll deformation, machine 
+Fig. 22. Wrinkling morphologies of the aluminum current collector under different L9 orthogonal parameter combinations, represented by the out-of-plane 
+displacement (U3): (a) D1, (b) D2, (c) D3, (d) D4, (e) D5, (f) D6, (g) D7, (h) D8, and (i) D9.
+Table 7 
+Orthogonal design and extracted wrinkle severity under different tension dif￾ference, non-contact region width, and current-collector yield strength 
+conditions.
+Simulation 
+Cases
+Tension 
+difference
+Non-contact 
+region width
+Yield 
+strength
+Wrinkle 
+severity
+[N/mm] [mm] [MPa] [mm]
+D1 0.02 3 90 0.001
+D2 0.02 6 150 0.001
+D3 0.02 12 210 0.008
+D4 0.04 3 150 0.015
+D5 0.04 6 210 0.036
+D6 0.04 12 90 0.006
+D7 0.08 3 210 0.146
+D8 0.08 6 90 0.005
+D9 0.08 12 150 0.072
+Table 8 
+Range analysis of mean wrinkle severity and normalized sensitivity index for the 
+L9 orthogonal simulations.
+Parameters Range of mean response Sensitivity index Rank
+[mm] [− ] [− ]
+Tension difference 0.071 0.417 1
+Non-contact region width 0.040 0.235 3
+Yield strength 0.059 0.348 2
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+650
+
+[PDF PAGE 16]
+compliance, full-width web transport, temperature- and rate-dependent 
+material behavior, more realistic coating–foil interface descriptions, and 
+systematic friction effects. More direct quantitative measurements of 
+wrinkle amplitude, wavelength, and shear deformation under controlled 
+calendering conditions will also be pursued to further improve the 
+experimental validation of the model.
+CRediT authorship contribution statement
+Biao Ge: Writing – original draft, Visualization, Software, Formal 
+analysis, Data curation, Conceptualization. Wayne Cai: Writing – re￾view & editing, Supervision, Project administration, Investigation, 
+Funding acquisition. Whitney Poling: Writing – review & editing, 
+Validation, Supervision, Methodology, Conceptualization. Keerthi 
+Manda: Visualization, Validation, Investigation, Data curation. Juny￾ing Min: Writing – review & editing, Supervision, Project administra￾tion, Funding acquisition.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+References
+[1] Kim T, Song W, Son D-Y, Ono LK, Qi Y. Lithium-ion batteries: outlook on present, 
+future, and hybridized technologies. J Mater Chem A 2019;7:2942–64. https://doi. 
+org/10.1039/C8TA10513H.
+[2] Kang K, Meng YS, Br´eger J, Grey CP, Ceder G. Electrodes with high power and high 
+capacity for rechargeable lithium batteries. Science 2006;311:977–80. https://doi. 
+org/10.1126/science.1122152.
+[3] Kwade A, Haselrieder W, Leithoff R, Modlinger A, Dietrich F, Droeder K. Current 
+status and challenges for automotive battery production technologies. Nat Energy 
+2018;3:290–300. https://doi.org/10.1038/s41560-018-0130-3.
+[4] Xiao J, Shi F, Glossmann T, Burnett C, Liu Z. From laboratory innovations to 
+materials manufacturing for lithium-based batteries. Nat Energy 2023;8:329–39. 
+https://doi.org/10.1038/s41560-023-01221-y.
+[5] Hawley WB, Li J. Electrode manufacturing for lithium-ion batteries-Analysis of 
+current and next generation processing. J Energy Storage 2019;25:100862. https:// 
+doi.org/10.1016/j.est.2019.100862.
+[6] Chen Q, Zhao L, Chen S, Ge K, Lyu Z, Li Z. A comprehensive numerical approach 
+for solving heterogeneous electrochemical-thermal model of lithium-ion battery. 
+Comput Math Appl 2025;197:88–111. https://doi.org/10.1016/j. 
+camwa.2025.08.009.
+[7] Ma S, Jiang M, Tao P, Song C, Wu J, Wang J, et al. Temperature effect and thermal 
+impact in lithium-ion batteries: a review. Prog Nat Sci Mater Int 2018;28:653–66. 
+https://doi.org/10.1016/j.pnsc.2018.11.002.
+[8] Sun W, Huang C. Elucidating the effect of electrode calendering on electrochemical 
+performance using 3D image-based modelling. J Power Sources 2024;611:234774. 
+https://doi.org/10.1016/j.jpowsour.2024.234774.
+[9] Lenze G, Roder ¨ F, Bockholt H, Haselrieder W, Kwade A, Krewer U. Simulation￾supported analysis of calendering impacts on the performance of lithium-ion￾batteries. J Electrochem Soc 2017;164:A1223. https://doi.org/10.1149/ 
+2.1141706jes.
+[10] Abdollahifar M, Cavers H, Scheffler S, Diener A, Lippke M, Kwade A. Insights into 
+influencing electrode calendering on the battery performance. Adv Energy Mater 
+2023;13:2300973. https://doi.org/10.1002/aenm.202300973.
+[11] Lyu Y, Dong S, Guo Z-S. Effect of calendering on structure and electrochemical 
+performance of LiNi0.33Mn0.33Co0.33O2 cathodes via 3D reconstruction based 
+on X-ray computed tomography images with different pressures. Energy Storage 
+Mater 2025;82:104643. https://doi.org/10.1016/j.ensm.2025.104643.
+[12] Sim R, Lee S, Li W, Manthiram A. Influence of calendering on the electrochemical 
+performance of LiNi0.9Mn0.05Al0.05O2 cathodes in lithium-ion cells. ACS Appl 
+Mater Interfaces 2021;13:42898–908. https://doi.org/10.1021/acsami.1c12543.
+[13] Trembacki BL, Noble DR, Ferraro ME, Roberts SA. Mesoscale effects of composition 
+and calendering in lithium-ion battery composite electrodes. J Electrochem Energy 
+Convers Storage 2020;17. https://doi.org/10.1115/1.4045973.
+[14] Ngandjong AC, Lombardo T, Primo EN, Chouchane M, Shodiev A, Arcelus O, et al. 
+Investigating electrode calendering and its impact on electrochemical performance 
+by means of a new discrete element method model: towards a digital twin of Li-ion 
+battery manufacturing. J Power Sources 2021;485:229320. https://doi.org/ 
+10.1016/j.jpowsour.2020.229320.
+[15] Zhu J, Wierzbicki T, Li W. A review of safety-focused mechanical modeling of 
+commercial lithium-ion batteries. J Power Sources 2018;378:153–68. https://doi. 
+org/10.1016/j.jpowsour.2017.12.034.
+[16] McGovern ME, Bruder DD, Huemiller ED, Rinker TJ, Bracey JT, Sekol RC, et al. 
+A review of research needs in nondestructive evaluation for quality verification in 
+electric vehicle lithium-ion battery cell manufacturing. J Power Sources 2023;561: 
+232742. https://doi.org/10.1016/j.jpowsour.2023.232742.
+[17] Li J, Fleetwood J, Hawley WB, Kays W. From materials to cell: state-of-the-art and 
+prospective technologies for lithium-ion battery electrode processing. Chem Rev 
+2022;122:903–56. https://doi.org/10.1021/acs.chemrev.1c00565.
+[18] Liu M, Xue Z, Wang Y, Li X, Wang C. Lateral constrained wrinkling of the film with 
+partial contact. Int J Mech Sci 2022;217:107022. https://doi.org/10.1016/j. 
+ijmecsci.2021.107022.
+[19] Fu Z, Xu Z, Peng L, Fu M. Analysis of wrinkles and corrugations in the electrode 
+calendering process. Mater Manuf Process 2025;40:242–53. https://doi.org/ 
+10.1080/10426914.2024.2419136.
+[20] Mayer D, Wurba A-K, Bold B, Bernecker J, Smith A, Fleischer J. Investigation of the 
+mechanical behavior of electrodes after calendering and its influence on 
+singulation and cell performance. Processes 2021;9:2009. https://doi.org/ 
+10.3390/pr9112009.
+[21] Komori K. Analysis of cross and vertical buckling in sheet metal rolling. Int J Mech 
+Sci 1998;40:1235–46. https://doi.org/10.1016/S0020-7403(98)00010-1.
+[22] Wu C, Zhang L, Qu P, Li S, Jiang Z, Wang Y. A numerical strategy for predicting the 
+interface stresses in metal strip rolling with small reduction. Int J Mech Sci 2023; 
+240:107953. https://doi.org/10.1016/j.ijmecsci.2022.107953.
+[23] Am´eziane-Hassani H, Neale KW. On the analysis of sheet metal wrinkling. Int J 
+Mech Sci 1991;33:13–30. https://doi.org/10.1016/0020-7403(91)90024-W.
+[24] Wurba A-K, Klemens J, Mayer D, Reusch C, Altmann L, Leonet O, et al. 
+Methodology for the characterization and understanding of longitudinal wrinkling 
+during calendering of lithium-ion and sodium-ion battery electrodes. Procedia 
+CIRP 2023;120:314–9. https://doi.org/10.1016/j.procir.2023.08.056.
+[25] Günther T, Schreiner D, Metkar A, Meyer C, Kwade A, Reinhart G. Classification of 
+calendering-induced electrode defects and their influence on subsequent processes 
+of lithium-ion battery production. Energy Technol 2020;8:1900026. https://doi. 
+org/10.1002/ente.201900026.
+[26] Fu Z. The effect of web tension on calendering wrinkles and corrugations of coated 
+foils. 2024. p. 305–19. https://doi.org/10.21741/9781644903254-33.
+[27] Wurba A-K, Altmann L, Fleischer J. Analysis of longitudinal wrinkle formation 
+during calendering of NMC811 cathodes under variation of different process 
+parameters. Prod Eng 2024;18:497–506. https://doi.org/10.1007/s11740-023- 
+01258-8.
+[28] Deng Z, Lv H, Fu Z, Ding Z, Luo H, Zhang T, et al. Elimination of lithium-ion battery 
+electrode corrugation and wrinkles based on pre-extension during calendering 
+process. In: Min J, Zhang W, Fleischer J, Lanza G, editors. Sustainable 
+Manufacturing Innovations: Focus on New Energy Vehicles, Production Robots, 
+and Software-Defined Manufacturing. Cham: Springer Nature Switzerland; 2025. 
+p. 47–59. https://doi.org/10.1007/978-3-031-84744-8_5.
+[29] Mayr A, Link J, Daub R. Modification of edge zone properties of the current 
+collector foil during calendering of lithium-ion battery electrodes using induction. 
+In: Kohl H, Seliger G, Dietrich F, Vien HT, editors. Decarbonizing Value Chains. 
+Cham: Springer Nature Switzerland; 2025. p. 434–42. https://doi.org/10.1007/ 
+978-3-031-93891-7_48.
+[30] Zhang J, Sun J, Huang H, Yuan Z. Influence of calendering process on the structural 
+mechanics and heat transfer characteristics of lithium-ion battery electrodes via 
+DEM simulations. Particuology 2024;85:252–67. https://doi.org/10.1016/j. 
+partic.2023.06.015.
+[31] Song Y, Tan L, Gao K, He C, Wu Y, Li N, et al. Insights into cathode densification of 
+calendering process by the combination of in-situ CT and DEM. Powder Technol 
+2025;453:120667. https://doi.org/10.1016/j.powtec.2025.120667.
+[32] Lippke M, Ohnimus T, Frankenberg F, Schilde C, Kwade A. Drying and calendering 
+of lithium ion battery electrodes: a combined simulation approach. Powder 
+Technol 2024;444:119984. https://doi.org/10.1016/j.powtec.2024.119984.
+[33] Sonzogni M, Vanson J-M, Reynier Y, Martinet S, Ioannidou K, Radjai F. Discrete 
+modeling of the calendering process for positive electrodes of Li-ion batteries. 
+Powder Technol 2024;442:119891. https://doi.org/10.1016/j. 
+powtec.2024.119891.
+[34] Pan Z, Li W, Xia Y. Experiments and 3D detailed modeling for a pouch battery cell 
+under impact loading. J Energy Storage 2020;27:101016. https://doi.org/ 
+10.1016/j.est.2019.101016.
+[35] Wierzbicki T, Sahraei E. Homogenized mechanical properties for the jellyroll of 
+cylindrical Lithium-ion cells. J Power Sources 2013;241:467–76. https://doi.org/ 
+10.1016/j.jpowsour.2013.04.135.
+[36] Gupta P, Gudmundson P. Modeling of local electrode stresses and pressures in 
+lithium-ion battery packs using three-dimensional homogenization. J Power 
+Sources 2023;582:233514. https://doi.org/10.1016/j.jpowsour.2023.233514.
+[37] Bisht A, Dixit M, Essehli R, Sawicki C, Steenman W, Abouimrane A, et al. Assessing 
+the coating implications of slurry formulations in NCMA and LFMP blend cathodes 
+for lithium-ion batteries. J Power Sources 2025;640:236734. https://doi.org/ 
+10.1016/j.jpowsour.2025.236734.
+[38] Wayne C, Poling W, Koestner R, Bo C, Ryan D, Manda K, et al. Experimental study 
+on compressibility of lithium-ion battery electrodes P110798. GM Research & 
+Development; 2025. , Collaborative Report RD800.
+[39] Zhu J. Mechanical failure of lithium-ion batteries. 2019.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+651
+
+[PDF PAGE 17]
+[40] Zhu CF, Zheng ZJ, Wang SL, Zhao K, Yu JL. Revisiting the Deshpande-Fleck Foam 
+Model. Key Eng Mater 2019;803:134–9. https://doi.org/10.4028/www.scientific. 
+net/KEM.803.134.
+[41] Li W, Zhu J. A large deformation and fracture model of lithium-ion battery cells 
+treated as a homogenized medium. J Electrochem Soc 2020;167:120504. https:// 
+doi.org/10.1149/1945-7111/aba936.
+[42] Wang CG, Tan HF, Du XW, Wan ZM. Wrinkling prediction of rectangular shell￾membrane under transverse in-plane displacement. Int J Solids Struct 2007;44: 
+6507–16. https://doi.org/10.1016/j.ijsolstr.2007.02.036.
+B. Ge et al. Journal of Manufacturing Processes 173 (2026) 636–652
+652

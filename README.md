@@ -8,6 +8,16 @@
 - PDF 미확보 문헌 64편은 DOI·원문 링크와 서지정보 수록
 - 범위: 선압, 갭, 롤 온도·속도·직경, 장비 탄성변형, 공극률, 두께·로딩, 전극 조성, 입자 손상, 접착력, 스프링백, 다단 압연, 건식 전극 등
 
+## 최신 Rollpress AX / DX 연구 결과
+
+**서로 다른 롤 세트 3개**를 기준으로 한 카드뉴스 12장, 기록 설계 124개 항목, 보유 논문 74편의 변수 중심 검토, 독립 비판 14건의 수정 기록을 추가했습니다. 전체 도표·수치 전수 검증 및 실제 설비 검증과는 구분합니다.
+
+- [최신 결과와 연구 재개 안내](research/2026-12-01/README.md)
+- [카드뉴스 PDF](research/2026-12-01/rollpress-dx-3sets-v2/Rollpress_DX_3sets_v2.pdf) · [전체 묶음 ZIP](research/2026-12-01/rollpress-dx-3sets-v2/Rollpress_DX_3sets_v2_package.zip)
+- [기록 항목과 공변량](research/2026-12-01/rollpress-dx-3sets-v2/RECORD_PLAN_v2.txt) · [논문별 근거와 적용 한계](research/2026-12-01/rollpress-dx-3sets-v2/review/ALL_PAPERS_REVIEW.txt)
+
+기존 분석 인계 자료도 `extraction_kit/`와 루트 분석 파일에 수록했습니다. 과거 인계·v1 문서는 당시 상태를 보존한 기록이며, 현재 설계는 위 최신 결과를 기준으로 확인하세요.
+
 ## 이용 방법
 
 - [이번 추가 문헌 63편](NEW_PAPERS.html): OA·구독 여부와 무관한 확장 검색, 직접 관련 49편과 연결 공정·배경 14편

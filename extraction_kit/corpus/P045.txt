@@ -1,0 +1,651 @@
+[PDF PAGE 1]
+Full length article
+Effects of calendering state on coupled electrochemical-mechanical
+performance of silicon based composite electrodes
+Dawei Li a,*
+, Hongfei Wan b
+, Jiahui Liu a
+, Hainan Jiang a
+, Yikai Wang c
+, Junqian Zhang d
+,
+Yuejiu Zheng a,**
+a School of Mechanical Engineering, University of Shanghai for Science and Technology, Shanghai 200093, China
+b Department of Engineering Physics, Tsinghua University, Beijing, 100084, China
+c Department of Chemical and Materials Engineering, University of Kentucky, Lexington, KY 40506, USA
+d Shanghai Institute of Applied Mathematics and Mechanics, School of Mechanics and Engineering Science, Shanghai University, Shanghai 200444, China
+HIGHLIGHTS GRAPHICAL ABSTRACT
+ Effect of calendering process on the Si
+composite electrodes was explored.
+ In-situ method and physical model were
+combined to analyze the calendar proc￾ess's effect.
+ Large calendering degree can induce
+severe degradation of the Si composite
+electrodes.
+ Macroscopic deformation and micro￾structure changes revealed its working
+mechanism.
+ARTICLE INFO
+Keywords:
+Calendering degree
+In situ measurement
+Coupled electro-mechan-chemical properties
+Si composite electrode
+Stress evolution
+ABSTRACT
+The super volume changes and severe mechanical degradation have been a hindrance in the wide application of
+silicon based composite electrodes in commercial lithium-ion batteries (LIBs). Calendering, one procedure in
+producing LIBs' electrodes, is indispensable to ensure low porosity and energy density. However, the re￾percussions of the calendering process on the physical characteristics related to the behavior of silicon (Si) based
+electrodes during the electrochemical reaction have not been well understood. Thus, on account of the defor￾mation characteristic of cantilever electrodes, an in-situ technique is employed to analyze the repercussions of
+calendering status on the coupled electro-chemo-mechanical performances. During the electrochemical cycling,
+Young's modulus and diffusion-induced stress in composite electrodes are quantified. The results show that the
+swelling strain, the stress and the modulus of the Si-based electrode and the calendering degree are positively
+correlated. Meanwhile, the stress induced by diffusion in the active layer tends to increase in the stage of lithiation
+and reverses during the delithiation process. Accompany with the SEM analysis, we conclude that the calendering
+* Corresponding author.
+** Corresponding author.
+E-mail addresses: lidawei.134@163.com (D. Li), yuejiu.zheng@gmail.com (Y. Zheng).
+Contents lists available at ScienceDirect
+Green Energy and Intelligent Transportation
+journal homepage: www.journals.elsevier.com/green-energy-and-intelligent-transportation
+https://doi.org/10.1016/j.geits.2024.100154
+Received 8 October 2023; Received in revised form 25 December 2023; Accepted 2 January 2024
+Available online 9 January 2024
+2773-1537/© 2024 The Authors. Published by Elsevier Ltd on behalf of Beijing Institute of Technology Press Co., Ltd. This is an open access article under the CC BY
+license (http://creativecommons.org/licenses/by/4.0/).
+Green Energy and Intelligent Transportation 3 (2024) 100154
+
+[PDF PAGE 2]
+process can induce larger stress, driving the formation of cracks in electrodes. These findings can help understand
+how the calendering process could affect the capacity dissipating and lifetime of Si based electrodes.
+1. Introduction
+All the world is taking measures to reduce pollutant emissions [1].
+Electric vehicles have become a main choice and are quickly capturing
+the market share [2]. Basically, electric vehicles are less difficult to
+manufacture compared to gasoline vehicles and emit fewer greenhouse
+gases [3]. Electric vehicles (EVs) are playing an increasingly important
+role in decarbonization in the transportation sector. They are promising
+solutions for addressing a range of global challenges such as climate
+change and air pollution [4]. However, the serious problem faced by
+electric vehicles currently is the energy storage devices, whose cost and
+capacity have become a main concern for its further development.
+Lithium-ion batteries (LiBs) have received substantial attention as
+available storage devices in the electric vehicle and portable device fields
+by its characteristic of low cost, long life, and high energy density [5–7].
+Silicon (Si), with extremely high intrinsic gravimetric and volumetric
+capacities, holds great promise as an anode material in the upcoming
+generation of LiBs [8–10]. Nevertheless, as a result of limited cyclability
+and the drastic volumetric expansion (up to 300%) when fully lithiated,
+Si based electrodes are far from widely commercialized usage [11,12]. A
+mature insight into the inherent principles of composite electrodes is
+crucial for its wide application.
+Besides, the calendering process is an integral step in the manufacture
+of Si based electrodes, which can increase the energy density signifi￾cantly by reducing the thickness and porosity. Through applying external
+stress, the active layer can be rolled densely, and the continent contacts
+closely [13]. However, it can cause complicated mechanical changes and
+can affect the electrochemical properties of the electrodes of LiBs greatly
+[14,15]. Several works have been conducted to reach a comprehensive
+understanding of the working principles of the calendering process on the
+composite electrodes during the electrochemical reaction. Z. Karkar et al.
+found that the calendering procedure induces a major fade to the cycling
+stability of the silicon cellulose electrodes, which can be attributed to the
+breaking of the particle and binder and reduce the mechanical durability
+of the electrodes. A. Davoodabadi et al. suggested that the absorption
+speed of the calendered electrode is much faster than that without the
+calendaring process [16], which can influence the wettability of the
+electrodes. Meyer C. et al. tracked the calendering process of the anode
+and cathode, and the electrodes were pressed to different loading den￾sities at different speeds. The results show that there is barely any effect
+on the electrodes when the speed of calendering is low [13]. Lu X. et al.
+conducted X-ray nano-computed tomography on lithium battery cath￾odes by conducting an in-situ experiment of calendaring process, and the
+results show that different particle sizes had different sensitivity to
+calendering [17]. Son Y. et al. found that the porous structure in com￾posite electrodes is cushy to collapse under high pressure, thus losing its
+porous characteristics during the calendering process [14]. They solved
+this problem by optimizing the pore structure, but it also states that
+calendering may affect or even destroy the mechanical structure of the
+electrodes. These works indicate that the calendering process affects the
+energy density and cyclic life of the LiBs by changing their mechanical
+structure or physical properties. However, the detailed effects of the
+calendering process on the coupled electro-mechanics-chemical proper￾ties of composite electrodes are still not clear.
+Researchers also try to analyze the working mechanism of composite
+electrodes under different calendar state employing the simulation
+method. Ngandjong A.C. et al. built a discrete element method model
+(DEM) for a designated electrode to predict its electrochemical perfor￾mance [18]. Trembacki B.L. et al. reconstructed the electrode form by the
+X-ray tomography of the electrodes, which were manufactured with
+various material recipes and calendering pressures [19]. Schereiner D.
+et al. present an approach to predict the effect of calendering on the
+material, composition, thickness and mechanical properties of the elec￾trode [20]. Those findings have supplied importing information on the
+composite electrodes. However, the combination of computational and
+experimental is quite urgent to get a detailed analysis of the
+electro-chemo-mechanical coupling characteristics of the composite
+electrodes.
+The development of the in-situ method provides options for quanti￾tatively detecting the mechanical changes in composite electrodes
+[21–23]. Numerous techniques are commonly employed to obtain
+instantaneous measurements of the mechanical behavior of battery
+electrodes, including MOSS [24–30], DIC [31–35], bending curvature
+measurement [36,37] and so on. The MOSS systems have undergone
+further advancements to obtain stress evolution in Si thin films during
+cycling through in-situ measurements [25,26]. During the lithiation
+stage, the state of stress linearly transforms from tensile to compressive in
+the early period until it reaches 1.7 GPa compressive stress. Further
+lithiation will result in Si undergoing plastic deformation, thereby
+causing a slight decrease in compressive stress [26]. Sethuraman et al.
+reported that the biaxial moduli of Si decrease as a function of its
+lithium-ion concentration [25]. Dai C. Y. utilized a Digital Image Cor￾relation (DIC) technique and designed a bespoke cell to obtain real-time
+mechanical measurements of the SiO@C electrodes [33]. Meanwhile, Li
+et al. devised an in-situ method for detecting the deformation caused by
+curvature, modulus of elasticity, and stress in composite electrodes
+during electrochemical cycling. All of these studies have provided valu￾able insights into the operational mechanism of battery electrodes
+through in-situ measurements.
+The effects of the calendering process on the cyclic stability and
+particles/electrode structures in LIBs have been discussed in detail. Those
+works mainly focus on the analyses of the mechanical response of active
+particles [38,39], adhesive strength [40,41], mechanical defects [42],
+mechanical uniformity [43], and particle deformation [44] in the elec￾trode, aiming to explore the relationship between calendering processes
+and cyclic performances. However, detailed information for the com￾posite electrodes under calendaring state is still lacking. In this work, an
+in-situ measurement system is employed to quantitatively assess the
+real-time impact of the calendering process on the electrochemical and
+mechanical responses of Si-based electrodes. The electrochemical per￾formance of the Si-based electrodes is evaluated to analyze the quanti￾tative effects of the calendering process. The deformation behavior of the
+electrodes in different calendering states is determined by extracting
+images collected by the in-situ detection system. Based on the deforma￾tion process and the basic structure parameter of the materials, a math￾ematical model is used to analyze the mechanical behavior. Combining
+the cyclic performance, stress evolution, and SEM images, we could infer
+that the calendering process has an adverse effect on the coupling
+electro-mechanic-chemical characteristics of Si based electrodes. These
+results can help supply basic information to improve the mechanical
+properties, specific energy and longevity of the next-generation lithium
+batteries. The structure of this work is as follows: In Section 2, the
+preparation, testing procedures and fabrication methods for both coin
+cells and artificial batteries were introduced. The mechanical measure￾ment of the composite electrodes was detailed described. In Section 3,
+the experimental results were discussed and the coupled electrochemical
+and mechanical properties were analyzed. In Section 4, the experimental
+and mathematical conclusions were summarized.
+D. Li et al. Green Energy and Intelligent Transportation 3 (2024) 100154
+2
+
+[PDF PAGE 3]
+2. Experiment
+2.1. Fabrication of the composite electrode
+The electrode slurries are prepared by mixing the Si nano particles,
+carbon nanotubes (CNT) and sodium alginates (SA) with a ratio of
+50:25:25 [45,46]. The SA is initially dissolved into the deionized water,
+and then the silicon powders and CNT are added sequentially. The
+mixture is stirred by an agitator (THINKY) for half an hour to get a
+well-distributed mixture, which would be cast onto a 20 μm copper foil
+(Kejing Star Corp.). The cast electrode is moved to a drying oven (SIOM)
+under vacuum at 70 C for 12 h to fully remove the solvent. Here, the
+thickness of the pristine active layer, CAL0, is 40 μm, whose porosity is
+relatively large while the volume fraction of active particles is small.
+Then the electrodes are calendered into two states: the sample CAL1 has
+an active layer thickness of 32 μm, while sample CAL2 has a thickness of
+25 μm. The specific parameters are provided in Table 1. As the degree of
+calendering increases, the electrode thickness, volume, and porosity
+decrease, whereas the relative volume fraction of Si increases.
+2.2. Assembly of coin cell and optical cell
+The coin cells were assembled to analyze the cyclic performance of
+the electrodes under different calendar degrees. The prepared electrodes
+are stamped to 10 mm diameter disks and dried for 10 h in a vacuum
+drying oven (MBRAUN). The reference electrodes in the form of 1 mm￾thick lithium disks were integrated into CR2032 type coin cells that were
+assembled in a controlled environment with low oxygen and moisture
+levels (less than 0.1 ppm of O2 and H2O respectively), using a glove box
+provided by MBRAUN. In each cell, a separator slice made of Celgard
+2400 was placed between the electrode disks and Li disks. The electrolyte
+used for the experiment was the combination of 1 M LiPF6 dissolved in a
+mixture of ethylene carbonate and diethyl carbonate at a 1:1 volume
+ratio.
+Besides, an optical cell is utilized to record the bending deformation
+of the bilayer electrode under normalized concentration during electro￾chemical cycling. The schematic of the quartz cell is displayed in
+Fig. 1(a), the flexure deformation of the Si-based electrodes can be
+captured in real-time by a CCD camera. The electrodes with different
+calendar degrees, whose thickness of active layer are 40 μm, 32 μm and
+25 μm, are used as the negative electrodes while the NCM electrodes are
+used as the positive electrodes (Kejing Star Corp) to build a full cell. The
+negative electrodes are sliced into 15 mm  3 mm strips, whereas the
+positive electrodes are designed with a larger size of 60 mm  6 mm to
+ensure ample supply of Li ions. A woven separator made of Celgard 2400
+with a thickness of 25 μm is employed to partition the electrodes and
+limit flexure deformation of the cathode. The cell is then filled with the
+same electrolyte mentioned previously. The procedures are fully
+accomplished in an argon-filled glovebox. During the experiment,
+lithium ions are continuously embedded or separated from the negative
+electrode, leading to the bending of the negative electrode. Meanwhile, a
+CCD camera is used to capture the deformation phenomenon in real-time.
+2.3. Electrochemical test
+In this work, a hybrid setup consisting of a half-cell and an artificial
+cell is employed to investigate the mechanical degradation of Si-based
+electrodes during electrochemical cycling. Initially, the electrochemical
+performance of the electrodes is monitored using a battery test system
+(Neware, operating at room temperature). The current is maintained at
+138 μA, corresponding to a charge rate of C/10. The Si-based electrodes
+have a cut-off voltage of 1 V during charge and 0.01 V during discharge.
+A man-made cell was utilized to measure the bending deformation
+and mechanical properties. The current was adjusted to 79 μA, corre￾sponding to a charge rate of C/20, which can help get a uniform distri￾bution of the lithium ions in the thickness direction. Here, a normalized
+capacity of 17.5% was set to avoid the large bending deformation and
+touch the cell. The normalized capacity was determined by either time or
+voltage in the test. The time was set as 3.5 h in the lithiation process,
+while the voltage was set as 2.0 V in the delithiation process. The process
+of lithiation/delithiation would immediately end whenever the sched￾uled cut-off potential or the prescribed time was attained. The data of all
+electrochemical experiments were collected at a rate of 1 Hz. The CCD
+camera captures and saves optical images at intervals of 3 min, while the
+voltage, current, and cycling performance are simultaneously captured.
+After the cycling process, the cells were dismantled within the glove
+box using a hydraulic crimping machine. The electrodes were flushed
+with dimethyl carbonate (DMC, Damas-Beta). To analyze the surface
+morphology of the electrodes, scanning electron microscopy (SEM) was
+conducted using a JEOL JSM-7800F instrument. The thickness of the
+electrodes was measured using a micrometer (SHSIWI), while their
+weight was determined using a balance (Sartorius) with a precision of
+0.01 mg.
+2.4. Mechanical test and modeling
+As proposed in previous work [21], The stress and modulus of the
+three composite active layers can be derived from the curvature data.
+While the composite active layers in the bilayer electrode consist of
+active particles, conductive additives, binders, and micro pores, they are
+assumed to exhibit macroscopic homogeneity and isotropy. The lithium
+concentration is quantified as the total number of moles of lithium atoms
+per unit volume, which is assumed to be constant and independent of
+thickness (corresponding to the Z-axis) due to the low C rate during the
+electrode cycling. The normalized concentration can be expressed as:
+c ¼ c=cmax (1)
+here cmax represents the utmost lithium concentration embedded within
+the Si matrix. The variations in modulus ratio can be attributed to the
+proportional thickness, peak volumetric deformation, standardized con￾centration, and curvature of the collector-to-active layer. These factors
+are interconnected and follow the following relationships:
+Table 1
+Volume fraction and porosity of silicon in different calendering degrees.
+Mass (mg) Thickness of
+active layer (μm)
+Porosity (%) Volume fraction
+of the Si particle (%)
+CAL0 1.54 40 74.1 10.5
+CAL1 1.54 32 67.7 13.1
+CAL2 1.54 25 58.6 16.8
+RE ¼
+
+ð1 þ RhÞ ε*
+max c
+κh1  
+2R2
+h þ 3Rh þ 2
+ 
+þ
+ffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffi
+
+ð1 þ RhÞ ε*
+max c
+κh1  
+2R2
+h þ 3Rh þ 2
+ 2
+ R2
+h
+s
+R3
+h
+(2)
+D. Li et al. Green Energy and Intelligent Transportation 3 (2024) 100154
+3
+
+[PDF PAGE 4]
+where RE ¼ Ec=E1. The modulus of the composite layer and Cu foil are
+represented by E1ðcÞ and Ec, respectively. Rh denotes the relative thick￾ness ratio exhibited between the current collector and the active layer.
+The thicknesses of these layers are measured using a micrometer. ε*
+max
+corresponds to the peak volumetric deformation of the electrodes upon
+complete lithiation. An approximate estimation of ε*
+max can be obtained
+using the following formula:
+ε*
+max ¼ f Ωcmax (3)
+here, f represents the volume percentage of the active particles, while
+Ω denotes the partial molar volume. The in-plane strain ε0 and the
+stress of the active layer σ1 can be evaluated using the following
+expressions:
+ε0 ¼ ε*
+maxc
+
+1 þ 3RER2
+H þ 4RER3
+H
+
+3
+
+1 þ 4RERH þ 6RER2
+H þ 4RER3
+H þ R2
+ER4
+H
+ (4)
+σ1 ¼ E1ðcÞðε0 þ zκÞ 1
+3
+E1ðcÞε*
+maxc (5)
+By substituting the measured curvature into the above equation, the
+elastic modulus, strain, and diffusion-induced stress of the electrode can
+be obtained at any given standardized concentration (equal to the stan￾dardized capacity). The actual pictures of curvature under three calen￾dering states are presented in Fig. 2.
+3. Result
+The calendering procedure could apply compressive stress on the
+electrodes and make the component compact together, which causes a
+significant decrease in the cycle performance for the Si based electrodes,
+as exposed in Fig. 3. This phenomenon is consistent with the results in
+previous works. During the working process, the movement of lithium
+ions can cause swelling strain of the silicon particles, and generate cracks
+in the active layer, as laid out in Fig. 4(b)–(d). Here, The surface without
+the calendering process (CAL0) is relatively smooth, which shows less
+shadow around cracks and on the surface of the electrodes as shown in
+Fig. 4(b). With the further development of calendering (CAL1 and CAL2),
+the shadows become darker. It reveals that serious fractures can be bred
+because of the calendar degree and a certain height difference could be
+formed between each crack. The expansion of Si particles would be
+induced during the charging process. The electrode is subjected to the
+large stress, which will lead to the evolution of more cracks and further
+affect the cyclic performance.
+Fig. 1. Structural diagram of the electrochemical cell and Si electrodes for in situ measurement. (a) Experimental set-up showing the relative position of the elec￾trodes. (b) The diagram of the electrodes during the calendering process.
+CAL0 CAL1 CAL2
+Fig. 2. Bending deformation of Si based electrode under different calendar states.
+D. Li et al. Green Energy and Intelligent Transportation 3 (2024) 100154
+4
+
+[PDF PAGE 5]
+To further analyze the deterioration mechanism of Si based electrodes
+under different calendar degrees, the bending curvature and mechanical
+properties of bilayer electrodes were conducted in situ. All the electrodes
+were cycled with a constant current density for 3 cycles. The voltage and
+curvature evolution under a charge rate of C/20 were presented in Fig. 5.
+As delineated in Fig. 5(a), there is only a minor difference in the voltage
+among three different electrodes, which demonstrates that all the elec￾trodes have the same working state.
+The insertion and extraction of Li ion can induce volume change in
+the electrode. Meanwhile, the copper foil restricts its volume change. The
+mismatch could induce the curvature of the electrode, as displayed in
+Figs. 3 and 5(b). In addition, with the lithium ions embedded into Si
+electrodes continuously, the curvature increases linearly, inducing huge
+bending deformation. And it reverses in the delithiation process [47].
+A solid electrolyte interface (SEI) will form during the first lithiation
+process, and the working mechanism is relatively complex [24]. To
+eliminate the influence of other factors, the curvature data in the second
+cycle is used for numerical calculation and further discussion. The cur￾vature variation of three electrodes with normalized lithium-ion con￾centration is exposed in Fig. 6(a), where CAL0, CAL1 and CAL2
+correspond to three calendar states, respectively. The curvature increases
+linearly with the lithiation process going on, and reverses in the deli￾thiation process. Here, the bending deformation in the charging process
+is quite larger than that in the discharging process at the same normalized
+concentration. Consistently, the silicon has a nearly 300% volume
+expansion when fully lithiated so there will be a huge bending defor￾mation of the bilayer electrode. When lithium ions are extracted from the
+active layer, cracks are formed due to the volumetic contraction of the
+active layer. Therefore, the curvature change is relatively small during
+the discharge process. Besides, the larger calendar degree can induce
+larger bending deformation of the Si based electrode. Compared with the
+electrode without calendering, the curvature of CAL1 and CAL2 is both
+larger in the lithiation and delithiation process. This can be attributed to
+the stress difference in the active layer.
+The thickness changes corresponding to normalized concentration are
+laid out in Fig. 6(b). The thickness change of electrode CAL0 almost co￾incides during the cycling. For the electrodes of CAL1 and CAL2, there is a
+significant difference in the thickness between the charging and discharging
+process. Summarily, the greater the calendar degree, the larger the changes
+of thickness with the state of charge. It should be noted that the thickness
+difference between lithiation and delithiation is greater for the electrode
+with a higher calendar degree at the same normalized concentration. This
+may be related to more cracks produced by calendering.
+Fig. 4. The surface images under different calendering states for the Si based
+electrodes. (a) Without calendering, (b) CAL0, (c) CAL1, (d) CAL2.
+Fig. 3. The electrochemical performance of Si based electrodes under different
+calendering states.
+Fig. 5. (a) Voltage and (b) bending deformation evolution of Si based electrodes
+with various calendering states in the first 3 cycles.
+D. Li et al. Green Energy and Intelligent Transportation 3 (2024) 100154
+5
+
+[PDF PAGE 6]
+The relationship between curvature, in-plane strain, and elastic
+modulus for different calendering degrees was illustrated in Eq. (2). The
+thickness ratio between the active layer and copper foil greatly affects the
+change in curvature and stress evolution of Si-based electrodes at the
+same lithiated state. In order to calculate those mechanical parameters,
+the lithium-ion concentration, curvature, and thickness are input into
+Eqs. (2) and (3). The lithium concentration is represented by c ¼ 61,000
+ SOC mol/m3 [25], where SOC denotes the state of charge. The initial
+film thicknesses, hcal, are 40 μm, 32 μm, and 25 μm, respectively, while
+the thickness of the copper foil is 20 μm. The in-plane strain, modulus,
+and stress evolution of the Si-based electrodes can be extracted accord￾ingly. As depicted in Fig. 7(a), the in-plane strain of CAL2 exhibits a
+linear increase up to 0.003,5, which is larger due to the deeper calen￾dering degree.
+All the modulus of Si-based decreases in the charging process, which
+is because of soften of Si particles [26]. During the discharge process,
+the modulus is further decreased due to the formation of cracks [27].
+The elastic modulus of the Si based electrodes is tremendously involved
+in the calendering process. During the calendering process, the roller
+can apply a large tension on the outer face of the Si based electrode,
+which can decrease the porosity and increase the density of solid
+materials.
+The stress evolution can be extracted from Eq. (3). With more lithium
+ions insert into Si, the greater the volume changes. Hence, the active
+layer was compressed and it increased with the lithium concentration. As
+shown in Fig. 7(c), the electrode of CAL2 bears the largest stress, while
+the stress in the CAL0 is the smallest, the CAL1 between the two. This is
+another explanation to the poor performance of CAL2.
+Fig. 6. (a) Curvature and (b) thickness change ratio ((Tx-T0)/T0)) of the Si based
+electrodes in the 2nd cycle.
+Fig. 7. (a) Swelling strain, (b) elastic modulus, (c) stress evolution of Si based
+electrodes with the normalized concentration in the 2nd cycle.
+D. Li et al. Green Energy and Intelligent Transportation 3 (2024) 100154
+6
+
+[PDF PAGE 7]
+The expansion and shrinkage of Si particles can cause micro cracks in
+the active layer [48]. During the rolling process, the compressive can not
+only press the active layer densely, but also cause fracture of the battery
+electrodes. In the charging process, the insertion of Lithium ions can
+induce large volumetric changes of active particles. The larger stress can
+greatly affect the structural integrity of the composite electrode [49].
+However, the extraction of lithium ions can cause serious shrinkage and
+cracks mainly form in this process [50], which can cause the curvature
+decrease quickly in Fig. 6(a).
+Combined with the results above, the calendering process can affect
+the mechanical response and electrochemical process at the same time. It
+can increase the modulus by changing the porosity and affecting the
+microstructure. And it induces a larger strain and stress in the electrodes,
+which finally causes the degradation of mechanical integrity and the
+battery performance. We can conclude that the calendering process can
+cause severe structural degradation in the Si-based electrodes. Those
+results can be used to explain the cyclic performance and crack formation
+above.
+4. Conclusion
+In the present work, we observed real-time large curvature changes
+of Si-based electrodes with varying calendering statuses during elec￾trochemical cycling. For the Si-based electrodes with three different
+calendering states, the normalized lithium ion concentration changes
+from 0 to 17.5%, corresponding to the curvature of the cantilevered
+electrode bending from 0 mm1 to approximately 0.25 mm1 in the 2nd
+cycling. Analytical and empirical methodologies were formulated to
+establish the correlation between alterations in curvature, modulus, and
+partial molar volume. Our findings suggest that the bending degree of
+Si-based electrodes gradually increases with calendering degree during
+the lithiation process, with active layers having higher calendering de￾grees experiencing larger deformation and more cracks than those with
+lower degrees. Considering the curvature variation of electrodes with
+different calendering degrees, we elucidated the intricate interplay
+among deformation, Young's modulus, partial molar volume, and state
+of charge, thereby establishing their correlation. Among these, elec￾trodes with a higher degree of calendering exhibit greater curvature
+changes during the cycling process. For instance, the maximum curva￾ture of CAL2 can reach about 0.27 mm1
+, while the less calendering
+electrode, CAL1, only reaches a maximum curvature of around 0.23
+mm1
+. The strain within the electrodes that this implies is likely
+different as well, with the more heavily rolled electrodes undergoing
+larger strain during cycling. The maximum strain of CAL1 is nearly
+0.004 while CAL2 is about 0.002,5, respectively. The incorporation of
+lithium ions engenders a progressive augmentation in the elastic
+modulus while the partial molar volume exhibits periodic variations
+contingent upon diverse SOC. These findings offer invaluable insights
+for electro-mechanical process modeling and the advancement of
+robust, long-lasting Si-based electrodes. However, the relationship be￾tween microstructure changes, macroscopic deformation, crack propa￾gation, electrode resistance and electrochemical kinetics still needs to
+get a more in-depth analysis to help develop better batteries, which will
+be addressed shortly.
+CRediT authorship contribution statement
+Dawei Li: Conceptualization, Methodology, Formal analysis, Writing
+– original draft, Writing – review & editing, Funding acquisition. Hongfei
+Wan: Investigation, Formal analysis, Writing – original draft, Writing –
+review & editing. Jiahui Liu: Investigation, Formal analysis, Writing –
+original draft. Hainan Jiang: Formal analysis, Writing – review & edit￾ing. Yikai Wang: Methodology, Formal analysis, Writing – review &
+editing. Junqian Zhang: Conceptualization, Methodology, Writing –
+review & editing. Yuejiu Zheng: Methodology, Writing – review &
+editing, Supervision.
+Declaration of competing interest
+The authors declare that they have no known competing financial
+interests or personal relationships that could have appeared to influence
+the work reported in this paper.
+Acknowledgements
+This work was supported by the National Natural Science Foundation
+of China (Grant Nos. 12102264).
+References
+[1] Schreurs MA. The Paris Climate agreement and the three largest emitters: China, the
+United States, and the European union. Polit Govern 2016;4:219–23. https://
+doi.org/10.17645/pag.v4i3.666.
+[2] Yeung G. ‘Made in China 2025’: the development of a new energy vehicle industry
+in China. Area Development and Policy 2019;4:39–59. https://doi.org/10.1080/
+23792949.2018.1505433.
+[3] Camargos PH, dos Santos PHJ, dos Santos IR, Ribeiro GS, Caetano RE. Perspectives
+on Li-ion battery categories for electric vehicle applications: a review of state of the
+art. Int J Energy Res 2022;46:19258–68. https://doi.org/10.1002/er.7993.
+[4] Xiong R, Kim J, Shen W, Chen Lv, Li H, Zhu X, et al. Key technologies for electric
+vehicles. Green Energy and Intelligent Transportation 2022;1:100041. https://
+doi.org/10.1016/j.geits.2022.100041.
+[5] Dunn B, Kamath H, Tarascon JM. Electrical energy storage for the grid: a battery of
+choices. Science 2011;334:928–35. https://doi.org/10.1126/science.1212741.
+[6] Armand M, Tarascon JM. Building better batteries. Nature 2008;451:652–7.
+https://doi.org/10.1038/451652a.
+[7] Tarascon JM, Armand M. Issues and challenges facing rechargeable lithium
+batteries. Nature 2001;414:359–67. https://doi.org/10.1038/35104644.
+[8] Chan C, Peng H, Liu G, McIlwrath K, Zhang XF, Huggins RA, et al. High￾performance lithium battery anodes using silicon nanowires. Nat Nanotechnol
+2008;3:31–5. https://doi.org/10.1038/nnano.2007.411.
+[9] Dou F, Shi LY, Chen GR, Zhang DS. Silicon/carbon composite anode materials for
+lithium-ion batteries. Electrochem Energy Rev 2019;2:149–98. https://doi.org/
+10.1007/s41918-018-00028-w.
+[10] Kasavajjula U, Wang CS, Appleby AJ. Nano- and bulk-silicon-based insertion anodes
+for lithium-ion secondary cells. J Power Sources 2007;163:1003–39. https://
+doi.org/10.1016/j.jpowsour.2006.09.084.
+[11] Song T, Xia J, Lee JH, Lee DH, Kwon MS, Choi JM, et al. Arrays of sealed silicon
+nanotubes as anodes for lithium ion batteries. Nano Lett 2010;10:1710–6. https://
+doi.org/10.1021/nl100086e.
+[12] Chen Y, Zeng S, Qian J, Wang Y, Cao Y, Yang H, et al. Liþ-Conductive polymer￾embedded nano-Si particles as anode material for advanced Li-ion batteries. ACS
+Appl Mater Interfaces 2014;6:3508–12. https://doi.org/10.1021/am4056672.
+[13] Meyer C, Bockholt H, Haselrieder W, Kwade A. Characterization of the calendering
+process for compaction of electrodes for lithium-ion batteries. J Mater Process
+Technol 2017;249:172–8. https://doi.org/10.1016/j.jmatprotec.2017.05.031.
+[14] Son Y, Kim N, Lee T, Lee Y, Ma J, Chae S, et al. Calendering-compatible macroporous
+architecture for silicon-graphite composite toward high-energy lithium-ion batteries.
+Adv Mater 2020;32:8. https://doi.org/10.1002/adma.202003286.
+[15] Gunther T, Schreiner D, Metkar A, Meyer C, Kwade A, Reinhart G. Classification of
+calendering-induced electrode defects and their influence on subsequent processes
+of lithium-ion battery production. Energy Technol 2020;8:9. https://doi.org/
+10.1002/ente.201900026.
+[16] Davoodabadi A, Li JL, Liang YF, Wood DL, Singler TJ, Jin CR. Analysis of electrolyte
+imbibition through lithium-ion battery electrodes. J Power Sources 2019;424:
+193–203. https://doi.org/10.1016/j.jpowsour.2019.03.115.
+[17] Lu XK, Daemi SR, Bertei A, Kok M, Regan KB, Rasha L, et al. Microstructural
+evolution of battery electrodes during calendering. Joule 2020;4:2746–68. https://
+doi.org/10.1016/j.joule.2020.10.010.
+[18] Ngandjong AC, Lombardo T, Primo EN, Chouchane M, Shodiev A, Arcelus O, et al.
+Investigating electrode calendering and its impact on electrochemical performance
+by means of a new discrete element method model: towards a digital twin of Li-Ion
+battery manufacturing. J Power Sources 2021;485:13. https://doi.org/10.1016/
+j.jpowsour.2020.229320.
+[19] Trembacki BL, Noble DR, Ferraro ME, Roberts SA. Mesoscale effects of composition
+and calendering in lithium-ion battery composite electrodes. Journal of
+Electrochemical Energy Conversion and Storage 2020;17:14. https://doi.org/
+10.1115/1.4045973.
+[20] Schreiner D, Klinger A, Reinhart G. Modeling of the calendering process for lithium￾ion batteries with DEM simulation. 2020.
+[21] Li DW, Wang YK, Hu JZ, Lu B, Cheng YT, Zhang JQ. In situ measurement of
+mechanical property and stress evolution in a composite silicon electrode. J Power
+Sources 2017;366:80–5. https://doi.org/10.1016/j.jpowsour.2017.09.004.
+[22] Li DW, Wang YK. In-situ measurements of mechanical property and stress evolution
+of commercial graphite electrode. Mater Des 2020;194:6. https://doi.org/10.1016/
+j.matdes.2020.108887.
+[23] Li DW, Wang YK, Lu B, Zhang JQ. Real-time measurements of electro-mechanical
+coupled deformation and mechanical properties of commercial graphite electrodes.
+Carbon 2020;169:258–63. https://doi.org/10.1016/j.carbon.2020.07.072.
+D. Li et al. Green Energy and Intelligent Transportation 3 (2024) 100154
+7
+
+[PDF PAGE 8]
+[24] Wen JC, Wei YJ, Cheng YT. Examining the validity of Stoney-equation for in-situ
+stress measurements in thin film electrodes using a large-deformation finite￾element procedure. J Power Sources 2018;387:126–34. https://doi.org/10.1016/
+j.jpowsour.2018.03.052.
+[25] Sethuraman VA, Chon MJ, Shimshak M, Van Winkle N, Guduru PR. In situ
+measurement of biaxial modulus of Si anode for Li-ion batteries.
+Electrochem Commun 2010;12:1614–7. https://doi.org/10.1016/
+j.elecom.2010.09.008.
+[26] Sethuraman VA, Chon MJ, Shimshak M, Srinivasan V, Guduru PR. In situ
+measurements of stress evolution in silicon thin films during electrochemical
+lithiation and delithiation. J Power Sources 2010;195:5062–6. https://doi.org/
+10.1016/j.jpowsour.2010.02.013.
+[27] Sethuraman VA, Srinivasan V, Bower AF, Guduru PR. In situ measurements of
+stress-potential coupling in lithiated silicon. J Electrochem Soc 2010;157:
+A1253–61. https://doi.org/10.1149/1.3489378.
+[28] Nation L, Li JC, James C, Qi Y, Dudney N, Sheldon BW. In situ stress measurements
+during electrochemical cycling of lithium-rich cathodes. J Power Sources 2017;364:
+383–91. https://doi.org/10.1016/j.jpowsour.2017.08.006.
+[29] Nadimpalli SPV, Sethuraman VA, Bucci G, Srinivasan V, Bower AF, Guduru PR. On
+plastic deformation and fracture in Si films during electrochemical lithiation/
+delithiation cycling. J Electrochem Soc 2013;160:A1885–93. https://doi.org/
+10.1149/2.098310jes.
+[30] Mukhopadhyay A, Tokranov A, Sena K, Xiao XC, Sheldon BW. Thin film graphite
+electrodes with low stress generation during Li-intercalation. Carbon 2011;49:
+2742–9. https://doi.org/10.1016/j.carbon.2011.02.067.
+[31] Szurke SK, Dineva A, Szalai S, Lakatos I. Determination of critical deformation
+regions of a lithium polymer battery by DIC measurement and WOWA filter. Acta
+Polytechnica Hungarica 2022;19:113–34 [Online]. Available: <Go to ISI>://WOS:
+000734894900007.
+[32] Qi Y, Harris SJ. In situ observation of strains during lithiation of a graphite
+electrode. J Electrochem Soc 2010;157:A741–7. https://doi.org/10.1149/
+1.3377130.
+[33] Dai CY, Li C, Huang H, Wang Z, Zhu X, Liao X, et al. In situ strain measurements and
+stress analysis of SiO@C composite electrodes during electrochemical cycling by
+using digital image correlation. Solid State Ionics 2019;331:56–65. https://doi.org/
+10.1016/j.ssi.2019.01.001.
+[34] Vigier N, Rollion-Bard C, Levenson Y, Erez J. Lithium isotopes in foraminifera shells
+as a novel proxy for the ocean dissolved inorganic carbon (DIC). Compt Rendus
+Geosci 2015;347:43–51. https://doi.org/10.1016/j.crte.2014.12.001.
+[35] Hao WF, Yuan ZR, Li DD, Zhu ZY, Jiang SP. Study on mechanical properties and
+failure mechanism of 18650 Lithium-ion battery using digital image correlation and
+acoustic emission. J Energy Storage 2021;41:7. https://doi.org/10.1016/
+j.est.2021.102894.
+[36] Hu CF, Wang JY, Liu YC, Tsai MH, Fang WL. Development of 3D carbon nanotube
+interdigitated finger electrodes on polymer substrate for flexible capacitive sensor
+application. Nanotechnology 2013;24:14. https://doi.org/10.1088/0957-4484/24/
+44/444006.
+[37] Uchida M, Taya M. Solid polymer electrolyte actuator using electrode reaction.
+Polymer 2001;42:9281–5. https://doi.org/10.1016/s0032-3861(01)00457-8.
+[38] van Bommel A, Divigalpitiya R. Effect of calendering LiFePO4 electrodes.
+J Electrochem Soc 2012;159:A1791–5. https://doi.org/10.1149/2.029211jes.
+[39] Abdollahifar M, Cavers H, Scheffler S, Diener A, Lippke M, Kwade A. Insights into
+influencing electrode calendering on the battery performance. Adv Energy Mater
+2023;13:34. https://doi.org/10.1002/aenm.202300973.
+[40] Scheffler S, Jagau R, Müller N, Diener A, Kwade A. Calendering of silicon￾containing electrodes and their influence on the mechanical and electrochemical
+properties. Batteries-Basel 2022;8:15. https://doi.org/10.3390/batteries8050046.
+[41] Mayer D, Wurba AK, Bold B, Bernecker J, Smith A, Fleischer J. Investigation of the
+mechanical behavior of electrodes after calendering and its influence on singulation
+and cell performance. Processes 2021;9:16. https://doi.org/10.3390/pr9112009.
+[42] Günther T, Schreiner D, Metkar A, Meyer C, Kwade A, Reinhart G. Classification of
+calendering-induced electrode defects and their influence on subsequent processes
+of lithium-ion battery production. Energy Technol 2020;8:9. https://doi.org/
+10.1002/ente.201900026.
+[43] Nikpour M, Barrett N, Hillman Z, Thompson AI, Mazzeo BA, Wheeler DR. A model
+for investigating sources of Li-ion battery electrode heterogeneity: Part I. Electrode
+drying and calendering processes. J Electrochem Soc 2021;168:13. https://doi.org/
+10.1149/1945-7111/ac0bf1.
+[44] W. Haselrieder, S. Ivanov, D. K. Christen, H. Bockholt, and A. Kwade, Impact of the
+calendering process on the interfacial structure and the related electrochemical
+performance of secondary lithium-ion batteries, ECS Trans, 50(26), 59. doi:
+10.1149/05026.0059ecst.
+[45] Yu HJ, Liu XY, Li DW. Experimental measurement of stress evolution in silicon
+carbide composite electrode during electrochemical cycling. Mater Sci Semicond
+Process 2022;138:7. https://doi.org/10.1016/j.mssp.2021.106275.
+[46] Liu XX, Chao D, Zhang Q, Liu H, Hu H, Zhao J, et al. The roles of lithium-philic giant
+nitrogen-doped graphene in protecting micron-sized silicon anode from fading. Sci
+Rep 2015;5:10. https://doi.org/10.1038/srep15665.
+[47] Xie HM, Kang YL, Song HB, Zhang Q. Real-time measurements and experimental
+analysis of material softening and total stresses of Si-composite electrode. J Power
+Sources 2019;424:100–7. https://doi.org/10.1016/j.jpowsour.2019.03.107.
+[48] Wang C, Wu H, Chen Z, McDowell MT, Cui Y, Bao ZA. Self-healing chemistry
+enables the stable operation of silicon microparticle anodes for high-energy lithium￾ion batteries. Nat Chem 2013;5:1042–8. https://doi.org/10.1038/nchem.1802.
+[49] Hao F, Fang DN. Reducing diffusion-induced stresses of electrode-collector bilayer
+in lithium-ion battery by pre-strain. J Power Sources 2013;242:415–20. https://
+doi.org/10.1016/j.jpowsour.2013.05.098.
+[50] Yan PF, Zheng JM, Gu M, Xiao J, Zhang JG, Wang CM. Intragranular cracking as a
+critical barrier for high-voltage usage of layer-structured cathode for lithium-ion
+batteries. Nat Commun 2017;8:9. https://doi.org/10.1038/ncomms14101.
+D. Li et al. Green Energy and Intelligent Transportation 3 (2024) 100154
+8

@@ -1,0 +1,3199 @@
+{
+  "version": "v1_proposal_2026-12-01",
+  "created_at": "2026-12-01T06:31:22.236392+00:00",
+  "scope": "황화물계 전고체 롤프레스 DX; 시트와 R2R 공통+조건부 설계; 현장 승인 전",
+  "assumptions": [
+    "기존 통합v3의 NCM+SE/Si-Gr+SE 건식 전극과 습식SE막을 기준",
+    "설정갭이 주 조작변수; 선압은관측값이라는 기존 설비 전제",
+    "사용자 최신 답변:두방식 모두 또는 미정",
+    "현재센서·SOP·PLC신호·현장허용범위는 미확인"
+  ],
+  "priority_definitions": [
+    {
+      "code": "P0",
+      "label": "해당 범위 기본 기록",
+      "rule": "연결키·실행조건·원자료·기본품질. 자동수집/마스터참조 우선; 비해당은해당없음"
+    },
+    {
+      "code": "P1",
+      "label": "공변량 우선 확보",
+      "rule": "배치별/변경시/대표측정으로 기록; 비용과 설명가치를 현장평가"
+    },
+    {
+      "code": "P2",
+      "label": "선별·확장",
+      "rule": "고비용분석; 사전 선별규칙과 보관시편을 연결"
+    },
+    {
+      "code": "D",
+      "label": "자동 계산",
+      "rule": "원자료보존 후 버전 있는 계산; 수동중복입력 금지"
+    }
+  ],
+  "role_definitions": [
+    {
+      "code": "X",
+      "label": "조작·설정",
+      "rule": "실제로 조작 가능한 축만 최적화변수로 사용"
+    },
+    {
+      "code": "C",
+      "label": "기초 공변량 후보",
+      "rule": "원재료·초기상태·설비·환경; 모델별 역할 재판정"
+    },
+    {
+      "code": "M",
+      "label": "공정 응답·매개 후보",
+      "rule": "프레스중 관측; 총효과 분석에서 무조건보정 금지"
+    },
+    {
+      "code": "Y",
+      "label": "공정 결과",
+      "rule": "후측정된 응답; 사전추천 입력으로 사용 금지"
+    },
+    {
+      "code": "DWN",
+      "label": "후공정·평가 맥락/결과",
+      "rule": "셀평가차이 관리; 압연효과와 섞지 않음"
+    },
+    {
+      "code": "Q",
+      "label": "계측·기록 맥락",
+      "rule": "실제품질과 측정오차 구분"
+    },
+    {
+      "code": "K",
+      "label": "식별·운영 메타데이터",
+      "rule": "분할·연결·선별·재현성 지원"
+    },
+    {
+      "code": "DER",
+      "label": "계산값",
+      "rule": "입력출처·식·버전·가용시점을 보존"
+    }
+  ],
+  "records": [
+    {
+      "field_id": "campaign_id",
+      "category": "식별·계보",
+      "label": "캠페인 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "양극/음극·공정 목적·버전 구분",
+      "recording_note": "계획 변경 시 새 버전; 문헌 ID와 혼동 금지",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "material_batch_id",
+      "category": "식별·계보",
+      "label": "혼합·제조 배치 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "같은 원료를 쓴 독립 제조 회차 구분",
+      "recording_note": "같은 배치에서 자른 시편을 독립 배치로 세지 않음",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "feedstock_id",
+      "category": "식별·계보",
+      "label": "투입 시트/롤 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "압연 전 모재 추적",
+      "recording_note": "모재와 파생 시편 계보 보존",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "run_id",
+      "category": "식별·계보",
+      "label": "프레스 운전 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "한 운전 구간의 설정·로그 연결",
+      "recording_note": "재기동·조건 변경 구간을 식별",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "pass_id",
+      "category": "식별·계보",
+      "label": "패스 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "반복 압연의 경로 의존성 보존",
+      "recording_note": "run_id와 패스 순서를 함께 연결",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sample_id",
+      "category": "식별·계보",
+      "label": "시편 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "물성·셀·이미지 연결",
+      "recording_note": "QR 등으로 자동 입력",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "parent_entity_id",
+      "category": "식별·계보",
+      "label": "부모 시편/모재 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "원재료→프레스 구간→분할 시편→셀 연결",
+      "recording_note": "자식 여러 개 허용; 파괴 분석용 조각 별도 ID",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "cell_id",
+      "category": "식별·계보",
+      "label": "셀 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "셀 평가 시",
+      "why": "셀 불량과 프레스 조건 실패 구분",
+      "recording_note": "셀 평가 대상에만 생성",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "process_mode",
+      "category": "식별·계보",
+      "label": "시트/R2R 방식",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "투입 방식별 위치 연결 규칙 선택",
+      "recording_note": "시트;R2R;혼합 단계로 구분",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "product_route",
+      "category": "식별·계보",
+      "label": "양극/음극/SE막·공정 경로",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "소재군과 건식/습식 단계 혼합 방지",
+      "recording_note": "황화물 여부·자립막/집전체/적층 상태 연결",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "recipe_version",
+      "category": "식별·계보",
+      "label": "레시피 버전",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "명목 조건과 실제 사용 버전 고정",
+      "recording_note": "과거 값은 당시 버전 참조",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "operator_id",
+      "category": "식별·계보",
+      "label": "작업자 코드",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "K",
+      "grain": "각 개체",
+      "cadence": "생성 시; 자동 부여 우선",
+      "available_at": "개체 생성 시",
+      "scope": "공통",
+      "why": "작업·취급 차이 점검",
+      "recording_note": "사내 코드만 보존; 불필요한 개인정보 제외",
+      "source_ids": [
+        "RMAP",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "component_name",
+      "category": "재료·배합",
+      "label": "성분명·등급·공급사",
+      "unit": "문자열",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "원료 lot/혼합 배치",
+      "cadence": "lot·배치당 1회; 변경 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "NCM·SE·Si/Gr·바인더·도전재 식별",
+      "recording_note": "성분별 반복 행; Si 비율 등도 원래 분모 보존",
+      "source_ids": [
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "component_lot_id",
+      "category": "재료·배합",
+      "label": "성분 lot ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "원료 lot/혼합 배치",
+      "cadence": "lot·배치당 1회; 변경 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "원료 변경·장기 변동 분리",
+      "recording_note": "공급사 성적서와 연결",
+      "source_ids": [
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "component_actual_mass",
+      "category": "재료·배합",
+      "label": "성분 실제 투입량",
+      "unit": "g",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "원료 lot/혼합 배치",
+      "cadence": "lot·배치당 1회; 변경 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "명목 레시피와 실제 배합 구별",
+      "recording_note": "건조/용매 포함 질량 기준 표기",
+      "source_ids": [
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "composition_basis",
+      "category": "재료·배합",
+      "label": "배합비 분모·질량 기준",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "원료 lot/혼합 배치",
+      "cadence": "lot·배치당 1회; 변경 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "활물질 기준과 전체 고형분 기준 구분",
+      "recording_note": "성분별 wt%는 원질량에서 계산",
+      "source_ids": [
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "material_characterization_ref",
+      "category": "재료·배합",
+      "label": "입도·형상·표면처리·성적서 원본",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "C",
+      "grain": "원료 lot/혼합 배치",
+      "cadence": "lot·배치당 1회; 변경 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "lot별 물성의 사후 특성 추출",
+      "recording_note": "D10/D50/D90 정의·방법 버전 보존; 파일 원본 우선",
+      "source_ids": [
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "component_true_density",
+      "category": "재료·배합",
+      "label": "성분 진밀도",
+      "unit": "g/cm3",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "C",
+      "grain": "원료 lot/혼합 배치",
+      "cadence": "lot·배치당 1회; 변경 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "혼합물 기준 공극률 계산",
+      "recording_note": "출처·측정 온도·측정법·자료 버전 필수",
+      "source_ids": [
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "material_opened_at",
+      "category": "재료·배합",
+      "label": "원료 개봉 시각",
+      "unit": "ISO8601",
+      "data_type": "datetime",
+      "priority": "P0",
+      "role": "C",
+      "grain": "원료 lot/혼합 배치",
+      "cadence": "lot·배치당 1회; 변경 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "노출·보관 이력 산출",
+      "recording_note": "개봉/밀봉 이벤트마다 기록; SE와 바인더도 연결",
+      "source_ids": [
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "material_storage_condition",
+      "category": "재료·배합",
+      "label": "보관 위치·밀봉·분위기",
+      "unit": "문자열",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "원료 lot/혼합 배치",
+      "cadence": "lot·배치당 1회; 변경 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "같은 lot의 보관상태 차이 구분",
+      "recording_note": "조건 변화는 이벤트로 기록",
+      "source_ids": [
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "material_water_content",
+      "category": "재료·배합",
+      "label": "원료/혼합물 수분",
+      "unit": "ppm",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "C",
+      "grain": "원료 lot/혼합 배치",
+      "cadence": "lot·배치당 1회; 변경 시",
+      "available_at": "프레스 전",
+      "scope": "황화물 SE",
+      "why": "황화물계 상태 차이의 후보 공변량",
+      "recording_note": "대표 배치 측정·방법·검출한계 기록; 미측정은0 금지",
+      "source_ids": [
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "mixing_protocol_id",
+      "category": "상류 제조·투입 전 이력",
+      "label": "혼합·섬유화 프로토콜 버전",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "제조 배치/투입 모재",
+      "cadence": "배치·모재당 1회; 실제 조건 변화 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "전극의 초기 구조 형성 이력",
+      "recording_note": "장비·투입 순서·구간별 조건 포함; 명목/실행 분리",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "mixing_actual_log_ref",
+      "category": "상류 제조·투입 전 이력",
+      "label": "혼합 실제 rpm·시간·온도·토크 로그",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "C",
+      "grain": "제조 배치/투입 모재",
+      "cadence": "배치·모재당 1회; 실제 조건 변화 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "혼합·섬유화 정도의 추후 설명변수",
+      "recording_note": "자동 가능하면 원시 로그 저장; 대표 측정 기준 정의",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "upstream_equipment_id",
+      "category": "상류 제조·투입 전 이력",
+      "label": "혼합/코팅/건조 설비 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "C",
+      "grain": "제조 배치/투입 모재",
+      "cadence": "배치·모재당 1회; 실제 조건 변화 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "상류 장비 효과와 압연 효과 구분",
+      "recording_note": "설비 마스터와 연결",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "preforming_history",
+      "category": "상류 제조·투입 전 이력",
+      "label": "예압·예비 압연·라미네이션 이력",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "제조 배치/투입 모재",
+      "cadence": "배치·모재당 1회; 실제 조건 변화 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "현재 패스 이전의 누적 이력",
+      "recording_note": "순서별 gap/힘/온도/시간·단위 보존",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "manufactured_at",
+      "category": "상류 제조·투입 전 이력",
+      "label": "모재 제조 완료 시각",
+      "unit": "ISO8601",
+      "data_type": "datetime",
+      "priority": "P0",
+      "role": "C",
+      "grain": "제조 배치/투입 모재",
+      "cadence": "배치·모재당 1회; 실제 조건 변화 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "제조 후 경과시간 산출",
+      "recording_note": "어느 단계 완료인지 정의",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "solvent_type",
+      "category": "상류 제조·투입 전 이력",
+      "label": "사용 용매·등급",
+      "unit": "문자열",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "제조 배치/투입 모재",
+      "cadence": "배치·모재당 1회; 실제 조건 변화 시",
+      "available_at": "프레스 전",
+      "scope": "습식 SE막",
+      "why": "습식 SE막 제조 조건 연결",
+      "recording_note": "해당 없음을 명시",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "slurry_solid_fraction",
+      "category": "상류 제조·투입 전 이력",
+      "label": "슬러리 고형분",
+      "unit": "wt%",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "C",
+      "grain": "제조 배치/투입 모재",
+      "cadence": "배치·모재당 1회; 실제 조건 변화 시",
+      "available_at": "프레스 전",
+      "scope": "습식 SE막",
+      "why": "습식막 투입전 구조의 후보 공변량",
+      "recording_note": "질량분모·측정법 포함",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "coating_drying_log_ref",
+      "category": "상류 제조·투입 전 이력",
+      "label": "도포·건조 실제 조건·이력",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "제조 배치/투입 모재",
+      "cadence": "배치·모재당 1회; 실제 조건 변화 시",
+      "available_at": "프레스 전",
+      "scope": "습식 SE막",
+      "why": "습식막의 선행 처리 차이 보존",
+      "recording_note": "습도·속도·온도·시간·구역 기록; 재건조 구분",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "residual_solvent",
+      "category": "상류 제조·투입 전 이력",
+      "label": "잔류 용매량",
+      "unit": "mg/kg",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "C",
+      "grain": "제조 배치/투입 모재",
+      "cadence": "배치·모재당 1회; 실제 조건 변화 시",
+      "available_at": "프레스 전",
+      "scope": "습식 SE막",
+      "why": "건조 후 투입상태 차이",
+      "recording_note": "권장 표준단위; 실제 보고 원단위와 질량분모 보존. 단위변환 버전·검출한계 필수",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "initial_total_thickness",
+      "category": "투입 시편의 초기 상태",
+      "label": "압연 전 총두께",
+      "unit": "um",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "모재 위치/시편",
+      "cadence": "조건별 대표 위치; 전후 대응 가능하도록",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "투입 편차와 압연 결과 분리",
+      "recording_note": "복합층/집전체 포함 여부·측정력·위치 필수",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "initial_coating_thickness",
+      "category": "투입 시편의 초기 상태",
+      "label": "압연 전 활성층 두께",
+      "unit": "um",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "C",
+      "grain": "모재 위치/시편",
+      "cadence": "조건별 대표 위치; 전후 대응 가능하도록",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "층별 압축률 분모",
+      "recording_note": "여러층·양면별 구분; 직접측정/차감계산 출처 구별",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "initial_areal_mass",
+      "category": "투입 시편의 초기 상태",
+      "label": "압연 전 면밀도",
+      "unit": "mg/cm2",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "모재 위치/시편",
+      "cadence": "조건별 대표 위치; 전후 대응 가능하도록",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "로딩 편차와 압연 효과 분리",
+      "recording_note": "총전극/활물질/집전체 제외 기준 및 면적 포함",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sample_mass",
+      "category": "투입 시편의 초기 상태",
+      "label": "시편 원질량",
+      "unit": "mg",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "모재 위치/시편",
+      "cadence": "조건별 대표 위치; 전후 대응 가능하도록",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "면밀도·밀도 계산 원값 보존",
+      "recording_note": "측정 시점·수분상태·영점 기록",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sample_area",
+      "category": "투입 시편의 초기 상태",
+      "label": "시편 실제 면적",
+      "unit": "cm2",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "모재 위치/시편",
+      "cadence": "조건별 대표 위치; 전후 대응 가능하도록",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "정규화 분모 보존",
+      "recording_note": "형상·절단 치수 원본 연결",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "coated_width",
+      "category": "투입 시편의 초기 상태",
+      "label": "유효 코팅/가압 폭",
+      "unit": "mm",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "모재 위치/시편",
+      "cadence": "조건별 대표 위치; 전후 대응 가능하도록",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "선하중 분모와 엣지 효과",
+      "recording_note": "전체 시트폭과 코팅폭 구분",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "substrate_spec_id",
+      "category": "투입 시편의 초기 상태",
+      "label": "집전체/캐리어 사양 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "모재 위치/시편",
+      "cadence": "조건별 대표 위치; 전후 대응 가능하도록",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "기판·포일 영향 및 두께 차감",
+      "recording_note": "재질·lot·두께·표면처리·한면/양면을 마스터에 저장",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "initial_defect_photo",
+      "category": "투입 시편의 초기 상태",
+      "label": "압연 전 결함·외관 사진",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "모재 위치/시편",
+      "cadence": "조건별 대표 위치; 전후 대응 가능하도록",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "기존 결함과 새 결함 구분",
+      "recording_note": "조명·방향·스케일·시편ID 함께 저장",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "incoming_material_temperature",
+      "category": "투입 시편의 초기 상태",
+      "label": "투입 소재 온도",
+      "unit": "degC",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "C",
+      "grain": "모재 위치/시편",
+      "cadence": "조건별 대표 위치; 전후 대응 가능하도록",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "동일 롤 설정에서도 다른 열 이력 구분",
+      "recording_note": "측정 위치·방사율 또는 접촉법 기록",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "equipment_id",
+      "category": "장비·교정 상태",
+      "label": "롤프레스 장비 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "설비/롤/교정 버전",
+      "cadence": "최초 등록; 교체·정비·교정 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "장비 편차 분리",
+      "recording_note": "제조사·형식·제어버전 마스터",
+      "source_ids": [
+        "L002",
+        "L005",
+        "NIST_EXEC",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "roll_set_id",
+      "category": "장비·교정 상태",
+      "label": "상·하롤 조합 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "설비/롤/교정 버전",
+      "cadence": "최초 등록; 교체·정비·교정 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "롤 교체·마모 이력 연결",
+      "recording_note": "상롤ID·하롤ID를 마스터에 분리",
+      "source_ids": [
+        "L002",
+        "L005",
+        "NIST_EXEC",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "roll_diameter",
+      "category": "장비·교정 상태",
+      "label": "실제 롤 직경",
+      "unit": "mm",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "C",
+      "grain": "설비/롤/교정 버전",
+      "cadence": "최초 등록; 교체·정비·교정 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "기하·속도 환산 및 장비 비교",
+      "recording_note": "상/하롤별; 명목값과 실측값 구분",
+      "source_ids": [
+        "L002",
+        "L005",
+        "NIST_EXEC",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "roll_surface_state_ref",
+      "category": "장비·교정 상태",
+      "label": "표면조도·코팅·오염·마모 기록",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "C",
+      "grain": "설비/롤/교정 버전",
+      "cadence": "최초 등록; 교체·정비·교정 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "표면 상태의 시간 변화 보존",
+      "recording_note": "점검사진·세척 이벤트 연결",
+      "source_ids": [
+        "L002",
+        "L005",
+        "NIST_EXEC",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "roll_alignment_calibration",
+      "category": "장비·교정 상태",
+      "label": "평행도·크라운·편심 점검 버전",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "C",
+      "grain": "설비/롤/교정 버전",
+      "cadence": "최초 등록; 교체·정비·교정 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "폭 방향 편차 원인 구분",
+      "recording_note": "수치·측정법 원본 보존",
+      "source_ids": [
+        "L002",
+        "L005",
+        "NIST_EXEC",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "load_gap_calibration_ref",
+      "category": "장비·교정 상태",
+      "label": "하중-변위·영점·갭 보정 파일",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "설비/롤/교정 버전",
+      "cadence": "최초 등록; 교체·정비·교정 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "설정 갭과 실제 변형의 연결",
+      "recording_note": "교정 날짜·유효기간·온도·하중 이력 포함",
+      "source_ids": [
+        "L002",
+        "L005",
+        "NIST_EXEC",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sensor_calibration_id",
+      "category": "장비·교정 상태",
+      "label": "센서 교정/영점 버전",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "설비/롤/교정 버전",
+      "cadence": "최초 등록; 교체·정비·교정 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "센서 드리프트와 공정 변동 구별",
+      "recording_note": "각 신호·센서 ID와 연결",
+      "source_ids": [
+        "L002",
+        "L005",
+        "NIST_EXEC",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sensor_location_ref",
+      "category": "장비·교정 상태",
+      "label": "센서 위치·측정 의미",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "설비/롤/교정 버전",
+      "cadence": "최초 등록; 교체·정비·교정 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "베어링 변위와 nip gap 혼동 방지",
+      "recording_note": "DS/OS 정의·닙과의 거리·센서 지연·필터 설정",
+      "source_ids": [
+        "L002",
+        "L005",
+        "NIST_EXEC",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "acquisition_config_id",
+      "category": "장비·교정 상태",
+      "label": "로깅 설정·시계 동기화 버전",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "설비/롤/교정 버전",
+      "cadence": "최초 등록; 교체·정비·교정 시",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "시편과 로그의 정확한 연결",
+      "recording_note": "주기·시간대·시계오차·단위·누락 처리 포함",
+      "source_ids": [
+        "L002",
+        "L005",
+        "NIST_EXEC",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "control_mode",
+      "category": "실행 설정",
+      "label": "실제 제어모드",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "갭 제어/힘 제어 실험 구분",
+      "recording_note": "선압을 독립 조작 가능한 값으로 가정하지 않음",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "set_gap_ds",
+      "category": "실행 설정",
+      "label": "DS측 설정 갭",
+      "unit": "um",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "주 조작변수",
+      "recording_note": "단일갭 장비는 단일값+설비 정의 사용; 두 값 가상 복제 금지",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "set_gap_os",
+      "category": "실행 설정",
+      "label": "OS측 설정 갭",
+      "unit": "um",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "좌우 설정과 틸트 구분",
+      "recording_note": "양측 조작 가능한 설비에만 해당",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "set_roll_temperature_upper",
+      "category": "실행 설정",
+      "label": "상롤 설정 온도",
+      "unit": "degC",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "설정 열 조건",
+      "recording_note": "실측 표면온도와 분리",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "set_roll_temperature_lower",
+      "category": "실행 설정",
+      "label": "하롤 설정 온도",
+      "unit": "degC",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "상하 열 비대칭 기록",
+      "recording_note": "단일 제어라면 해당 범위 명시",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "set_line_speed",
+      "category": "실행 설정",
+      "label": "설정 이송 속도",
+      "unit": "m/min",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "체류·변형속도 조건",
+      "recording_note": "시트도 롤 표면속도 정의를 기록",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "set_total_force",
+      "category": "실행 설정",
+      "label": "총 압연력 설정",
+      "unit": "kN",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "힘 제어/힘 제한 지원 설비",
+      "why": "힘 제어 모드 또는 제한값 보존",
+      "recording_note": "실제 제어값 또는 제한값 구분; 미지원은 해당없음",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "set_hydraulic_pressure",
+      "category": "실행 설정",
+      "label": "유압 설정",
+      "unit": "bar",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "유압 설정 지원 설비",
+      "why": "힘 제어 모드 또는 제한값 보존",
+      "recording_note": "선하중/접촉압과 분리; 해당 제어모드에만 기록",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "pass_sequence",
+      "category": "실행 설정",
+      "label": "압연 순서·목표 패스 수",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "한 번의 최종 갭만 남는 문제 방지",
+      "recording_note": "각 패스 독립행; 재가공 구분",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "recipe_deviation_reason",
+      "category": "실행 설정",
+      "label": "계획 대비 실제 수정 사유",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "X",
+      "grain": "운전/패스/조건 구간",
+      "cadence": "실행 전; 변경 이벤트마다",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "작업자의 판단과 선택 편향 추적",
+      "recording_note": "변경 전후 값·시각을 이벤트로 보존",
+      "source_ids": [
+        "RMAP",
+        "L002",
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "actual_gap_ds",
+      "category": "공정 중 실제 응답",
+      "label": "DS측 실측 갭/변위",
+      "unit": "um",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "설정과 실제 거동 구분",
+      "recording_note": "센서가 직접 nip gap인지 명시; 미설치면 결측",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "actual_gap_os",
+      "category": "공정 중 실제 응답",
+      "label": "OS측 실측 갭/변위",
+      "unit": "um",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "폭방향 편차·기계 변형 관측",
+      "recording_note": "다른 센서 의미를 같은 변수로 합치지 않음",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "actual_force_ds",
+      "category": "공정 중 실제 응답",
+      "label": "DS측 압연력",
+      "unit": "kN",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "좌우 부하 비대칭 및 공정응답",
+      "recording_note": "유압 환산이면 환산식·마찰·유효면적 버전 보존",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "actual_force_os",
+      "category": "공정 중 실제 응답",
+      "label": "OS측 압연력",
+      "unit": "kN",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "실제 힘·분포의 관측",
+      "recording_note": "장비 계측 가능성 확인; 별도 센서 없으면 추정값 표기",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "actual_hydraulic_pressure",
+      "category": "공정 중 실제 응답",
+      "label": "실측 유압",
+      "unit": "bar",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "설비 제어·힘 추정의 원값",
+      "recording_note": "재료 접촉압 MPa와 혼동 금지",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "actual_roll_temperature_upper",
+      "category": "공정 중 실제 응답",
+      "label": "상롤 실측 표면 온도",
+      "unit": "degC",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "설정 온도와 실제 열상태 구분",
+      "recording_note": "측정 위치·방법·시점 고정",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "actual_roll_temperature_lower",
+      "category": "공정 중 실제 응답",
+      "label": "하롤 실측 표면 온도",
+      "unit": "degC",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "상하 열상태 차이 보존",
+      "recording_note": "하나만 계측되면 둘 다 있는 것으로 채우지 않음",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "actual_line_speed",
+      "category": "공정 중 실제 응답",
+      "label": "실측 이송 속도",
+      "unit": "m/min",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "실제 체류와 MD 변환",
+      "recording_note": "롤 표면속도와 웹속도 구분; slip 가능성 기록",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "roll_speed_upper",
+      "category": "공정 중 실제 응답",
+      "label": "상롤 회전속도",
+      "unit": "rpm",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "상하 속도차·비대칭 검토",
+      "recording_note": "실제 조작 가능 시 X로 역할 추가",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "roll_speed_lower",
+      "category": "공정 중 실제 응답",
+      "label": "하롤 회전속도",
+      "unit": "rpm",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "상하 속도차 기록",
+      "recording_note": "기어 연동값과 독립 실측 구분",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "motor_torque",
+      "category": "공정 중 실제 응답",
+      "label": "모터 토크",
+      "unit": "Nm",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "기계적 부하·진입/이탈 이상 탐지",
+      "recording_note": "구동축별 ID; 전류 환산이면 원전류 함께 보존",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "exit_material_temperature",
+      "category": "공정 중 실제 응답",
+      "label": "배출 소재 온도",
+      "unit": "degC",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "M",
+      "grain": "시간×센서×운전",
+      "cadence": "원시 시계열 자동 저장",
+      "available_at": "프레스 중",
+      "scope": "공통",
+      "why": "열 이력 및 후측정 조건",
+      "recording_note": "프레스 후 값이므로 사전 추천 입력에 사용 금지",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "ambient_temperature",
+      "category": "환경·노출",
+      "label": "작업장/챔버 온도",
+      "unit": "degC",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "공간×시간/시편 이벤트",
+      "cadence": "환경 자동 로그; 개봉·이동·밀봉 이벤트",
+      "available_at": "프레스 전/중; 이벤트별",
+      "scope": "공통",
+      "why": "환경 변화와 공정 효과 분리",
+      "recording_note": "측정 위치·센서 ID 연결",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "ambient_dew_point",
+      "category": "환경·노출",
+      "label": "작업장/챔버 노점",
+      "unit": "degC",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "공간×시간/시편 이벤트",
+      "cadence": "환경 자동 로그; 개봉·이동·밀봉 이벤트",
+      "available_at": "프레스 전/중; 이벤트별",
+      "scope": "공통",
+      "why": "황화물 소재 노출 환경 보존",
+      "recording_note": "센서 위치와 실제 시편 위치 구분",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "atmosphere_condition",
+      "category": "환경·노출",
+      "label": "분위기·가스·밀봉 상태",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "공간×시간/시편 이벤트",
+      "cadence": "환경 자동 로그; 개봉·이동·밀봉 이벤트",
+      "available_at": "프레스 전/중; 이벤트별",
+      "scope": "공통",
+      "why": "드라이룸/글러브박스/외기 전환 추적",
+      "recording_note": "단순 하루 평균 대신 이벤트 연결",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "exposure_event",
+      "category": "환경·노출",
+      "label": "노출 시작·종료·장소 이벤트",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "공간×시간/시편 이벤트",
+      "cadence": "환경 자동 로그; 개봉·이동·밀봉 이벤트",
+      "available_at": "프레스 전/중; 이벤트별",
+      "scope": "공통",
+      "why": "누적 노출·보관 경로 계산",
+      "recording_note": "취급 중 누락되기 쉬운 이동시간 포함",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "oxygen_level",
+      "category": "환경·노출",
+      "label": "챔버 산소 농도",
+      "unit": "ppm",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "C",
+      "grain": "공간×시간/시편 이벤트",
+      "cadence": "환경 자동 로그; 개봉·이동·밀봉 이벤트",
+      "available_at": "프레스 전/중; 이벤트별",
+      "scope": "공통",
+      "why": "분위기 변화 후보",
+      "recording_note": "센서가 있는 공정에만; 불필요한 전수 수동측정 안 함",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sheet_entry_at",
+      "category": "시트 위치·취급",
+      "label": "시트 진입 시각",
+      "unit": "ISO8601",
+      "data_type": "datetime",
+      "priority": "P0",
+      "role": "C",
+      "grain": "시트/패스",
+      "cadence": "매 투입; 자동·스캔 입력 우선",
+      "available_at": "프레스 전/중",
+      "scope": "시트",
+      "why": "적용된 실제 로그 구간 선택",
+      "recording_note": "검출 방법과 시간 동기화 오차 기록",
+      "source_ids": [
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sheet_exit_at",
+      "category": "시트 위치·취급",
+      "label": "시트 이탈 시각",
+      "unit": "ISO8601",
+      "data_type": "datetime",
+      "priority": "P0",
+      "role": "C",
+      "grain": "시트/패스",
+      "cadence": "매 투입; 자동·스캔 입력 우선",
+      "available_at": "프레스 전/중",
+      "scope": "시트",
+      "why": "진입/중앙/이탈 구간 분리",
+      "recording_note": "통과 전체 평균만으로 대체하지 않음",
+      "source_ids": [
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sheet_orientation",
+      "category": "시트 위치·취급",
+      "label": "투입 방향·앞뒤·상하면",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "시트/패스",
+      "cadence": "매 투입; 자동·스캔 입력 우선",
+      "available_at": "프레스 전/중",
+      "scope": "시트",
+      "why": "전극 방향성과 뒤집힘 이력",
+      "recording_note": "MD/TD 기준·압연 방향을 단계마다 정의",
+      "source_ids": [
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sheet_lateral_position",
+      "category": "시트 위치·취급",
+      "label": "폭방향 투입 위치",
+      "unit": "mm",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "시트/패스",
+      "cadence": "매 투입; 자동·스캔 입력 우선",
+      "available_at": "프레스 전/중",
+      "scope": "시트",
+      "why": "중앙/엣지·좌우 효과",
+      "recording_note": "롤 중심 기준 부호 규칙 고정",
+      "source_ids": [
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sheet_carrier_id",
+      "category": "시트 위치·취급",
+      "label": "캐리어·보조필름·지지대 ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "시트/패스",
+      "cadence": "매 투입; 자동·스캔 입력 우선",
+      "available_at": "프레스 전/중",
+      "scope": "시트",
+      "why": "적층·마찰·총 nip 두께 영향",
+      "recording_note": "미사용은 해당없음; 재사용/오염 이력",
+      "source_ids": [
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sheet_alignment_note",
+      "category": "시트 위치·취급",
+      "label": "정렬·수작업·미끄럼 이벤트",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "C",
+      "grain": "시트/패스",
+      "cadence": "매 투입; 자동·스캔 입력 우선",
+      "available_at": "프레스 전/중",
+      "scope": "시트",
+      "why": "수동 취급으로 생긴 차이 추적",
+      "recording_note": "정성 등급/사진 기준 정의",
+      "source_ids": [
+        "L003",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "web_encoder_position",
+      "category": "R2R 위치·웹 상태",
+      "label": "웹 길이 엔코더 위치",
+      "unit": "m",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "K",
+      "grain": "롤 길이 위치/시간",
+      "cadence": "원시 로그; 절단/접속 이벤트",
+      "available_at": "프레스 전/중",
+      "scope": "R2R",
+      "why": "시간→실물 길이 구간 연결",
+      "recording_note": "영점·회전방향·slip 보정·리셋 이력",
+      "source_ids": [
+        "L003",
+        "L064",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "reference_mark_id",
+      "category": "R2R 위치·웹 상태",
+      "label": "기준 마크 ID·위치",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "롤 길이 위치/시간",
+      "cadence": "원시 로그; 절단/접속 이벤트",
+      "available_at": "프레스 전/중",
+      "scope": "R2R",
+      "why": "장시간 적분 오차와 절단 좌표 검증",
+      "recording_note": "마크 검출 시각과 실제 거리 함께 저장",
+      "source_ids": [
+        "L003",
+        "L064",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "cut_md_start",
+      "category": "R2R 위치·웹 상태",
+      "label": "절단 구간 시작 MD",
+      "unit": "m",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "K",
+      "grain": "롤 길이 위치/시간",
+      "cadence": "원시 로그; 절단/접속 이벤트",
+      "available_at": "프레스 전/중",
+      "scope": "R2R",
+      "why": "각 시편이 받은 로그 구간 복원",
+      "recording_note": "엔코더/기준마크 좌표계·원점과 연결",
+      "source_ids": [
+        "L003",
+        "L064",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "cut_md_end",
+      "category": "R2R 위치·웹 상태",
+      "label": "절단 구간 끝 MD",
+      "unit": "m",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "K",
+      "grain": "롤 길이 위치/시간",
+      "cadence": "원시 로그; 절단/접속 이벤트",
+      "available_at": "프레스 전/중",
+      "scope": "R2R",
+      "why": "각 시편이 받은 로그 구간 복원",
+      "recording_note": "절단 kerf·진행방향·원점 정의 포함",
+      "source_ids": [
+        "L003",
+        "L064",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sample_td_position",
+      "category": "R2R 위치·웹 상태",
+      "label": "시편 TD 위치·유효 폭",
+      "unit": "mm",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "롤 길이 위치/시간",
+      "cadence": "원시 로그; 절단/접속 이벤트",
+      "available_at": "프레스 전/중",
+      "scope": "R2R",
+      "why": "폭방향 편차와 샘플 위치 연결",
+      "recording_note": "중앙/엣지 구분과 좌표 원점 고정",
+      "source_ids": [
+        "L003",
+        "L064",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "web_tension_inlet",
+      "category": "R2R 위치·웹 상태",
+      "label": "입구 웹 장력",
+      "unit": "N",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "M",
+      "grain": "롤 길이 위치/시간",
+      "cadence": "원시 로그; 절단/접속 이벤트",
+      "available_at": "프레스 전/중",
+      "scope": "R2R",
+      "why": "웹 상태·결함의 후보 설명변수; 실측값은 공정응답일 수 있음",
+      "recording_note": "set/measured 별도 행; 폭 정규화 시 분모 저장",
+      "source_ids": [
+        "L003",
+        "L064",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "web_tension_outlet",
+      "category": "R2R 위치·웹 상태",
+      "label": "출구 웹 장력",
+      "unit": "N",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "M",
+      "grain": "롤 길이 위치/시간",
+      "cadence": "원시 로그; 절단/접속 이벤트",
+      "available_at": "프레스 전/중",
+      "scope": "R2R",
+      "why": "입출구 장력차 보존; 실측값은 공정응답일 수 있음",
+      "recording_note": "한 센서만 있으면 둘 다 있는 것으로 기록하지 않음",
+      "source_ids": [
+        "L003",
+        "L064",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "winder_state",
+      "category": "R2R 위치·웹 상태",
+      "label": "권출·권취 반경/토크/접속 이력",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "M",
+      "grain": "롤 길이 위치/시간",
+      "cadence": "원시 로그; 절단/접속 이벤트",
+      "available_at": "프레스 전/중",
+      "scope": "R2R",
+      "why": "구간별 웹 상태와 비정상 구간 추적",
+      "recording_note": "자동 원시값·splice·웹 이탈 이벤트",
+      "source_ids": [
+        "L003",
+        "L064",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "run_order",
+      "category": "이벤트·운영 상태",
+      "label": "실제 실행 순서",
+      "unit": "정수",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "K",
+      "grain": "설비 이벤트/운전 구간",
+      "cadence": "발생 시; 자동 로그 우선",
+      "available_at": "발생 시",
+      "scope": "공통",
+      "why": "시간 드리프트와 처리조건 교락 확인",
+      "recording_note": "계획 순서와 실제 순서 분리",
+      "source_ids": [
+        "NIST_EXEC",
+        "NIST_BLOCK",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "operating_state",
+      "category": "이벤트·운영 상태",
+      "label": "예열/진입/정상/이탈/정지 상태",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "M",
+      "grain": "설비 이벤트/운전 구간",
+      "cadence": "발생 시; 자동 로그 우선",
+      "available_at": "발생 시",
+      "scope": "공통",
+      "why": "전이 구간과 정상 구간 분리",
+      "recording_note": "판정 규칙 버전 보존; 원시 구간 삭제 안 함",
+      "source_ids": [
+        "NIST_EXEC",
+        "NIST_BLOCK",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "warmup_start_at",
+      "category": "이벤트·운영 상태",
+      "label": "예열 시작·기동 시각",
+      "unit": "ISO8601",
+      "data_type": "datetime",
+      "priority": "P0",
+      "role": "C",
+      "grain": "설비 이벤트/운전 구간",
+      "cadence": "발생 시; 자동 로그 우선",
+      "available_at": "발생 시",
+      "scope": "공통",
+      "why": "열 안정화 이력 산출",
+      "recording_note": "설정온도 도달과 별개",
+      "source_ids": [
+        "NIST_EXEC",
+        "NIST_BLOCK",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "previous_setting_ref",
+      "category": "이벤트·운영 상태",
+      "label": "직전 조건·갭 접근 방향",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "설비 이벤트/운전 구간",
+      "cadence": "발생 시; 자동 로그 우선",
+      "available_at": "발생 시",
+      "scope": "공통",
+      "why": "백래시·기계 이력 후보",
+      "recording_note": "이전 gap→현재gap; 상승/하강·영점 복귀 기록",
+      "source_ids": [
+        "NIST_EXEC",
+        "NIST_BLOCK",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "stop_restart_event",
+      "category": "이벤트·운영 상태",
+      "label": "정지·재시작·알람 이벤트",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "설비 이벤트/운전 구간",
+      "cadence": "발생 시; 자동 로그 우선",
+      "available_at": "발생 시",
+      "scope": "공통",
+      "why": "운전 중단·수분노출·열 드리프트 연결",
+      "recording_note": "시작·끝·원인·영향받은 시편 범위",
+      "source_ids": [
+        "NIST_EXEC",
+        "NIST_BLOCK",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "maintenance_cleaning_event",
+      "category": "이벤트·운영 상태",
+      "label": "롤 세척·교체·정비 이벤트",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "C",
+      "grain": "설비 이벤트/운전 구간",
+      "cadence": "발생 시; 자동 로그 우선",
+      "available_at": "발생 시",
+      "scope": "공통",
+      "why": "장비 상태 변화점 보존",
+      "recording_note": "전후 설비버전·시각·영향 범위",
+      "source_ids": [
+        "NIST_EXEC",
+        "NIST_BLOCK",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "selection_decision",
+      "category": "이벤트·운영 상태",
+      "label": "셀/SEM 평가 선별 여부·사유",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "K",
+      "grain": "설비 이벤트/운전 구간",
+      "cadence": "발생 시; 자동 로그 우선",
+      "available_at": "발생 시",
+      "scope": "공통",
+      "why": "성공 시편만 남는 선택 편향 방지",
+      "recording_note": "당시 선별규칙 버전·미평가 대상도 기록",
+      "source_ids": [
+        "NIST_EXEC",
+        "NIST_BLOCK",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sample_process_status",
+      "category": "이벤트·운영 상태",
+      "label": "시편 진행·성공·실패 상태",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "Y",
+      "grain": "설비 이벤트/운전 구간",
+      "cadence": "발생 시; 자동 로그 우선",
+      "available_at": "발생 시",
+      "scope": "공통",
+      "why": "공정 실패와 조립/측정 실패 분리",
+      "recording_note": "평가대기/완료/기준미달/공정실패/측정조립실패+사유",
+      "source_ids": [
+        "NIST_EXEC",
+        "NIST_BLOCK",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "post_total_thickness",
+      "category": "공정 후 품질·측정",
+      "label": "압연 후 총두께",
+      "unit": "um",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "기본 공정 응답",
+      "recording_note": "압연 종료 후 경과시간·측정력 필수",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "post_layer_thickness",
+      "category": "공정 후 품질·측정",
+      "label": "압연 후 층별 두께",
+      "unit": "um",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "층별 압밀과 전지 구조 해석",
+      "recording_note": "활성층/집전체/SE막/양면 구분",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "post_mass",
+      "category": "공정 후 품질·측정",
+      "label": "압연 후 질량",
+      "unit": "mg",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "탈리·분말 손실과 정규화",
+      "recording_note": "절단 전후·수분·저울 영점 구분",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "initial_mark_distance_md",
+      "category": "공정 후 품질·측정",
+      "label": "압연 전 MD 기준마크 간격",
+      "unit": "mm",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "연신·면적 변화 원값",
+      "recording_note": "전후 같은 마크를 추적; 측정시각·방법 포함",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "initial_mark_distance_td",
+      "category": "공정 후 품질·측정",
+      "label": "압연 전 TD 기준마크 간격",
+      "unit": "mm",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "C",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 전",
+      "scope": "공통",
+      "why": "연신·면적 변화 원값",
+      "recording_note": "전후 같은 마크를 추적; 비파괴 가능 범위",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "post_mark_distance_md",
+      "category": "공정 후 품질·측정",
+      "label": "압연 후 MD 기준마크 간격",
+      "unit": "mm",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "연신·면적 변화 원값",
+      "recording_note": "전후 같은 마크·측정시점 대응",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "post_mark_distance_td",
+      "category": "공정 후 품질·측정",
+      "label": "압연 후 TD 기준마크 간격",
+      "unit": "mm",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "연신·면적 변화 원값",
+      "recording_note": "전후 같은 마크·측정시점 대응",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "post_defect_grade",
+      "category": "공정 후 품질·측정",
+      "label": "주름·균열·탈리·기타 결함 등급",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "공정 허용성과 실패 응답",
+      "recording_note": "종류·위치·면적/길이·검사자·등급표 버전",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "post_defect_photo",
+      "category": "공정 후 품질·측정",
+      "label": "압연 후 원본 외관 사진",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "미래 결함 지표 재분석",
+      "recording_note": "가공본만 저장하지 않음; 조명·방향·스케일 보존",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "adhesion_strength",
+      "category": "공정 후 품질·측정",
+      "label": "접착/박리 강도",
+      "unit": "N/mm",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "집전체 계면 품질",
+      "recording_note": "폭·각도·속도·지그·파단모드 기록; 자립막 해당없음",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "sheet_mechanical_properties",
+      "category": "공정 후 품질·측정",
+      "label": "인장·파단 연신·취급 강도",
+      "unit": "방법별",
+      "data_type": "number",
+      "priority": "P2",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "후공정 취급성·기계적 지표",
+      "recording_note": "표준시험 방법·시편치수·방향; 원곡선 보존",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "microstructure_raw_ref",
+      "category": "공정 후 품질·측정",
+      "label": "SEM/CT 등 원본 이미지·스펙트럼",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P2",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "균열·SE접촉·기공 구조 재분석",
+      "recording_note": "선별 규칙·시료 전처리·배율·스케일·위치·분석버전",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "electronic_conductivity",
+      "category": "공정 후 품질·측정",
+      "label": "전자 전도도",
+      "unit": "S/cm",
+      "data_type": "number",
+      "priority": "P2",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "구조→성능 연결 후보",
+      "recording_note": "방법·치수·접촉압·온도·원측정곡선 보존",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "ionic_conductivity",
+      "category": "공정 후 품질·측정",
+      "label": "이온 전도도",
+      "unit": "S/cm",
+      "data_type": "number",
+      "priority": "P2",
+      "role": "Y",
+      "grain": "시편×위치×측정시각",
+      "cadence": "동일 SOP·위치 계획에 따라",
+      "available_at": "프레스 후",
+      "scope": "공통",
+      "why": "구조→성능 연결 후보",
+      "recording_note": "방법·치수·전극/접촉·측정 구속압·온도·원곡선 보존",
+      "source_ids": [
+        "L003",
+        "L005",
+        "L064",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "measurement_method_id",
+      "category": "계측·보관 맥락",
+      "label": "측정 SOP·계산법 버전",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "Q",
+      "grain": "측정/보관 이벤트",
+      "cadence": "각 측정 또는 SOP/장비 마스터 참조",
+      "available_at": "측정 시; available_at 별도",
+      "scope": "공통",
+      "why": "방법 변경과 실제 품질 변화 구분",
+      "recording_note": "장비·접촉력·분해능·반복수·위치 계획 포함",
+      "source_ids": [
+        "NIST_EXEC",
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "measurement_force",
+      "category": "계측·보관 맥락",
+      "label": "두께 등 계측 시 측정력",
+      "unit": "N",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "Q",
+      "grain": "측정/보관 이벤트",
+      "cadence": "각 측정 또는 SOP/장비 마스터 참조",
+      "available_at": "측정 시; available_at 별도",
+      "scope": "공통",
+      "why": "측정에 의한 추가 압축 구분",
+      "recording_note": "고정이면 SOP 참조; 변경 시 수치 기록",
+      "source_ids": [
+        "NIST_EXEC",
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "measurement_timestamp",
+      "category": "계측·보관 맥락",
+      "label": "측정 시각",
+      "unit": "ISO8601",
+      "data_type": "datetime",
+      "priority": "P0",
+      "role": "Q",
+      "grain": "측정/보관 이벤트",
+      "cadence": "각 측정 또는 SOP/장비 마스터 참조",
+      "available_at": "측정 시; available_at 별도",
+      "scope": "공통",
+      "why": "회복·대기시간 영향 보존",
+      "recording_note": "물리 측정 시각과 입력/업로드 시각 분리",
+      "source_ids": [
+        "NIST_EXEC",
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "result_available_at",
+      "category": "계측·보관 맥락",
+      "label": "결과 사용 가능 시각",
+      "unit": "ISO8601",
+      "data_type": "datetime",
+      "priority": "P0",
+      "role": "Q",
+      "grain": "측정/보관 이벤트",
+      "cadence": "각 측정 또는 SOP/장비 마스터 참조",
+      "available_at": "측정 시; available_at 별도",
+      "scope": "공통",
+      "why": "과거 예측 시점에 알 수 없던 값 차단",
+      "recording_note": "과거 모델 재현을 위해 필요",
+      "source_ids": [
+        "NIST_EXEC",
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "measurement_position",
+      "category": "계측·보관 맥락",
+      "label": "측정점 좌표·면·방향",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "Q",
+      "grain": "측정/보관 이벤트",
+      "cadence": "각 측정 또는 SOP/장비 마스터 참조",
+      "available_at": "측정 시; available_at 별도",
+      "scope": "공통",
+      "why": "동일/인접 위치 전후 연결",
+      "recording_note": "파괴 측정이면 별도 자식ID·대표 범위 기록",
+      "source_ids": [
+        "NIST_EXEC",
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "measurement_quality",
+      "category": "계측·보관 맥락",
+      "label": "계측 품질·결측 사유",
+      "unit": "코드",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "Q",
+      "grain": "측정/보관 이벤트",
+      "cadence": "각 측정 또는 SOP/장비 마스터 참조",
+      "available_at": "측정 시; available_at 별도",
+      "scope": "공통",
+      "why": "미측정과 0·기준미달 혼동 방지",
+      "recording_note": "미측정/실패/해당없음/당시미정의/검출한계미만",
+      "source_ids": [
+        "NIST_EXEC",
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "archive_sample_id",
+      "category": "계측·보관 맥락",
+      "label": "보관 시편 ID·부모ID",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "Q",
+      "grain": "측정/보관 이벤트",
+      "cadence": "각 측정 또는 SOP/장비 마스터 참조",
+      "available_at": "측정 시; available_at 별도",
+      "scope": "공통",
+      "why": "향후 가능한 추가 분석 지원",
+      "recording_note": "소급 분석은 당시 수분·회복상태를 복원하지 못함",
+      "source_ids": [
+        "NIST_EXEC",
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "archive_storage_event",
+      "category": "계측·보관 맥락",
+      "label": "보관 위치·밀봉·분위기 이력",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "Q",
+      "grain": "측정/보관 이벤트",
+      "cadence": "각 측정 또는 SOP/장비 마스터 참조",
+      "available_at": "측정 시; available_at 별도",
+      "scope": "공통",
+      "why": "보관 후 분석의 해석 한계 추적",
+      "recording_note": "출고·해체·재밀봉·추가노출·두께 재측정 기록",
+      "source_ids": [
+        "NIST_EXEC",
+        "RMAP",
+        "L005",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "stack_layer_recipe",
+      "category": "후공정·셀 평가 조건",
+      "label": "셀 적층·구성·면적/로딩",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "압연 이외 구성 차이 분리",
+      "recording_note": "상대전극·SE막 lot·층두께·활물질량·면적 포함",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "assembly_batch_id",
+      "category": "후공정·셀 평가 조건",
+      "label": "셀 조립 배치·작업일",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "프레스 배치와 셀 배치 분리",
+      "recording_note": "작업자·장비·채널 연결",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "assembly_timestamp",
+      "category": "후공정·셀 평가 조건",
+      "label": "셀 조립·화성 시작 시각",
+      "unit": "ISO8601",
+      "data_type": "datetime",
+      "priority": "P0",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "압연→조립→시험 지연 계산",
+      "recording_note": "단계별 시간 행으로 기록",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "postpress_history",
+      "category": "후공정·셀 평가 조건",
+      "label": "후가압·라미네이션·열처리 이력",
+      "unit": "JSON",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "롤프레스 효과와 후공정 효과 구분",
+      "recording_note": "압력·온도·시간·순서·면적 분모",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "stack_pressure_set",
+      "category": "후공정·셀 평가 조건",
+      "label": "셀 구속압 설정",
+      "unit": "MPa",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "셀 운전 조건 기록",
+      "recording_note": "가압력/유효면적 원값도 저장",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "stack_pressure_actual_ref",
+      "category": "후공정·셀 평가 조건",
+      "label": "셀 구속압 실제 이력",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P1",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "설정과 시험 중 변화 구분",
+      "recording_note": "센서 미설치 시 실측으로 기입 금지; 지그·스프링 특성",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "cell_fixture_id",
+      "category": "후공정·셀 평가 조건",
+      "label": "셀 형식·지그·시험 채널",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "평가 계통 차이 분리",
+      "recording_note": "측정기·교정·온도 위치 마스터 연결",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "cell_test_protocol_id",
+      "category": "후공정·셀 평가 조건",
+      "label": "화성·율특성·DCIR·수명 SOP",
+      "unit": "ID",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "시험 정의와 결과 비교 기준 고정",
+      "recording_note": "온도·전류·전압창·휴지·SOC·펄스·기준용량 포함",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "cell_raw_data_ref",
+      "category": "후공정·셀 평가 조건",
+      "label": "셀 전압·전류·시간·온도 원자료",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P0",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "나중에 지표를 다시 계산",
+      "recording_note": "원시파일 해시·단위·채널·셀ID 연결",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "cell_capacity",
+      "category": "후공정·셀 평가 조건",
+      "label": "기준 조건의 용량",
+      "unit": "mAh",
+      "data_type": "number",
+      "priority": "P0",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "압연 목표 성능의 원값",
+      "recording_note": "사이클·C-rate·충방전·온도·분모 연결",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "cell_dcir",
+      "category": "후공정·셀 평가 조건",
+      "label": "셀 DCIR",
+      "unit": "ohm",
+      "data_type": "number",
+      "priority": "P1",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "성능 제약·구조 관계 검토",
+      "recording_note": "SOC/휴지/펄스전류·시간·온도·계산식 보존",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "cell_eis_raw_ref",
+      "category": "후공정·셀 평가 조건",
+      "label": "셀 EIS 원스펙트럼",
+      "unit": "경로",
+      "data_type": "string",
+      "priority": "P2",
+      "role": "DWN",
+      "grain": "셀/조립 배치/시험",
+      "cadence": "조립·시험 프로토콜당; 실제 변화 시",
+      "available_at": "프레스 후/셀 평가",
+      "scope": "셀 평가 시",
+      "why": "성능 제약·구조 관계 검토",
+      "recording_note": "SOC·온도·진폭·주파수·구속압 및 피팅 버전 보존",
+      "source_ids": [
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "line_load",
+      "category": "자동 계산·파생량",
+      "label": "선하중",
+      "unit": "N/mm",
+      "data_type": "number",
+      "priority": "D",
+      "role": "DER",
+      "grain": "샘플/구간/모델 버전",
+      "cadence": "원자료로 재계산; 수동 중복 입력 금지",
+      "available_at": "구성 원값 모두 확보 후",
+      "scope": "공통",
+      "why": "힘/폭 원값으로 재계산",
+      "recording_note": "q=F_total/유효 코팅폭; 접촉압으로 자동 치환 금지",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "compression_ratio",
+      "category": "자동 계산·파생량",
+      "label": "층별 두께 감소율",
+      "unit": "%",
+      "data_type": "number",
+      "priority": "D",
+      "role": "DER",
+      "grain": "샘플/구간/모델 버전",
+      "cadence": "원자료로 재계산; 수동 중복 입력 금지",
+      "available_at": "구성 원값 모두 확보 후",
+      "scope": "공통",
+      "why": "원두께와 후두께로 계산",
+      "recording_note": "기준층·측정시점·분모 고정; 집전체 포함 혼합 금지",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "apparent_density",
+      "category": "자동 계산·파생량",
+      "label": "층별 겉보기 밀도",
+      "unit": "g/cm3",
+      "data_type": "number",
+      "priority": "D",
+      "role": "DER",
+      "grain": "샘플/구간/모델 버전",
+      "cadence": "원자료로 재계산; 수동 중복 입력 금지",
+      "available_at": "구성 원값 모두 확보 후",
+      "scope": "공통",
+      "why": "질량·면적·층두께로 계산",
+      "recording_note": "집전체 질량·두께 제외 여부 및 단위 변환 명시",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "porosity_or_relative_density",
+      "category": "자동 계산·파생량",
+      "label": "공극률/상대밀도",
+      "unit": "%",
+      "data_type": "number",
+      "priority": "D",
+      "role": "DER",
+      "grain": "샘플/구간/모델 버전",
+      "cadence": "원자료로 재계산; 수동 중복 입력 금지",
+      "available_at": "구성 원값 모두 확보 후",
+      "scope": "공통",
+      "why": "진밀도·배합·겉보기밀도로 계산",
+      "recording_note": "두 지표 별도 정의; 혼합물 진밀도 가정·오차 기록",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "springback_metric",
+      "category": "자동 계산·파생량",
+      "label": "회복량·스프링백 지표",
+      "unit": "방법별",
+      "data_type": "number",
+      "priority": "D",
+      "role": "DER",
+      "grain": "샘플/구간/모델 버전",
+      "cadence": "원자료로 재계산; 수동 중복 입력 금지",
+      "available_at": "구성 원값 모두 확보 후",
+      "scope": "공통",
+      "why": "시간별 두께 원값으로 계산",
+      "recording_note": "nip내 최소두께 기반 즉시회복과 배출후 시간회복 구분",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "elongation_metric",
+      "category": "자동 계산·파생량",
+      "label": "MD/TD 연신율",
+      "unit": "%",
+      "data_type": "number",
+      "priority": "D",
+      "role": "DER",
+      "grain": "샘플/구간/모델 버전",
+      "cadence": "원자료로 재계산; 수동 중복 입력 금지",
+      "available_at": "구성 원값 모두 확보 후",
+      "scope": "공통",
+      "why": "전후 길이·폭 원값으로 계산",
+      "recording_note": "방향별 분모·기준 마크·시간 고정",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "elapsed_exposure_times",
+      "category": "자동 계산·파생량",
+      "label": "제조/노출/압연/측정/조립 경과시간",
+      "unit": "s",
+      "data_type": "number",
+      "priority": "D",
+      "role": "DER",
+      "grain": "샘플/구간/모델 버전",
+      "cadence": "원자료로 재계산; 수동 중복 입력 금지",
+      "available_at": "구성 원값 모두 확보 후",
+      "scope": "공통",
+      "why": "이벤트 시각으로 계산",
+      "recording_note": "누락 구간을0초로 채우지 않음",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "segment_signal_summary",
+      "category": "자동 계산·파생량",
+      "label": "시편구간 평균·산포·최대·전이값",
+      "unit": "신호별",
+      "data_type": "number",
+      "priority": "D",
+      "role": "DER",
+      "grain": "샘플/구간/모델 버전",
+      "cadence": "원자료로 재계산; 수동 중복 입력 금지",
+      "available_at": "구성 원값 모두 확보 후",
+      "scope": "공통",
+      "why": "원시 로그에서 분석용 특징 산출",
+      "recording_note": "정상구간 규칙·지연·샘플 수·로그 누락률 보존",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "RMAP",
+        "DESIGN"
+      ]
+    },
+    {
+      "field_id": "normalized_cell_performance",
+      "category": "자동 계산·파생량",
+      "label": "비용량·면적당/부피당 용량·유지율",
+      "unit": "지표별",
+      "data_type": "number",
+      "priority": "D",
+      "role": "DER",
+      "grain": "샘플/구간/모델 버전",
+      "cadence": "원자료로 재계산; 수동 중복 입력 금지",
+      "available_at": "구성 원값 모두 확보 후",
+      "scope": "공통",
+      "why": "셀 원자료와 동일 시편 분모로 계산",
+      "recording_note": "활물질/복합층/전극/셀 부피 및 기준사이클 구분",
+      "source_ids": [
+        "L002",
+        "L003",
+        "L005",
+        "RMAP",
+        "DESIGN"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "RMAP",
+      "title": "사용자 Rollpress AX 통합 로드맵 v3 검토용 사본",
+      "path_or_url": "D:\\Codex\\2026-12-01\\rollpress-ax-handoff-audit\\outputs\\roadmap_sources\\rollpress_AX_integrated_roadmap_v3.md",
+      "locator": "1.1,2,4.2,8",
+      "status": "실제 파일 읽음; 최신 승인본 여부 미확인"
+    },
+    {
+      "source_id": "L002",
+      "title": "Modelling of the Calendering Process of NMC-622 Cathodes",
+      "path_or_url": "https://doi.org/10.1002/ente.201900840",
+      "locator": "PDF8–9; P002-E01 등",
+      "status": "원문 관련 본문 재확인; 전고체 건식 직접 검증 아님"
+    },
+    {
+      "source_id": "L003",
+      "title": "Quality-Relevant Process–Structure Relationships through Tracking and Tracing",
+      "path_or_url": "https://doi.org/10.1002/batt.202500133",
+      "locator": "PDF3–4,8; P003-E02 등",
+      "status": "관련 원문 재확인; 위치 추적 일반 근거"
+    },
+    {
+      "source_id": "L005",
+      "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery via Direct Roll-Gap Detection",
+      "path_or_url": "https://doi.org/10.1002/ente.202101033",
+      "locator": "PDF3–4,6,8–10",
+      "status": "관련 원문 재확인; 본문 범위에 한정"
+    },
+    {
+      "source_id": "L064",
+      "title": "Classification of Calendering-Induced Electrode Defects",
+      "path_or_url": "https://doi.org/10.1002/ente.201900026",
+      "locator": "PDF3–5",
+      "status": "관련 원문 재확인; 결함분류 참고"
+    },
+    {
+      "source_id": "NIST_EXEC",
+      "title": "NIST: How do you execute the design?",
+      "path_or_url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri34.htm",
+      "locator": "실험 실행 체크리스트",
+      "status": "공식 원문 확인; 원자료·드리프트·계측 관리 근거"
+    },
+    {
+      "source_id": "NIST_BLOCK",
+      "title": "NIST: Randomized block designs",
+      "path_or_url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+      "locator": "nuisance factors/blocking",
+      "status": "공식 원문 확인; 배치·작업자·시간 영향 관리 근거"
+    },
+    {
+      "source_id": "DESIGN",
+      "title": "이번 DX 기록 설계 제안",
+      "path_or_url": "본 변수 사전 v1",
+      "locator": "공정·계측·데이터 설계 판단",
+      "status": "현장 승인 전 제안; 효과 크기·최적 범위 검증 아님"
+    }
+  ],
+  "rules": [
+    {
+      "topic": "현장 범위",
+      "rule": "황화물계 전고체: NCM+SE 건식 양극, Si-Gr+SE 건식 음극, 습식 SE막. 사용자의 최신 답변에 따라 시트/R2R 공통+조건부 항목으로 설계. 최신 공정 승인본·실제 센서 목록은 확인 전."
+    },
+    {
+      "topic": "목표",
+      "rule": "추가 기록을 영구히 없애는 것은 보장할 수 없다. 복원 불가능한 당시 상태와 원자료를 먼저 보존하고, 파생변수는 나중에 재계산할 수 있게 한다."
+    },
+    {
+      "topic": "기록과 모델 입력",
+      "rule": "기록 범위는 넓게, 첫 모델 입력은 목적에 맞게 제한한다. 공변량을 모두 보정변수로 넣지 않는다. 예: 설정갭→실제하중/갭→두께/결함→셀성능 경로의 중간값은 총효과 분석의 무조건 보정대상이 아니다."
+    },
+    {
+      "topic": "가용 시점",
+      "rule": "측정 시각(measured_at)과 결과를 알 수 있었던 시각(available_at)을 분리한다. 사전 추천 모델은 추천 시점 이전 가용값만 사용. 압연 후 진단 모델은 그 시점까지 확보한 실측값 사용 가능."
+    },
+    {
+      "topic": "고정 조건",
+      "rule": "고정값은 최초 마스터/레시피 등록+유효 시작시각+변경이력으로 관리한다. 매 시편은 당시 버전ID를 참조한다. 고정이라는 말만 적지 않는다."
+    },
+    {
+      "topic": "자동 수집",
+      "rule": "PLC 원시 시계열·이미지·셀 원시 곡선은 원본 그대로 보존하고 요약 평균만 남기지 않는다. 센서명·단위·보정·시간대·샘플링·필터 설정을 함께 저장한다."
+    },
+    {
+      "topic": "샘플링 주기",
+      "rule": "일률적으로1Hz 등을 확정하지 않는다. 원하는 길이분해능 Δx와 최대속도v로 Δt≤Δx/v를 출발점으로 삼되 전이현상 시간척도·센서대역폭·필터·동기화 오차도 시험해 결정한다. 조건변경/알람은 이벤트로 별도 보존."
+    },
+    {
+      "topic": "시트와 R2R",
+      "rule": "시트는 진입/이탈 시각과 투입방향·좌우위치로 로그를 연결한다. R2R은 엔코더·기준마크·절단MD·TD를 연결하고 센서-닙 거리/지연을 보정한다. 두 방식의 비해당 항목은 해당없음."
+    },
+    {
+      "topic": "기록 단위",
+      "rule": "재료lot/장비/레시피는1회+변경시, 혼합배치는배치당, 프레스는패스·구간당, 측정은시편·위치·시각당 기록. 같은 정보를 사람이 매번 다시 입력하지 않는다."
+    },
+    {
+      "topic": "선별·실패",
+      "rule": "전체 프레스 시편을 등록하고 셀/SEM 선별 여부·당시 선별규칙·사유를 남긴다. 공정실패/품질기준미달/조립실패/미평가를 분리하고 실패 로그도 보존한다."
+    },
+    {
+      "topic": "반복·배치",
+      "rule": "동일 모재의 여러 셀/측정점은 독립 제조 배치가 아니다. 조건이 날짜·lot·온도 순서와 완전히 겹치지 않도록 가능한 범위에서 블록·실행순서·기준조건 반복을 설계한다. 기록만으로 완전교락이 해소되지는 않는다."
+    },
+    {
+      "topic": "결측",
+      "rule": "측정하지 않은 과거 값을0이나추정실측으로 채우지 않는다. 미측정/측정실패/해당없음/당시미정의/검출한계미만을 구분하고 최초 기록일과방법버전을 남긴다."
+    },
+    {
+      "topic": "측정과 정규화",
+      "rule": "두께 측정력·시점·위치·방법을 고정하고 바뀌면버전을 바꾼다. 압연력·선하중·유압·접촉압, 전체두께·활성층두께, 목표값·실측값·계산값을 별도 정의한다."
+    },
+    {
+      "topic": "비용 관리",
+      "rule": "P0는해당범위의 필수 연결·원자료, P1은누락 비용이 큰 배치/이벤트 공변량, P2는선별 측정이다. P0라도 센서 미설치면 미측정사유를 기록하고 계측도입 우선순위를 검토한다. 모든 항목전수 수동측정을 뜻하지 않는다."
+    },
+    {
+      "topic": "가역성 한계",
+      "rule": "보관시편·원사진은 후속분석에 도움되지만 당시 수분·열상태·스프링백·오염을 완전히 되살리지 못한다. 일시 상태는 당시 로그/측정으로 남긴다."
+    },
+    {
+      "topic": "정의 확정",
+      "rule": "방법별·JSON·원단위 묶음은 설계 단계 컨테이너다. PLC/DB 구현 전 성분별·축별·방향별·시간별 원자 필드와 허용코드로 풀어 확정한다. 안전범위·합격기준·검사빈도는 현장 실측과 SOP 승인으로 정한다."
+    },
+    {
+      "topic": "사전 범위",
+      "rule": "140개 항목(설계 사전)은 매 시편140개 수기 입력표가 아니다. 조건부·마스터·자동로그·고비용선별·계산항목이 섞여 있다. 초기 운영의 실입력량은 담당자·센서·수집경로로 정한다."
+    }
+  ],
+  "starter_groups": [
+    {
+      "category": "최소 연결 키",
+      "items": "캠페인·배치·모재·운전·패스·시편·부모ID, 양극/음극·레시피 버전",
+      "cadence": "자동 생성/스캔"
+    },
+    {
+      "category": "처음에 등록",
+      "items": "성분lot·배합 기준, 집전체/캐리어, 장비/롤/센서·교정·기록설정",
+      "cadence": "최초+변경시"
+    },
+    {
+      "category": "배치마다",
+      "items": "실제 배합·혼합/건조/예압 이력, 제조/개봉 시각·보관 상태, 초기두께·면밀도 대표값",
+      "cadence": "제조배치·모재별"
+    },
+    {
+      "category": "패스마다",
+      "items": "제어모드·설정갭·온도·속도·순서·투입위치·시각·수정사유",
+      "cadence": "실행/변경시"
+    },
+    {
+      "category": "가능하면 자동",
+      "items": "실제갭·DS/OS하중·온도·속도·노점·토크·장력(해당시), 정지/알람",
+      "cadence": "원시시계열+이벤트"
+    },
+    {
+      "category": "시편마다",
+      "items": "압연 후 두께·측정시각/힘/위치, 전후치수·외관/결함·진행/선별상태",
+      "cadence": "동일 SOP"
+    },
+    {
+      "category": "평가한 셀마다",
+      "items": "적층/후가압·구속압·시험SOP·배치·채널·원시곡선·정규화분모",
+      "cadence": "조립/시험 이력"
+    }
+  ],
+  "record_columns": [
+    {
+      "key": "record_id",
+      "label": "기록ID",
+      "rule": "불변 고유ID"
+    },
+    {
+      "key": "entity_type",
+      "label": "대상종류",
+      "rule": "lot/batch/feedstock/run/pass/sample/cell/equipment/event"
+    },
+    {
+      "key": "entity_id",
+      "label": "대상ID",
+      "rule": "각 대상의 고유ID; 부모계보는별도등록"
+    },
+    {
+      "key": "field_id",
+      "label": "변수ID",
+      "rule": "변수 사전의field_id"
+    },
+    {
+      "key": "value_numeric",
+      "label": "숫자값",
+      "rule": "실제 숫자만; 미측정은 빈값. 단위는 별도 열; 문자열 숫자 금지"
+    },
+    {
+      "key": "value_text",
+      "label": "코드·문자값",
+      "rule": "범주/텍스트/경로/구조화 이벤트. 숫자 측정은 숫자값 열에 입력"
+    },
+    {
+      "key": "unit",
+      "label": "단위",
+      "rule": "변수 정의와 일치; 원단위 보존"
+    },
+    {
+      "key": "source_kind",
+      "label": "값종류",
+      "rule": "설정/실측/공급사정보/계산/예측"
+    },
+    {
+      "key": "measured_at",
+      "label": "측정·발생시각",
+      "rule": "ISO8601+시간대; 업로드시각과 구분"
+    },
+    {
+      "key": "available_at",
+      "label": "사용가능시각",
+      "rule": "예측시점 누출 방지"
+    },
+    {
+      "key": "recorded_at",
+      "label": "기록시각",
+      "rule": "시스템 수집/입력시각; measured_at/available_at과 구분"
+    },
+    {
+      "key": "method_id",
+      "label": "방법·센서버전ID",
+      "rule": "SOP/교정/센서/계산식 참조"
+    },
+    {
+      "key": "operator_id",
+      "label": "기록·측정자코드",
+      "rule": "자동수집은 시스템코드"
+    },
+    {
+      "key": "quality_status",
+      "label": "품질상태",
+      "rule": "유효/확인필요/실패/결측"
+    },
+    {
+      "key": "missing_reason",
+      "label": "결측사유",
+      "rule": "미측정/측정실패/해당없음/당시미정의/검출한계미만"
+    },
+    {
+      "key": "raw_file_ref",
+      "label": "원자료참조",
+      "rule": "경로/파일ID+해시; 출처를보존"
+    },
+    {
+      "key": "supersedes_id",
+      "label": "정정대상기록ID",
+      "rule": "덮어쓰기대신새행; 원본유지"
+    }
+  ]
+}

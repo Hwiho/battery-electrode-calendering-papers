@@ -1,0 +1,624 @@
+[PDF PAGE 1]
+Classification of Calendering-Induced Electrode Defects
+and Their Influence on Subsequent Processes of Lithium￾Ion Battery Production
+Till Günther,* David Schreiner, Ajinkya Metkar, Chris Meyer, Arno Kwade, and
+Gunther Reinhart
+The production of lithium-ion cells consists of a series of highly interlinked
+process steps. Calendering, as the last step of electrode manufacturing, has a
+significant impact on electrode characteristics. The process primarily aims at
+enhancing the electrode energy density and hereinafter, minimizing the plastic
+deformability, improving the conductivity, and determining the pore structure of
+the electrode. So far, electrode characteristics are mainly investigated regarding
+the impact on cell quality. However, they also affect their subsequent process￾abilities in the process chain, which is crucial for cost improvement, for example,
+by reduction of scrap rates. Herein, a methodical identification, description, and
+categorization of electrode characteristics is conducted based on a literature
+review, an expert survey, and operating experience. The methodical classification
+will provide a basis for the modeling of the interaction between the influencing
+factors (product properties, process parameters, and machine characteristics)
+and electrode characteristics during calendering.
+1. Introduction
+As the global temperature rises, the need to reduce fossil fuel
+dependency for energy production is immediate.[1] Electric
+vehicles are among the most promising alternatives to fossil￾fueled cars. One of the key technologies for the success of electro￾mobility is the improvement of lithium-ion batteries in terms of
+capacity, energy density, and specific power.
+Due to the mass production of battery cells, the prices of
+lithium-ion batteries have been considerably decreasing.[2,3]
+Nevertheless, the current costs of
+lithium-ion batteries are too high for the
+market penetration of electric vehicles.
+High rejection rates due to scrap is one
+major reason for high costs.[4] The
+manufacturing of lithium-ion batteries
+can be subdivided into two main categories:
+electrode manufacturing and cell assembly.
+The intricate processes with many param￾eters have a direct influence on the elec￾trical, mechanical, and electrochemical
+properties of an electrode.[5] Effective qual￾ity control during and after electrode
+manufacturing requires a combination of
+online process measurements and offline
+laboratory analysis of crucial electrode qual￾ities, i.e., high adhesion to substrate foil,
+low porosity, and no defects.[6–9]
+The quality of the electrode is essentially
+determined by the processes in electrode
+production. Excessive calendering of graphite anodes leads to
+the closure of the conductive paths and consequently to poorer
+cell performance.[10] As the adhesion and deformation properties
+are dependent on each other, it is only possible to improve one
+property while deteriorating the other.[11] Analysis of the calen￾dering process of anodes and cathodes demonstrates that the
+temperature has no influence on the pore size or porosity but
+favors processability of the electrode, whereas adhesion is indif￾ferent with decreasing porosity.[12] Studies on the effects of cal￾endering graphite anodes and their processabilities have shown
+that calendering improves the wetting rate of the anodes due to
+particle realignment and an increase in divergence within the
+pore networks, whereas calendering beyond an optimum level
+reduces wetting rates due to reduction in porosity and average
+pore diameter.[13] In addition, it was shown that calendering
+increases the breaking stress of the laminate, simultaneously
+increasing its brittleness.[14] In another study, it was shown
+that the calendering of lithium nickel manganese cobalt oxide
+cathode (NMC) affects their structure by reducing the pore size
+and eventually cracks the active material particles.[15]
+The mentioned literature focuses on the mechanical and
+structural properties of lithium-ion electrodes and their impact
+on battery operation. However, in current research, no descrip￾tion of beneficial electrode properties for further processability is
+given. With regard to higher energy densities, higher compaction
+rates are required, leading to an increase in volumetric energy
+T. Günther, D. Schreiner, A. Metkar, Prof. G. Reinhart
+Institute of Machine Tools and Industrial Management
+Technische Universität München
+Boltzmannstr. 15, 85748 Garching bei München, Germany
+E-mail: till.guenther@iwb.mw.tum.de
+C. Meyer, Prof. A. Kwade
+Institute for Particle Technology
+Technische Universität Braunschweig
+Volkmaroder Straße 5, 38104 Braunschweig, Germany
+C. Meyer, Prof. A. Kwade
+Battery LabFactory Braunschweig
+Technische Universität Braunschweig
+Langer Kamp 19, 38106 Braunschweig, Germany
+The ORCID identification number(s) for the author(s) of this article
+can be found under https://doi.org/10.1002/ente.201900026.
+DOI: 10.1002/ente.201900026
+FULL PAPER
+www.entechnol.de
+Energy Technol. 2020, 8, 1900026 1900026 (1 of 9) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+
+[PDF PAGE 2]
+density. However, high compaction rates lead to the appearance
+of defects and thus scrap. The reduction of costs and the increase
+in energy density are, therefore, conflicting aspects. Thus, an
+important contribution is attributed to calendering, which has
+a strong impact on the electrodes’ properties as the final step
+in electrode production.
+This article presents a method for the systematic acquisition
+and classification of electrode defects occurring during calen￾dering. The characteristics and causes of defects are elucidated,
+and possible measures for defect avoidance are deduced. The
+impact on subsequent processes is shown, and the calendering
+process is embedded in the process chain. Finally, measure￾ment methods are presented that enable the detection of
+defects. The results of this article can serve as a basis for experi￾mental and simulative investigations to improve battery produc￾tion processes and reduce costs by lowering scrap rates during
+production.
+2. Methodology
+The acquisition on defects follows a two-step procedure. In the
+first step, three sources of information were examined—literature,
+expert surveys, and operational experience. The results of the dif￾ferent sources were compared and aggregated with single
+defects. The expert interviews were semistructured question￾naires, which were answered by nine experts. All interviewed
+experts were involved in the production process of electrodes
+for lithium-ion batteries. In addition, defects occurring at the
+pilot line for electrodes at the Institute for Machine Tools and
+Industrial Management (iwb) at the Technical University of
+Munich (TUM) were supplemented.[16] Through theoretical con￾siderations about the causes of the defects and the evaluation of
+the literature and questionnaires, extreme process parameters
+were derived. These process parameters were used to document
+the occurring defects. The experimental experience is based, in
+particular, on NMC111 cathodes (96 wt% NMC, 2 wt% C65, and
+2 wt% polyvinylidene fluoride [PVDF]) and graphite anodes
+(95 wt% graphite and 5 wt% PVDF).
+In the second step, to assess whether the respective defects
+influence the subsequent process steps, an evaluation of how
+the defect influences the process chain has been carried out. To
+determine the effects of the defects on the subsequent process
+chain, a domain mapping matrix (DMM) was selected. The
+defects from the previous investigation are entered in the
+DMM lines. Further interviewed experts evaluated the impact
+of the defects on the subsequent processes in the DMM.
+Within the scope of this work, only defects that occur in the
+process step of calendering are amplified by or have their ori￾gin in calendering are considered. Accordingly, defects that do
+not affect the subsequent processes were not further consid￾ered in this article. The number of experts is limited due to
+the very specialized topic. Hence, the collection of defects
+may not be complete and potentially biased. Especially, novel
+material systems could cause new defects. By interviewing
+more experts, the bias can be limited, which is not easy in
+the production of lithium-ion electrodes because only little
+has been published.
+3. Results and Discussion
+3.1. Calendering Defects
+The defects were divided into three classes: geometrical, struc￾tural, and mechanical defects.
+Geometrical defects are characterized by the change in the
+shape of the electrode. The shape deviations are mostly periodic
+undulations, which can occur both in the coated area and on the
+uncoated current collector. Their occurrence can have mechani￾cal causes. Nevertheless, the appearance for the observer was
+chosen for classification. This should make it easier and clearer
+to differentiate between the defects in practical application.
+As displayed in Figure 1a, electrode corrugations (synonym:
+electrode waviness) in electrodes are periodic waves in calender
+direction with a wavelength in centimeter range and an ampli￾tude in millimeter range. This defect encompasses the whole
+electrode width. Electrode corrugation occurs as a result of
+too high line pressures. The cause lies in an inhomogeneous
+density distribution, which, in turn, can be traced back to sev￾eral causes. A possible explanation for an inhomogeneous
+density distribution could be that there is already an inhomo￾geneous coating thickness or density distribution from the
+upstream process steps of coating and drying. Especially for
+the coating process, the ripping effect is well known for produc￾ing waves, as seen in Figure 1a.[17,18] However, the defect is also
+known in continuous calendering because there is no stress
+relief for the material. The uncoated areas of intermittent coat￾ings provide a relief.
+As seen in Figure 1b, foil embossing (synonym: foil stamping
+and foil imprinting) can be described as a distortion of the foil
+and is located on the uncoated side of the electrode. These
+embossing patterns are mostly directed waves. The amplitude
+and the wavelength vary in millimeter range. Foil embossing
+occurs mainly when hard coatings with hard particles are calen￾dered on a soft substrate, e.g., NMC cathode active material
+coated on aluminum substrate. The pressure of the calender
+results in a lateral displacement of the coating. Due to the lateral
+side pressure of the coating, especially at the coating edges with
+often slightly higher thicknesses,[19] different porosities can arise
+due to the compaction. The lateral displacement of the coating is
+hindered by the adhesion of the coating to the substrate foil. This
+results in local shearing with plastic deformation at the interface
+between the uncoated and coated areas, as these offer the lowest
+resistance. In the case of continuous coatings, displacement can,
+therefore, only occur in lateral direction. The original surface ten￾sions then become visible as foil embossing on the collector foil.
+With rising ratio between coating thickness and substrate foil
+thickness, an increase in foil embossing can be observed.
+As displayed in Figure 1c, saber effect (synonym: camber
+effect and banana effect) is an elongation of the electrode along
+the coated area. It becomes visible with nonsymmetrical coating
+designs or after slitting. The defect describes a curvature of the
+electrode in the longitudinal direction and is located at the coat￾ing area of the electrode. The longitudinally cut webs are curved
+due to a delta in the lateral tension profile of the calendering pro￾cess. By selecting a suitable electrode geometry (i.e., arrange￾ment of the coated areas), the formation of residual stresses
+and/or thinning of the foil and thus of the defect can be reduced.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900026 1900026 (2 of 9) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900026 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 3]
+Increasing the roll temperature could also be helpful to reduce
+the occurrence of saber effect.
+As seen in Figure 1d, corrugations at the coating edge (syno￾nym: uneven waves at coating edge) can be described as periodic
+waves in the calendering direction with a wavelength and ampli￾tude in millimeter range. This defect is located on the coating
+side of the coated and uncoated foil interfaces. During calender￾ing, the foil and coating are stretched in the areas of roll engage￾ment. Depending on the calendering pressure, strain may cause
+unwanted corrugations at the interface between the coated and
+uncoated areas of the substrate. The stronger the calendering
+pressure, the more pronounced are the undesirable corrugations.
+Coating elevations at the edges intensify this defect. In general,
+geometrical defects can be minimized by reducing line pressure
+through roll tempering to reduce line load during calendering, as
+measurements have shown. The dispersion influences the nec￾essary line load. Coatings with large carbon black agglomerates
+are less compressible, but require lower line loads.
+The structural defects are discussed below and are based on a
+common classification for structural properties in the litera￾ture.[10,15,20] Structural defects have a significant influence on
+electrical and electrochemical parameters, but are also listed
+in this article due to their influence on subsequent processes.
+As displayed in Figure 2a, local thickness and density fluctua￾tions (synonym: local thickness and density variation, local thick￾ness and density deviations, and local thickness and density
+changes) occur due to different surface loadings and thicknesses.
+The defect is detectable after calendering by visual inspection due
+to a nonuniform surface. This is mainly caused by the upstream
+coating process (i.e., defective coating application) or inhomoge￾neous slurry (i.e., reagglomeration and sedimentation in batch
+processes by time dependence) and results in different compac￾tions of the electrode during calendering. Different mass
+loadings lead to different layer thicknesses and, thus, to an inho￾mogeneous compaction. Nonparallel operated calendar rollers
+can also lead to thickness or density gradients. Thorough exami￾nation of the slurry applied to the coating process and the detec￾tion of coating defects after the coating application can contain
+the defect.
+As displayed in Figure 2b, sealed surface pores (synonym: closed
+surface pores) can be described as a closed pore structure on the
+surface ofthe electrode. Sealed surface pores can occur onthe entire
+coating area. The defect of closed surface pores is observed in the
+literature as a defect that can be induced during calendering due to
+high compaction rates.[10] The carbon black binder matrix present
+near the coating surface gets compacted while the harder active
+material particles are pushed down toward the substrate. Thus,
+the denser matrix clogs surface pores between the active material
+particles on the coating surface. Binder migration is an investigated
+phenomenon in the drying of electrodes[21–24], in which the binder
+migrates to the surface and accumulates there. If the effect is
+combined, the defect is amplified.
+Figure 1. Defect related to geometrical defects: a) electrode corrugation, b) foil embossing, c) saber effect, and d) corrugations at the coating edge.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900026 1900026 (3 of 9) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900026 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 4]
+As seen in Figure 2c, coating detachment (synonym: coating
+adhesion on roller) can be described as the separation of coating
+from substrate foil both at the coating edge and in the coating in
+general. A detachment of the coating can be observed if the adhe￾sion strength between the coating and the substrate foil is too low.
+In general, calendering can improve the adhesion properties
+through more pronounced contact and a larger contact area due
+to compaction. However, the coating–substrate interface is also
+shear stressed in the roller gap, which possibly results in a weak￾ening of the bond between coating and substrate, especially at the
+highly stressed transition from coating to current collector.[5,25]
+High line loads can enhance the mechanical interlocking due
+to pressing of active material particles into the substrate.[26]
+Coating detachment can occur due to the aforementioned binder
+migration. Unclean substrate foil surfaces reinforce this effect. A
+weak bond strength is then further stressed during calendering.
+The highest shear stress is applied in the calender gap. In addition,
+bending stresses during winding and deflection stress the inter￾face between the substrate foil and the coating. Coating detach￾ment can be avoided by the minimization of lateral coating
+elevation, inducing additional stress, during coating.[27] In addi￾tion, the compaction rate can be adapted to the adhesion behavior
+of the electrode to reduce scrap. However, if the adhesion is insuf￾ficient, the drying process must be adjusted. Smoother drying of
+electrode leads to less binder migration and, therefore, results in
+better adhesion.[8,28–30]
+Finally, the mechanical defects are described. In this class,
+defects are collected that describe the mechanical properties of
+the electrodes. In contrast to the geometrical defects, the
+mechanical defects are more noticeable in the handling of the
+electrode. The measurement methods used to describe and
+quantify the defect, thus, differ considerably.
+As seen in Figure 3a, crack formation in electrode (synonym:
+fracture in coating and rupture in coating) can be described as the
+crack in coating, which is partly not visible to the naked eye. The
+crack formation in the electrode layer can be described as a defect
+caused by cold pressing. The occurrence of the defect can be
+reduced by temperature control, reducing the compaction resis￾tance. Cracks in the coating occur more frequently in aqueous coat￾ings because the binder used (carboxymethyl cellulose [CMC] and
+styrene-butadiene rubber [SBR]) is less elastic than PVDF binder.
+As displayed in Figure 3b, foil tear (synonym: foil break, foil
+rupture, foil rip, and electrode tear) can be described as tearing of
+the foil or the whole electrode. Foil tear occurs due to too high
+line pressures. Selective layer thickness deviations, which are
+usually caused by agglomerates, can locally increase the line load.
+A further abrupt change of the layer thickness is to be expected
+with intermittent coatings, especially at the start and stop edges.
+Calenders equipped with gap control are less sensitive. In addi￾tion, material embrittled by calendering is extremely sensitive in
+the web run and can easily tear in transverse tensions. Care must
+be taken to ensure that the web guiding system is precisely
+Figure 2. Defect related to geometrical defects: a) local thickness and density fluctuations, b) sealed surface pores, and c) coating detachment.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900026 1900026 (4 of 9) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900026 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 5]
+adjusted. The foil thickness also has a large influence on foil tear.
+The thinner the foil, the more likely it is to bulge at the uncoated
+edges, and foil tears may occur at these points. Coating defects,
+such as blotches, can lead to film cracks in the calender gap, as
+the maximum compaction rate is achieved locally.
+As seen in Figure 3c, electrode embrittlement (synonym: elec￾trode brittleness) is usually visible through the bowl-shaped elec￾trode, showing stiff bending behavior or bad deflection behavior
+at the deflection rollers’ misbehavior at the un- and rewinder,
+respectively. The cause of embrittlement can be described as a
+defect in which the coating becomes brittle due to too high com￾paction pressures. Brittle materials tear near the elastic limit with
+a low proportion of plastic elongation. Also, inhomogeneous ten￾sions in the electrode lead to embrittlement. Embrittlement of
+the electrode can be avoided by the targeted mixing of electrode
+materials to use less line load during calendering or by the reduc￾tion of the line load through temperature control.
+Even if the presented defects were investigated mainly on
+NMC111 and graphite electrodes, transferability can be assumed.
+This can be explained for cathode particles by their geometrical
+and mechanical properties, which are comparable with different
+material systems (e.g., lithium iron phosphate [LFP])—hard round
+particles. The particles undergo three compression phases. Start￾ing from the noncompacted state, the particles are first rearranged.
+When the maximum packing density is reached, the particles under￾go plastic deformation before defragmenting in the final phase.
+Figure 4 shows the compression phases schematically.
+Investigations show that the compression resistance for the NMC
+cathodes is almost twice higher than for graphite anodes. The NMC
+particles are significantly harder and cause a high frictional resis￾tance during the rearrangement.[31] Thus, the defects are generally
+much more pronounced in cathode materials than in anode mate￾rials. Cathode materials, for example, are significantly more affected
+by mechanical defects, such as electrode embrittlement. Anodes,
+for example, suffer more frequently from poor layer adhesion. A
+major change in the properties of other material systems cannot
+be assumed for anodes, as these are basically graphite-based.
+3.2. Measurement Procedures
+To enable the experimental analysis, measurement procedures
+that describe the defects and can quantify their extent are required.
+This allows product, process, and machine parameters to be varied
+in a design of experiments (DoE) to describe their influences on
+defect formation and eventually leading to their reduction. To
+assess processability, it is important to simulate conditions that
+are as comparable as possible to those during processing. There￾fore, it is important to carry out the tests on the roll material.
+Preliminary tests have shown that the removal of individual sam￾ples from the electrode web influences their mechanical properties
+(especially, residual stresses in the material). Geometrical defects
+Figure 3. Defect related to mechanical defects: a) crack formation in electrode, b) foil tear, and c) embrittlement of the electrode.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900026 1900026 (5 of 9) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900026 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 6]
+can generally be detected by optical measurement methods. A dis￾tinction must be made between the recording of individual points
+or curves and point clouds. Laser sensors, for example, can be used
+for this purpose. Structural defects can be described by different
+measurement methods. A method for determining the adhesive
+tensile strength is described in the literature.[32] In general,
+high-precision imaging methods (microscope, scanning electron
+microscope [SEM]) or mercury porosimetry can be used to inves￾tigate the pore structure.[15,33] For the determination of mechanical
+properties, a multitude of established methods exists (e.g., tensile
+test). However, these provide very local information and do not
+adequately describe the general properties of the electrodes.
+Specific measurement methods have been developed for this pur￾pose, especially the loop stiffness test.[34] In the process chain,
+measuring systems are used, on the one hand, for process con￾trol,[35] and, on the other, to detect defects at an early stage. An
+early prognosis of rejects can be realized, for example, using qual￾ity gates.[36] The data obtained can be evaluated using data mining
+methods to map complex correlations.[37]
+3.3. Determination of the Defect Influence on Subsequent
+Processes
+Table 1 shows the DMM for determining the influence of defects
+on the subsequent processes using the research production line
+of iwb as an example.[16]
+A line analysis of the DMM illustrates how influential the
+defect is on the process chain, whereas a column view indicates
+the impact of the defect on the respective process step. When
+considering the active sums of individual defects, it has to be
+noted that the larger the active sum, the stronger the influence
+of the defect on the process chain is. If a defect in the rating scale
+is 2 (rejects, electrode useless for process) in a process step, this
+defect is particularly critical because the electrode is not process￾able. The active sum of the defects’ particles pressed into sub￾strate and damage to particles is zero, which means that the
+experts do not assume that the defects will have any influence
+on the subsequent processes. However, particles pressed into
+substrate[38] and damage to the particles[10] are described in
+the literature and have an impact on battery operation. The fact
+that they are not defects for the definitions chosen in this article
+does not mean that they are generally not defects. Based on the
+expert assessments summarized in Table 1, the influence of the
+defects on the subsequent processes is described in more detail.
+The exemplary application of the method in the iwb process chain
+does not allow to investigate all production technologies, e.g.,
+winding or slitting. Nevertheless, the operational knowledge of
+the surveyed industrial and research partners was considered
+to include further process alternatives.
+Geometrical defects generally have an influence on stacking
+and electrolyte filling. The internal cell structure of the lithium￾ion cell has a major influence on the electrolyte filling process.[39]
+Table 1. DMM of the defects and their effects on subsequent process steps.
+Rating scalea)
+Laser
+cutting Stacking
+Vacuum
+drying
+Electrical
+contacting Packaging
+Electrolyte
+filling Formation
+Active
+sum
+Geometrical Electrode corrugation 1 2 0 0 2 1 1 7
+Foil embossing 1 1 0 1 0 1 0 4
+Saber effect 0 1 0 0 0 0 0 1
+Corrugations at the coating edge 0 1 0 0 0 1 1 3
+Structural Local thickness and density
+fluctuations
+00 0 0 1 1 1 3
+Sealed surface pores 0 0 0 0 0 1 1 2
+Coating detachment 0 1 0 1 1 1 1 5
+Mechanical Crack formation in electrode 0 0 0 0 0 1 1 2
+Particles pressed into substrate 0 0 0 0 0 0 0 0
+Damage to particles 0 0 0 0 0 0 0 0
+Foil tear 2 1 0 1 0 1 1 6
+Embrittlement of the electrode 1 1 0 1 1 0 1 5
+a)Domain mapping matrix; 2 ≙ rejects, electrode useless for process; 1 ≙ may lead to rejects during process; 0 ≙ Defect harmless for process.
+Figure 4. Representation of the compaction phases of a metal powder at the particle level.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900026 1900026 (6 of 9) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900026 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 7]
+Any obstacles or deviations in shape interfere with the free elec￾trolyte flow and hinder the complete wetting of the electrodes.
+Furthermore, investigations on the iwb research production line
+show that the gripping and handling processes have difficulties
+with shape deviations. Planar electrodes are advantageous for
+the surface suction cups used for the gripping of the electrode.[40]
+In a gripping test on electrodes of different porosities coated
+on one side, it was shown that the corrugation of the electrodes
+has an influence on the necessary gripping force. The minimum
+negative pressure to hold the electrode to the gripper was
+measured by gradually reducing the pressure. As displayed in
+Figure 5, it was found that the lower the porosity, the greater
+the requirement of the gripping force. Higher gripping forces
+increase the risk of damage to electrodes, as individual particles
+can detach from the coating.[41] For the electrode corrugation, the
+handling properties are worsened as the nonplanar electrodes are
+harder to stretch to get a smooth surface for precise cutting and
+gripping. Foil embossing can impair contacting. Particularly, in
+the case of ultrasonic welding, which is the state of the art for
+contacting current collectors, the anvils cannot lie flat during
+welding. The joining surface is smaller, and the mechanical
+stresses in the material additionally strain the contacting.
+Even novel processes, such as laser beam welding, can be dis￾turbed by waviness because the laser beam is not always in focus.
+Saber effect impacts different stacking processes. The bending
+of the electrode web and the resulting mechanical tension in the
+transverse direction interfere with the winding process. Figure 6
+shows a jelly roll where, due to the saber effect, each winding is
+offset from the previous one. This example results in a total offset
+of 1–1.5 mm, which, in extreme cases, can lead to lithium plat￾ing or to short circuits and thus rejects. The formation of corru￾gations at the coating edge is less undesirable than the full-surface
+electrode corrugation. Nevertheless, local effects are to be expected
+here. For example, in a pouch cell, the flow of the electrolyte liquid
+was observed from three sides.[39] If corrugations at the coating
+edge form, one or two sides are provided with shape deviations
+that can disturb the free flow of the electrolyte liquid.
+Table 1 emphasizes the influence of structural defects on elec￾trical and electrochemical properties as described in the previous
+section because filling and forming strongly influence them.
+These processes are decisive for the later properties of the
+lithium-ion cell. In addition, however, further processes are indi￾vidually affected by this defect class. Local thickness and density
+fluctuations may result in violations of the pouch cell thickness
+specification. This defect can be even more critical for hard case
+cells, as, in extreme cases, the jelly roll can no longer be inserted
+into the housing. For all cell housings, local thickness and den￾sity fluctuations in electrodes can cause local high pressures,
+which lead to the damage of the cell during formation and later
+during operation.[42,43] Furthermore, lithium plating may occur
+during formation if the cathode is loaded higher than the anode.
+Local thickness and density fluctuations and sealed surface pores
+are critical for electrolyte filling and especially for wetting.
+Investigations show a direct influence of the pore structure
+resulting from the calendering on the wetting of the electrolyte
+liquid, which is mainly caused by capillary forces.[13,44] The trend
+toward higher volumetric energy densities leads to denser pore
+structures. High compression rates lead to a deformation of
+the surface particles, thereby leading to the blockage of open
+surface.[10] A remedy can be the structuring of electrodes.
+Significant improvements in wetting have been achieved by
+means of laser structuring.[45,46] Nonwetted areas due to closed
+surface pores can impair the formation of the cell because locally
+higher resistances and ultimately lithium plating are to be
+expected.[47,48] Coating detachment generally affects the handling
+of the electrode material along cell assembly as the coating can
+delaminate due to various mechanical stresses. The material is
+wound up and unwound, cut, gripped, and stacked. Gripping
+processes are particularly affected, as they are usually operated
+with suction pads that can suck in individual particles, which
+can lead to malfunction. High bending stresses occur, for exam￾ple, when the electrode pack is brought together on the arresters
+before contacting, which can lead to spalling.[8]
+Crack formation in electrode affects electrolyte filling and for￾mation when the defect is severe and the coating is damaged. To
+a lesser extent, the defect should have no influence. This is
+Figure 5. Vacuum applied to the suction pad as a function of the porosity
+of the electrode.
+Figure 6. X-ray image of the jelly roll of a plug-in hybrid electric vehicle 1
+(PHEV1) cell (source: BMW AG).
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900026 1900026 (7 of 9) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900026 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 8]
+shown by investigations into the long-term behavior of laser￾structured electrodes, which are, in principle, also perforated.[49]
+Foil tear has a major influence on almost all subsequent pro￾cesses. Cracks that pass through the coating and substrate can
+sever the electrode web. This leads to direct scrap or requires tape
+bonding to continue roll-to-roll processes, such as slitting.
+Optical inspection systems, e.g., for web guiding, are disturbed
+because the electrode web cannot be recognized by the adhesive.
+Embrittlement of the electrode generally affects processes that
+require web guidance, handling, or bending of electrodes due
+to brittleness and poor bending behavior. The brittleness and
+the bad bending behavior can lead to the propagation of the
+defect and cause, e.g., foil tears. Figure 7 shows tears at the
+arrester due to the bending of the foil bundle for ultrasonic weld￾ing. In addition, embrittled electrodes do not rest properly on the
+gripping surface during stacking and, therefore, reduce the stack￾ing accuracy.[40]
+4. Conclusions
+As the last process of electrode manufacturing, calendering has a
+strong influence on the properties of lithium-ion electrodes. The
+process can, therefore, produce or amplify defects. A methodical
+procedure was used to collect defects that have an influence on
+the subsequent processing and can, therefore, cause rejects and
+thus costs. The collection of the defects is the basis for modeling
+the influence of product, process, and machine parameters. They
+enable further analysis, e.g., in experiments, to better understand
+the defect phenomenon and control the defect extent. In the long
+term, the aim is to shift the limits in maximizing the electrode
+density to achieve higher energy densities. For the first time, this
+publication provides an overview of defects that occur during cal￾endering. This is an important contribution to the improved pro￾duction of lithium-ion cells to reduce scrap rates and costs. This
+knowledge base is to be expanded for further novel processes and
+new material systems, e.g., to enable the cost-efficient production
+of solid-state batteries.[50]
+Acknowledgements
+The authors extend their sincere thanks to the Federal Ministry of
+Education and Research (Bundesministerium für Bildung und
+Forschung) for the funding of our research. The results presented in this
+paper have been achieved within the scope of the project “ProKal” (Grant
+No. 03XP0077B). Their special gratitude for their time and their valuable
+input during the interviews goes to Georg Bauer, Werner Bauer, Stefan
+Börner, Florian Günter, Jan-Bernd Habedank, Alan Kreis, Pascal Noll,
+Michael Ordnung, Lukas Richter, Joscha Schnell, Setusko Schwarzer,
+Hai-Yen Tran, Nikolaos Tsiouvaras, and Amanda Zens.
+Conflict of Interest
+The authors declare no conflict of interest.
+Keywords
+calendering, defects, electrodes, lithium-ion batteries, production
+Received: January 4, 2019
+Revised: March 14, 2019
+Published online: May 21, 2019
+[1] C. O. Colpan, F. Kadioglu (Eds.) Causes, Impacts and Solutions to
+Global Warming, Springer, New York 2013.
+[2] B. Nykvist, M. Nilsson, Nat. Clim. Change 2015, 5, 329.
+[3] O. Schmidt, A. Hawkes, A. Gambhir, I. Staffell, Nat. Energy 2017, 2,
+DOI: 10.1038/nenergy.2017.110.
+[4] M. Westermeier, G. Reinhart, M. Steber, Procedia CIRP 2014,
+20, 13.
+[5] W. Haselrieder, PhD Dissertation, Technische Universität
+Braunschweig, 2016.
+[6] A. Kwade, W. Haselrieder, R. Leithoff, A. Modlinger, F. Dietrich,
+K. Droeder, Nat. Energy 2018, 3, 290.
+[7] J. Kaiser, V. Wenzel, H. Nirschl, B. Bitsch, N. Willenbacher,
+M. Baunach, M. Schmitt, S. Jaiser, P. Scharfer, W. Schabel, Chem.
+Ing. Tech. 2014, 86, 695
+[8] T. Günther, N. Billot, J. Schuster, J. Schnell, F. B. Spingler,
+H. A. Gasteiger, AMR 2016, 1140, 304.
+[9] H. Zheng, L. Tan, G. Liu, X. Song, V. S. Battaglia, J. Power Sources
+2012, 208, 52.
+[10] W. Haselrieder, S. Ivanov, D. K. Christen, H. Bockholt, A. Kwade, ECS
+Trans. 2013, 50, 59.
+[11] D. Jeong, J. Lee, Energy 2014, 75, 525.
+[12] D. P. Julien Breger, can be found under https://elibama.files.
+wordpress.com/2014/10/iii-c-electrodes-calendering.pdf, 2014
+(accessed: January 2019).
+[13] Y. Sheng, C. R. Fell, Y. K. Son, B. M. Metz, J. Jiang, B. C. Church, Front.
+Energy Res. 2014, 2.
+[14] A. Schilling, J. Schmitt, F. Dietrich, K. Dröder, Energy Technol. 2016, 4,
+1502.
+[15] H. Bockholt, M. Indrikova, A. Netz, F. Golks, A. Kwade, J. Power
+Sources 2016, 325, 140.
+[16] G. Reinhart, T. Zeilinger, J. Kurfer, M. Westermeier, C. Thiemann,
+M. Glonegger, M. Wunderer, C. Tammer, M. Schweier, M. Heinz,
+Future Trends in Production Engineering. Proc. of the first Conf.
+of the German Academic Society for Production Engineering
+(WGP), Berlin, Germany, 8–9th June 2011 (Ed: G. Schuh),
+Springer, Berlin 2013.
+[17] M. Schmitt, M. Baunach, L. Wengeler, K. Peters, P. Junges,
+P. Scharfer, W. Schabel, Chem. Eng. Process. 2013, 68, 32.
+[18] E. D. Cohen, Modern Coating and Drying Technology, Wiley-VCH,
+Weinheim 1992.
+Figure 7. Foil tear due to electrode embrittlement during tab welding.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900026 1900026 (8 of 9) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900026 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 9]
+[19] M. Schmitt, R. Diehm, P. Scharfer, W. Schabel, J. Coat. Technol. Res.
+2015, 12, 877.
+[20] H. Bockholt, W. Haselrieder, A. Kwade, ECS Trans. 2013, 50, 25.
+[21] B. Westphal, H. Bockholt, T. Gunther, W. Haselrieder, A. Kwade, ECS
+Trans. 2015, 64, 57.
+[22] F. Font, B. Protas, G. Richardson, J. M. Foster, J. Power Sources 2018,
+393, 177.
+[23] R. Morasch, J. Landesfeind, B. Suthar, H. A. Gasteiger, J. Electrochem.
+Soc. 2018, 165, A2008.
+[24] S. Jaiser, M. Müller, M. Baunach, W. Bauer, P. Scharfer, W. Schabel,
+J. Power Sources 2016, 318, 210.
+[25] C. Schilcher, C. Meyer, A. Kwade, Energy Technol. 2016, 4, 1604.
+[26] H. Y. Tran, G. Greco, C. Täubert, M. Wohlfahrt-Mehrens,
+W. Haselrieder, A. Kwade, J. Power Sources 2012, 210, 276.
+[27] M. Schmitt, P. Scharfer, W. Schabel, J. Coat. Technol. Res. 2014, 11,
+57, DOI: 10.1007/s11998-013-9498-y.
+[28] S. Jaiser, A. Friske, M. Baunach, P. Scharfer, W. Schabel, Drying
+Technol. 2017, 35, 1266.
+[29] S. Jaiser, N. Sanchez Salach, M. Baunach, P. Scharfer, W. Schabel,
+Drying Technol. 2017, 35, 1807.
+[30] M. Baunach, S. Jaiser, S. Schmelzle, H. Nirschl, P. Scharfer,
+W. Schabel, Drying Technol. 2016, 34, 462.
+[31] C. Meyer, H. Bockholt, W. Haselrieder, A. Kwade, J. Mater. Process.
+Technol. 2017, 249, 172.
+[32] W. Haselrieder, B. Westphal, H. Bockholt, A. Diener, S. Höft,
+A. Kwade, Int. J. Adhes. Adhes. 2015, 60,1
+[33] L. Froboese, P. Titscher, B. Westphal, W. Haselrieder, A. Kwade,
+Mater. Charact. 2017, 133, 102.
+[34] H. Yamamoto, H. Mori, Lithium-Ion Batteries, Springer, New York
+2009.
+[35] J. Kurfer, M. Westermeier, C. Tammer, G. Reinhart, CIRP Annals 2012,
+61, 1.
+[36] J. Schnell, G. Reinhart, Procedia CIRP 2016, 57, 568.
+[37] J. Schnell, C. Nentwich, F. Endres, A. Kollenda, F. Distel, T. Knoche,
+G. Reinhart, J. Power Sources 2019, 413, 360.
+[38] H. Y. Tran, C. Täubert, M. Wohlfahrt-Mehrens, Prog. Solid State Chem.
+2014, 42, 118.
+[39] F. J. Günter, R. Gilles, M. Schulz, S. Rössler, W. Braunwarth,
+G. Reinhart, Energy Technol. 2019, DOI: 10.1002/ente.201801108.
+[40] J. M. Westermeier, G. Reinhart, in 4th CIRP Conf. Assembly
+Technologies and Systems/Ann Harbor, Ann Arbor, Michigan,
+USA, 2012, 33.
+[41] H. Kuolt, in Int. Battery Production Conf./Braunschweig, Brunswick,
+Germany, 2018.
+[42] J. Cannarella, C. B. Arnold, J. Power Sources 2014, 245, 745.
+[43] J. Cannarella, C. B. Arnold, J. Electrochem. Soc. 2015, 162, A1365.
+[44] S. G. Lee, D. H. Jeon, J. Power Sources 2014, 265, 363.
+[45] J. B. Habedank, F. J. Günter, N. Billot, R. Gilles, T. Neuwirth,
+G. Reinhart, M. F. Zaeh, Int. J. Adv. Manuf. Technol. 2019, 273,
+DOI: 10.1007/s00170-019-03347-4.
+[46] W. Pfleging, NLM 2018, 7, DOI: 10.1515/nanoph-2017-0044.
+[47] K. G. Gallagher, S. E. Trask, C. Bauer, T. Woehrle, S. F. Lux,
+M. Tschech, P. Lamp, B. J. Polzin, S. Ha, B. Long, Q. Wu,
+J. Electrochem. Soc. 2016, A138.
+[48] L. Somerville, J. Bareno, S. Trask, P. Jennings, A. McGordon, ˜
+C. Lyness, I. Bloom, J. Power Sources 2016, 335, 189.
+[49] J. B. Habedank, L. Kraft, A. Rheinfeld, C. Krezdorn, A. Jossen,
+M. F. Zaeh, J. Electrochem. Soc. 2018, 165, A1563.
+[50] J. Schnell, T. Günther, T. Knoche, C. Vieider, L. Köhler, A. Just,
+M. Keller, S. Passerini, G. Reinhart, J. Power Sources 2018, 382, 160.
+www.advancedsciencenews.com www.entechnol.de
+Energy Technol. 2020, 8, 1900026 1900026 (9 of 9) © 2019 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+ 21944296, 2020, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ente.201900026 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

@@ -1,0 +1,1010 @@
+[PDF PAGE 1]
+Applied Energy 373 (2024) 123900
+Available online 14 July 2024
+0306-2619/© 2024 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+Deformation and fracture mechanisms in the calendering process of 
+lithium-ion battery electrodes 
+Junpeng Zhang a,*
+, Jingna Sun b,c,**, Huagui Huang b,c,**, Ce Ji c
+, Meng Yan c
+, Zhenge Yuan d 
+a School of Mechanical and Electrical Engineering, Anhui Jianzhu University, Hefei 230601, China b National Engineering Research Center for Equipment and Technology of Cold Strip Rolling, Yanshan University, Qinhuangdao 066004, China c School of Mechanical Engineering, Yanshan University, Qinhuangdao 066004, China d Xingtai Naknor Technology Co., Ltd, Xingtai 054000, China 
+HIGHLIGHTS GRAPHICAL ABSTRACT 
+• The pore structure evolution of elec￾trode during the calendering process has 
+been defined. 
+• The effect of the electrode structure on 
+the electronic conductivity has been 
+examined. 
+• The fracture mechanism in the electrode 
+calendering process has been detailed at 
+a microscopic level. 
+ARTICLE INFO 
+Keywords: 
+Calendering 
+Battery electrode 
+Deformation 
+Failure mechanisms 
+Electrical resistance 
+ABSTRACT 
+Calendering is an essential step to densify the porous structure of lithium-ion battery electrodes, enhancing the 
+energy density and mechanical properties. This process involves mechanical interactions among particles and be￾tween particles and current collector. Microscopic damage from particle embedding into the current collector surface 
+reduces the tensile strength, causing electrode fractures during calendering. This study investigated the evolution of 
+electrode morphology, porosity, and specific surface area under incremental calendering. Additionally, the effects of 
+active particle morphology and structural densification on electrode conductivity were analyzed. Microscale scratch 
+and peel tests were conducted to determine the relationship between the line load and coating cohesion to analyzing 
+current collector fracture behavior. The results show that an increased line load boosts coating cohesion but increases 
+the susceptibility of the current collector to fracturing, ultimately reducing electrode fracture energy. This study 
+elucidates the deformation and fracture mechanisms under the combined effects of coating densification and 
+microscopic damage to the current collector during the calendering process, providing insights for optimizing 
+process parameters and coordinated control. 
+* Corresponding author. 
+** Corresponding authors at: National Engineering Research Center for Equipment and Technology of Cold Strip Rolling, Yanshan University, Qinhuangdao 
+066004, China. 
+E-mail addresses: zjp@ahjzu.edu.cn (J. Zhang), sjn@ysu.edu.cn (J. Sun), hhg@ysu.edu.cn (H. Huang). 
+Contents lists available at ScienceDirect 
+Applied Energy 
+journal homepage: www.elsevier.com/locate/apenergy 
+https://doi.org/10.1016/j.apenergy.2024.123900 
+Received 15 March 2024; Received in revised form 3 July 2024; Accepted 9 July 2024 
+
+[PDF PAGE 2]
+Applied Energy 373 (2024) 123900
+2
+1. Introduction 
+Lithium-ion batteries (LIBs) are increasingly utilized in electric ve￾hicles and are anticipated to have a lasting impact on the market due to 
+their extended lifespan and high-rate performance [1,2]. Currently, the 
+primary factors affecting electric vehicle adoption and development 
+include battery energy density, mechanical deformation, and the po￾tential risk of spontaneous combustion [3–5]. The density, porosity, and 
+mechanical properties of electrodes, as key components of LIBs, play a 
+significant role in determining vehicle range and safety [6]. Among the 
+various continuous manufacturing processes, calendering aims to 
+densify the porous structure of electrodes to enhance battery energy 
+density and mechanical properties [7,8]. To overcome the technical 
+challenges related to cost and performance, researchers have extensively 
+examined the microstructural evolution during calendering and have 
+optimized structural parameters to establish associations between 
+calendering, microstructure, and performance. 
+LIBs operate based on electrochemical intercalation/deintercalation 
+reactions, with ions migrating through pores and electrons conducting 
+through solids. The pore size distribution and particle contact state 
+determine ion and electron transport efficiency during charge and 
+discharge. Therefore, achieving an optimal porosity and density of the 
+electrode is crucial for balancing the energy density and rate perfor￾mance [9]. Calendering determines the final structure of electrode, this 
+process involves particle rotation, deformation, rupture, and spatial 
+rearrangement, resulting in a complex contact network that directly 
+influences the electrochemical performance [10,11]. Reducing resis￾tance to enhance electrochemical performance can be achieved by 
+incorporating nanostructured conductive polymers [12] and carbon 
+nanotubes [13], which significantly shorten electron transport paths. In 
+regard to the cathode, calendering leads to tighter contact between 
+active particles and enhances the compression of conductive additives at 
+particle boundaries, primarily increasing the coating conductivity 
+[14,15]. However, excessive calendering reduces porosity, thereby 
+increasing tortuosity and ion diffusion resistance [16]. It also promotes 
+irreversible morphological changes, such as particle rupture and inter￾face fusion, leading to parasitic side reactions and decreased cycle life 
+[17]. Hence, the highest calendering intensity does not yield the optimal 
+electrochemical performance. The main challenge and goal of the 
+calendering process lies in achieving a balance between ion and electron 
+transport efficiency while determining the optimal coating porosity and 
+pore size distribution. This is essential for achieving optimal electro￾chemical performance in terms of specific energy or when comparing 
+specific energy percentages at different C-rates to the initial specific 
+energy [18]. 
+In addition to achieving optimal electrochemical performance, 
+electrodes must exhibit robust mechanical properties, which benefit 
+both charge-discharge reactions and the minimization of defects [19]. 
+Current research focuses on the multiscale, interdisciplinary study on 
+mechanics and safety of batteries and their components [20]. Notably, 
+the active material of cathode exhibits high strain rate dependency, and 
+the tensile yield strength is influenced by factors such as the particle size 
+distribution and binder mechanics [21]. During tension, cathode and 
+anode coatings deform differently, the cathode surface develops 
+microcracks, while the anode surface remains intact until breakage oc￾curs [22]. Moreover, the calendering process involves mechanical in￾teractions among particles and between particles and the current 
+collector. As a result, the microstructural changes include coating 
+densification and current collector surface deformation, both signifi￾cantly affecting electrode mechanical properties. On one hand, coating 
+densification has a positive effect on the adhesive strength within the 
+coating and at the interlayer bonding interface, thereby enhancing the 
+peel strength and overall integrity of the electrode. Adhesive strength 
+testing can be conducted using double-sided adhesive tape [23] or two 
+different states of glue [24,25]. On the other hand, the current collector 
+supports the active material in its discrete state and determines elec￾trode mechanical properties. Besides inherent foil defects initiating 
+crack propagation [26], the interface between the current collector and 
+the coating is not metallurgically bonded, with particle embedding 
+altering surface roughness and thickness of the current collector [27], 
+thus reduces the tensile strength due to surface damage [28]. Mean￾while, the increased adhesive strength resulting from coating densifi￾cation introduces additional stress, thus increasing the likelihood of 
+electrode fracture. The direct manifestation is the frequent electrode 
+fractures during calendering, severely reducing efficiency and gener￾ating waste. However, the damage mechanism under the combined 
+Fig. 1. (a) The electrode structure by X-ray Computed Tomography, (b) production-scale two-rollers calender, (c) sketch of the calendering process. 
+J. Zhang et al. 
+
+[PDF PAGE 3]
+Applied Energy 373 (2024) 123900
+3
+effect of electrode cohesion and current collector deformation during 
+calendering remains unclear. Notably, quantitative microscale analysis 
+to investigate the reduction in the mechanical properties of current 
+collectors is a prominent issue. 
+The aim of this study was to investigate the deformation and fracture 
+mechanisms of electrodes during calendering by examining the effect of 
+coating densification and microscale damage to the current collector. 
+Firstly, the evolution of the NMC cathode morphology, porosity, and 
+specific surface area under incremental line loads was compared. 
+Further analysis revealed particle rupture and current collector inden￾tation during compaction, providing a basis for subsequent research. 
+The effects of active particle morphology and structural densification on 
+electrode conductivity was analyzed. Additionally, Tensile tests are 
+conducted to assess the tensile properties of electrodes and the micro￾scopic damage behavior of the current collector, which is crucial for 
+understanding fracture mechanisms during calendering. The tests 
+showed that Cu foil of the graphite anodes did not undergo deformation 
+or microstructural changes after calendering, and there is no change in 
+its tensile properties. Meanwhile, the anisotropic characteristics of NMC 
+cathodes were investigated and determined the relationship between the 
+line load and coating cohesion through microscratch and peel tests. 
+Detailed surface morphology characterization and fracture analysis 
+were performed on isolated Al foil. Finally, the effects of coating cohe￾sion and current collector microscale damage on electrode fracture were 
+comprehensively analyzed. The relationship between the line load and 
+fracture energy was established, and the tensile parameters for both the 
+coating and current collector were calculated. 
+2. Material and methods 
+2.1. Preparation of materials 
+The electrodes used in this study had a three-layer structure with a 
+double-sided coating and an intermediate current collector, as shown in 
+Fig. 1a. The active material of cathode is LiNi0.6Co0.2Mn0.2O2(NMC￾622), and the conductive additive is carbon black. The current collector 
+is a rolled Al foil with a thickness of 15 μm, and the initial thickness of 
+the NMC cathode is 165 μm. Polyvinylidene fluoride (PVDF) is chemi￾cally stable used as a binder and dissolves only in select solvents or at 
+Table 1 
+Electrode specifications (thickness tolerance ±2 μm). 
+Anode Line load/N⋅mm-1 0 807 
+Thickness/μm 232 147 
+Cathode Line load/N⋅mm-1 0 980 1960 2941 3922 5882 
+Thickness/μm 165 123 119 116 112 112 
+Fig. 2. SEM images showing the evolution of NMC cathode morphology under incremental line load. 
+Fig. 3. Evolution of the porosity and pore size: (a) porosity and pore size of macropores, (b) pore size of mesopores and average pore diameter of the NMC cathode. 
+J. Zhang et al. 
+
+[PDF PAGE 4]
+Applied Energy 373 (2024) 123900
+4
+high temperatures. Thus, the complete Al foil was obtained by 
+immersing the NMC cathode in N-methylpyrrolidone (NMP) while 
+heating in a 70 ◦C water bath for 0.5 h and followed by ultrasonic 
+cleaning. The initial thickness of the graphite anode is 232 μm, and the 
+current collector was a 6 μm electrolytic Cu foil. The conductive additive 
+is carbon black. The complete Cu foil was obtained by immersing the 
+graphite anode in ambient temperature water for 1 h and followed by 
+ultrasonic cleaning. 
+Calendering was conducted at room temperature using a production￾scale two-rollers calender (Xingtai Naknor Technology Co., Ltd., China), 
+as depicted in Fig. 1b, with a 900 mm roller diameter, 1300 mm width, 
+and a speed of 5 m/min. The inlet tension was set to 300 N, and the 
+outlet tension is 420 N. A two-step calendering process was employed 
+for the graphite anode, whereas the NMC cathode was one-step calen￾dered. The calender uses a single-cylinder to apply a bending force and 
+control the roll gap, with an integrated machine vision inspection system 
+ensuring that the electrode thickness error remains within ±2 μm. As 
+shown in Fig. 1c, calendering enhances the bonding among particles and 
+between the coating and current collector. Electrodes exhibited elastic 
+recovery after leaving the roller gap, with the rebound rate controlled 
+within 2.5%, and the thickness was measured under incremental line 
+load conditions, as presented in Table 1. 
+2.2. Morphology characterization and mechanical performance test 
+The electrodes were polished using a cross-section polisher (IB￾19510 CP), and the microstructure was acquired with a scanning elec￾tron microscope (SEM-EBSD, FEI) and a confocal laser scanning micro￾scope (CLSM). Nitrogen adsorption (BET) and Hg intrusion porosimetry 
+were utilized to measure the pore size distribution and porosity, 
+respectively. 
+Performance testing included conductivity, tensile strength, micro￾scratch, and peeling tests. A powder resistometer (GRR-Excellent) with 
+two probes measures electrode resistance, using Kelvin's four-wire 
+method and alternating current excitation current. The probe material, 
+with a diameter of 14 mm, is copper and allows for test pressure 
+adjustment and thickness measurement. Overall resistance in the 
+thickness direction of the electrode includes contact resistance between 
+the probe and coating, coating resistance, contact resistance between 
+coating and current collector, and current collector resistance. Tensile 
+samples, measuring 100 mm × 20 mm, were subjected to three tests on a 
+microforce tensile machine (5000 N) with the VIC-3D system. Micro￾scratch tests evaluate the coating cohesion using a 100 μm conical tip 
+to avoid information loss due to particle size mismatch. In the peeling 
+tests, which were designed to ensure a single separation interface, a gel￾state adhesive (Loctite 454-20G) was applied on one side, and a liquid￾state adhesive (Avatar) on the other side. The peeling speed was set at 
+0.01 m/min, and each experiment was repeated seven times. 
+3. Microstructure and mechanical properties test of electrodes 
+3.1. Microstructure and pore size evolution 
+Microstructure of the coating is characterized by the integrity of 
+active particles and the size and distribution of pores. Fig. 2 shows the 
+SEM images of the NMC cathode cross-section and calendered surface 
+morphology. Prior to calendering, the structure exhibited a large inter￾particle spacing and weak adhesion between the coating and Al foil, 
+resulting in low stability. The coating surface is characterized by slight 
+undulations, high roughness, and uniformly distributed pores. Applying 
+higher line loads leads to deformation and intensified breakage of the 
+particles, resulting in improved smoothness and a denser electrode 
+layer. Meanwhile, the binder and additive-compound enclose more 
+active particles near the surface. At a line load of 980 N/mm, the coating 
+significantly densifies, and the particle spacing decreases due to the 
+compression of the carbon-binder phase, while the Al foil surface re￾mains unaffected. At a line load of 1960 N/mm, the stress at particle tips 
+increases, exacerbating differences in rupture strength between parti￾cles, and smaller particles become more prone to rupture. Tight fusion 
+between particles restricts electrolyte penetration into the fusion zone, 
+thereby limiting ion transport. At a line load of 5882 N/mm, the elec￾trode reaches its minimum thickness, and active particles and carbon 
+black embed into the Al foil surface, causing deformation and forming 
+craters. 
+Based on the characterization of morphology and structure, during 
+the calendering process, friction and compression fuse particle contact 
+interfaces hindering electrolyte wetting and without significant physical 
+gaps. When the load limit is exceeded, particles flatten or fragment near 
+the contact interface due to differences in rupture strengths but remain 
+agglomerated. In NMC cathodes, PVDF is uniformly distributed across 
+particles and Al foil, forming a cohesive network [29]. Position of the 
+binder remains relatively stable during compaction, but reduced spacing 
+Fig. 4. (a) Specific surface area and micropore pore size, (b) particle rupture due to friction and compression, (c) SEM images of the near-surface layer (the red curve 
+indicates the possible flow paths of the electrolyte). (For interpretation of the references to color in this figure legend, the reader is referred to the web version of 
+this article.) 
+J. Zhang et al. 
+
+[PDF PAGE 5]
+Applied Energy 373 (2024) 123900
+5
+enhances its binding effect, leading to improved mechanical properties 
+and integrity of the electrode. Moreover, decreased distances between 
+conductive additives shorten conductive pathways, thereby increasing 
+the electronic conductivity. Higher line loads result in the deformation 
+of Al foil due to embedded particles and additive-compounds. In this 
+study, a line load of 980 N/mm ensured good inter-component adhesion 
+and maintain the surface integrity of Al foil. Therefore, the rationale for 
+calendering an electrode at room temperature includes particle fusion 
+and rupture, enhanced binding networks, shortened conductive path￾ways, and current collector surface deformation. Densification of the 
+structure reduces the pore space, which directly impacts the ion trans￾port efficiency. Cross-sectional views only provide a partial analysis of 
+the pore network; thus, porosity is measured by mercury intrusion and 
+pore size evolution by BET method. 
+Calendering reduces the presence of through-holes and cross-linked 
+pores while increasing blind and closed pores. Closed pores impede 
+ion transport and reactions, classifying them as ineffective. Pores are 
+generally classified as micropores (<2 nm), mesopores (2–50 nm), and 
+macropores (>50 nm). Fig. 3a shows the evolution of the macropore 
+diameter and porosity with increasing line load. Electrodes with po￾rosities exceeding 25% exhibit moderate density, whereas those with 
+porosities below 25% possess high density. As the density increases, the 
+mode, median, and mean macropore diameters decrease exponentially 
+until they reach convergence, indicating a more uniform distribution of 
+pore diameters at lower porosities. Further densification obstructs the 
+access of electrolytes to the pore system. Fig. 3b shows the changes in the 
+mesopore size and average pore diameter of the NMC cathode with 
+increasing line load. The results indicate that the mesopore diameter 
+Fig. 5. Morphology and electronic conductivity evolution (color backgrounds highlight the inflection points of data changes): morphology (a) and resistance (b) of 
+the spherical graphite anode, morphology (c) and resistance (d) of the layered graphite anode, and relationship between the line load (e) and porosity (f) on the 
+resistance of the NMC cathode. 
+J. Zhang et al. 
+
+[PDF PAGE 6]
+Applied Energy 373 (2024) 123900
+6
+decreases linearly but slightly as the density increases. The mesopore 
+diameter contracts by approximately 10 nm with increasing line load 
+from 0 N/mm to 5000 N/mm. Concurrently, the average pore size of 
+electrode decreases from 41.6 nm to 29 nm, indicating that mesopores 
+constitute the largest volume fraction. 
+Conversely, Fig. 4a illustrates that the average micropore diameter 
+and specific surface area increase as the line load increases, correlating 
+with the particle deformation. The fragmentation of intact particles after 
+calendering is responsible for the increase in specific surface area, as 
+shown in Fig. 4b. Although particle fusion partially mitigates the in￾crease in surface area. Nevertheless, higher calendering degrees lead to 
+net growth in surface area. Internal reorganization may also generate 
+new surfaces, such as exposed pores and particle wear. This irreversible 
+fragmentation results in the formation of larger cracks during subse￾quent charge–discharge cycles. These newly formed interfaces may 
+enhance side reactions, causing a loss of cyclable lithium and active 
+material, ultimately shortening the cycle life. However, these cracks 
+facilitate rapid penetration of electrolytes to the primary crystals located 
+at the core of secondary particles, improving the initial cycle rate per￾formance. Moreover, the increased specific surface area enhances the 
+hygroscopicity of electrode, increasing its susceptibility to water 
+contamination. Therefore, particle integrity should be taken into ac￾count in conjunction with high density. The compaction process does 
+not significantly impact the pores within active particles, but as densi￾fication progresses, the pores within the binder/additive compound 
+decrease. Fig. 4c demonstrates the formation of a dense layer near the 
+electrode surface after calendering, hindering electrolyte flow, while the 
+increased interior tortuosity lengthens the path of ion transport. 
+3.2. Electrical resistance 
+Calendering does not alter the electrical resistivity of the material, 
+but affects the interfacial resistance due to particle rearrangement, 
+which in turn alters the contact area and interface state. The graphite 
+particles, as shown in Fig. 5a and Fig. 5c, are spherical and layered. 
+Spherical graphite exhibits minimal plastic deformation but experiences 
+a decrease in porosity after calendering. As the pressure increases, the 
+contact between spherical graphite particles becomes tighter, leading to 
+a reduction in resistance and an improvement in conductivity, as 
+depicted in Fig. 5b. 
+However, for the layered graphite anode, as the line load increases, 
+the resistance initially increases and then decreases but ultimately re￾mains comparable to the initial resistance, as shown in Fig. 5d. The 
+cross-sectional morphology demonstrates a disordered and intersecting 
+arrangement of graphite after coating, which transforms into a parallel 
+alignment with the current collector after calendering, indicating a 
+distinct orientation. Crystal structure of graphite consists of parallel 
+carbon hexagonal layers with planes and ends. During electrochemical 
+reactions, lithium ions predominantly intercalate from the end face into 
+the graphite. With covalent bonding between three electrons in the 
+graphite layer via SP2 hybridization, the remaining π electron, which is 
+free to move, endows graphite with good electronic conductivity and 
+results in significant anisotropy [30]. Hence, the electronic conductivity 
+is stronger on the plane and weaker perpendicular to it. As most graphite 
+is compressed and aligned parallel to the electrode surface, the imped￾ance to current penetration throughout the coating increases in the di￾rection perpendicular to the electrode thickness with the intensification 
+of the line load. Subsequently, as compactness increases, and closer 
+contact between constituent materials reduces resistance. 
+Fig. 5e-f shows the impact of the line load and porosity on the 
+electronic conductivity of the NMC cathode. Resistance does not 
+consistently decrease as line load increases. Proportion of carbon black 
+remains constant, and additional densification actually diminishes the 
+creation of new conductive paths. The resistance stabilizes at approxi￾mately 0.3 Ω when the line load exceeding 1960 N/mm. Due to the 
+lower conductivity of the NMC active materials compared to carbon 
+black, the binder/carbon black network serves as both a long-range and 
+short-range conductive pathway between the active particles and be￾tween the coating and the Al foil. Therefore, it is crucial to maintain 
+strong connectivity between the carbon black agglomerates and the 
+binder to reduce the resistance [31]. On the one hand, improved 
+conductive paths in the electrode result from increased particle coor￾dination numbers and tighter component contact. Simultaneously, 
+enhanced contact between the coating and current collector, along with 
+surface deformation of the current collector leading to an expanded 
+contact area, contributes to reducing the resistance. 
+3.3. Tensile properties of graphite anode 
+To investigate the effect of structural densification on the tensile 
+strength of layered graphite anode and Cu foil, line loads were set at 0 N/ 
+mm and 870 N/mm with a tensile speed of 0.05 mm/min. The nominal 
+stress-strain curves of layered graphite anode are shown in Fig. 6a. 
+Similar to metallic materials, the tensile process displayed a linear in￾crease in stress with strain, followed by a yielding phase until fracture. 
+Results indicate that the uncalendered anode lacks a distinct yielding 
+phase, whereas calendering induces hardening and increases the tensile 
+strength. Additionally, a transition from brittleness to ductility and a 
+significant increase in elongation are observed. Fig. 6b shows that 
+calendering has a minimal effect on the tensile properties of the Cu foil. 
+As seen from Fig. 6c, the fracture stress of the anode increases from 8.5 
+MPa to 13.8 MPa after calendering, while the fracture stress of the Cu 
+foil remains essentially unchanged. Comparative tensile results show 
+that, as a composite material, the increased coating density after 
+calendering significantly affected tensile performance. 
+Characterization was conducted to analyze the effect of densification 
+Fig. 6. Effect of structural densification on the tensile strength of layered graphite anode and Cu foil: nominal stress-strain curves of anode (a), Cu foil (b) and 
+fracture stress (c). 
+J. Zhang et al. 
+
+[PDF PAGE 7]
+Applied Energy 373 (2024) 123900
+7
+Fig. 7. SEM snapshots of the layered graphite anode before (a) and after (b) calendering, SEM snapshots of the Cu foil surface before (c) and after (d) calendering, 
+height difference (c) and roughness (d) of the Cu foil, average grain size (g) and EBSD snapshots (h) of the Cu foil. 
+J. Zhang et al. 
+
+[PDF PAGE 8]
+Applied Energy 373 (2024) 123900
+8
+on the anode structure. Fig. 7a illustrates that the graphite particles are 
+irregularly rhomboid and randomly distributed. In the uncalendered 
+state, the coating exhibited significant porosity and part of it is in a 
+separated state from the foil. Fig. 7b depicts a reduction in porosity after 
+calendering, with graphite particles align parallel and adhere closely to 
+the Cu foil. The surface of Cu foil shown in Fig. 7c-d appears smooth 
+without noticeable defects, indicating the stability of the electrolytic 
+production process. Calendering causes the Cu foil surface to adhere to a 
+certain amount of binder. Considering the low hardness of graphite, the 
+fluctuation of Cu foil surface remains within 650 nm (see Fig. 7e), 
+despite an increase in surface roughness (see Fig. 7f). This improvement 
+promotes adhesion between the coating and foil, thereby reducing the 
+polarization resistance and alleviating the stress induced by volume 
+changes during charge-discharge cycles. EBSD characterization 
+confirmed that the crystal structure of Cu foil remains unchanged, with 
+an average grain size of approximately 0.92 μm, as shown in Fig. 7g and 
+Fig. 7h. Cu foil prepared through basic electrolytic processes predomi￾nantly exhibits three evenly distributed crystal face textures [32]. The 
+orientation strength of these faces is not pronounced, indicating no 
+obvious orientation. Moreover, the average KAM value remains un￾changed after calendering, and the electrolytic Cu foil is mainly char￾acterized by large-angle grain boundaries. Due to the absence of 
+discernible deformation and microstructural changes in the Cu foil 
+before and after calendering, the increased internal adhesive strength 
+within the calendered graphite coating and the tight bonding between 
+the coating and Cu foil resulted in elevated tensile stress. 
+3.4. Tensile properties of NMC cathode 
+Similarly, the stress-strain curves of NMC cathode were shown in 
+Fig. 8a-d at a tensile speed of 0.05 mm/min. The NMC cathode exhibits 
+elastoplastic behavior, indicating that the Al foil is the primary load￾bearing component when the electrode is stretched. The elastic 
+modulus E is defined as the slope of linear segment in the curve, while 
+the yield stress σy corresponds to the stress at 0.2% plastic strain, and the 
+fracture stress σf is marked in the inset of Fig. 8a. An analysis of the 
+tensile results in both the rolling direction (RD) and transverse direction 
+(TD) reveals anisotropic characteristics due to the multiple-pass rolling 
+involved in the preparation of Al foil. As the line load increases, the 
+anisotropic difference diminishes. The yield stress and fracture stress in 
+all the tensile curves essentially equal and increase (see Fig. 8e-f), and 
+the elongation in the RD consistently remained lower than that in the 
+TD. The inset in Fig. 8b provides insight into the local strain distribution 
+on the electrode surface during the stretching process, revealing that 
+Fig. 8. Stress-strain curves in the RD and TD of NMC cathode: (a) 0 N/mm, (b) 980 N/mm, (c) 2941 N/mm, (d) 5882 N/mm; (e) yield stress; (f) fracture stress. 
+J. Zhang et al. 
+
+[PDF PAGE 9]
+Applied Energy 373 (2024) 123900
+9
+fracture begins at the edges and subsequently propagates toward the 
+center. Unlike metallic materials, the necking phenomenon is absent 
+until the point of fracture. 
+For an analysis of the fracture mechanism, Fig. 9 shows the fracture 
+morphology (RD cross-section). The coating exhibited weak adhesion to 
+Al foil following coating process, resulting in loose particles that sepa￾rated at the fracture site. Due to the particles move along with the Al foil, 
+cracks appear on the coating surface near the fracture (see Fig. 9g), they 
+do not develop into significant fractures. This is attributed to the low 
+cohesion of the coating prior to calendering, which leads to premature 
+fracture during stretching and prevents coordinated deformation with Al 
+foil. The coating bonds more closely with the Al foil at the fracture site of 
+calendered electrode. As shown in Fig. 9h-i, the elongation rate of Al foil 
+surpasses that of the coating, indicating that the coating cracks result 
+from the failure of Al foil. Furthermore, the fracture morphology of Al 
+foil is serrated due to particle embedding. 
+4. Fracture failure mechanism analysis 
+Based on previous research results, the effect of calendering on the 
+tensile fracture behavior of layered graphite anodes is relatively 
+straightforward, whereas the NMC cathode involves a coupled effect of 
+the coating and Al foil. To further understand the fracture mechanism 
+under the combined influence of coating cohesion and Al foil deforma￾tion, this section aims to separately quantify their roles in analyzing the 
+failure behavior under tensile stress, with a specific focus on the effect of 
+Al foil deformation. 
+4.1. Micron scratch test the cohesion of coating 
+The adhesion strength of electrode includes interparticle cohesion 
+within the coating and adhesion to the current collector. Micro scratch 
+experiments were conducted to analyze the internal cohesion of coating 
+[33]. During the scratching process, the tangential Ft and normal Fn 
+forces at the conical tip were monitored. The generalized coefficient of 
+friction (COF), calculated as Ft/Fn, served as a measure of the cohesive 
+strength of coating. Higher COF values indicated stronger interparticle 
+bonds. Fig. 10 shows the force curves and COF values. 
+For the uncalendered electrode, both the tangential and normal 
+forces increased linearly as the scratch depth increased, with the COF 
+reaching a relatively early stable value of approximately 1.2. The in￾crease in tangential force was attributed to the deeper penetration of the 
+conical tip. As the scratch continued, the scratch width gradually 
+expanded, with a noticeable accumulation of particles on both sides of 
+the scratch without any rupture. For the calendered electrode, the par￾ticles exhibited no obvious physical gaps at the contact boundaries, 
+being connected or even fused through micropores. This characteristic 
+made particle clogging during the scratching process more likely, as 
+evident from the significant increase in the tangential force curve 
+depicted in the figure. The conical tip crushed and flattened the parti￾cles, resulting in fewer fragments on both sides of the scratch and ulti￾mately stabilizing the COF at approximately 1.5. 
+4.2. Peeling failure analysis 
+The adhesive strength between the coating and Al foil can be 
+quantified through a peel test. Double-sided tape is commonly used to 
+measure the adhesive strength, with one side affixed to the tape and the 
+other clamped. However, this method presents challenges in applying 
+separation force at the boundary and restricts the measurement to a 
+single peeling direction. This study introduces a methodology, as illus￾trated in Fig. 11a, utilizing a gel-state adhesive on one side of the 
+electrode and a liquid-state adhesive on the other. The liquid adhesive 
+permeates the entire coating thickness, enhancing the adhesive strength 
+at the interface between the coating and Al foil, resulting in the for￾mation of a cohesive unit. Postpeeling, minimal attachment of particles 
+is observed on the surface of Al foil. On the gel side, due to its limited 
+flowability, the gel remains at the top of the coating without penetrating 
+the entire layer. As a result, the bonding interface on the liquid adhesive 
+side remains adhered during the peeling process. As shown in Fig. 11b, 
+the bonding interface with the gel side becomes the weakest point, 
+allowing for more controlled failure initiation and propagation during 
+subsequent peeling tests. Peeling angles are designed at 0
+◦
+, 45◦
+, and 90◦
+relative to the horizontal direction, as shown in Fig. 11c. With increasing 
+Fig. 9. Fracture morphology of NMC cathode in the RD, (a), (b), (g): 0 N/mm; (c), (d), (h): 980 N/mm; (e), (f), (i): 5882 N/mm. 
+J. Zhang et al. 
+
+[PDF PAGE 10]
+Applied Energy 373 (2024) 123900
+10
+angle, the shear component increases, and at 90◦
+, the shear component 
+aligns with the tensile force, determining the peeling strength based on 
+the interfacial shear strength. 
+During the peeling process, the first mode of failure is the separation 
+at the interface between the coating and Al foil, where the contact 
+interface adhesive strength of uncalendered electrodes is typically lower 
+than the internal adhesive strength of the coating. The second mode is 
+separation within the coating. The third mode involves failure between 
+the gel and coating, which can be avoided by using adhesive instead of 
+double-sided tape. The fourth mode is the failure interface distributed on 
+both sides due to insecure adhesion. To prevent the occurrences 
+described in the third and fourth modes, pressure should be applied, and 
+the adhesive should be allowed to dry before peeling. Care should be 
+taken to avoid applying adhesive to both sides of the fixing plates, as this 
+will result in inflated measurement results. 
+Fig. 11d shows the evolution of peeling force in three stages: 
+tensioning, loosening of the coating, and separation. The fixed plates, 
+which are fastened to the tensile machine at both ends, include gaps 
+between each component. Initially, the peeling force increases linearly 
+until overall tensioning is achieved, resulting in a stabilized force. This 
+point marks the “yield stage”, indicating the beginning of coating loos￾ening. The peeling force then increases until ultimate separation. The 
+maximum force, Fmax, is considered the peeling force for statistical re￾sults. Assuming a uniform distribution at the peeling interface, the 
+Fig. 10. Characterization of the coating cohesion by micron scratch test and quantification by the coefficient of friction: (a) 0 N/mm, and (b) 3922 N/mm. 
+J. Zhang et al. 
+
+[PDF PAGE 11]
+Applied Energy 373 (2024) 123900
+11
+adhesive strength σF is calculated using Eq. 1, where A is the peeling 
+surface area. 
+σF = Fmax/A (1) 
+Fig. 11e illustrates the effect of calendering on the adhesive strength 
+under various stress states. The prepared samples had line loads of 0 N/ 
+mm, 980 N/mm, and 3922 N/mm. The adhesive strength increases with 
+the line load for each angle. The uncalendered electrode exhibited an 
+adhesive strength below 1 MPa, while at a line load of 3922 N/mm, the 
+adhesive strength ranges from 5.3 MPa to 6.7 MPa. The maximum ad￾hesive strength is observed at 45◦
+, with the strength at 90◦
+slightly sur￾passing that measured at 0
+◦
+, indicating that the adhesive strength under 
+shear conditions exceeds that in the normal direction. The maximum 
+peeling strength is observed at 45◦
+, reflecting variations in the particle 
+stacking characteristics under different loading angles. Relative sliding 
+between adjacent particle layers resulting in mutual particle compres￾sion caused by the shear component contributes to this additional 
+resistance, thereby increasing the effective shear strength. For the 
+uncalendered electrode, the binder maintains the adhesive strength at 
+interface between the coating and Al foil, resulting in a shear peeling 
+strength that is greater than the normal direction. 
+Fig. 12 shows SEM images of the Al foil surface at a 0
+◦
+peel angle. As 
+the line load increases, more particles adhere to the peeled surface. At a 
+line load of 0 N/mm, the adhesive strength between the coating and Al 
+foil is low, and point contact occurs through the binder. After peeling, 
+only sparse active particles, carbon black, and a small amount of binder 
+remain on the surface, indicating interface failure. At a line load of 980 
+N/mm, the coating covers part of the surface, indicating a critical state 
+of interface and internal coating failures. At a line load of 3922 N/mm, 
+the peeled surface retains a coating thickness of 2 to 4 active particles, 
+primarily separating from the interior of coating, indicating internal 
+coating failure. 
+4.3. Effect of surface deformation on the tensile properties of Al foil 
+Active particle embedding caused indentations on the surface of Al 
+foil. To illustrate continuous deformation and mechanical interactions 
+during calendering, a DEM-FEM coupled model was established. In this 
+work, DEM was used to construct the coating structure and determine 
+the particle contacts. The motion and force of a single particle can be 
+described as: 
+m dv
+dt = Fb + Fp (2) 
+I
+dω
+dt = Mb + Mp (3) 
+where m and I are the active particle mass and moment of inertia, 
+respectively. v and ω are the translational velocity and angular velocity. 
+Fp and Mp are the contact force and contact torque between neighboring 
+Fig. 11. (a) Sketch of the peeling experiment, (b) effect of the glue state on peeling, (c) peeling under tensile shear conditions, (d) peeling force curve, (e) effect of the 
+line load on adhesion strength. 
+J. Zhang et al. 
+
+[PDF PAGE 12]
+Applied Energy 373 (2024) 123900
+12
+particles, respectively. To mitigate repetitive discourse, an Edinburgh 
+elasto-plastic adhesive (EEPA) model was used to characterize the 
+bonding interactions between particles, as described in the literature 
+[27]. The density of coating was 2.56 g⋅cm− 3
+, and the porosity was 
+41.42%. The input parameters of the coupled model are shown in 
+Table 2. 
+Due to the large difference in size between the roller and particles, 
+the contact angle between the roller and electrode can be calculated as: 
+θ = cos− 1
+[
+R − (hinlet − houtlet)
+R
+]
+(4) 
+where θ is the contact angle, R is the roller radius, hinlet is the electrode 
+inlet thickness, and houtlet is the roller gap thickness. Calculations indi￾cate that the contact angle is <1
+◦
+in all cases. Any small area within the 
+deformation zone can be considered a compression with the speed 
+corresponding to the calendering speed component in the thickness di￾rection. Thus, the dimensions of coating area were set to 200 μm × 200 
+μm × 75 μm, as shown in Fig. 13a. Linear periodic boundary conditions 
+enable particles exiting the domain to promptly re-enter it on the 
+opposite side and interact with the material on the opposite periphery 
+[34]. During simulation, the model is compressed to the target thickness, 
+and pressure distribution data on the Al foil surface are imported into a 
+static structure for stress and strain analysis. 
+Fig. 13b illustrates the evolution of strain and stress for samples that 
+were uncalendered, and calendered by 10 μm, 15 μm, and 20 μm. As the 
+calendering depth increases, the number and density of Al foil surface 
+pits also increase, resulting in a final deformation of <3 μm and a surface 
+stress below 2 × 104 MPa. Fig. 13c shows the surface deformation data 
+flow and local features of the Al foil with a 20 μm calendering reduction. 
+Contour plots with deformations of 1.39 μm and 2.48 μm indicate that 
+the deformation affects half of the thickness, while stress spans almost 
+the entire thickness, significantly affecting the microstructure. Fig. 13d 
+shows the increase in the radius and depth of the indentations with a 
+linear load. At 3922 N/mm, the deformation on one side reaches 13.3% 
+of the thickness. Fig. 13e compares the extracted stress and strain with 
+the experimental surface height variations. The results indicate that the 
+stress is approximately 10 × 103 MPa, and the strain is approximately 2 
+μm, which closely aligns with the experimental results. 
+Fig. 14a shows the three-dimensional morphology of the surface 
+measured by CLSM. The Al foil, shaped by multiple rolling processes, 
+exhibits raised parallel stripes in the rolling direction. Fig. 14b shows 
+that the Al foil surface of uncalendered electrode appears flat with a 
+height difference of 0.1 μm. At a line load of 980 N/mm, the embedding 
+of active particles causes depressions with a height difference of 1.2 μm. 
+At a line load of 3922 N/mm, the embedding of active particles and 
+conductive additive results in a surface covered with depressions, with a 
+height difference of 2 μm. This study quantified the surface roughness 
+through the average height Sa and the surface dilatation area ratio Sdr 
+(see Fig. 14c). The average height indicates the depth of depressions, 
+and the interface expansion area ratio represents the increase in area, 
+reflecting the deformation degree. A completely flat surface has an Sdr 
+of 0. At a line load of 3922 N/mm, the area nearly doubles, indicating 
+that the entire surface has almost deformed, leading to an increase in the 
+contact area between the coating and Al foil. The surface condition is 
+better when the line load is 980 N/mm, reducing the risk of separation 
+between the active material and Al foil during the cycling process and 
+improving the cycling performance. However, excessive deformation of 
+the Al foil surface can diminish its mechanical properties, potentially 
+causing fractures during calendering. 
+EBSD characterization of the Al foil is shown in Fig. 15. High line 
+loads induce significant surface deformation of the Al foil, while vi￾brations during ultrasonic removal of the coating may contribute to 
+through-thickness fractures at pit locations. Therefore, samples at 0 N/ 
+mm and 980 N/mm line loads were selected. The surface was polished, 
+and pits were levelled before EBSD scanning. Before calendering, the Al 
+foil grains were elongated, typical of rolled materials. Subsequent 
+calendering led to substantial refinement of the Al foil grains due to the 
+embedding of active particles, resulting in their disruption and 
+compression into a narrow strip shape. This refinement contributes to an 
+increase in the tensile strength. The average KAM increased after 
+calendering, indicating a higher dislocation density. Furthermore, there 
+was a noticeable increase in the proportion of small-angle grain 
+boundaries. 
+Fig. 16 shows the stress-strain curves and fracture morphology (RD) 
+to further investigate the effect of Al foil surface deformation on the 
+tensile properties. The results demonstrate that surface deformation of 
+Al foil leads to a reduction in fracture stress, yield stress, and elongation. 
+When the line load is 0 N/mm, the fracture surface appears smooth and 
+conical, indicative of a typical knife-edge fracture, demonstrating brittle 
+fracture and uniform deformation across the width. The slip bands, 
+which are distributed on both sides and the surface of the fracture tip, 
+are oriented at a 45◦
+angle at the tip and parallel to the fracture on the 
+surface, with an interband spacing of approximately 500 nm. SEM im￾ages (see Fig. 16c-h) of the calendered Al foil fracture morphology, 
+which appears wavy and conical, exhibiting brittle fracture. The pres￾ence of surface pits leads to inconsistent thicknesses across the width, 
+resulting in a reduced actual tensile cross-sectional area and decreased 
+tensile performance. Therefore, local depressions and thinning of the Al 
+foil surface are more likely to cause fractures, heralding crack initiation 
+Fig. 12. SEM images of the peeled surface, (a)-(b): 0 N/mm, (c)-(d): 980 N/ 
+mm, (e)-(f): 3922 N/mm. 
+Table 2 
+Input parameters for the particle and Al foil. [11,27]. 
+Parameters NMC particle Al foil 
+Particle density/g⋅cm− 3 4.74 – 
+Young's modulus/GPa 144 71 
+Poisson ratio 0.25 0.33 
+Rolling friction coefficient 0.012 0.01 
+Sliding friction coefficient 0.12 0.8 
+Bulk modulus/GPa – 69.6 
+Shear modulus/GPa – 26.7 
+Compression yield ratio/GPa – 0.28 
+Physical radius/μm X10,3 = 2.81 – 
+X50,3 = 4.26 
+X90,3 = 5.47 
+J. Zhang et al. 
+
+[PDF PAGE 13]
+Applied Energy 373 (2024) 123900
+13
+and propagation. 
+4.4. Calculation and analysis of the fracture mechanisms 
+Fracture energy of the NMC cathode was calculated to characterize 
+the tensile fracture resistance. This is defined as the total work required 
+to produce a unit surface area of crack in the specimen. The calculation 
+of fracture energy G [35], is based on the force-displacement curve. 
+G =
+∫
+F(x)dx
+b(2h + H) (5) 
+where ∫
+F(x)dx is the area included in the force-displacement curve, h is 
+the thickness of unilateral coating, and H is the thickness of Al foil. b is 
+the width of specimen. 
+Fig. 17 shows the relationship between the line load and fracture 
+energy for the RD and TD samples. Despite an increase in tensile strength 
+after calendering, a significant reduction in elongation decreases the 
+enclosed area of the force-displacement curve. As the line load increases, 
+the fracture energy exponentially decreases, indicating reduced tensile 
+fracture resistance. This decrease slows down after a 2941 N/mm line 
+load, with a high line load (5882 N/mm) differing by an order of 
+magnitude from the fracture energy of uncalendered electrode. The 
+tensile strength of NMC cathode primarily relies on the Al foil, and 
+despite increased coating cohesion, its contribution to tensile fracture 
+resistance is minor. The decrease in fracture energy is attributed to local 
+depressions and thinning of the Al foil surface, classified as mesoscopic 
+defects. During calendering process, it is crucial to ensure excellent 
+Fig. 13. Coupled DEM-FEM simulations were applied to analyze the degree of Al foil deformation: (a) modeling methodology, (b) evolution of stress and strain on 
+the surface of Al foil under incremental compression, (c) the surface deformation data flow and local features, (d) deformation due to particle embedding, (e) 
+height difference. 
+J. Zhang et al. 
+
+[PDF PAGE 14]
+Applied Energy 373 (2024) 123900
+14
+current collection performance while minimizing porosity. 
+Furthermore, the challenge of characterizing coatings in isolation is 
+addressed by calculating the modulus and fracture stress (RD). The 
+stretching results indicate equivalent elongation for both the NMC 
+cathode coating and Al foil. The total force is shared by the coating and 
+Al foil, as shown in Fig. 18a, and computed via Eq. 6 [21]. 
+F = 2σcoatingAcoating + σfoilAfoil (6) 
+where F is the fracture force in tensile test of NMC cathode, σcoating is the 
+tensile stress and Acoating is the cross-sectional area of unilateral coating. 
+σfoil is the tensile stress, and Afoil is the cross-sectional area of Al foil. 
+Similarly, the total stress equals the sum of the stress endured by the 
+coating and Al foil, each multiplied by their volume fractions [36]: 
+σelectrode = 2σcoating
+h
+H + 2h
++ σfoil
+H
+H + 2h (7) 
+where σelectrode is the tensile stress of NMC cathode. With minor defor￾mation, stress and strain are linearly related. The stress-strain ratio, 
+defined by Hooke's law, is the equivalent elastic modulus. The total 
+stress can be calculated via the given formula: 
+σelectrode = Eeqε (8) 
+where ε is the strain, and Eeq is the equivalent modulus. 
+Given the equivalent elongation of the coating and Al foil, it can be 
+derived: 
+σcoating = Ecoatingε, σfoil = Efoilε (9) 
+where Ecoating and Efoil represent the elastic modulus of the coating and Al 
+foil, respectively, and their relationships are expressed as follows: 
+σcoating = Ecoating
+Efoil
+σfoil (10) 
+Then, the equivalent modulus of NMC cathode can be calculated as 
+follows: 
+Fig. 14. Characterization of Al foil surface deformation under incremental calendering conditions using CLSM: (a) surface morphology, (b) height of the surface 
+fluctuation, (c) average height and surface dilatation area ratio. 
+J. Zhang et al. 
+
+[PDF PAGE 15]
+Applied Energy 373 (2024) 123900
+15
+Fig. 15. EBSD characterization of Al foils before and after calendering. 
+Fig. 16. Tensile properties and fracture morphology of Al foils: (a) tensile stress-strain curves, (b) yield and fracture stresses, (c)-(d) 0 N/mm, (e)-(h) 980 N/mm. 
+J. Zhang et al. 
+
+[PDF PAGE 16]
+Applied Energy 373 (2024) 123900
+16
+Eeq = 2Ecoating
+h
+H + 2h + Efoil
+H
+H + 2h (11) 
+As shown in Fig. 18b, the elastic modulus of the NMC cathode and Al 
+foil increase with the line load, demonstrating a sensitive force response 
+in the elastic stage. Table 3 provides the parameters from experiments 
+when the line loads are 0 N/mm and 980 N/mm. Table 4 shows the 
+calculated modulus and fracture stress results. The elastic modulus of 
+coating increased from 54.2 MPa to 524.5 MPa, and the fracture strength 
+increased from 0.68 MPa to 3.24 MPa. Yin et al. [37] reported a similar 
+coating elastic modulus of 609 MPa. The equivalent modulus of elec￾trode increased from 1158.4 MPa to 3204.4 MPa. This can be attributed 
+to the increased cohesive force and interlayer adhesive strength in the 
+coating, which leads to coordinated electrode deformation during 
+stretching. PVDF, which is brittle with a modulus ranging from 2.5 GPa 
+to 4.4 GPa and yield stress between 162 MPa and 270 MPa [38], requires 
+more plastic work to overcome the interfacial viscosity due to the 
+increased adhesive strength, preventing slip during stretching. 
+The tensile process is complex, as the mechanical behavior of the 
+system is influenced by the interaction of all subcomponents (current 
+collector, particles, binder, and conductive additives) and physical 
+contact interfaces [39,40]. Calendering increases the elastic modulus of 
+Al foil from 12,200 MPa to 22,500 MPa. This increase in the deformation 
+resistance is attributed to surface deformation causing localized hard￾ening and grain refinement [41]. However, this is insufficient to coun￾teract defects from reduced thickness. Based on the experimental results, 
+Al foil shows maximum strains of 17.3% at 980 N/mm and 25.3% at 
+3922 N/mm. Thus, fracture defects propagate more easily, reducing 
+Fig. 17. Variation in the fracture energy with the line load. 
+Fig. 18. (a) Analysis of the external loads on the three-layer composite structure of NMC cathode and the variation in the elastic modulus of NMC cathode (b) and Al 
+foil (c) with the line load. 
+Table 3 
+Calculation of the required parameters. 
+Parameters (RD) 0 N/mm 980 N/mm 
+Coating Al foil electrode Coating Al foil electrode 
+Elastic modulus, E (MPa) – 12,200 1178.6 – 22,500 1940.6 
+Fracture stress, σf (MPa) – 152.4 14.5 – 139 19.8 
+Thickness, (μm) 75 × 2 15 165 54 × 2 15 123 
+Wigth, b (mm) 20 20 20 20 20 20 
+Table 4 
+Calculated results for modulus and fracture stress. 
+Parameters (RD) 0 N/mm 980 N/mm 
+Coating electrode Coating electrode 
+Elastic modulus, E (MPa) 54.2 – 524.5 – 
+Fracture stress, σf (MPa) 0.68 – 3.24 – 
+Equivalent modulus, Eeq (MPa) – 1158.4 – 3204.4 
+J. Zhang et al. 
+
+[PDF PAGE 17]
+Applied Energy 373 (2024) 123900
+17
+elongation and fracture stress in tensile tests. Conversely, the tensile 
+strength and elongation improve of NMC cathode after calendering, due 
+to the densification of coating, which effectively blocks crack propaga￾tion. To reduce electrode breaks, heated calendering can be applied to 
+further reduce porosity and prevent internal defects while enhancing 
+deformability. Meanwhile, quantifying tensile stress and transverse 
+thickness deviation thresholds during calendering is essential to identify 
+the points at which damage initiates. 
+5. Conclusion 
+The structural parameters and mechanical properties of anode and 
+cathode electrodes were characterized under incremental calendering 
+conditions to investigate electrode deformation and fracture mecha￾nisms. Conclusions were drawn from the analysis results: 
+(1) Morphological characterization of the NMC cathode was con￾ducted at various degrees of calendering. The electrode reached 
+the minimum thickness at a line load of 5882 N/mm. As the 
+density increased, the porosity and macropore size exponentially 
+decreased, while the mesopore size linearly decreased. However, 
+particle rupture led to an increase in micropore size and specific 
+surface area. 
+(2) After calendering, the spherical particles change minimally, 
+resulting in an exponential decrease in electrode resistance as the 
+density increased. However, the layered graphite in anode 
+aligned parallelly after calendering, exhibiting strong direction￾ality. This results in poor perpendicular conductivity, causing 
+resistance to first increase, then decrease. 
+(3) With an increase in the tensile speed, the stress-strain curve of 
+layered graphite anode shows a hardening effect, resulting in 
+increased fracture stress and elongation. Due to the low hardness 
+of graphite, calendering induces only minor variations in the 
+surface topography of Cu foil, with no discernible microstructural 
+changes. For the NMC cathode, the increased line load reduces 
+anisotropy, enhances tensile strength, but reduces elongation. 
+(4) For the NMC cathode, the generalized coefficient of friction in￾creases after calendering. Moreover, under shear conditions, the 
+results indicate a maximum peel strength at 45◦ angle due to the 
+relative sliding and mutual compression between particle layers, 
+enhancing effective shear strength. Experiments and simulations 
+shown that the surface deformation of Al foil is the cause of the 
+reduced fracture stress, yield stress, and elongation. 
+(5) With increasing line load, the equivalent modulus of NMC cath￾ode increases, and fracture energy decreases. Local depressions in 
+the Al foil after calendering, categorized as mesoscopic defects. 
+Surface deformation of Al foil causing localized hardening and 
+grain refinement, but this is insufficient to counteract fracture 
+defects from reduced thickness. 
+CRediT authorship contribution statement 
+Junpeng Zhang: Writing – review & editing, Writing – original 
+draft, Software, Resources, Project administration, Methodology, 
+Investigation, Funding acquisition, Formal analysis, Data curation. 
+Jingna Sun: Supervision, Project administration, Funding acquisition. 
+Huagui Huang: Supervision, Project administration, Formal analysis. 
+Ce Ji: Supervision. Meng Yan: Supervision, Funding acquisition. 
+Zhenge Yuan: Supervision. 
+Declaration of competing interest 
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper. 
+Data availability 
+Data will be made available on request. 
+Acknowledgements 
+Authors would like to acknowledge the Doctoral Startup Foundation 
+from Anhui Jianzhu University (2023QDZ37). Key Research and 
+Development Projects in Hebei Province (20314402D). Science and 
+Technology Project of Hebei Province (23281901Z). National Natural 
+Science Foundation of China Youth Fund (52204406). Funded by Sci￾ence Research Project of Hebei Education Department (QN2022132). 
+References 
+[1] Degen F, Winter M, Bendig D, Tübke J. Energy consumption of current and future 
+production of lithium-ion and post lithium-ion battery cells. Nat Energy 2023;8: 
+1284–95. https://doi.org/10.1038/s41560-023-01355-z. 
+[2] Liu Y, Tao X, Wang Y, Jiang C, Ma C, Sheng O, et al. Self-assembled monolayers 
+direct a LiF-rich interphase toward long-life lithium metal batteries. Science 2022; 
+375:739–45. https://doi.org/10.1126/science.abn1818. 
+[3] Li D, Deng J, Zhang Z, Liu P, Wang Z. Multi-dimension statistical analysis and 
+selection of safety-representing features for battery pack in real-world electric 
+vehicles. Appl Energy 2023;343:121188. https://doi.org/10.1016/j. 
+apenergy.2023.121188. 
+[4] Liu B, Jia Y, Yuan C, Wang L, Gao X, Yin S, et al. Safety issues and mechanisms of 
+lithium-ion battery cell upon mechanical abusive loading: a review. Energy Storage 
+Mater 2020;24:85–112. https://doi.org/10.1016/j.ensm.2019.06.036. 
+[5] Zhang Y, Cheng S, Mei W, Jiang L, Jia Z, Cheng Z, et al. Understanding of thermal 
+runaway mechanism of LiFePO4 battery in-depth by three-level analysis. Appl 
+Energy 2023;336:120695. https://doi.org/10.1016/j.apenergy.2023.120695. 
+[6] Yang C, Ma H, Yuan R, Wang K, Liu K, Long Y, et al. Roll-to-roll prelithiation of 
+lithium-ion battery anodes by transfer printing. Nat Energy 2023;8:703–13. 
+https://doi.org/10.1038/s41560-023-01272-1. 
+[7] Abdollahifar M, Cavers H, Scheffler S, Diener A, Lippke M, Kwade A. Insights into 
+influencing electrode calendering on the battery performance. Adv Energy Mater 
+2023:2300973. https://doi.org/10.1002/aenm.202300973. 
+[8] Primo EN, Chouchane M, Touzin M, Vazquez P, Franco AA. Understanding the 
+calendering processability of Li(Ni0.33Mn0.33Co0.33)O2-based cathodes. J Power 
+Sources 2021;488:229361. https://doi.org/10.1016/j.jpowsour.2020.229361. 
+[9] Liu C, Lombardo T, Xu J, Ngandjong AC, Franco AA. An experimentally-validated 
+3D electrochemical model revealing electrode manufacturing parameters’ effects 
+on battery performance. Energy Storage Mater 2023;54:156–63. https://doi.org/ 
+10.1016/j.ensm.2022.10.035. 
+[10] Nagda V, Kulachenko A, Lindstrom SB. Image-based 3D characterization and 
+reconstruction of heterogeneous battery electrode microstructure. Comput Mater 
+Sci 2023;223:112139. https://doi.org/10.1016/j.commatsci.2023.112139. 
+[11] Ge R, Boyce AM, Zhang YS, Shearing PR, Cumming DJ, Smith RM. Discrete element 
+method and electrochemical modelling of lithium ion cathode structures 
+characterised by X-ray computed tomography. Chem Eng J 2023;465:142749. 
+https://doi.org/10.1016/j.cej.2023.142749. 
+[12] Shi Y, Peng L, Ding Y, Zhao Y, Yu G. Nanostructured conductive polymers for 
+advanced energy storage. Chem Soc Rev 2015;44:6684. https://doi.org/10.1039/ 
+c5cs00362h. 
+[13] Lee SH, Sun Y, Grant PS. Multi-layering of carbon conductivity enhancers for 
+boosting rapid recharging performance of high mass loading lithium ion battery 
+electrodes. J Colloid Interface Sci 2024;655:518–26. https://doi.org/10.1016/j. 
+jcis.2023.10.153. 
+[14] Kondo H, Sawada H, Okuda C, Sasaki T. Influence of the active material on the 
+electronic conductivity of the positive electrode in lithium-ion batteries. 
+J Electrochem Soc 2019;166(8):A1285–90. https://doi.org/10.1149/ 
+2.0051906jes. 
+[15] Entwistle J, Ge R, Pardikar K, Smith R, Cumming D. Carbon binder domain 
+networks and electrical conductivity in lithium-ion battery electrodes: a critical 
+review. Renew Sustain Energy Rev 2022;166:112624. https://doi.org/10.1016/j. 
+rser.2022.112624. 
+[16] Xu J, Hu H, Zhu L, Li X, Xiao L, Jung JC, et al. Pore-scale modeling and 
+investigation on the effect of calendering on lithium-ion battery cathodes. J Energy 
+Storage 2024;77:109939. https://doi.org/10.1016/j.est.2023.109939. 
+[17] Sim R, Lee S, Li W, Manthiram A. Influence of calendering on the electrochemical 
+performance of LiNi0.9Mn0.05Al0.05O2 cathodes in lithium-ion cells. ACS Appl Mater 
+Interfaces 2021;13(36):42898–908. https://doi.org/10.1021/acsami.1c12543. 
+[18] Mayer D, Wurba A, Bold B, Bernecker J, Smith A. Investigation of the mechanical 
+behavior of electrodes after calendering and its influence on singulation and cell 
+performance. Processes 2021;9:2009. https://doi.org/10.3390/pr9112009. 
+[19] Wang L, Li B, Chen J, Li J, Luo Y, Lv T. Coupled effect of SOC and SOH on tensile 
+behaviors of lithium-ion battery electrodes. J Energy Storage 2023;68:107782. 
+https://doi.org/10.1016/j.est.2023.107782. 
+[20] Zhu J, Wierzbicki T, Li W. A review of safety-focused mechanical modeling of 
+commercial lithium-ion batteries. J Power Sources 2018;378:153–68. https://doi. 
+org/10.1016/j.jpowsour.2017.12.034. 
+J. Zhang et al. 
+
+[PDF PAGE 18]
+Applied Energy 373 (2024) 123900
+18
+[21] Wang L, Duan X, Liu B, Li QM, Yin S, Xu J. Deformation and failure behaviors of 
+anode in lithium-ion batteries: model and mechanism. J Power Sources 2020;448: 
+227468. https://doi.org/10.1016/j.jpowsour.2019.227468. 
+[22] Zhu J, Zhang X, Luo H, Sahraei E. Investigation of the deformation mechanisms of 
+lithium-ion battery components using in-situ micro tests. Appl Energy 2018;224: 
+251–66. https://doi.org/10.1016/j.apenergy.2018.05.007. 
+[23] Gaikwad AM, Arias AC. Understanding the effects of electrode formulation on the 
+mechanical strength of composite electrodes for flexible batteries. ACS Appl Mater 
+Interfaces 2017;9:6390–400. https://doi.org/10.1021/acsami.6b14719. 
+[24] Haselrieder W, Westphal B, Bockholt H, Diener A, Hoft ¨ S, Kwade A. Measuring the 
+coating adhesion strength of electrodes for lithium-ionbatteries. Int J Adhes Adhes 
+2015;60:1–8. https://doi.org/10.1016/j.ijadhadh.2015.03.002. 
+[25] Luo H, Zhu J, Sahraei E, Xia Y. Adhesion strength of the cathode in lithium-ion 
+batteries under combined tension/shear loadings. RSC Adv 2018;8:3996–4005. 
+https://doi.org/10.1039/c7ra12382e. 
+[26] Chen JQ, Gao HT, Hu XL, Yang LQ, Yang DW, Liu XH, et al. The significant size 
+effect on nucleation and propagation of crack during tensile deformation of copper 
+foil: free surface roughening and crystallography study. Mat Sci Eng A-Struct 2020; 
+790:139678. https://doi.org/10.1016/j.msea.2020.139678. 
+[27] Zhang J, Huang H, Sun J. Investigation on mechanical and microstructural 
+evolution of lithium-ion battery electrode during the calendering process. Powder 
+Technol 2022;409:117828. https://doi.org/10.1016/j.powtec.2022.117828. 
+[28] Song Y, Gao K, He C, Wu Y, Yang S, Li N, et al. Exploring particle-current collector 
+contact damage in Li-ion battery using DEM-FEM scheme. Appl Energy 2023;351: 
+121904. https://doi.org/10.1016/j.apenergy.2023.121904. 
+[29] Zhong X, Han J, Chen L, Liu W, Jiao F, Zhu H, et al. Binding mechanisms of PVDF 
+in lithium ion batteries. Appl Surf Sci 2021;553:149564. https://doi.org/10.1016/ 
+j.apsusc.2021.149564. 
+[30] Andersen HL, Djuandhi L, Mittal U, Sharma N. Strategies for the analysis of 
+graphite electrode function. Adv Energy Mater 2021;11:2102693. https://doi.org/ 
+10.1002/aenm.202102693. 
+[31] Westphal BG, Mainusch N, Meyer C, Haselrieder W, Indrikova M, Titscher P, et al. 
+Influence of high intensive dry mixing and calendering on relative electrode 
+resistivity determined via an advanced two point approach. J Energy Storage 2017; 
+11:76–85. https://doi.org/10.1016/j.est.2017.02.001. 
+[32] Zhang J, Chen H, Fan B, Shan H, Chen Q, Jiang C, et al. Study on the relationship 
+between crystal plane orientation and strength of electrolytic copper foil. J Alloys 
+Compd 2021;884:161044. https://doi.org/10.1016/j.jallcom.2021.161044. 
+[33] Chen J, Liu J, Qi Y, Sun T, Li X. Unveiling the roles of binder in the mechanical 
+integrity of electrodes for lithium-ion batteries. J Electrochem Soc 2013;160(9): 
+A1502–9. https://doi.org/10.1149/2.088309jes. 
+[34] Zhang J, Sun J, Huang H, Yuan Z. Influence of calendering process on the structural 
+mechanics and heat transfer characteristics of lithium-ion battery electrodes via 
+DEM simulations. Particuology 2024;85:252–67. https://doi.org/10.1016/j. 
+partic.2023.06.015. 
+[35] Walubita LF, Faruk ANM, Alvarez AE, Scullion T. The overlay tester (OT): using the 
+fracture energy index concept to analyze the OT monotonic loading test data. 
+Construct Build Mater 2013;40:802–11. https://doi.org/10.1016/j. 
+conbuildmat.2012.11.091. 
+[36] Mao WG, Chen YY, Wang YJ, Zhou M, Yang HY, Wang Z, et al. A multilayer 
+structure shear lag model applied in the tensile fracture characteristics of 
+supersonic plasma sprayed thermal barrier coating systems based on digital image 
+correlation. Surf Coat Technol 2018;350:211–26. https://doi.org/10.1016/j. 
+surfcoat.2018.07.013. 
+[37] Yin H, Ma S, Li H, Wen G, Santhanagopalan S, Zhang C. Modeling strategy for 
+progressive failure prediction in lithium-ion batteries under mechanical abuse. 
+eTransportation 2021;7:100098. https://doi.org/10.1016/j.etran.2020.100098. 
+[38] Iyer AHS, Gupta P, Gudmundson P, Kulachenko A. Measuring microscale 
+mechanical properties of PVdF binder phase and the binder-particle interface using 
+micromechanical testing. Mat Sci Eng A-Struct 2023;881:145352. https://doi.org/ 
+10.1016/j.msea.2023.145352. 
+[39] Liu G, Zheng H, Kim S, Deng Y, Minor AM, Song X, et al. Effects of various 
+conductive additive and polymeric binder contents on the performance of a 
+lithium-ion composite cathode. J Electrochem Soc 2008;155(12):A887–92. 
+https://doi.org/10.1149/1.2976031. 
+[40] Song Y, Wang G, Liang L. Capacity dependent mechanical behaviour of anodes in 
+lithium-ion batteries. J Energy Storage 2023;64:107261. https://doi.org/10.1016/ 
+j.est.2023.107261. 
+[41] Jin X, Zhao P, Chen W, Ma K, Fu Y, Guo S, et al. Effect of grain size on the 
+mechanical properties and formability of AA8021 aluminum foil. J Mater Eng 
+Perform 2022;31(12):10354–66. https://doi.org/10.1007/s11665-022-06989-w. 
+J. Zhang et al. 

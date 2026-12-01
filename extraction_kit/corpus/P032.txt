@@ -1,0 +1,717 @@
+[PDF PAGE 1]
+RESEARCH ARTICLE
+www.advenergymat.de
+10 mAh cm−2 Cathode by Roll-to-Roll Process for Low Cost
+and High Energy Density Li-Ion Batteries
+Jiwoon Kim, Keemin Park, Minsung Kim, Hyungjun Lee, Junghyun Choi, Ho Bum Park,
+Hansu Kim, Jaeyoung Jang, Young-Hoon Kim, Taeseup Song,* and Ungyu Paik*
+Roll-to-roll dry processing enables the manufacture of high energy density and
+low cost Li-ion batteries (LIBs). However, as the thickness of the electrode
+fabricated by dry processing becomes greater (≥10 mAh cm−2), Li-ion
+migration resistance (Rion) and charge-transfer resistance (Rct) in the electrode
+dramatically increase due to long diffusion lengths for Li-ion and electron.
+Therefore, it is important to reduce diffusion lengths in the electrode to
+achieve high energy density LIBs. The dry electrode with a high areal capacity
+of 10 mAh cm−2 and low resistance can be achieved by following three
+characteristics. First, the fibrillization behavior of polytetrafluoroethylene
+(PTFE) binder is controlled by adjusting the processing temperature during
+the fibrillization process, which enables uniform distribution of PTFE binder
+and carbon black (CB). Second, pore size/distribution and conducting network
+are engineered by multi-dimensional conducting agents, enhancing Li-ions
+and electrons transport in the electrode. Finally, the structural integrity of
+LiNi0.80Co0.15Al0.05O2 (NCA) particles is improved without fractures, which
+enables uniform pore distribution in the electrode by controlling the
+calendering step. The prepared 10 mAh cm−2 dry electrode with
+homogeneous microstructure shows reduced Rion and Rct due to short
+diffusion lengths, which improves electrochemical performances in LIBs with
+a high volumetric energy density of ≈710 Wh L−1.
+J. Kim, K. Park, M. Kim, H. Lee, H. B. Park, H. Kim, J. Jang, Y.-H. Kim,
+T. Song, U. Paik
+Department of Energy Engineering
+Hanyang University
+222 Wangsimni-ro, Seoul 04763, Republic of Korea
+E-mail: tssong@hanyang.ac.kr; upaik@hanyang.ac.kr
+J. Choi
+Energy Storage Materials Center
+Korea Institute of Ceramic Engineering and Technology
+101 Soho-ro, Jinju 52851, Republic of Korea
+J. Choi
+Department of Battery Engineering
+Gachon University
+Seongnam-si, Gyeonggi-do 13120, Republic of Korea
+H. Kim, T. Song
+Department of Battery Engineering
+Hanyang University
+222 Wangsimni-ro, Seoul 04763, Republic of Korea
+The ORCID identification number(s) for the author(s) of this article
+can be found under https://doi.org/10.1002/aenm.202303455
+DOI: 10.1002/aenm.202303455
+1. Introduction
+Global demand for Li-ion batteries
+(LIBs) is expected to increase 6 times in
+2030 (≈4700 GWh) compared to 2022
+(≈700 GWh).[1] Driven by the regulatory
+shift toward sustainability, including
+net-zero targets and guidelines, such
+as the US Inflation Reduction Act and
+the ban on internal combustion engine
+vehicles in the EU from 2035, LIBs for
+electric vehicles (EVs), will account for
+the majority demand in 2030.[2] Accord￾ingly, battery cell manufacturers are
+conducting research on LIBs with high
+productivity, low cost, and high energy
+density to meet the increasing demand
+for the EV market. Especially, enhance￾ment of the energy density has been
+actively studied for cost reduction by
+reducing the use of inactive parts, such
+as separators and current collectors, and
+the extended driving range for EVs.[3]
+As the volumetric energy density of
+LIBs depends on the energy per total vol￾ume of both active and inactive materials,
+the enhancement of volumetric energy
+density could be achieved by employing
+active materials with high specific capacity and/or thick and high￾density electrodes.[4] The volumetric energy density of the cur￾rent prismatic cell employing electrodes with an areal capacity
+of 5 mAh cm−2 is ≈600 Wh L−1. The volumetric energy density
+of the cell could reach 640 Wh L−1 without a change in active
+materials by increasing the areal capacity of the cathode from
+5 to 10 mAh cm−2. Furthermore, more enhancement in energy
+density of 730 Wh L−1 could be achieved by employing high￾capacity active materials (cathode with higher nickel composition
+and anode with graphite-Si composite) and electrode engineering
+(10 mAh cm−2 cathode), which is supposed to be applied in the
+future EVs. From an industrial perspective, increasing the areal
+capacity of the cathode is crucial to significantly reduce the devel￾opment time for high-capacity active materials and cost for the
+future EV cell.
+However, the increase in areal capacity resulting from the
+high mass loading induces the severe binder migration be￾havior caused by capillary force-driven solvent evaporation
+during the drying process in conventional wet processing.[5] The
+binder concentrated on the electrode surface due to the binder
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (1 of 11) © 2024 Wiley-VCH GmbH
+
+[PDF PAGE 2]
+www.advancedsciencenews.com www.advenergymat.de
+migration deteriorates electrode resistances and corresponding
+poor electrochemical performances of high energy density LIBs
+by preventing facile electrolyte transport through the pores in
+the electrode.[6] Furthermore, the binder migration behavior
+leads to reduced adhesion strength between the electrode film
+and the Al current collector due to the relatively small amount of
+binder near the interface of the electrode film and the Al current
+collector.[7]
+To address these issues of conventional wet processing,
+research on roll-to-roll dry processing has been actively
+conducted.[8] Compared to conventional wet processing, roll-to￾roll dry processing can reduce manufacturing time and cost by
+removing the solvent drying step.[9] Additionally, the roll-to-roll
+dry processing offers environmental benefits by eliminating
+toxic solvents.[10] More importantly, the roll-to-roll dry process￾ing enables the fabrication of thick and dense electrodes with
+homogeneous microstructures associated with uniform binder
+distribution, thereby facilitating efficient transport of Li-ions and
+electrons within the electrode, which enhances the electrochem￾ical performances of LIBs.[11] However, as the thickness and
+density of the electrode fabricated by dry processing increases
+(≥10 mAh cm−2 and 3.6 g cc−1), the Li-ion migration resis￾tance (Rion) and charge-transfer resistance (Rct) in the electrode
+also dramatically increase due to the low Li-ion and electron
+conductivity caused by long diffusion lengths for Li-ion and
+electron, which deteriorates the electrochemical performances
+of high energy density LIBs.[12] Therefore, reducing diffusion
+lengths through microstructural engineering in dry electrodes
+is essential for improving Li-ion and electron conductivity.[13]
+Despite the potential advantages, there have been limited studies
+on the microstructure evolution and corresponding electrode
+and electrochemical properties of high energy density LIBs
+employing dry processing.
+In this study, we report a 10 mAh cm−2 cathode (≈50 mg cm−2
+and ≈139 μm) with low Rion and Rct by achieving a homoge￾neous microstructure through a roll-to-roll process suitable for
+industrial-scale production. First, the fibrillization mechanism
+of polytetrafluoroethylene (PTFE) binder was studied as a func￾tion of temperature, which enhances the degree of PTFE fibril￾lization, resulting in uniform distribution of binders and con￾ducting agents. Second, the pore size/distribution and conduct￾ing network in the electrode were controlled by introducing the
+multi-dimensional conducting agents comprising carbon black
+(CB) and graphene, which enhanced the Li-ions and electrons
+transport in the electrode. Finally, the structural integrity of
+LiNi0.80Co0.15Al0.05O2 (NCA) particles was improved without frac￾tures, which enabled uniform pore distribution in the electrode
+by controlling the calendering step. The developed 10 mAh cm−2
+cathode with homogeneous microstructure (HM-dry electrode)
+showed reduced Rion and Rct caused by improved Li-ion and elec￾tron conductivity associated with short diffusion lengths, which
+improved electrochemical performances of LIBs with high vol￾umetric energy density of ≈710 Wh L−1. The HM-dry electrode
+exhibited superior discharge rate capability (59.5%, 2 C vs 0.2 C)
+compared to that of the wet (7.5%, 2 C vs 0.2 C) and pristine dry
+electrode (15.2%, 2 C vs 0.2 C). Furthermore, the HM-dry elec￾trode presented excellent cycling stability of 89.5% capacity re￾tention at 100 cycles, while the wet and pristine dry electrodes
+encountered short circuits. More importantly, the 10 mAh cm−2
+cathode is produced using a roll-to-roll process, which makes it
+advantageous for high-speed mass production and large-scale ap￾plications. This could be a “game changer”, as it can dramatically
+reduce the production cost of the electrode, ultimately leading
+to a significant reduction in the manufacturing cost of LIBs. Our
+findings provide valuable insights into the fabrication of dry elec￾trodes and offer a practical guideline for the development of high
+energy density LIBs.
+2. Results and Discussion
+2.1. Characteristics of the Electrodes with Different Areal
+Capacities Prepared by Dry Processing
+Increasing the areal capacity of the electrode to increase the en￾ergy density of LIBs changes the Rion and Rct, which could affect
+the electrochemical performances of LIBs.[14] Therefore, a study
+was conducted to understand the relationship between electrode
+thickness, electrode properties, and the electrochemical perfor￾mances of LIBs. The Rion and Rct depending on the areal capac￾ities of the cathode fabricated by dry processing were obtained
+through electrochemical impedance spectroscopy (EIS) analysis
+(Figure S1 and S2, Supporting Information). As the areal capac￾ity of the cathode increases, the thickness increment in the cath￾ode results in increased diffusion lengths for Li-ion and electron,
+leading to an increase of Rion and Rct (Figure 1a).[12,15] Especially
+at a high areal capacity of 10 mAh cm−2, the values of Rion and Rct
+are 17.3 and 15.7 Ω cm2, respectively. These values exhibit a sig￾nificant increase of 19% and 42%, respectively, compared to the
+values of 14.6 and 11.0 Ω cm2 at the cathode with an areal capac￾ity of 7 mAh cm−2. The rate capabilities of the half-cells consist￾ing of prepared cathodes and Li metal were evaluated at various
+discharging C-rates (Figure 1b). After the formation cycles of 0.1
+and 0.2 C, the charging C-rate was maintained at 0.2 C. The cell
+employing the cathode with the areal capacity of 7 mAh cm−2 ex￾hibits average discharge capacities of 202.3, 198.0, 193.8, 174.7,
+and 83.7 mAh g−1 at 0.1, 0.2, 0.5, 1, and 2 C, respectively. On
+the other hand, the cell employing the cathode with the areal
+capacity of 10 mAh cm−2 delivers lower discharge capacities of
+200.5, 194.5, 184.7, 123.7, and 29.5 mAh g−1 at the same dis￾charging rates of 0.1, 0.2, 0.5, 1, and 2 C, respectively. The degra￾dation of rate capabilities in the cathode with the areal capacity
+of 10 mAh cm−2 is attributed to the high Rion and Rct.
+[15a,16] The
+Rion and Rct are closely related to the electrolyte permeation be￾havior and the migration of the electrolyte to the inside of the
+electrode through the pores, which significantly depend on the
+microstructure of the electrode.[17] Therefore, the microstructure
+of the cathode with areal capacities of 7 and 10 mAh cm−2 was ob￾served by scanning electron microscopy (SEM). Figure S3 (Sup￾porting Information) shows the top-view SEM images of the cath￾ode with areal capacities of 7 and 10 mAh cm−2. The cathode with
+the areal capacity of 10 mAh cm−2 exhibited low porosity with
+pore-clogging compared to the cathode with the areal capacity of
+7 mAh cm−2, resulting from the formation of particulates caused
+by NCA fractures and agglomeration of the CBs.[18] The clogged
+pores on the cathode surface hinder the facile electrolyte perme￾ation through the pores, which causes low Li-ion conductivity and
+high resistance in the cathode, leading to poor electrochemical
+performances in LIBs.[19]
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (2 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 3]
+www.advancedsciencenews.com www.advenergymat.de
+Figure 1. Characteristics of the electrodes with different areal capacities prepared by dry processing. a) Rion and Rct depending on the areal capacities
+of the cathode. b) Discharge rate capabilities of the half-cell consisting of NCA cathode and Li anode (charge 0.2 C). c) SEM images and schematic
+illustration of the cathode with areal capacities of 7 and 10 mAh cm−2, respectively. d) GI-XRD patterns of the top and bottom layer for the cathode with
+areal capacities of 7 and 10 mAh cm−2 (charge 0.2 C/discharge 1 C). e) Calculated capacities of the top and bottom layer for the cathode with areal
+capacities of 7 and 10 mAh cm−2 from GI-XRD analysis.
+Figure 1c presents cross-sectional SEM images and a
+schematic illustration of the cathode with areal capacities of 7
+and 10 mAh cm−2. The thicknesses of these cathodes were ≈97
+and 139 μm, respectively. As shown in the schematic illustration,
+the relatively thin 7 mAh cm−2 cathode exhibits better electrolyte
+transport to the bottom layer (interface between the cathode film
+and the Al current collector) due to its short diffusion lengths,
+which allows for more Li-ions to react with active materials at the
+bottom layer. On the other hand, the relatively thick 10 mAh cm−2
+cathode shows a deficiency of Li-ions in the bottom layer due to
+poor electrolyte transport caused by long diffusion lengths, which
+could deteriorate electrochemical performances in LIBs.[20]
+X-ray diffraction (XRD) was employed to determine the de￾gree of lithiation in cathode active materials by monitoring peak
+shifts during the charge/discharge process.[21] In the case of
+NCA, the degree of lithiation could be quantified by analyzing
+the (101) peak, which is observed ≈37°.
+[22] Figure S4 (Support￾ing Information) exhibits the XRD patterns of the NCA cath￾ode in the charged (delithiation, 4.25 V) and discharged (lithia￾tion, 2.80 V) states at a 0.1 C charge/discharge condition. In the
+charged state, the (101) peak of NCA was observed at 37.4°, while
+in the discharged state, it was detected at 36.7°. A linear rela￾tionship between capacity change and peak shift suggests that
+the discharge capacity could be calculated by analyzing the (101)
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (3 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 4]
+www.advancedsciencenews.com www.advenergymat.de
+peak.[23] Figure 1d presents the XRD patterns of the cathode with
+areal capacities of 7 and 10 mAh cm−2 after the 0.2 C charge/1 C
+discharge process. To estimate the contribution in the discharge
+capacities from the top and bottom layers, the XRD patterns of
+both top and bottom layers were obtained through grazing inci￾dence XRD (GI-XRD) analysis.[24] In the cathode with the areal
+capacity of 7 mAh cm−2, the (101) peaks of the top and bottom lay￾ers were observed at 36.82° and 36.84°, respectively, indicating a
+minimal difference between them. However, in the cathode with
+the areal capacity of 10 mAh cm−2, the (101) peaks of the top and
+bottom layers were detected at 36.90° and 37.08°, respectively, ex￾hibiting a more significant difference. Based on these GI-XRD re￾sults, the calculated discharge capacities from the top and bottom
+layers for the cathodes with areal capacities of 7 and 10 mAh cm−2
+are presented in Figure 1e. For the cathode with the areal capacity
+of 7 mAh cm−2, the calculated discharge capacities of the top and
+bottom layers were 172.4 and 166.4 mAh g−1, respectively, result￾ing in an average calculated capacity of 169.4 mAh g−1, which
+closely matched the experimental value of 174.7 mAh g−1. Re￾garding the cathode with the areal capacity of 10 mAh cm−2, the
+calculated discharge capacities of the top and bottom layers were
+148.5 and 95.1 mAh g−1, respectively. The average calculated ca￾pacity, 121.8 mAh g−1, closely matched the corresponding experi￾mental value of 123.7 mAh g−1. The (101) peak position, depth of
+discharge (DOD), calculated, and experimental discharge capac￾ities of the top and bottom layers for the cathodes with areal ca￾pacities of 7 and 10 mAh cm−2 are summarized in Table S1 (Sup￾porting Information). The decrease in discharge capacity with the
+increase in areal capacities from 7 to 10 mAh cm−2 was more pro￾nounced in the bottom layer of the cathode compared to the top
+layer. This is attributed to the low concentration of Li-ions in the
+bottom layer caused by the long diffusion lengths associated with
+the increased thickness of the cathode.[14b] Therefore, to improve
+the electrochemical properties of LIBs employing electrodes with
+high areal capacity, it is crucial to reduce the diffusion lengths in
+the electrode.
+2.2. Fibrillization Mechanism of PTFE as a Function of
+Temperature and Its Properties
+The diffusion lengths in the electrode are significantly influenced
+by its internal microstructure under the same electrode thickness
+and density. The electrode with a homogeneous microstructure
+could have short diffusion lengths, resulting in improved elec￾trochemical performances in LIBs.[25] In dry processing, the mi￾crostructure of the electrode is affected by the fibrillization behav￾ior of the PTFE binder. This fibrillization behavior is closely re￾lated to the transmission of shear forces to the PTFE through CB
+anchored on the PTFE.[26] Enhanced PTFE fibrillization enables
+a homogeneous microstructure associated with uniform distri￾bution of PTFE binder and CB in the electrode, which leads to
+short diffusion lengths and reduced resistance.[27] The fibrilliza￾tion behavior of PTFE is influenced by the interaction between
+the CB and PTFE, processing temperature, and the properties of
+PTFE itself. To monitor the temperature-dependent changes in
+PTFE properties, dynamic mechanical analysis (DMA) was car￾ried out. DMA is a technique used to evaluate the mechanical
+response of viscoelastic materials by subjecting them to dynamic
+stress or strain and analyzing their stress-strain relationship.[28]
+Due to the low PTFE content of 2.2 wt.% in the dry electrode,
+it was difficult to analyze the properties of PTFE under the
+given composition. Therefore, a dry film composed of NCA,
+PTFE, and CB in a weight ratio of 5:4:1 was prepared. Figure 2a
+shows the DMA analysis results of the prepared dry film, which
+indicates three distinct regions: a significant decrease in stor￾age modulus, a plateau region, and another decrease in stor￾age modulus with increasing temperature. The storage modu￾lus represents the energy stored by the elasticity of the mate￾rial without energy loss and its resistance to deformation.[29]
+The increase in the kinetic energy of PTFE molecules with in￾creased temperature results in structural changes of the PTFE
+molecule chain, which leads to weakened bonding energy within
+PTFE.[30] This weakened bonding energy in PTFE causes a de￾cline in the storage modulus,[31] making PTFE more deformable
+under applied stress, which facilitates its fibrillization behav￾ior. Within the temperature range of 60–110 °C, a plateau re￾gion is observed where the storage modulus remains relatively
+constant. In this region, PTFE undergoes a transition from a
+lamellar to fiber structure due to increased heat energy and de￾creased friction resistance associated with temperature increase.
+This transition suppresses further deformable behavior, result￾ing in a relatively constant storage modulus.[32] However, above
+110 °C, the storage modulus begins to decrease again, which is
+attributed to the glass transition of PTFE. PTFE has a glass tran￾sition temperature (Tg) of ≈118 °C, and around this tempera￾ture, it exhibits properties similar to viscous liquids.[33] Above
+Tg, PTFE molecules exhibit increased fluidity at the molecu￾lar level, allowing them to rearrange and form the PTFE film
+structure.
+To investigate the fibrillization behavior of PTFE polymer in
+the NCA/CB/PTFE mixture depending on the fibrillization tem￾perature, a cathode composite consisting of NCA/CB/PTFE was
+prepared through a mixing process (Figure S5, Supporting Infor￾mation) and subjected to fibrillization process at temperatures of
+30, 80, and 135 °C (Figure S6a, Supporting Information). SEM
+images of the cathode composite after the PTFE fibrillization at
+these temperatures are shown in Figure 2b–d. At the temperature
+of 30 °C, some agglomerated PTFE virgins were observed in the
+cathode composite due to insufficient fibrillization (Figure 2b).
+At this temperature, PTFE has a high storage modulus and high
+resistance to deformation under shear forces. On the other hand,
+at 80 °C, the PTFE is sufficiently fibrillized, which results in the
+development of a structurally rigid network that effectively binds
+the NCA particles and CB (Figure 2c). However, when the pro￾cess is carried out at 135 °C, above the Tg of PTFE, the formation
+of PTFE film was clearly observed (Figure 2d).
+To understand the relationship between the PTFE fibrillization
+temperature and physicochemical properties of the cathode film,
+the cathode films were fabricated using cathode composites pre￾pared by different fibrillization temperatures of 30, 80, and 135 °C
+(Figure S6b, Supporting Information). The tensile strength and
+surface electrical resistance of the cathode films were measured
+(Figure 2e; Figure S7, Supporting Information). Enhanced PTFE
+fibrillization and uniform distribution in the cathode film (fib￾rillization temperature of 80 °C) results in an enhanced tensile
+strength of 0.86 MPa.[34] At 30 °C, the tensile strength was lower
+(≈0.43 MPa) due to insufficient fibrillization of PTFE. At 135 °C,
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (4 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 5]
+www.advancedsciencenews.com www.advenergymat.de
+Figure 2. Fibrillization mechanism of PTFE as a function of temperature and its properties. a) DMA on the cathode consisting of NCA, PTFE, and CB
+in a weight ratio of 5:4:1. SEM images of the cathode composite after the fibrillization process at temperatures of b) 30, c) 80, and d) 135 °C. e) Tensile
+strength and surface resistance and f) Rion and Rct of the prepared cathodes.
+the tensile strength (≈0.70 MPa) decreased compared to that of
+80 °C, as the binding ability of PTFE to NCA particles was re￾duced due to the formation of a PTFE film. As the conducting
+agents are bound to PTFE in the dry electrode, the distribution
+of conducting agents and the corresponding electrical resistance
+of the cathode could be influenced by the fibrillization behavior
+of the PTFE binder.[35] Therefore, the lowest surface electrical re￾sistance of the cathode film prepared at 80 °C is attributed to the
+uniform distribution of CB caused by the improved fibrillization
+of PTFE. Analysis of tensile strength and surface electrical resis￾tances indicates that fibrillization at 80 °C leads to the uniform
+distribution of PTFE binders and CB conducting agents, which
+enables the facile movement of Li-ions and electrons,[36] resulting
+in reduced Rion and Rct in the cathode with the high areal capac￾ity of 10 mAh cm−2 (Figure 2f; Figures S8 and S9, Supporting
+Information).
+2.3. Structures and Properties of the Electrodes Introducing
+Multi-Dimensional Conducting Agent
+The presence of CB is crucial for the fibrillization of the PTFE
+binder as it anchors to the PTFE and facilitates the transfer of
+applied shear force during the fibrillization process.[37] However,
+when the fibrillization process is conducted at 80 °C to enhance
+PTFE binder fibrillization, CB aggregation occurs due to its high
+surface energy associated with its small size. The aggregation of
+CB particles deteriorates the movement of Li-ions and electrons
+in the cathode, leading to an increase in electrode resistances.[38]
+As shown in Figure 3a, when the dry electrode was fabricated at
+80 °C using 100% of CB as the conducting agent, agglomerated
+CB particles partially blocked the pores of the cathode, result￾ing in poor Li-ion and electron transportation. To overcome the
+challenge of CB agglomeration and improve the cathode proper￾ties, a comprehensive study was conducted, especially employing
+multi-dimensional conducting agents. The 1D carbon nanotube
+(CNT) and 2D graphene are widely explored to improve the move￾ment of Li-ions and/or electrons in the electrode.[39] As discussed
+above, CB plays an important role in the fibrillization of PTFE.
+Without employing CB, it is difficult to achieve the enhancement
+of PTFE fibrillization. Further in-depth study is necessary to fully
+understand the role of CB. Therefore, CB was combined with ei￾ther CNT or graphene to explore their effects on the cathode prop￾erties. To validate the effect of the multi-dimensional conduct￾ing agents on the cathode properties, cathodes were fabricated
+with a weight ratio of 50:50 in CB and CNT (hereafter referred to
+as “CNT 1D”) as well as with a weight ratio of 50:50 in CB and
+graphene (hereafter referred to as “Graphene 2D”), respectively.
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (5 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 6]
+www.advancedsciencenews.com www.advenergymat.de
+Figure 3. Structures and properties of the electrodes introducing multi-dimensional conducting agent. a) SEM images, b) pore size distributions, and
+c) cumulative intrusion. d) Electrolyte permeation and surface resistance, and e) Rion, Rct, and tensile strength.
+As shown in Figure 3a, the effective fibrillization behavior of
+PTFE was observed in both CNT 1D and graphene 2D, which
+is believed to be due to the presence of the CB in the cathode,
+comprising half of the total conducting agents. Moreover, the in￾teraction of CNT or graphene with fibrillized PTFE was clearly
+observed in SEM images, which could enhance the electrical con￾ductivity by facilitating electron transport in the cathode.[40] How￾ever, as shown in Figure S10 (Supporting Information), the issue
+of pore blockage induced by the agglomeration of the conduct￾ing agents persisted in CNT 1D. On the other hand, the pore
+blockage was not observed in graphene 2D, which is attributed
+to the 2D morphology of graphene facilitating the formation of
+pore channels in the cathode, as shown in the SEM images of
+graphene 2D. Therefore, the migration behavior of Li-ion could
+be improved by enhancing the electrolyte permeation through
+the pores in graphene 2D.[41]
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (6 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 7]
+www.advancedsciencenews.com www.advenergymat.de
+Figure S11 (Supporting Information) shows SEM images of
+the cathodes prepared using NCA with small particle size (1–
+3 μm), NCA with large particle size (8–10 μm), and NCA with
+bimodal size (NCA mixed with small and large particle size).
+The size and distribution of the pores in the prepared cathodes
+were analyzed through mercury porosimetry to understand the
+microstructure of the cathode. The pore size and distribution of
+the cathodes fabricated using NCA with different particle sizes
+are presented in Figure S12 (Supporting Information). The cath￾ode prepared with large NCA exhibited large pores of more than
+1 μm, and the cathode prepared with small NCA showed small
+pores in the range of a few hundred nanometers. Furthermore,
+the cathode prepared with bimodal-size NCA showed both pore
+sizes for each cathode. It should be noted that the pore volume
+was the same for all cathodes due to the same electrode density
+of 3.6 g cc−1. Figure 3b shows the pore size distribution of CB
+0D, CNT 1D, and graphene 2D. Compared to CB 0D and CNT
+1D, which exhibit an increased pore volume in the range of 1 μm
+and above, graphene 2D demonstrates an increased pore volume
+in the range from 100 nm to 1 μm, indicating a more uniform
+distribution of pores throughout the cathode.[42] The cumulative
+pore volume as a function of pore size for CB 0D, CNT 1D, and
+graphene 2D is shown in Figure 3c. The proportion of pores in
+the range from 100 nm to 1 μm was determined to be 64.1% for
+CB 0D, 64.5% for CNT 1D, and 70.0% for graphene 2D. Through￾out the comparison of the SEM images and pore size distribu￾tions of the cathodes, it can be confirmed that the increased pore
+volume in the range from 100 nm to 1 μm, which indirectly in￾dicates the more uniform distribution of pores resulting from
+the incorporation of graphene. This uniform pore distribution of
+graphene 2D enables improved electrolyte permeation compared
+to that of the CB 0D and CNT 1D (Figure 3d). After the electrolyte
+permeation test, the least amount of Li salt remaining on the
+cathode surface is found on graphene 2D, which is attributed to
+the superior electrolyte permeation due to its uniform pore struc￾ture (Figure S13, Supporting Information). As shown in Figure
+S14 (Supporting Information), the contact angle results after the
+dropping electrolyte on pellets composed of each CB, CNT, and
+graphene reveal that graphene exhibits the highest contact angle
+(indicating low affinity) with the electrolyte, which suggests that
+the enhanced electrolyte permeation observed in graphene 2D
+could be attributed to the uniform pore distribution rather than
+the intrinsic material properties. Both CNT 1D and graphene 2D
+demonstrated improved electrical surface resistance compared to
+CB 0D (Figure 3d).
+Figure 3e reveals cathode properties, including the Rion, Rct,
+and tensile strength for CB 0D, CNT 1D, and graphene 2D. Com￾pared to CB 0D, CNT 1D exhibited a low Rct attributed to its
+low surface electrical resistance associated with the high elec￾trical conductivity of CNT. However, both CB 0D and CNT 1D
+showed comparable Rion due to their similar characteristics in
+terms of electrolyte permeation. On the other hand, graphene 2D
+revealed significantly low Rion and Rct compared to those of the
+CB 0D (Figures S15 and S16, Supporting Information). Cyclic
+voltammetry (CV) curves of the CB 0D, CNT 1D, and graphene
+2D were measured at various scan rates to evaluate their Li-ion
+diffusion capability (Figure S17, Supporting Information). A lin￾ear relationship was observed between the anodic peak current
+(ip) and the square root of the scan rate (𝜈1/2) for CB 0D, CNT
+1D, and graphene 2D, which indicated the diffusion-controlled
+Li-ion transport behavior in the cathode (Figure S18a, Supporting
+Information).[43] The corresponding slope was noted as 𝜅, where
+𝜅2 was proportional to the Li-ion diffusion coefficient (D). Their
+relationship can be shown with the following formula[44]
+;
+ip = (
+2.69 × 105) An3∕2
+C0D1∕2
+𝜈1∕2 (1)
+here, ip is the anodic peak current, A is the electrode surface area,
+n is the charge transfer number, C0 is the molar concentration of
+Li-ion in these electrodes, D is the Li-ion diffusion coefficient,
+and 𝜈 is the scan rate. As A, n, and C0 are constant in the cur￾rent system, D in each cathode can be compared by the ratio
+of ip and 𝜈, which exhibits the outstanding Li-ion diffusion co￾efficient in graphene 2D (Figure S18b, Supporting Information).
+The tensile strength versus strain curves for CB 0D, CNT 1D, and
+graphene 2D are presented in Figure S19 (Supporting Informa￾tion). The improved tensile strength was observed in graphene
+2D, which could be attributed to the high mechanical strength of
+the graphene adhered to the fibrillized PTFE. However, further
+study is necessary to understand this relationship. Through the
+above results, improved cathode properties in graphene 2D were
+confirmed, resulting from the homogeneous microstructure in
+the cathode associated with the engineered pore size/distribution
+and conducting network.
+2.4. Microstructure Evolution and Properties of the Electrodes
+Depending on the Calendering Process
+The free-standing cathode film, obtained through the processes
+of mixing, fibrillization, and film fabrication of NCA/CB/PTFE
+(Figures S5 and S6, Supporting Information), is compacted by
+the calendering process to obtain the desired density. To increase
+the electrode density, a higher calendering pressure is required.
+However, applying harsh calendering pressure induces undesir￾able stress and/or damage, such as cracking or pulverization, es￾pecially in both the electrode and the NCA active materials, which
+leads to the inhomogeneous microstructure of the electrode.[36,45]
+To address this issue, the packing behavior of the electrode was
+controlled by introducing a two-step calendering process.[46]
+In the two-step calendering process, the 1st calendering pres￾sure plays a significant role in the rearrangement behavior of
+NCA particles within the cathode (Figure 4a). If the 1st calender￾ing process is performed with low pressure (low 1st calendering),
+NCA particles naturally move into the free space between other
+NCA particles and become uniformly packed, which enables the
+homogeneous microstructure (HM) cathode by the subsequent
+2nd calendering process. Conversely, when the 1st calendering
+process is performed with high pressure (high 1st calendering),
+the time available for NCA particles to move into the free space
+between other NCA particles is insufficient. This leads to local
+packing and uneven arrangement, which could result in an in￾homogeneous microstructure (IM) after the subsequent 2nd cal￾endering process. To investigate the optimum pressure for the
+1st calendering, a scratch test was conducted to analyze the fric￾tion coefficient (Figure 4b). The measurement results showed
+that the friction coefficient is highest at the 1st calendering pres￾sure of 90 MPa. The high friction coefficient indicates that NCA
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (7 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 8]
+www.advancedsciencenews.com www.advenergymat.de
+Figure 4. Microstructure evolution and properties of the electrodes depend on the calendering process. a) Schematic illustration and SEM images
+depending on 1st pressure during the calendering process. b) Friction coefficient according to applied pressure. c) Compaction diagram for the IM and
+HM cathodes. d) Specific surface area and electrolyte permeation, and e) Rion and Rct for the IM and HM cathodes, respectively.
+particles are uniformly arranged within the cathode, ensuring
+the maintenance of the cathode microstructure when external
+forces are applied. Subsequently, the rearrangement behavior of
+NCA particles during the 2nd calendering process was observed
+(Figure 4a,c). Figure 4c exhibits different packing behaviors of the
+cathode depending on the conditions of the 1st calendering step.
+When the cathode was calendered with the optimum 1st pres￾sure of 90 MPa, the NCA particles were compacted without collid￾ing, resulting in a dense and homogeneous microstructure cath￾ode (HM cathode) without cracking NCA particles. On the other
+hand, when the cathode was calendered with the high 1st pres￾sure of 140 MPa, the dynamic rearrangement stage between the
+static rearrangement and the compaction stages was observed,
+where NCA particles collided with each other, leading to a slight
+increase in compaction density. As the calendering pressure in￾creases, dynamic rearrangement takes place, resulting in inten￾sified collisions between NCA particles. These intensified colli￾sions result in a severe fracture of NCA, leading to the formation
+of the inhomogeneous microstructure cathode (IM cathode).
+Figure 4d shows the specific surface area and electrolyte per￾meation time of IM and HM cathodes. The fracture of NCA par￾ticles leads to an increase in the specific surface area of the cath￾ode as the primary particles with a relatively small size become
+exposed.[47] Consequently, enhanced electrolyte permeation ob￾served in the HM cathode, compared to the IM cathode, is at￾tributed to the homogeneous microstructure achieved by sup￾pressing NCA fracture during the calendering process. The ho￾mogeneous microstructure preserves the integrity of the cathode,
+resulting in the improvement of cathode properties. Accordingly,
+the lower values of Rion and Rct for the HM cathode were observed
+compared to those of the IM cathode (Figure 4e; Figures S20 and
+S21, Supporting Information). Based on these results, it can be
+concluded that controlling the calendering process is essential to
+reduce Rion and Rct by achieving the homogeneous microstruc￾ture in the cathode associated with crack-free NCA.
+2.5. Comparison Studies on the Properties of Wet, Dry, and
+HM-Dry Electrodes
+Top-view and cross-sectional SEM images of the dry electrode
+with a homogeneous microstructure (HM-dry electrode) for the
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (8 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 9]
+www.advancedsciencenews.com www.advenergymat.de
+Figure 5. Comparison studies on the properties of wet, dry, and HM-dry electrodes. a) Top-view SEM image of the HM-dry electrode. b) Electrolyte
+permeation and surface resistance of the dry and HM-dry electrodes. c) Rion and Rct for the wet, dry, and HM-dry electrodes. d) Discharge rate capabilities
+of wet, dry, and HM-dry electrodes (charging 0.2 C). e) Cycle stability of wet, dry, and HM-dry electrodes (charging 0.2 C/discharging 0.5 C).
+high areal capacity of 10 mAh cm−2 are shown in Figure 5a
+and Figure S22 (Supporting Information). The homogeneous
+microstructure of the HM-dry electrode is attributed to the fol￾lowing three prominent characteristics. First, the fibrillization
+behavior of the PTFE binder was controlled by adjusting the
+temperature during the fibrillization process, which enables
+the uniform distribution of PTFE and CB. Second, the proper
+pore size/distribution and formation of the conducting network
+were achieved by introducing the multi-dimensional conducting
+agent, especially graphene 2D, enhancing the Li-ions and elec￾trons transport in the electrode. Finally, the structural integrity of
+NCA particles was maintained by controlling the calendering pro￾cess, which enables uniform pore distribution in the electrode.
+The electrolyte permeability and the surface resistance were mea￾sured to verify the Li-ion and electron conductivity in the elec￾trode (Figure 5b). The electrolyte permeability, which could indi￾cate the conductivity of Li-ion in the electrode, is closely related
+to the binder and pore distribution in the electrode. The HM-dry
+electrode showed enhanced electrolyte permeability compared
+to that of the pristine dry electrode, indicating improved Li-ion
+migration behavior through the pores in the HM-dry electrode.
+The surface resistance, which could indicate electron conductiv￾ity, was also improved in the HM-dry electrode. The reduced val￾ues of Rion and Rct further implied the enhanced kinetics in the
+HM-dry electrode, which is attributed to the homogeneous mi￾crostructure (Figure 5c; Figures S23 and S24, Supporting Infor￾mation). On the other hand, the wet electrode showed larger val￾ues of Rion and Rct than the dry and HM-dry electrodes, result￾ing from the agglomeration of polyvinylidene fluoride (PVdF)
+and CB in the electrode (Figure S25, Supporting Information).
+This inhomogeneous microstructure degrades the accessibility
+of Li-ions and electrons.[48] Figure 5d exhibits the discharge rate
+capability of the half-cells employing wet, dry, and HM-dry elec￾trodes with a high areal capacity of 10 mA cm−2, measured at
+C-rates ranging from 0.1 to 2 C. The calculated volumetric en￾ergy density of the HM-dry electrode was ≈710 Wh L−1, in the
+initial cycle at 0.1 C (Table S2, Supporting Information). The cell
+employing an HM-dry electrode exhibits superior rate capability
+compared to the cells employing wet and dry electrodes. The cell
+employing an HM-dry electrode showed discharge capacities of
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (9 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 10]
+www.advancedsciencenews.com www.advenergymat.de
+190.1, 179.8, and 117.8 mAh g−1 at 0.5, 1, and 2 C, respectively
+(Figure S26, Supporting Information). The discharge capacity re￾tention of the cells employing wet, dry, and HM-dry electrodes
+at 2 C versus 0.2 C was 7.5%, 15.2%, and 59.5%, respectively.
+The cycle stability of the cells was also monitored at 0.2 C charg￾ing and 0.5 C discharging conditions (Figure 5e). The cell em￾ploying wet electrode not only showed a low initial capacity of
+5.8 mAh cm−2, but also exhibited rapid degradation in cycle sta￾bility after 20 cycles, resulting in a retention of 36.8% at 50 cycles.
+In the pristine dry electrode, an initial capacity of 8.7 mAh cm−2
+was observed. However, cycle stability rapidly degraded after 50
+cycles, resulting in a retention of 69.5% at 80 cycles. On the other
+hand, the cell employing HM-dry electrode showed an initial ca￾pacity of 9.2 mAh cm−2 and cycle retention of 82.15% after 100
+cycles, which were significantly improved values compared to
+those of the wet and dry electrodes. The enhanced electrochem￾ical performances of the cell employing HM-dry electrode re￾sult from the homogeneous microstructure, which improves the
+electrolyte permeation and reduces electrical resistance, enabling
+the improved Rion and Rct. These results demonstrate that the
+reduced resistances (i.e., Rion and Rct) in the HM-dry electrode
+due to the homogeneous microstructure enable improved elec￾trochemical performances in high energy density LIBs. The elec￾trochemical properties of HM-dry electrodes were compared with
+those of previously reported solvent-free dry electrodes (Table S3,
+Supporting Information). The HM-dry electrode showed excel￾lent cycle stability with high areal capacity and mass loading de￾spite a very low binder content of 2.2%. Moreover, as an HM￾dry electrode is manufactured through a commercially applicable
+roll-to-roll process, it could be applied at the industrial level.
+3. Conclusion
+In this study, we successfully developed the 10 mAh cm−2 dry
+electrode (≈50 mg cm−2 and ≈139 μm) with low resistances by
+achieving a homogeneous microstructure through a roll-to-roll
+dry process applicable to the industrial level. The homogeneous
+microstructure of the dry electrode could be obtained by engi￾neering several key microstructural characteristics; 1) the en￾hancement of the PTFE fibrillization behavior by adjusting pro￾cessing temperature, 2) the improvement of uniformity of pore
+size/distribution by employing the multi-dimensional conduct￾ing agents, and 3) the suppression of NCA active material crack￾ing by introducing the two-step calendering process. The homo￾geneous microstructure improved the Li-ion and electron con￾ductivity, resulting in significantly lower electrode resistances
+(e.g., Rion and Rct) compared to both wet and uncontrolled dry
+electrodes, which leads to the improvement in the electrochem￾ical properties including rate capability and cycle stability in
+the high energy density LIBs with volumetric energy density of
+≈710 Wh L−1. Our research offers valuable insights into the pro￾duction of dry electrodes and provides a practical guideline for
+the advancement of high energy density LIBs.
+4. Experimental Section
+All experimental details are included in the Supporting Information.
+Supporting Information
+Supporting Information is available from the Wiley Online Library or from
+the author.
+Acknowledgements
+J.K. and K.P. contributed equally to this work. This work was supported
+by the Technology Innovation Program (or Industrial Strategic Technol￾ogy Developement Program-Materials & Components Technology Devel￾opment Program) (20024261, Development of thick film electrode and cell
+manufacturing technology for high-performance lithium iron phosphate
+battery with energy density of over 200 Wh kg−1) funded by the Ministry of
+Trade, Industry & Energy (MOTIE, Korea). This work was also supported
+by the National Research Foundation of Korea (NRF) grant funded by the
+Korea government (MSIT) (No. 2023R1A2C2004923). This work was also
+supported by the Samsung SDI.
+Conflict of Interest
+The authors declare no conflict of interest.
+Data Availability Statement
+Research data are not shared.
+Keywords
+dry processing, high energy density, homogeneous microstructure, PTFE
+fibrillization, roll-to-roll process
+Received: October 13, 2023
+Revised: December 27, 2023
+Published online: February 1, 2024
+[1] J. Fleischmann, M. Hanicke, E. Horetsky, D. Ibrahim, S. Jautelat,
+M. Linder, P. Schaufuss, L. Torscht, A. van de Rijt, Battery 2030
+www.mckinsey.com/industries/automotive-and-assembly/our￾insights/battery-2030-resilient-sustainable-and-circular (accessed:
+February 2023).
+[2] a) J. Bistline, G. Blanford, M. Brown, D. Burtraw, M. Domeshek, J.
+Farbes, A. Fawcett, A. Hamilton, J. Jenkins, R. Jones, B. King, H. Kolus,
+J. Larsen, A. Levin, M. Mahajan, C. Marcy, E. Mayfield, J. McFarland,
+H. McJeon, R. Orvis, N. Patankar, K. Rennert, C. Roney, N. Roy,
+G. Schivley, D. Steinberg, N. Victor, S. Wenzel, J. Weyant, R. Wiser,
+et al., Science. 2023, 380, 1324; b) A. García, J. Monsalve-Serrano,
+S. Martinez-Boggio, D. Golke, Energy Convers. Manag. 2023, 276,
+116530.
+[3] a) L. Wang, G. Liu, R. Xu, X. Wang, L. Wang, Z. Yao, C. Zhan, J. Lu,
+Adv. Energy Mater. 2023, 13, 2203999; b) C. Wang, C. Yang, Z. Zheng,
+Adv. Sci. 2022, 9, 2105213.
+[4] a) Y. T. Liu, S. Liu, G. R. Li, X. P. Gao, Adv. Mater. 2021, 33, 2003955; b)
+S. Ling, X. Li, T. Zhou, R. Yuan, S. Sun, H. He, C. Zhang, Adv. Mater.
+2023, 35, 2211201.
+[5] a) K. Park, H. E. Yoo, Y. Jung, M. Ryu, S. Myeong, D. Lee, S. C. Kim,
+C. Kim, J. Kim, J. Kwon, K. Lee, C.-W. Cho, U. Paik, T. Song, J. Power
+Sources. 2023, 577, 233238; b) Y. Wei, B. Tang, X. Liang, F. Zhang, Y.
+Tang, Adv. Mater. 2023, 35, 2302086.
+[6] K. Park, M. Ryu, Y. Jung, H. E. Yoo, S. Myeong, D. Lee, S. C. Kim,
+C. Kim, J. Kim, J. Kwon, K. Lee, C.-W. Cho, U. Paik, T. Song, Batteries
+Supercaps. 2023, 6, e202300170.
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (10 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 11]
+www.advancedsciencenews.com www.advenergymat.de
+[7] a) B. G. Westphal, A. Kwade, J. Energy Storage. 2018, 18, 509; b) S.
+Jaiser, M. Muller, M. Baunach, W. Bauer, P. Scharfer, W. Schabel, J.
+Power Sources. 2016, 318, 210.
+[8] a) W. Yao, M. Chouchane, W. Li, S. Bai, Z. Liu, L. Li, A. X. Chen,
+B. Sayahpour, R. Shimizu, G. Raghavendran, M. A. Schroeder, Y.-T.
+Chen, D. H. S. Tan, B. Sreenarayanan, C. K. Waters, A. Sichler, B.
+Gould, D. J. Kountz, D. J. Lipomi, M. Zhang, Y. S. Meng, Energy Envi￾ron. Sci. 2023, 16, 1620; b) Y. Li, Y. Wu, Z. Wang, J. Xu, T. Ma, L. Chen,
+H. Li, F. Wu, Mater. Today. 2022, 55, 92.
+[9] a) D. L. Wood, J. D. Quass, J. Li, S. Ahmed, D. Ventola, C. Daniel,
+Drying Technol. 2018, 36, 234; b) Y. Lu, C.-Z. Zhao, H. Yuan, J.-K. Hu,
+J.-Q. Huang, Q. Zhang, Matter. 2022, 5, 876.
+[10] D. Bresser, D. Buchholz, A. Moretti, A. Varzi, S. Passerini, Energy En￾viron. Sci. 2018, 11, 3096.
+[11] B. Ludwig, Z. Zheng, W. Shou, Y. Wang, H. Pan, Sci. Rep. 2016, 6, 1.
+[12] a) M. Gaberšˇcek, Nat. Commun. 2021, 12, 6513; b) W. Choi, H.-C.
+Shin, J. M. Kim, J.-Y. Choi, W.-S. Yoon, J. Electrochem. Sci. Technol.
+2020, 11, 1; c) J. Shin, J. H. Lee, J. K. Seo, W. T. A. Ran, S. M. Hwang,
+Y. J. Kim, Int. J. Energy Res. 2022, 46, 16061.
+[13] a) N. Ogihara, Y. Itou, T. Sasaki, Y. Takeuchi, J. Phys. Chem. C. 2015,
+119, 4612; b) J. Landesfeind, M. Ebner, A. Eldiven, V. Wood, H. A.
+Gasteiger, J. Electrochem. Soc. 2018, 165, A469.
+[14] a) Y. Liu, Y. Zhu, Y. Cui, Nat. Energy. 2019, 4, 540; b) S. Tu, Z. Lu, M.
+Zheng, Z. Chen, X. Wang, Z. Cai, C. Chen, L. Wang, C. Li, Z. W. Seh,
+S. Zhang, J. Lu, Y. Sun, Adv. Mater. 2022, 34, 2202892; c) J. Sander, R.
+M. Erb, L. Li, A. Gurijala, Y.-M. Chiang, Nat. Energy. 2016, 1, 16099.
+[15] a) J. Wu, Z. Ju, X. Zhang, X. Xu, K. J. Takeuchi, A. C. Marschilok, E. S.
+Takeuchi, G. Yu, ACS Nano. 2022, 16, 4805; b) Y. Itou, N. Ogihara, S.
+Kawauchi, J. Phys. Chem. C. 2020, 124, 5559.
+[16] H. Han, H. Park, K. C. Kil, Y. Jeon, Y. Ko, C. Lee, M. Kim, C.-W. Cho,
+K. Kim, U. Paik, T. Song, Electrochim. Acta. 2015, 166, 367.
+[17] a) Z. Ju, X. Zhang, J. Wu, S. T. King, C.-C. Chang, S. Yan, Y. Xue, K. J.
+Takeuchi, A. C. Marschilok, L. Wang, E. S. Takeuchi, G. Yu, Nano Lett.
+2022, 22, 6700; b) L. Li, R. M. Erb, J. Wang, J. Wang, Y. M. Chiang, Adv.
+Energy Mater. 2019, 9, 1802472.
+[18] a) S. Li, R. Xiong, Z. Han, R. He, S. Li, H. Zhou, C. Yu, S. Cheng, J.
+Xie, J. Power Sources. 2021, 515, 230588; b) S. J. Cho, K. H. Choi, J. T.
+Yoo, J. H. Kim, Y. H. Lee, S. J. Chun, S. B. Park, D. H. Choi, Q. Wu, S.
+Y. Lee, S.-Y. Lee, Adv. Funct. Mater. 2015, 25, 6029.
+[19] T. Wu, Z. Zhao, J. Zhang, C. Zhang, Y. Guo, Y. Cao, S. Pan, Y. Liu, P.
+Liu, Y. Ge, W. Liu, L. Dong, H. Lu, Energy Stor. Mater. 2021, 36, 265.
+[20] Y. Shi, B. Li, Y. Zhang, Y. Cui, Z. Cao, Z. Du, J. Gu, K. Shen, S. Yang,
+Adv. Energy Mater. 2021, 11, 2003663.
+[21] a) T. Li, X.-Z. Yuan, L. Zhang, D. Song, K. Shi, C. Bock, Electrochem.
+Energy Rev. 2020, 3, 43; b) C. Tian, D. Nordlund, H. L. Xin, Y. Xu, Y.
+Liu, D. Sokaras, F. Lin, M. M. Doeff, J. Electrochem. Soc. 2018, 165,
+A696.
+[22] H. Yu, S. Qian, L. Yan, P. Li, X. Lin, M. Luo, N. Long, M. Shui, J. Shu,
+J. Alloys Compd. 2016, 667, 58.
+[23] a) L. David, D. Mohanty, L. Geng, R. E. Ruther, A. S. Sefat, E. Cakmak,
+G. M. Veith, H. M. Meyer, III, H. Wang, D. L. Wood, III, ChemElec￾troChem. 2019, 6, 5571; b) R. Robert, C. Bunzli, E. J. Berg, P. Novák,
+Chem. Mater. 2015, 27, 526.
+[24] S. M. Bhaway, Z. Qiang, Y. Xia, X. Xia, B. Lee, K. G. Yager, L. Zhang,
+K. Kisslinger, Y.-M. Chen, K. Liu, Y. Zhu, B. D. Vogt, ACS Nano. 2017,
+11, 1443.
+[25] C. Heubner, K. Nikolowski, S. Reuber, M. Schneider, M. Wolter, A.
+Michaelis, Batteries Supercaps. 2021, 4, 268.
+[26] a) T. Tomkovic, S. G. Hatzikiriakos, Can. J. Chem. Eng. 2020, 98, 1852;
+b) A. Zhang, J. Chai, C. Yang, J. Zhao, G. Zhao, G. Wang, Mater. Des.
+2021, 211, 110157.
+[27] S. Gao, Y. Su, L. Bao, N. Li, L. Chen, Y. Zheng, J. Tian, J. Li, S. Chen,
+F. Wu, J. Power Sources. 2015, 298, 292.
+[28] a) E. Basavaraj, B. Ramaraj, Siddaramaiah, High Perform. Polym.
+2012, 24, 616; b) J. Wu, H. Wang, B. Feng, Y. Li, S. Wu, Q. Yin, Z.
+Yu, J. Huang, Polym. Test. 2020, 91, 106835.
+[29] G. Zhang, H. Wang, J. Wang, J. Zheng, Q. Ouyang, RSC Adv. 2019, 9,
+10124.
+[30] R. Gupta, S. Shinde, A. Yella, C. Subramaniam, S. K. Saha, Energy.
+2020, 194, 116921.
+[31] S. Qu, J. Peneranda, S. Wang, presented at Proceedings of the Amer￾ican Society for Composites—32nd Technical Conf., , West Lafayette,
+IN October 2017.
+[32] a) C. Luo, J. Pei, W. Zhuo, Y. Niu, G. Li, RSC Adv. 2021, 11, 39813; b)
+Y. Liu, L. Yin, H. Zhao, G. Song, F. Tang, L. Wang, H. Shao, Y. Zhang,
+Polymer. 2016, 105, 157.
+[33] G. Calleja, A. Jourdan, B. Ameduri, J.-P. Habas, Eur. Polym. J. 2013,
+49, 2214.
+[34] D. J. Lee, J. Jang, J. P. Lee, J. Wu, Y. T. Chen, J. Holoubek, K. Yu, S. Y.
+Ham, Y. Jeon, T. H. Kim, J. B. Lee, M.-S. Song, Y. S. Meng, Z. Chen,
+Adv. Funct. Mater. 2023, 33, 2301341.
+[35] J. Seeba, S. Reuber, C. Heubner, A. Müller-Köhn, M. Wolter, A.
+Michaelis, Chem. Eng. J. 2020, 402, 125551.
+[36] X. Lu, S. R. Daemi, A. Bertei, M. D. Kok, K. B. O’Regan, L. Rasha, J.
+Park, G. Hinds, E. Kendrick, D. J. Brett, P. R. Shearing, Joule. 2020, 4,
+2746.
+[37] Y. Zhang, S. Lu, F. Lou, Z. Yu, Energy Technol. 2022, 10, 2200732.
+[38] K. Konda, S. B. Moodakare, P. L. Kumar, M. Battabyal, J. R. Seth, V. A.
+Juvekar, R. Gopalan, J. Power Sources. 2020, 480, 228837.
+[39] a) D. Sun, Z. Tan, X. Tian, F. Ke, Y. Wu, J. Zhang, Nano Res. 2021, 14,
+4370; b) X. Lei, H. Zhang, Y. Chen, W. Wang, Y. Ye, C. Zheng, P. Deng,
+Z. Shi, J. Alloys Compd. 2015, 626, 280.
+[40] a) M.-H. Woo, P. N. Didwal, H.-J. Kim, J.-S. Lim, A.-G. Nguyen, C.-S.
+Jin, D. R. Chang, C.-J. Park, Appl. Surf. Sci. 2021, 568, 150934; b) R.
+Cong, J.-Y. Choi, J.-B. Song, M. Jo, H. Lee, C.-S. Lee, Sci. Rep. 2021,
+11, 1283.
+[41] a) H. Gao, Q. Wu, Y. Hu, J. P. Zheng, K. Amine, Z. Chen, J. Phys. Chem.
+Lett. 2018, 9, 5100; b) G. Hyun, S. Cao, Y. Ham, D.-Y. Youn, I.-D. Kim,
+X. Chen, S. Jeon, ACS Nano. 2022, 16, 9762.
+[42] T. Beuse, M. Fingerle, C. Wagner, M. Winter, M. Börner, Batteries.
+2021, 7, 70.
+[43] Y.-S. Lee, K.-S. Ryu, Sci. Rep. 2017, 7, 16617.
+[44] S. Ni, X. Lv, J. Ma, X. Yang, L. Zhang, J. Power Sources. 2014, 248, 122.
+[45] a) R. Sim, S. Lee, W. Li, A. Manthiram, ACS Appl. Mater. Interfaces.
+2021, 13, 42898; b) R. Zhan, D. Ren, S. Liu, Z. Chen, X. Liu, W. Wang,
+L. Fu, X. Wang, S. Tu, Y. Ou, Adv. Energy Mater. 2023, 13, 2202544.
+[46] K. Park, S. Myeong, D. Shin, C.-W. Cho, S. C. Kim, T. Song, J. Ind. Eng.
+Chem. 2019, 71, 270.
+[47] E. Trevisanello, R. Ruess, G. Conforto, F. H. Richter, J. Janek, Adv. En￾ergy Mater. 2021, 11, 2003400.
+[48] K.-Y. Park, J.-W. Park, W. M. Seong, K. Yoon, T.-H. Hwang, K.-H. Ko,
+J.-H. Han, Y. Jaedong, K. Kang, J. Power Sources. 2020, 468, 228369.
+Adv. Energy Mater. 2024, 14, 2303455 2303455 (11 of 11) © 2024 Wiley-VCH GmbH
+ 16146840, 2024, 10, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202303455 by LG Chemical Co. Ltd, Wiley Online Library on [30/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

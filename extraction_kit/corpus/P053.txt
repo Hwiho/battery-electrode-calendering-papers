@@ -1,0 +1,2474 @@
+[PDF PAGE 1]
+Checkforupdates
+21944296, 0, Downloaded from htps:/onlinelibrary.wiley.com/doi/10.1002/ente.202200893 by Test, Wiley Online Library on [02/11/2022]. See the Terms and Conditions 
+RESEARCHARTICLE
+Energy Technology
+Generation, Conversion, Storage, Distributi
+www.entechnol.de
+The Impact of Calendering Process Variables on the
+Impedance and Capacity
+y Fade of Lithium-lon Cells:
+An Explainable Machine Learning Approach
+Mona Faraji Niri,* Geanina Apachitei, Michael Lain, Mark Copley, and James Marco
+porosity is usually defined as a ratio of void
+Determining the calendering process variables during electrode manufacturing is
+space to the whole volume and is deter-
+critical to guarantee lithium-ion battery cell's performance; however, it is chal-
+mined by the compaction level that is
+experienced by electrodes during the calen-
+lenging due to the strong and unknown interdependencies. Herein, explainable
+dering stage of cell manufacturing.l]
+machine learning (ML) techniques are used to uncover the impact of calendering
+Calendering is the fourth main step,after
+process variables on the cells' performance in terms of impedance and capacity
+mixing, coating, and drying in the industry
+fade.The study isbased on experimental data frompilot-scale manufacturing line
+or the pilot-scale manufacturing process of
+considering critical factors of calendering gap, calendering temperature, elec-
+Li-ion cells.It is the last step during elec
+trodes' coating weight, and target porosity. It offers a hierarchical methodology
+trodemanufacturingthat modifications
+and improvements can be done before
+based on designed experiment, data-oriented modeling via ML techniques, and
+electrode slitting and cell assembly. The
+model explainability technologies.The studyreveals therelativeimportance of
+compaction process of electrodes is per-
+calendering control variablesfor cell impedance and capacityfade and quantifies
+formed via two calendering rolls at opposite
+thecontribution of factors and thepredictabilityof thecell'scharacteristics.The
+directions, as shown on Figure 1. During
+results show that the calenderingfactors affectcell'sperformance differently and
+the calendering process, the current collec-
+are dominated by electrode features.
+tors that arecoatedwith the activematerial
+slurry mix during the coating process,are
+pulled into the calendering gap, and com-
+pressed by the two rolls in opposite direc-
+(https:/
+1. Introduction
+tions. The amount of compression changes the coating density,
+plastic deformability,conductivity, as well as the porosity after a
+With an increasing demand for lithium-ion (Li-ion)cells to
+short elastic recovery experienced by the electrodes.2l Further
+empower electric mobility in transition toa net-zerofuture,
+details regarding the manufacturing stages can be found in
+the energy density and power capability of thecells are becoming
+the study by Li et al.3] The electrode porosity not only defines
+crucially important. The high-energy-density cells are particularly
+the electrode density, but also has a significant impact on cell
+soughtforapplications suchasportable devices,electric vehicles,
+performance, including lifetime, bearable charge or discharge
+and micromobilities where packaging space is very limited. The
+rates and impedance.I4] Although electrode calendering is usually
+energy density of a cell is its energy content per volume (or mass)
+aimed to increase energy density through reducing porosity, it is
+which is closely related to the electrode porosity. The electrode
+already well known that cells with very low porosities may have
+performance and stability limitations,5] and they have reduced
+on Wiley Online Library for rules of use; OA articles are governed by t
+M.Faraji Niri, G.Apachitei, M. Lain, M. Copley, J. Marco
+Huctuationunderload.
+WMG
+Therefore, ensuring an optimum or prescribed porosity is nec-
+University of Warwick
+essary to compromisetheenergy density and power capability of
+Coventry CV4 7AL, UK
+E-mail: mona.faraji-niri@warwick.ac.uk
+cells. This optimization requires the prediction of compaction
+load during calendering which is a very challenging task due
+M.Faraji Niri, G.Apachitei, M. Lain, M. Copley, J. Marco
+TheFaraday Institution
+to the large number of control factors in the calendering process
+Quad One
+and strong interdependencies.[6]
+Harwell Science and Innovation Campus
+The calendering roll gap size, the roll speed, and the roll tem-
+Didcot OX11 0GD, UK
+The ORCID identification number(s)for the author(s)of this article
+can be found under https://doi.org/10.1002/ente.202200893.
+after the calendering process. To achieve this goal, recently, a
+number of studies have been dedicated to the calendering pro-
+This is an open access article under thetermsof theCreative Commons
+cess and its impact on electrodes and cell characteristics in
+ the applicable 
+Attribution License,which permits use,distribution andreproduction in
+manufacturing.
+g.7-10] For example, the effect of calendering pres-
+any medium, provided the original work is properly cited.
+sure on the electrochemical performance of the cathode has been
+DOl:10.1002/ente.202200893
+shown for LiCoO2 (LCO) in the study by Westphal et al.,liij
+Creative
+Commons
+Energy Technol. 2022,2200893
+2200893 (1 of 16)
+ 2022 The Authors. Energy Technology published by Wiley-VCH GmbH
+License
+
+[PDF PAGE 2]
+ADVANCED
+21944296, 0, Downloaded from https:/
+EnergyTechnology
+SCIENCENEWS
+Generation, Conversion, Storage, Distribut
+www.advancedsciencenews.com
+www.entechnol.de
+(a)
+(b)
+:/onlinelibrary.wiley.com/doi/10.1002/ente.202200893 by Test, Wiley Online Library on [02/11/2022]. See the Terms and Conditions (https:/
+Figure 1. Calendering equipment in pilot-line cell manufacturing:a)anode and b) cathode.
+for LiFePO4 (LFP) in the study by Gnanaraj et al,[12] for
+tools to support the state estimation and performance analysis of
+LiNio-33C00-33Mno.33O2 (NCM) in other studies,[13.14] and for
+batteries[29.30]
+LiNio.8Coo.15Alo.o5O2 (NCA) in ref. [15] electrodes.I5,16] The effect
+Considering each individual process of Li-ionproduction chain,
+of mass loading of electrodes, the compaction ratio, and the tem-
+ML models are developed to relate the manufacturing variables
+perature of calendering machine on the porosity of cells are
+and the physical characteristics of the cathode in studies.[33,34]
+investigated. The results confirm a linear relationship between
+These studies build blackbox style ML models and investigate
+the porosity and compaction ratio with slopes dependent on
+the predictability of the cell thickness, mass loading, and porosity
+the temperature in specific regions. The linearity between the
+at various settings of the coating process like coating gap,coating
+compaction ratio and the massloading ofthe coatingis also con-
+ratio, and line speed. The anode-coating process and the impact
+firmed via this investigation.For high-nickel cathodes, the neces-
+of its control variables on the structural features of electrodes as
+sity of calenderingfor extending the cyclelifeis discussed in the
+well as the discharge capacity of the cells is studied in ref. [35] via
+study by Sim et al.l17] The positive impact of compressing the
+gradient boosted tree models.The heterogeneity of the electrodes
+conductive carbon,active material,and binder on the electronic
+obtained at the end of the coating process is predicted via super-
+conductivity of the electrodes is proven in other studies.18,19]It is
+vised models such as K-means clustering in ref. [36] and unsu-
+shown in the study by Acharyal20 that a higher discharge rate and
+pervised models such as random forest in ref. [37]. Similarly,
+alower charge transferresistanceis obtainedfor calenderedelec
+the impact of mixing process variables such as solid-to-liquid
+wiley.
+trode of LFP type compared with uncalendered electrodes.
+ratio and mixture viscosity on the coating structure,such as thick-
+com/
+The decrease in ionic conductivity with compression during cal-
+ness and mass loading, are addressed via Gaussian process
+endering is reported in the study by Lenze et al.21l The effect of
+ML models in ref. [38]. The same variables have been investi-
+dispersing and calendering on the structure of the carbon black
+gated in ref. [39] via supervised ML techniques to predict the level
+binder matrix and electrode resistance is also discussed in the
+of coatingmassloading and porosityinto one ofthe categories of
+study by Dreger et al.,22] and the impact of compaction density
+low,medium,and high.Random forest and decision trees are
+developed in ref. [6] to study the feature importance at different
+)on Wiley Online Library for rules of use; OA articles are governed 
+on the electrochemical performance of LFP cells is studied in
+ref. [23]. Here it is indicated that there is a reasonable range
+steps of cell manufacturing including laser cutting and cell
+of compaction density,for an optimal performance.A theoretical
+assembly. ML-based models to predict the cell capacity given
+studyontheelectrolyteimbibitionthroughelectrodesis
+the electrode specifications are addressed via neural networks
+conducted in ref.[24]considering the calendering pressure
+(NNs)in ref. [40] and correlated with the electrolyte mass via NNs
+and temperatureinto account.Thestudy shows that temperature
+in ref. [41].
+is only significant for electrolytes with high salt concentrations.
+Evidently,most of the abovementioned ML-based and model-
+A calendering study with multiple compression levels is con-
+oriented studies to explain manufacturing processes of lithium-
+ducted in ref.[25] considering silicon-containing composites
+ion cells are dedicated to the coating process,and a limited
+in electrodes. It shows that the silicon content directly affects
+number of research utilizing the powerful tools of ML have
+the electrode deformation after calendering.
+focusedonthedata-orientedmodeling andinvestigationof
+All the aforementioned studies,although shed light on the
+calendering processes. To the best of the authors' knowledge,
+impact of the calendering process variables on cell performance
+the reports are limited to.[42.43] In ref. [42] experimental data
+during manufacturing,they arelargely based on simulation sup-
+are combined with electrode mesostructures generated by ML
+to correlate the calendering pressure and electrode properties.
+the 
+applicable Creative
+and less focused on a systematic analysis approach.
+A similar studyl43] uses statistical methods such as principal com-
+In the recent years, artificial intelligence (Al) and specially
+ponent analysis to quantify the importance of the parameters of
+machine learning (ML) techniques have progressed as powerful
+cathode calendering, including pressure,roll temperature, and
+Commons
+Energy Technol.2022,2200893
+2200893 (2 of 16)
+ 2022 The Authors. Energy Technology published by Wiley-VCH GmbH
+
+[PDF PAGE 3]
+ADVANCED
+21944296, 0, Downloaded from https:/onlinelibrary.wiley.com/doi/10.1002/ente.202200893 by Test, Wiley Online Library on [02/11/2022]. See the Terms and Conditions 
+Energy Technology
+SCIENCENEWS
+www.advancedsciencenews.com
+www.entechnol.de
+line speed, on electrode conductivity. It is also worth highlighting
+goal is not only to build a predictive model, but also to move
+that most of theprevious studieshave concentrated on the elec-
+toward a transparent representation of that model via explainable
+trode structural features, including porosity and thickness,5] or
+ML (XML) techniques.
+electrochemical features such as energy capacityl17] against calen-
+To achieve the mentioned objectives,this study 1) conducts a
+dering parameters, which has left other performance indicators
+systematic design of experiments (DoEs)to collecthigh-quality
+such as impedance and capacity fade undocumented.
+datafrom pilot-scalemanufacturing line of electrodes and cells,
+Obviously，i
+impedanceof
+fLi-ioncellsisanimportant
+characteristic of cells that not only contributes to their voltage
+of calendering parameters of roll gap, roll temperature, and post-
+response model such as equivalent circuit model with various
+calenderedelectrodecharacteristicsontheperformance of man-
+resistances, capacitances，pseudocapacitances， and inductors,
+ufactured cells described by impedance and capacity,and
+but also can serve as a predictor for the lifetime of cells as it
+3) performs systematic analysis via XML methods. Notably, in
+has nonlinear dependency to battery age.44l The overall cell
+here,impedance particularly refers to area-specific impedance
+impedance is the sum of multiple components,with complicated
+(ASI) at various states of charge (SoCs), while capacity refers
+interactions.145] There is the ionic resistance through the pores
+filled with liquid electrolyte,the electronic resistance through
+rates (crates).For simplicity and to keep the focus on only one
+the solid phase,and the charge transfer resistance on the surface
+electrode,the study is dedicated to cathode half cells where the
+of the active particles.[46] Solid-state diffusion in the active mate-
+anode is lithium metal.This is because the characteristics such
+rial particles can manifest as resistance.There is an interface
+as impedance have very different ranges for anode and cathode
+resistance between the current collector and the coating,which
+and are affected by factors very differently.5l Figure 2 summa-
+can change with the calendering conditions.47] However, it is
+rizes the framework of the XML for the calendering process
+assumed that the resistances attributed to the lithium metal
+study of Li-ion half cells.
+counter electrode,the separator,the coin cell housing,and the
+The proposed model and methodology are believed to
+leads are effectively constant in all the cells. The cell impedance
+support
+tsmart manufacturing of lithium-ion cells,where
+generally relates to the bearable discharge current rate as well as
+the conventional approaches of trial and error in determining
+the amount of heat generation and temperature change during
+the
+optimal calendering process variables are replaced
+with data-centric approaches. Through this study, the relation-
+and theresearch gaps listed abovehavemotivated the authors to
+ship
+betweencalenderingcontrolandresponsevariables
+conduct the present study.At an equivalent levelofimportance of
+can be clarified where more than one factor has been altered
+impedance of cells, cells' capacity fade over time is an important
+ineach single
+eexperiment.This iscriticalincustomized
+factor to be considered and optimized during manufacturing pro-
+DoEs or full factorial DoEsl51] aimed to reduce the time and
+(https:
+cesses.Consequently,studying both characteristics with respect
+resource required for electrode design compared with the tradi-
+to calendering process variables is very critical and the main
+motivation for conducting this study.
+changes at a time.
+There are two main objectives for this research.First, to quan-
+The structure of this article is as follows.In Experimental
+wiley.
+tify the impact of calendering process variables on the cell's
+Section,the details regarding the calendering experiments as
+com/
+impedance and capacity via a systematic approach that is trans-
+well as the cell assembly are provided. The DoE settings,
+ferable from pilot scale to manufacturing scale.Second, to take
+temms
+variables’ range, and breakpoints are given here for clarity as
+the advantage of advanced artificial intelligent techniques, partic-
+well. In Modelling and Explainability Section, the ML model
+-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons
+ularly ML, and adapt those to battery manufacturing. Here, the
+and the XML methodology is described.The main results and
+iExperiments
+OPre
+Model
+Odicti
+Oon1
+OPre
+Inp
+dicti
+Majority
+Final
+its
+Oon2
+Voting
+Prediction
+Experimental
+Action
+Data
+sand
+Reco
+OPre
+mmen
+Odicti
+dation
+Data
+Oonn
+5
+XMLInput
+XMLMethod
+XMLOutput
+Explanation
+Figure 2.Theframeworkof theXML-based studyof thelithium-ion calendering process.
+EnergyTechnol.2022，2200893
+2200893 (3 of 16)
+@ 2022 The Authors. Energy Technology published by Wiley-VCH GmbH
+
+[PDF PAGE 4]
+ADVANCED
+21944296, (
+EnergyTechnology
+SCIENCENEWS
+Generation, Conversion, Storage, Distributi
+ 0,Downloaded from https://nlinlibrary.wily.com/doi/10.1002/nte.202200893byTest, Wily Online Library on [02/1/2022]See th Tems and Conditions
+www.advancedsciencenews.com
+www.entechnol.de
+discussions based on XML are provided in Main Results. The
+each experiment,the pressure applied to coatings for target
+final section is dedicated to summary and conclusions.
+porosity was controlled by machine setting of roll gap. The set-
+0.8 m min-1 and a hydraulic pressure setpoint of 4000 psi for
+2.ExperimentalSection
+all cases.Coating weight was set during the coating process while
+the temperature and porosity were set during calendering.
+For electrode manufacturing,the mixing process was performed
+After calendering, the electrodes were cut to the discs of
+using 1L Eirich mixer,the cathodes were composed of three
+14.8 mm diameter for 2032 half-coin cells.For each half cell,
+materials,96% of active material NMC 622,2% of C65 carbon
+the anode was the lithium metal disc, and the assembly was com-
+black, and 2% of 5130 polyvinylidene fuoride (PVDF). The sol-
+pleted inside the argon-filled glove box using H1609 separator
+vent of n-methyl-2-pyrrolidone (NMP) was used to achieve the
+(Celgard) and electrolyte of a composition of 1 mol L-1 LiPF6
+solid content of 67%.The current collector was aluminumfor
+the cathode.The electrode coating was performed via a pilot-line
+in EC:EMC =3:7 (by vol.)+ 1% wt% VC (where EC is ethylene
+carbonate,EMC-ethyl methyl carbonate,VC-vinylene carbonate).
+coating machine(Megtec),having a reverse comma bar coater
+assembly and three drying zones with the total length of 3.5 m.
+For each calendering experiment, three half-coin cells were
+In all cases, the coating thickness was controlled by the
+made to ensure reproducibility. The cells were allowed to soak
+comma bar gap. The coating speed was fixed to 1m min-1
+at 25°Cfor12h duringarestsequencebeforestartingformation
+and the coating ratio (which is the ratio of the coating bump roll
+at C/20. The upper and lower cutoff voltage was 4.2 and 2.5 V,
+respectively. The formation was performed by five conditioning
+speed to thebacking roll speed and used to control the mass load-
+ing of the coating) was 130%. The drying temperature for cath-
+cycles,including charge and discharge at C/5.
+Thekey characteristics of the electrode were quantified after
+ode was 85°Cin thefirst zone and 110°Cin the second and 95°C
+at third zone. The drying air speed was set to 7.5 m s-1 for all
+calendering. Those include the thickness of each electrode used
+zones. These manufacturing parameters were defined based
+forcellassemblywhichwasmeasuredviaamicrometerwith
+1 um precision and the coating weight (coating mass) of each
+ontheexpert'srecommendation.
+The compaction of electrodes took place in a calendering
+disc measured by a high-precision scale with an error range
+machine (Innovative Machine Corporation),with two rolls of
+up to ±1 mg. The electrode density and porosity were calculated
+203 mm diameter. Different roll temperatures and roll gaps were
+via Equations (1)-(2),where,TDensity (g cm-3)is the theoretical
+setmanuallyfor each experiment according totheDoEs.
+Before the calendering process, the coatings were cut into
+active material in its powder form.Throughout this study, the
+sheets and then calendered at a speed of 0.8 m min-1. During
+TDensity was 4.458 (g cm-′).
+calendering,theelectrodeswereheldbetweentwostainlesssteel
+(https:
+Coating Weight (g m-2)
+shims with a total thickness of 500 um.The added thickness
+Density(gcm-3):
+(1)
+Coating Thickness (um)
+helped with handling the electrodes and keeping the calendering
+conditions the same for the two coating weights (as from obser-
+Density (g cm-3)
+vation,thinelectrodesweremoredifficulttocalender).The
+Porosity(%）=
+×100
+(2)
+TDensity (g cm-3))
+shims were heated on a hot plate to the calendering temperature
+and used immediately.The electrodes were passed through the
+com
+For electrochemical measurements,the cells were tested in a
+rolls in four different orientations to ensure uniformity.The pro-
+Binder chamber set at25°C and connected toaBiologic cell
+cess was repeated maximum thrice,asneeded upon checking the
+cycler. At this step, the impedance of cells was obtained in the
+anc
+calendered thickness being±1um from the target.
+form of area ASI (Q cm") at various SoC between 90% and 20%
+In total, 18 different experiments were conducted to cover the
+with 10% intervals as it changed withSoC according to the pre-
+rangeofdifferentvariableswhichweredeterminedthrough the
+vious research.52l ASI was quantified by Equation (3).
+onWiley Online Library forrules ofuse; OA articles are governed byt
+DoE plan. The experiments were designed for three main vari-
+ables of cathode coating weight (2levels,low and high),calender-
+ASI (Q cm²）= Impedance (Ω)x Cathode Area(cm²)
+(3)
+ing roll temperature (3 levels,low,medium,high),and target
+porosity (3 levels,porous,medium,dense).Table 1 summarizes
+The calculation of impedance was performed via the current
+the setting for each case.For simplicity,the two levels used for
+andvoltagevalues thatweremeasuredduring the application of
+coatingweight arenoted aslowcoatingweight(LCW)andhigh
+current pulses considering a method described in ref.[53]. The
+coating weight (HCW), which are LCW =122.48 gm-2 and
+associated current (I) and voltage (Ecen) profiles are given in
+high coating weight of HCW = 182.73 g m-2 respectively. For
+Figure 3 and the impedance follows Equation (4).
+Experiment number
+1234
+5
+6
+7
+891011121314151617
+18
+Roll temperature [°℃]
+858585120
+120
+120
+145
+14514585
+8585120120120145
+145
+145
+ythe applicable Creative
+Cathode coating weight [gm-2]LCWLCWLCWLCW
+LCW
+LCW
+LCW
+LCWLCWHCW
+HCWHCW
+/HCWHCWHCWHCW
+HCW
+HCW
+Target porosity [%]
+39.433.828.239.4
+33.8
+28.2
+39.4
+33.8
+28.2
+39.4
+33.8
+28.2
+39.4
+33.8
+28.2
+39.4
+33.8
+28.2
+Roll gap [um]
+475
+462
+458
+400
+395
+390
+460
+450
+446
+495
+478
+466
+420
+410
+400
+480
+473
+460
+Commons
+Energy Technol. 2022,2200893
+2200893 (4 of 16)
+ 2022 The Authors. Energy Technology published by Wiley-VCH GmbH
+License
+
+[PDF PAGE 5]
+ADVANCED
+EnergyTechnology
+SCIENCENEWS
+Generation, Co
+ersion, Storage, Distributior
+www.advancedsciencenews.com
+www.entechnol.de
+SoC=90%
+4.2
+10%
+4.0
+20%
+/onlinelibrary.wiley.com/doi/10.1002/ente.202200893 by Test, Wiley Online Library on [02/11/2022]. See the Terms and Conditions 
+3.8
+3.6
+50%
+3.4
+3.2
+3.0
+2.6
+4
+0
+155.76
+155.78
+155.80
+155.82
+() a
+6
+132 134 136138140 142 144 146 148 150 152 154 156 158
+Time (h)
+Figure 3. Current (mA) and voltage (V) profiles for ASI quantification.
+Vt1 andItirefertothevoltage and currentof thehalf cells at
+investigated. The cells went through 50 cycles at 25 °C, charging
+the end ofeach pulse and Vt2 and It2 are related to the voltage and
+at C/5 and discharging at C/2. The testing protocol included
+current measured immediately after the applied pulse.
+measuring the capacity before and after cycling at a lower C rate:
+C/10 charge and discharge. Figure 4 shows the fowchart of the
+Impedance (Q) = (Vt,(V) - Vt(V))/(I, (A) - I(A))
+(4)
+manufacturing and experimental processes. The experiments
+describedearlier led toa totalof 54 cellswith associated data
+During the ASI quantification, first, the capacity of the cells
+ready for modeling and analysis
+was determined using a battery capacity determination program
+during the final C/5 discharge and the value was used for
+impedance testing. Identical current pulses with 10 s width were
+3. Modeling and Explainability
+(https:
+applied for each SoC from 90% to 20%, in 10% steps. Starting
+with fully charged state, the first target SoC, 90%, was reached by
+The modeling framework used in this study is described in
+discharging the cell at C/2 rate for the suitable amount of time
+Figure 5. It relates the calendering settings and calendered elec-
+(12 min for the 10% SoC step). Then, the pulse sequence was
+trode characteristics to the cell'simpedance and capacity.In both
+applied (negative and positive current pulses, corresponding to
+cases,impedance at each SoC and capacity at each cycle number,
+discharge at 1.8C and charge at 1.2C rates), and again the cell
+the model is a multi-input, single-output structure with the full
+was discharged to the next target SoC. Following this sequence,
+list of inputs and outputs given in Table 2.
+the ASI determination was repeated at 50% SoC with shorter
+The models are extremely randomized trees or so called extra-
+pulse (2s) and at 20% SoC with a longer one (30 s) to ensure
+trees (ETs).54l ETs are totally randomized trees whose structures
+stability of the results.
+In order to investigate how the physical properties of the elec-
+The reason that the ET is preferred here is that it can be tuned
+trodes might infuence the electrode degradation and impact per-
+according to the randomization level and is computationally eff-
+formance,the cycling life of the cathode half cells was briefly
+cient compared with other ensemble methods such as random
+Calender settings
+CellFormation
+followingtheDoEs
+Mixing
+Coating
+Drying
+Calenderin
+Assembly
+Testing
+Electrode
+Electrochemical
+characterisation
+Characterisation
+ASI
+Capacity
+measurement
+measurement
+Figure 4. The flowchart of the half-cell manufacturing and characterization experiments.
+Energy Technol.2022，2200893
+2200893 (5 of 16)
+@ 2022 The Authors. Energy Technology published by Wiley-VCH GmbH
+
+[PDF PAGE 6]
+ADVANCED
+21944296,
+Energy Technology
+SCIENCENEWS
+Generation, Conversion, Storage, Distributi
+www.advancedsciencenews.com
+www.entechnol.de
+Coating Weight
+AreaSpecific
+1from
+Porosity
+Calendered Electrode
+Impedance
+https:/
+Density
+Features
+@90% to20%SoC
+/onlinelibrarywily.com/doi/10.1002/nte.202200893 byTest, Wiley Online Library on [02/11/2022]See the Terms andConditions 
+Thickness
+Model
+RollTemperature
+Capacity
+Roll Gap
+Calender settings
+50cycles atC/10 andC/2
+Figure 5. Calendering model details.
+Table2.Listofinputandoutputvariablenamesanddefinitionsforthe
+prediction. Furthermore,the use of all samples at each grow
+model.
+rather than bootstrap replicas contributing to minimum bias.
+The pseudocode for randomized node splitting for noncon-
+Inputs
+ASI [Ω cm²] outputs
+Capacity[mAh] outputs
+stant features (a) (which are input variables listed in Table 2)
+Coating weight [g m-2]
+ASI_9010:
+1st C/10 Cap:1st C/10 cycle
+is given in Table 3. Here S is the local sample subset, K is
+1st C/2 Cap:1st C/2cycle
+the number of features,a. is the cut point, and nmin refers to
+Roll gap [um]
+90% SoC, 10 s pulse
+the minimum number of samples for splitting a node.A com-
+Roll temperature [°℃]
+ASI_5010:
+10th C/2 Cap:10th C/2 cycle
+plete pseudocode and algorithm can be traced in ref. [54]. The
+Porosity [%]
+50% SoC, 10 s pulse
+20st C/2 Cap: 20th C/2 cycle
+Thickness [um]
+ASI_2010:
+30th C/2Cap:30th C/2cycle
+to create an ensemble modelwithM trees.The finalprediction
+Density [g/cm]
+20% SoC, 10 s pulse
+40th C/2Cap:40th C/2 cycle
+is an arithmetic average of each individual prediction.
+ASI_2002:
+50th C/2 Cap:50th C/2 cycle
+When an ET model is created following the steps givenin
+Table 3, it is necessary to validate its performance against new
+50% SoC, 02 s pulse
+Last C/2 Cap: Last C/10 cycle
+data to ensure its generalizability. As Figure 6 shows, the data
+ASI_2030:
+is first divided into K equal portions. K-1 portions are used
+20% SoC, 30 s pulse
+for training and the last remaining one is utilized for validation.
+Themodel'sperformance is then evaluatedby prediction accu-
+forest.54,55] It is a type of ensemble model, which means that it is
+racy metrics. The model performance and generalizability met-
+built via an ensemble of unpruned regression trees following the
+rics are only calculated for the validation portion of the data at
+each iteration. The whole process is then repeated for K times
+(https:
+classicaltop-down procedure.Compared with the other tree-
+with different portions of training and test data.
+based ensemble models, ET splits nodes by choosing the cut-
+points randomly and utilizes all sample points during growing
+This is to ensure that each data point is used at least once for
+validation.The accuracy metrics of all iterations are then
+each tree. The randomization of cutpoints and features as well
+averaged arithmetically for the final prediction performance
+.wiley.
+as the ensemble averaging help tolimit the variability of
+indication. Remarkably, cross validation is very suitable to deal
+com/
+with small-to-medium-size datasets,when the traditional train
+lemms
+test split faces challenges due to a small number of samples.56]
+Table 3. ET splitting pseudocode.
+In order to quantify the ability of model in capturing the rela-
+tionship between inputs and outputs of the calendering process
+Node splitting pseudo-code
+in the validation step,three metrics are considered here. The
+Split a node (S)
+metrics are given in Equation (5)-(7).
+on
+Wiley
+Input:the local learning subset S related to the node tobe split
+Output:a split [a<a] or nothing
+Online Library
+-If Stop split (S) is TRUE, then return nothing
+N
+RMSE
+(Yexpi -Ypi)2
+(5)
+-Otherwise selectK{a,., ak}features among all available features.
+-take out K splits [S1, .…, Sk}, where S;=Pick a random split (S, ai)，Vi =1, , K
+i=1
+ for rules of use; OA articles are governed 
+-Return a split s* such that Score (s*, S)=max;=1, ,K Score (s； S)
+Pick a random split (S,a)
+MAE=
+(6)
+Inputs:a subset S and a feature a
+i=1
+ds e andno
+Zi=1 (Yexpi -Ypi)²
+-Let amax and amin denote the maximal and minimal value of a in S
+R²=1-
+ (Yexpi - Mean Yex)2
+(7)
+-take out a random cut-point ac uniformly in [amin,amax];
+-Return the split [a<a].
+Stop split (S)
+Yexp and Yp refer to the measured values of outputs during
+Input:a subset S
+experiments and after prediction, respectively. Mean Yexp is the
+Output: a boolean
+mean value of all the measured targets. Here, RMSE refers to
+ the applicable 
+-If |S]<Nmin, then return TRUE
+s
+-If the output is constant in S,then return TRUE
+between all predicted and actual values.MAE is themean value
+-Otherwise,return FALSE.
+of the absolute errors in the whole range. R² is the coefficient of
+Energy Technol.2022，2200893
+2200893 (6 of 16)
+@ 2022 The Authors.Energy Technology published byWiley-VCH GmbH
+
+[PDF PAGE 7]
+ADVANCED
+21944296,
+Energy Technology
+SCIENCENEWS
+Generation, Conversion, Storage, Distributio
+www.advancedsciencenews.com
+www.entechnol.de
+0,Downloaded
+Data
+T: Training Data
+from
+V: Validation Data
+portion 1
+portion 2
+portion 3
+portionK
+https:/
+Iteration 1
+Prediction metrices 1
+/onlinelibrary.wiley.com/doi/10.1002/ente.202200893 by Test, Wiley Online Library on [02/11/2022]. See the Terms and Conditions
+teration2
+Prediction metrices 2
+teration3
+Prediction metrices 3
+Average of Metrices
+↑
+Iteration K
+Prediction metrices K
+Model Performance
+Figure 6.Crossvalidation approachforML model.
+determination which shows the proportionate amount of varia-
+exactly the case for the calendering processes where factors such
+tion in the response that is explained by the control factors
+as thickness is highly correlated mass loading and porosity.It is
+through models.157l while a good model is expected to have lower
+also much more suitable when the impact of the inputs on the
+values of the RMSE and MAE,there should a balance between
+responses does not have a uniform trend across the range.
+those two with R'.Closer values of R² to 1 shows that the more
+To save space,the details of this method are spared and they
+variability of data is captured by the model.
+can be traced in ref. [50].
+Although the ET model and in the broader sense the ML mod-
+els can strongly support the analysis of complex manufacturing
+processes of lithium-ion batteries, they are regarded as
+4.Main Results and Discussions
+"blackbox” structures difficult to be explained.The XML techni-
+ques help to clarify why a model makes a decision and this
+In what follows, the main results of this calendering study are
+explainability is as important as the accuracy of that decision.
+reported and discussed. The results are in three main categories,
+In fact, XML provides a greater level of insight into the possible
+1) the predictability of the responses given the calendering pro-
+causalitybetween the input and output variables.The explana-
+cess settings and electrode characteristics, 2) the importance of
+tionsincreasethetrustofthemanufactureronthemodels
+each factor in the predictability of cells'performance,and 3) the
+and offer transparency during the decision-making process.
+direction of theimpact of each input feature on the cells'perfor-
+In this study two explanation methods are utilized, Shapley
+mance as a response and the essence of the factor response
+values[58] and accumulated local effects (ALEs).[59) Both methods
+dependency.
+are essential in revealing the impact of the input (control) vari-
+(https:
+ables on the impedance and energy capacity of the cells due to the
+4.1. Predictability
+size ofthe data set as well as the spread of data points in the space
+of the calendering process variables. Considering the fact that
+The model's estimation of the cell's ASI compared with actual
+rary
+during each experiment more than one factor is changing, show-
+values is given in Figure 7 for various SoC and pulse durations
+wiley.
+ing the impact of each individual control factor on the outputs is
+(the labels are defined in Table 2). This figure is a representation
+com
+not achievablevia traditional analysis as they can onlyhandle the
+of the real versus predicted outputs in comparison with a perfect
+variation of only one factor at a time.On the contrary,Shapley
+prediction which is the solid black line. The perfect prediction
+values and ALEs help performing analysis efficiently via the mod-
+line is related to R² of 1. The performance of the model for pre-
+els including multiple factors changing simultaneously.
+dicting the responses is summarized in Table 4 in the form of
+Specifically,theShapley valueshelpto quantify theimpact and
+numerical accuracy indices. The metrics have been presented in
+contribution of each input variable in the prediction of the
+their mean and standard deviation (STD) of multiple runs. In
+on
+Wiley
+response. They also provide a feature importance analysis based
+fact, the results are related to 50 runs of the models by shuffling
+on the magnitude of the contribution.l60] Here the particular ver-
+y Online Library for rules of use; OA articles are governed 
+the data after each attempt toachieve more trustable results.
+sion of Shapley values,the Shapley additive explanations
+Notably, the number of runs is a compromise between the total
+(SHAP),50 is utilized. SHAP is equal to the classical Shapley val-
+run time and the stability of values.
+ues ofa conditional expectationfunction of the model but easier
+Accordingtothetable,thepredictionofASIvaluesat90%SoC
+and more efficient in terms of calculation.[50l The full formula-
+has RMSE of 11.098(Q cm^) and 82.5%of the variability in the
+tion of SHAPis spared here to save the space and suggested to be
+data has been captured successfully.For ASI at 50% SoC and a
+traced in ref. [61]. It is worth noting that while Shapley analysis
+10 s pulse, this error is 15.814 (Q cm²) and 74.8% of the data has
+seemssimilartoaconventionalcorrelationanalysis,themain
+been represented by the model.For ASI at lower SoC values,this
+difference is that the correlation analysis,such as Pearson
+representation is at the same range between 78.1% and 86.1%
+product-moment correlation analysis,[62] is only able to reveal
+which is acceptable. Based on the results of Table 4,it can be
+linear correlations,while SHAP is able to uncover nonlinear cor-
+concluded that an ML model of the ET type can help estimating
+relations as well.
+the cell impedance given the calendering setting and electrode
+by
+Similar to SHAP,ALEs help to quantify how each control vari-
+characterizations with an accuracy of average of 80.38%for all
+the applicable 
+able is related to the response variable independent of other con-
+cases.It is believed that the uncertainties imposed during the
+trol variables.Such analysisis veryinsightful speciallywhere the
+intermediate processes ofelectrode and cell manufacturing,such
+control factors are coupled or dependent to each other,whichis
+as cell assembly,have a considerable impact on the achieved
+Creative
+Commons
+Energy Technol. 2022,2200893
+2200893 (7 of 16)
+ 2022 The Authors. Energy Technology published by Wiley-VCH GmbH
+
+[PDF PAGE 8]
+ADVANCED
+21944296, 0, Downloaded from 1
+Energy Technology
+SCIENCENEWS
+Generation
+ersion, Storage, Distribut
+www.advancedsciencenews.com
+www.entechnol.de
+(a)
+(b)
+(c)
+PredictedASI_9010(Ohm cm2)
+140
+PredictedAS1_5010（Ohmcm2)
+PredictedASl_2010(Ohmcm2)
+250
+https:
+150
+/onlinelibrary.wiley.com/doi/10.1002/ente.202200893 by Test, Wiley Online Library on [02/11/2022]. See the Terms and Conditions (
+120
+200
+100
+125
+80
+100
+150
+60
+75
+40
+50
+100
+20
+25
+50
+100
+50
+100
+150
+50
+ActualASI_5010(Ohm cm2)
+100
+200
+ActualASl_9010（0hmcm2)
+ActualASl_2010（Ohmcm2)
+(d)
+(e)
+PredictedASl_5002(Ohmcm2)
+PredictedASI_2030(Ohmcm2)
+250
+150
+125
+200
+100
+150
+75
+50
+100
+25
+50
+50
+100
+150
+100
+200
+ActualASl_5002(Ohmcm2)
+ActualAS1_2030(Ohmcm2)
+Figure7. The model-based predicted ASI and the relevant actual values,(-) perfect prediction and (o) data points;a) ASI_9010,b)ASI 5010, c) ASI_2010,
+d)，ASI_5002, and e) ASI_2030.
+(https:/
+Table 4.Accuracy metrics for predicting the cells ASI via theML model.
+Response [Ω2 cm²]
+ASI_9010
+ASI_5010
+ASI_2010
+ASI_5002
+ASI_2030
+[%] 05
+%06
+50%
+20%
+50%
+20%
+.com/
+Pulse length [s]
+10 s
+10 s
+10s
+2 s
+30 s
+RMSE mean (std)
+11.098 (3.868)
+15.814 (6.786)
+19.587 (6.669)
+15.776 (4.786)
+19.630 (3.203)
+s-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative 
+MAE mean (std)
+10.559 (8.243)
+11.112 (3.344)
+12.620 (9.677)
+9.034 (2.879)
+16.472 (2.513)
+R² mean (std)
+0.825 (0.025)
+0.748 (0.178)
+0.861 (0.032)
+0.781 (0.120)
+0.804 (0.102)
+accuracy, but they have not been quantified in here due to
+This confirms that the cell's energy capacity and its fade are
+resource limitations.
+highly predictable given the calendering process variables and
+Similar to impedance prediction case, the results for predict-
+control settings.The same analysis applies to theC/10 case.
+ing the cell's capacity at various cycles are given in Figure 8.
+The predictability at the first and last C/10 cycling is higher than
+The data at almost allcases are clusteredin two as they depend
+98.9% and it is believed to be due to the slow rate of cycling and
+on the electrodes’ coating weight. Quantified predictability met-
+the ability of a model relating the input and output variables
+rics are summarized in Table 5 for 50 consecutive runs.
+successfully.
+According to this table, the predictability is highest at cases with
+fewer cycles. For example, the first C/2 capacity is predicted with
+an R² accuracy level of 99.6%, given the calendering settings and
+5.ExplanationbyXML
+electrode features. This accuracy is about 99.4%, 97.8%, and
+95.2% for the 10th, 20th, and 30th cycles. The model performance
+The level of accuracy achieved by the ML models shows that the
+slightly diminishes for higher cycles of 40 and 50 but is still very
+input-output relationships in between the data points have been
+acceptable. This performance loss compared with initial cycles is
+identified well and therefore,the model can be used for
+believed to be due to larger impact of unquantified factors
+XML-based explanations.In the next step,the importance of
+that affect the cell's performance at the higher number of cycles.
+input (control) factors on the predicted responses is obtained
+Energy Technol.2022,2200893
+2200893 (8 of 16)
+ 2022 The Authors.Energy Technology published by Wiley-VCH GmbH
+
+[PDF PAGE 9]
+ADVANCED
+21944296, 0, Downloaded from
+EnergyTechnology
+SCIENCENEWS
+Generation
+ersion, Storage, Distributior
+www.advancedsciencenews.com
+www.entechnol.de
+(a)
+(b)
+(C)
+(d)
+(mAh)
+4.75
+Predicted10thC/2Cap（mAh)
+4.75
+Predicted 30th C/2Cap(mAh)
+4.50
+4.50
+4.5
+4.25
+C/2
+4.00
+4.00
+4.00
+4.0
+3.75
+3.75
+20th
+3.75
+Predicted
+3.50
+3.50
+Predicted
+3.50
+3.5
+3.25
+3.25
+3.25
+3.00
+3.00
+3.00
+3.0
+3.0
+3.5
+4.0
+4.5
+3.0
+3.5
+4.0
+4.5
+3.0
+3.5
+4.0
+4.5
+3.0
+3.5
+4.0
+4.5
+Actual 1st C/2 Cap(mAh)
+Actual10thC/2Cap（mAh)
+Actual20thC/2Cap(mAh)
+Actual30th C/2Cap(mAh)
+(e)
+(f)
+(g)
+(h)
+4.75
+Predicted50thC/2Cap(mAh)
+4.5
+Predicted Last C/10 Cap (mAh)
+(mAh)
+Predicted 1st C/10 Cap(mAh)
+5.0
+4.50
+5.0
+4.25
+4.0
+4.5
+4.5
+4.00
+3.75
+3.5
+4.0
+Predicted40th
+4.0
+3.50
+3.0
+3.5
+3.25
+3.5
+3.00
+2.5
+3.0
+3.0
+3.5
+4.0
+4.5
+2.5
+3.0
+3.5
+4.0
+4.5
+3.5
+4.0
+4.5
+5.0
+3.0
+3.5
+4.0
+4.5
+5.0
+Actual 40th C/2 Cap(mAh)
+Actual 50th C/2 Cap (mAh)
+Actual 1st C/10 Cap (mAh)
+Actual LastC/10 Cap(mAh)
+Figure 8. The predicted and real cell capacity, (-) perfect prediction, (o) data points: a-f) cycling at C/2 and g-h) cycling at C/10.
+Table5.Accuracymetricsforpredictingthe cellscapacityfadevia theMLmodel.
+Response [mAh]
+Capacity at C/2
+Cycle number
+1
+10
+20
+30
+40
+50
+RMSE mean (std)
+0.053 (0.007)
+0.045 (0.011)
+0.074 (0.055)
+0.138 (0.048)
+0.170 (0.094)
+0.299 (0.178)
+MAE mean (std)
+0.034 (0.007)
+0.049 (0.016)
+0.050 (0.015)
+0.098 (0.050)
+0.114 (0.044)
+0.160 (0.068)
+R² mean (std)
+0.996 (0.001)
+0.994 (0.003)
+0.978 (0.020)
+0.952 (0.040)
+0.868 (0.123)
+0.747 (0.227)
+Response [mAh]
+Capacity at C/10
+.com/
+Condition
+1st C/10 cycling (Before C/2 Cycles)
+Last C/10 cycling (After 50 C/2 Cycles)
+RMSE mean (std)
+0.047 (0.014)
+0.080 (0.022)
+MAE mean (std)
+0.029 (0.009)
+0.052 (0.013)
+onditions) on Wiley Online Library for rules of use; OA articles are governed by t
+R² mean (std)
+0.997 (0.001)
+0.989 (0.004)
+viaSHAP andvisualizedinFigure8forASI.Thisfigureis the
+temperature contributes minorly to the response values
+rankingof thecontribution offeaturesin thepredictionofASI
+compared with the other features. The results show the relative
+values by models, and the x-axis is the SHAP value (Q cm²),
+importance of the features individually, and one of the opportu-
+nities they create is to decide whether a feature is worth to be
+Figure 2. Each bar belongs to one feature and the length of it
+measured during the manufacturing process and to what preci-
+shows the average impact it has on the ASI magnitude at a par-
+sion.Considering the calendering setting, it is fair to further
+ticular SoC. As the graphs show, for all ASI values at all consid-
+focus on roll gap than temperature by increasing the measure-
+eredSoCs,thedensity andporosity ofcalenderedelectrodes are
+ment precision or the number of break points forfurther studies.
+the most important and contributing features. It is worth men-
+It is also worth mentioning that the importance of the electrode
+tioning that the top contributing factors, density, porosity,roll
+characteristicsonthecellimpedanceismatchedwiththe
+gap, and thickness, are related to each other and to the thickness
+empirical expectations reported in other studies.I63] However,
+reduction occurring during calendering.While therank ofeach
+the quantifications are only achievable via the proposed method-
+featureis slightly different from one to anotherASI at a specific
+ology of this study.
+SoC, calendering settings have less importance compared with
+The ranking and
+d importance of eachfeature on the cells'
+electrode features at all cases.Roll gap is the feature with
+capacity at various cycles of C/2 andC/10 are shown in
+medium-level importance and the results show that the roll
+Figure 10. For capacity at C/2,during the first cycle, the
+Energy Technol.2022,2200893
+2200893 (9 of 16)
+@ 2022 The Authors.Energy Technology published by Wiley-VCH GmbH
+License
+
+[PDF PAGE 10]
+ADVANCED
+21944296, 0, Downloaded from https:/onlinelibrary.wiley.com/doi/10.1002/ente.202200893 by Test, Wiley Online Library on [02/11/2022]. See the Terms and Conditions 
+Energy Technology
+SCIENCENEWS
+Generation, Conversion, Storage, Distributi
+www.advancedsciencenews.com
+www.entechnol.de
+contributionofcoatingmass andthicknessisveryconsiderable
+each feature have quite different effects on the responses.As the
+compared with the other electrode characteristics and the calen-
+graphs show, for all ASI values, (Figure 1la-e), the first three
+dering settings.For C/2 capacity at cycles 10, 20,and 30,the con-
+infuential factors show a similar impact on all SoC cases.In fact,
+tribution of other features (porosity, density, calendering roll gap,
+larger porosity and thickness values have a positive impact on the
+and temperature)slightly increases compared with the very first
+ASI.For density,it is the opposite,meaning that an increase in
+C/2 cycle.At C/2 cycles of 40 and 50,the effect of all electrode
+density reduces the ASI values.The roll gap has also a positive
+factors becomes much more noticeable, but still the calendering
+impact on the ASI at all SoC conditions. According to figures, an
+features are dominated by electrode features.A similar thing is
+increase in the calendering roll gap increases the ASI and this is
+witnessed for C/10 cycling according to Figure 10g,h. When the
+consistent for all SoC breakpoints. The same applies to the coat-
+cell is fresh, the electrode characteristics are very important in
+ingweight as a feature for the model.
+determining its capacity and after its aged due to 50 cycles of
+An important consideration regarding Figure 11 is that the six
+C/2,the contribution of other factors becomes more significant.
+factors are not independent of each other. For a fixed coating
+It is also worth noting the contribution of porosity to the
+weight, a larger roll gap during calendering will give an increased
+responses,which is minor at up to 20 cycles and gradually
+coating thickness and hence a higher porosity and a lower den-
+increases after that.
+sity. It also leads to an increased ASI for all the five of the meas-
+While Figure 9 and 10 shows the bar charts of the average
+urements shown at SoC breakpoints. Typically,the increased
+SHAP values for ASI and capacity at a particular condition,
+calendering force would be expected to reduce the electronic
+Figure 11 and 12 show a set of bee swarm plots. These graphs
+resistance of the electrode, through improved particle to particle
+not only rank the importance of the features on the model
+contact, but increase the ionic resistance,due to lower porosity.
+prediction,but also show the direction of the relationship.
+Therefore,the implication is that the electronic resistance is
+They show whether anincreasein a featurewould have apositive
+more important in these measurements,which use relatively
+or a negative impact on the response variable. In these figures,
+short current pulses.
+eachdot correspondsto an individual data ofthestudy.The color
+As mentioned earlier, according to Figure 11,coating weight is
+bars represent the range of each feature.Yellow means larger
+a less infuential factor, but there is a consistent trend of higher
+values of the feature and red means lower values ofit.
+ASI with higher coating weight. The greatest effect is probably
+In each graph, the x-axis is the centered SHAP value and
+for the 30s pulses at 20% state of charge.According to the stan-
+shows the direction of the impact, positive values mean positive
+dard ASI theory,the electrode resistance is inversely proportional
+impact and negative values meaninverseimpact on the model's
+to the coating thickness,[64] but the difference is greatest when
+prediction. In all cases, the larger the gap between the positive
+comparing thin and very thin coatings. As the coating weight
+and negative values,the clearer the impact of thefeature on the
+increases,itbecomes increasinglydifficult to achieveuniform
+(https:
+response.Suchacasemeansthatthelarger andsmallervaluesof
+utilization of the active material throughout the electrode.64]
+(a)
+(b)
+Density(g/cm3)
+Density(g/cm3)
+Features
+Porosity(%)
+Porosity(%)
+Thickness (um)
+tures
+Thickness (um)
+com
+Roll Gap (um)
+Coating Weight(g/m2)
+CoatingWeight(g/m2)
+RollGap (um)
+Roll Temp (C)
+RollTemp(C)
+0
+4
+6
+8
+4
+6
+Mean((Shap Value)for ASI_5010 (Ohm cm2)
+(C)
+(d)
+) on Wiley Online Library for rules of use; OA articles are governed by
+Density(g/cm3)
+Porosity(%)
+Porosity(%)
+Features
+RollGap(um)
+Density(g/cm3)
+Thickness(um)
+Thickness (um)
+Cuating Weight (g/m2)
+Coating Weight(g/m2)
+Roll Temp (C)
+Roll Gap (um)
+Roll Temp(C)
+468101214
+Mean(IShapValuel)forASI_2010(Ohmcm2)
+2
+4
+6
+8
+10
+Mean(IShap Valuel) for ASI_5002(Ohm cm2)
+(e)
+Density(g/cm3)
+Porosity(%)
+Thickness (um)
+Coating Weight(g/m2)
+Roll Gap (um)
+Roll Temp (C)
+4
+6
+8
+1012
+ the applicable Creative
+Mean(Shap Value|)for ASI_2030(Ohm cm2)
+Figure 9. The importance of control factors of calendering process forthe prediction of cell ASl:a)ASI_9010,b) ASI_5010,c)ASI_2010, d)ASI_5002,and
+e) ASI_2030.
+Energy Technol.2022,2200893
+2200893 (10 of 16)
+@ 2022 The Authors.Energy Technology published byWiley-VCH GmbH
+
+[PDF PAGE 11]
+ADVANCED
+21944296, (
+Energy Technology
+SCIENCENEWS
+Generation, Co
+onversion, Storage, Distribution
+www.advancedsciencenews.com
+,0, Downloaded f
+www.entechnol.de
+(a)
+from
+Coating Weight(g/m2)
+Coating Weight(g/m2)
+https:/
+Features
+Thickness (um)
+Features
+Thickness (um)
+Roll Temp(C)
+Roll Gap(um)
+/onlinelibrary.wiley.
+RollGap(um)
+Roll Temp(C)
+Density(g/cm3)
+Density(g/cm3)
+Porosity(%)
+Porosity(%)
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+.com/doi/10.1002/ente.202200893 
+Mean(Shap Valuel) for 1st C/2 Cap (mAh)
+Mean(IShap Valuel)for 10th C/2Cap(mAh)
+(d)
+CoatingWeight(g/m2)
+Coating Weight(g/m2)
+Features
+Thickness (um)
+Thickness (um)
+Roll Gap (um)
+Features
+Density(g/cm3)
+Density (g/cm3)
+Porosity (%)
+Roll Temp(C)
+RollGap (um)
+Porosity(%)
+Roll Temp (C)
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+Mean(IShapValuel)for2othC/2Cap(mAh)
+Mean(Shap Valuel)for30th C/2 Cap(mAh)
+Test,
+Wiley OnlineLibrary 
+(f)
+Mean(IShapValuel)for30thC/2Cap(mAh)
+Coating Weight(g/m2)
+Thickness (um)
+Coating Weight(g/m2)
+Features
+Features
+Thickness(um)
+Porosity (%)
+Porosity (%)
+Density (g/cm3)
+Density(g/cm3)
+Roll Gap (um)
+Roll Gap (um)
+/on [02/11/2022]. See the T
+Roll Temp(C)
+Roll Temp(C)
+0.0
+0.1
+0.2
+0.4
+0.0
+0.1
+0.2
+0.3
+0.4
+Mean(Shap Value|) for 40th C/2 Cap (mAh)
+(h)
+Mean(IShap Valuel) for 50th C/2 Cap (mAh)
+oatingWeight(g/m2)
+Coating Weight(g/m2)
+Thickness (um)
+sa
+Roll Temp (C)
+Features
+Thickness(um)
+Terms 
+Featur
+Density(g/cm3)
+Roll Gap (um)
+Roll Gap (um)
+Density (g/cm3)
+and Conditions
+Porosity(%)
+Porosity (%)
+Roll Temp(C)
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+Mean(IShap Valuel)for 1st C/10 Cap(mAh)
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+Mean(ShapValuel)for Last C/10 Cap(mAh)
+Figure 10.The importance of control factors of calendering process on capacity: a-f) C/2 cycling and g-h) C/10 cycling.
+(a)
+High
+(b)
+High
+Density(g/cm3)
+Density(g/cm3)
+.wiley.
+Porosity (%)
+Feature value
+Porosity (%)
+Feature value
+s
+.com/
+Thickness (um)
+Thickness (um)
+Roll Gap (um)
+..
+Coating Weight(g/m2)
+Roll Gap (um)
+RollTemp (C)
+Roll Temp (C)
+-10
+10
+20
+ow
+-10
+10
+20
+30
+Low
+0
+0
+Impact on ASI_9010 (Ohm cm2)
+Impact on ASI_5010 (Ohm cm2)
+(C)
+(d)
+on
+High
+High
+Wiley
+Density(g/cm3)
+Porosity (%)
+Feature value
+Online Library
+Porosity (%)
+Density (g/cm3)
+Feature value
+Roll Gap (um)
+tures
+Thickness (um)
+Thickness (um)
+CoatingWeight(g/m2)
+Coating Weight(g/m2)
+Roll Gap (um)
+for rules of use; OA 
+Roll Temp (C)
+Roll Temp (C)
+-10
+10
+20
+30
+40
+.OW
+-10
+0
+10
+20
+Impact on AS1_2010(Ohm cm2)
+Impact on AS1_5002 (Ohm cm2)
+(e)
+Hlgh
+articles 
+Density(g/cm3)
+Porosity (%)
+Featurevalue
+are
+Thickness (um)
+governed
+CoatingWeight（g/m2）
+Roll Gap (um)
+Roll Temp (C)
+the applicable 
+-20-10
+20
+Low
+10
+30
+40
+Impact on ASI_2030 (Ohm cm2)
+Figure 11.The contribution ofeach control factor on the predicted ASI by ET model; a)ASI_9010,b) ASI 5010, c) ASI_2010, d)ASI_5002,and e)ASI_2030.
+Creative
+Energy Technol.2022,2200893
+2200893 (11 of 16)
+2022TheAuthors.EnergyTechnologypublishedbyWiley-VCHGmbH
+
+[PDF PAGE 12]
+ADVANCED
+21944296, 0, Downloaded from 
+Energy Technology
+SCIENCENEWS
+www.advancedsciencenews.com
+www.entechnol.de
+(a)
+High
+(b)
+High
+Coating Weight(g/m2)
+Coating Weight(g/m2)
+https:/
+Thickness (um)
+Featurevalue
+Thickness (um)
+Feature value
+Features
+Roll Temp (C)
+Features
+Roll Gap (um)
+Roll Gap (um)
+Roll Temp(C)
+Density(g/cm3)
+Density(g/cm3)
+Porosity (%)
+Porosity (%)
+Low
+-0.6-0.4-0.20.00.20.40.6
+-0.6-0.4-0.20.00.20.40.6
+Low
+Impact on 1st C/2 Cap (mAh)
+Impacton10thC/2Cap(mAh)
+(C)
+High
+(d)
+High
+Coating Weight(g/m2)
+Coating Weight(g/m2)
+Thickness (um)
+Featurevalue
+Thickness (um)
+Featurevalue
+Features
+Roll Gap (um)
+Features
+Density(g/cm3)
+Density(g/cm3)
+Porosity (%)
+Roll Temp (C)
+Roll Gap (um)
+Porosity (%)
+Roll Temp (C)
+-0.6-0.4-0.20.00.20.40.6
+Low
+-0.6-0.4-0.20.00.2
+Low
+0.4
+0.6
+Impact on 20th C/2 Cap (mAh)
+Impacton30thC/2Cap（mAh)
+(e)
+(f)
+High
+High
+Coating Weight(g/m2)
+Coating Weight(g/m2)
+Thickness (um)
+Featurevalue
+Thickness (um)
+Featurevalue
+Features
+Features
+Porosity (%)
+Porosity(%)
+Density (g/cm3)
+Density(g/cm3)
+Roll Gap (um)
+Roll Gap (um)
+Roll Temp (C)
+Roll Temp (C)
+Low
+Low
+0.4
+-0.2
+0.0
+0.2
+0.4
+-0.6-0.4-0.2
+0.0
+0.2
+0.4
+Impact on 50th C/2 Cap (mAh)
+(g)
+Impacton 40thC/2Cap(mAh)
+(h)
+High
+High
+Coating Weight (g/m2)
+Coating Weight(g/m2)
+Feature value
+Thickness (um)
+Feature value
+Thickness(um)
+Features
+sa
+Roll Temp (C)
+Density(g/cm3)
+(https:
+Roll Gap (um)
+Roll Gap (um)
+Density(g/cm3)
+Porosity (%)
+Roll Temp (C)
+Porosity (%)
+Low
+MOT
+-0.50-0.250.000.250.50
+-0.75-0.50-0.25 0.000.250.50
+0.75
+Impact on Last C/10 Cap (mAh)
+Impact on 1st C/10 Cap (mAh)
+com
+Figure 12. The contribution of each control factor on the centered capacity fade: a-f) C/2 cycling and g-h) C/10 cycling.
+temms
+d-conditions) on Wiley Online Library for rules of use; OA articles are governed by
+This leads to variations in the local current density and an
+which means that an increase in the roll temperature reduces the
+increased resistance.
+cell capacity at higher cycles, as shown in Figure 9e,f.
+The temperature of the calendering rolls was the least signifi-
+In general, based on what is given in Figure 12, the most
+cant factor for the ASl, indicating that all three temperatures
+important factor for determining the cell capacity is coating
+were within the acceptable operating range.Furthermore,forroll
+weight, which is entirely expected; more active material means
+temperature,the impact is mixed,and the direction is not clear
+a higher capacity. Heavier coatings are also by and large thicker,
+by the swarm plots and the red and yellow dots are not distin-
+so coating thickness is the second ranking factor.Again, the tem-
+guishably distributed. In order to show the effect of the roll tem-
+perature of the calendering rolls has minimal impact. For the
+perature on the predicted ASI, another analysis is conducted by
+other threefactors,the greatest influence was seen in the capaci-
+the ALEs in Figure 13 and 14.
+tiesforthe50t
+cycle at C/2.The cell capacities were lower with a
+The swarm bee plots of Figure 12 are given to show the impact
+higher roll gap and hence a higher porosity and lower density.
+direction of calendering process inputs as well as calendered elec-
+Therearenumerouspossibled
+degradationmechanisms
+sthat
+trodes on the capacity at various cycles. The impact of electrode
+can cause capacity fade during cycling, either by loss of active
+coating weight, thickness, and the calendering roll gap is quite
+lithium, or due to an increase in the cell resistance, or both.[65]
+similar at all cycles and Crates.While an increase in the first
+50 cycle degradation is a relatively short test duration,but the
+two inputs leads to an increase in the capacity value,an increase
+cycle life ofhalf cells is often limited by the lithium metal counter
+in roll gap is associated with smaller capacities.Roll temperature
+electrode.Surface layers with a higher resistance can form on
+has a negative impact on the cell's capacity at the first cycle of C/2
+cathode particles,but this would not be expected for the studied
+and C/10 (Figure 9a,g). It has the same trend for up to 40 cycles at
+NMC-622 charged up to4.2Vand discharged down to 2.5V.The
+C/2, but the direction changes to the opposite at cycles 40 and 50,
+counter electrode provides an excess of lithium, but the isolation
+Energy Technol.2022,2200893
+2200893 (12 of 16)
+ 2022 The Authors.Energy Technology published by Wiley-VCH GmbH
+License
+
+[PDF PAGE 13]
+ADVANCED
+Energy Technology
+SCIENCENEWS
+Generation, Co
+nversion, Storage, Distribution
+www.advancedsciencenews.com
+www.entechnol.de
+(a)
+(b)
+(c)
+(d)
+(e)
+-1
+-1
+85.0
+120.0
+145.0
+85.0
+120.0
+145.0
+85.0
+120.0
+145.0
+85.0
+120.0
+145.0
+85.0
+120.0
+145.0
+Roll Temp (C)
+Roll Temp (C)
+Roll Temp (C)
+Roll Temp (C)
+Roll Temp (C)
+(f)
+(g)
+(h)
+(i)
+(i)
+15
+250
+15
+。
+420440460480500
+42U440460
+5
+400
+Roll Gap um)
+48U
+400
+420440460
+Roll Gap (um)
+480
+Roll Gap (um)
+400
+420440460
+480
+500
+400
+420440460
+(k)
+(1)
+(m)
+(n)
+Rll Gop (um)
+(0)
+Rell Cap (um)
+480
+12.5
+10 3 0 3 3
+10
+15
+10
+10
+5
+0
+5.0
+30
+35
+40
+30
+JS
+40
+Porosity(%)
+Porosity (%)
+30
+35
+Porosity (%)
+40
+30
+35
+40
+35
+40
+Porosity(%)
+Porosity (%)
+Figure 13. The impact of a-e) rolltemperature (°C),f-ji) gap (um), and k-o) porosity (%) on the half-cell ASl (Ω cm²).
+(a)
+(b)
+(c)
+(d)
+(e)
+0.003
+0.01
+0.005
+0.004
+0.002
+0.002
+0.01
+0.00
+0.000
+0.001
+0.000
+0.01
+0.005
+0.000
+0.002
+0.00
+0.004
+0.001
+0.02
+0.010
+0.002
+0.01
+0.006
+85.0
+0.015
+120.0
+145.0
+85.0
+120.0
+145.0
+85.0
+120.0
+145.0
+85.0
+120.0
+145.0
+85.0
+120.0
+145.0
+(f)
+Roll Temp (C)
+(g)
+Roll Temp (C)
+(h)
+Roll Temp (C)
+(i)
+Roll Temp (C)
+(i)
+Roll Temp (C)
+0.004
+0.01
+20'0
+0.025
+0.002
+0.00
+0.00
+0.000
+0000
+0.000
+0.01
+0.02
+0.025-
+0.025
+0.002
+0.050
+0.050
+0.004
+0.02
+0.04
+美
+0.075-
+0.03
+0.06
+0.075
+0.006
+0.100
+0.04
+0.100
+0.008 
+0.08
+0.125
+400
+420440460
+480500
+400420440460480500
+400420440460480500
+0.125 
+400 420 440 460 480 500
+400
+420440460
+480500
+Roll Gap (um)
+(un) de9 od
+Roll Gap (um)
+(wn) de og
+(n)
+Rll Gap (um)
+(k)
+(I)
+(w)
+(0)
+0.001
+0.002
+0.01
+0.02
+0.000
+0.02
+0.00
+0.00
+0.00
+0.00
+0.002
+0.001
+0.01
+0.02
+0.02
+0.004
+.06
+0.02
+0.04
+0.04
+0.002
+0.06
+0.008
+0.03
+0.06
+0.003
+0.08
+30.032.535.037.5
+40.0
+30.0
+32.535.037.5
+0.04
+40.0
+0.08
+Porosity (%)
+Porosity (%)
+30.0
+32.535.037.5
+40.0
+30.0
+32.5 35.037.540.0
+30.0
+32.333.037.5
+(%) A;souod
+40.0
+Porosity (%)
+Poresity (%)
+Figure 14. The impact of a-d) roll temperature (°C), e-h) roll gap (um), and j-l) porosity (%) on the half-cell capacity (mAh).
+of activematerialparticles canreducethenumber oflithium
+For better understanding of a positive and negative impact, the
+intercalation sites. Since heavier calendering reduces the capacity
+x-axis variables have been centered to their mean value.
+fade rate,the implication is that particle isolation is caused by
+According to Figure 13a-e,an increase in the temperature
+electronic isolation,rather than ionic or mechanical.
+from 85 to 120 reduces the ASI values at all conditions; on
+Figure13 and14showALE plots to clarify the exact impact of
+the contrary,an increase from 120 to 145 increases the ASI.
+each input on the response.At each ALE plot, the x-axis refers to
+Therefore,the impact of temperature is not uniform nor mono-
+the feature under study, and the y-axis is the response variable.
+tone and there is an optimum temperature of120 detected within
+The faded bars at the ALE plots show the distribution of the fea-
+the range. It is also worth noting that the smaller scale of Y axis
+ture values. The roll temperature graph is discrete as it only
+for roll temperature plots compared with porosity and roll gap
+includes three temperatures, and the roll gap and porosity are
+plots confirms the finding by SHAP graphs of Figure 11,which
+continuous variables as they have multiple values within a range.
+has roll temperature as a less significant factor.
+Energy Technol. 2022,2200893
+2200893 (13 of 16)
+ 2022 The Authors. Energy Technology published by Wiley-VCH GmbH
+
+[PDF PAGE 14]
+ADVANCED
+21944296,
+EnergyTechnology
+SCIENCENEWS
+Generation, Conversion, Storage, Distributi
+www.advancedsciencenews.com
+www.entechnol.de
+For roll gap in Figure 13f-j, and porosity (Figure 13k-o), the
+eand, in some cases, conflicting between ASI and cell capacity
+impact is monotone; while the roll gap effect is shown in
+fade at various conditions.It is clear that the minimum ASI
+Figure 11, the impact of porosity is only detectable via ALE plots
+is related to middle-range calendering roll temperature of
+in here. Generally,an increase in roll gap has a minor impact on
+120°C at all SoCs,and while the most favorable capacity behavior
+ASI until the gap of about 440 um, and after that an increase in
+at lower cycles is witnessed at the same temperate,the capacity
+the gap size increases the ASI considerably and linearly. For
+loss is considerable at this temperature in long-term cycling (50th
+.wiley.com/doi/10.1002/ente.202200893 by Test,
+porosity, the trend is also similar for all ASI at all SoCs, and
+cycle). While it seems that the roll gap is not a conflicting factor
+theexistenceof athresholdisevident.Infact,whileanincrease
+for ASI and capacity, there are definitely different thresholds for
+in the porosity till about 32% has a minor effect on ASI,an
+desired values of each response. In fact, whereas less than 32%
+increase beyond that till the end of the range increases the
+was required for low resistance, the optimum porosity to mini-
+ASIlinearly and considerably.
+mize capacity fadewas around34%.
+Figure 14, shows the local effects of roll temperature, roll gap,
+Although Figure 9-12 help to rank thefeatures for the predict-
+and porosity on the cell's capacity at selected cycles.According to
+ability of the ASI and capacity responses, it is worth investigating
+these graphs,the C/2 capacity up to 30th cycle shows an increase
+the model sensitivity toless important features.For both ASI and
+with the temperaturerisingfrom 85 to120°C and then a slight
+capacity,the electrode features are retained, and the rest of the
+decrease after 120 till145°C.The impacts of roll temperature on
+features are left aside. This means that the calendering settings
+, Wiley Online Library on [02/1/2022]. See the Terms and Conditions (
+cells' capacity after 40th and 50th cycles are different from what is
+of temperature and gap have been eliminated from the feature
+witnessed for up 3oth cycle. The capacity drop with temperature
+pool and then the model has been retrained and validated. The R2
+is much harsher after 120-145 °C, Figure 14d, and for 50th cycle
+accuracy metric of a model with full features is compared with
+it has a completely different trend. In this case,a temperature
+the reduced-feature one inTable 6 and 7.
+rise decreases the cell capacity monotonically, as shown in
+According to the results in Table 6,although calendering fea-
+Figure 14e.
+tures are at the lower ranks for model's predictability, removing
+According to Figure 14f-j,an increase in roll gap has a minor
+themcompletelyfrom thepool offeaturesreducestheprediction
+impact on the capacity up to about 460 um and then leads to a
+accuracy. This performance loss for ASI prediction is by average
+decrease in its value till the end of the range which is about
+0.0308 (equal to 3.08%).
+500um.Considering both Figure 13 and 14,a threshold of roll
+According to Table 7 for capacity,eliminating the calendering
+gap of about 460 is necessary for low resistance and minimized
+features from the pool leads to slight performance loss,up to the
+capacity fade. The impact of porosity on capacity fade is more
+50th cycle, which was expected due to the very minor contribution
+complicated,as shown in Figure 14k-o.Porosity increase from
+of those features,as shown in Figure 10.However,the perfor-
+30% to about 37%leads to a slight increase in capacity at all
+mance loss at the 5oth cycle is more than the previous cases
+(https:/
+cycles, while after that it causes a drop in capacity value.
+and is about 4.3%.This analysis helps with decision-making
+The analysis based onSHAP and ALEs given in the abovemen-
+regarding the calenderingfeatures.Infact,the feature reduction
+tioned figures all confirms that the impact of calendering varia-
+should only be performed if the model's performance is still
+bles and electrode features on cell performance is very differentacceptable.
+wiley.
+com
+Table 6.R² forfull versus reduced features for ASlprediction.
+Response
+ASI_9010
+ASI-5010
+ASI_2010
+ASI_5002
+ASI_2030
+[%] 05
+%06
+50%
+20%
+50%
+20%
+Pulse length [s]
+10 s
+10 s
+10 s
+2 s
+30 s
+on
+ Wiley Online Library for rules of use; OA articles are governed 
+Full feature mean (std)
+0.825 (0.025)
+0.748 (0.178)
+0.861 (0.032)
+0.781 (0.120)
+0.804 (0.102)
+Reduced feature mean (std)
+0.784 (0.105)
+0.736 (0.082)
+0.832 (0.096)
+0.757 (0.171)
+0.756 (0.187)
+Table 7. R² for full versus reduced features for capacity prediction.
+Response [mAh]
+Capacity at C/2
+Cycle number
+10
+20
+30
+40
+50
+Full feature mean (std)
+0.996 (0.001)
+0.994 (0.003)
+0.978 (0.020)
+0.952 (0.040)
+0.868 (0.123)
+0.747 (0.227)
+Reduced feature mean (std)
+0.995 (0.001)
+0.993 (0.005)
+0.977 (0.026)
+0.950 (0.030)
+0.864 (0.088)
+0.704 (0.272)
+Response [mAh]
+Capacity at C/10
+1by
+Condition
+1st C/10 cycling (Before C/2 cycles)
+Last C/10 cycling (After 50 C/2 cycles)
+the applicable 
+Full feature mean (std)
+0.997 (0.001)
+0.989 (0.004)
+Reduced feature mean (std)
+0.995 (0.002)
+0.988 (0.006)
+Creative
+Commons
+Energy Technol.2022,2200893
+2200893 (14 of 16)
+@ 2022 The Authors.Energy Technology published byWiley-VCH GmbH
+
+[PDF PAGE 15]
+ADVANCED
+21944296,(
+EnergyTechnology
+SCIENCENEWS
+Generation, Conversion, Storage, Distributic
+www.advancedsciencenews.com
+0, Downloaded
+www.entechnol.de
+6.SummaryandConclusions
+items in future works, including the impact of anode calendering
+from
+control variables on the cell's performance especially its ASI and
+ML techniques have been developed as powerful tools for
+https:/
+cycle life, investigation of the impact of other material such as
+LFP on cell performance during the calendering processes,
+/onlinelibrary.wiley.com/doi/10.1002/ente.202200893 by Test, Wiley Online Library on [02/11/2022]. See the Terms and Conditions 
+lithium-ion batteries. While they offer an opportunity to model
+and theextension of modelstoother performancecharacteristics
+lithium-ion battery manufacturing processes, there is still a
+such as charge ASI, charge capacity, and energy density.
+necessitytoextend themviaXMLmethodstobetterexplainthose
+processes. This study proposes a methodology based on XML to
+study the calendering step of cell manufacturing and how it
+Acknowledgements
+affects the characteristics of cellsin terms of impedance and
+This research was undertaken as part ofthe NEXTRODE project,funded by
+energy capacity across various conditions. In fact,the XML meth-
+the Faraday Institution, UK.[Grant Number:FIRGO15].
+ods utilized in this study help to uncover quantitative,rather than
+qualitative,dependenciesbetweenthecalendering control varia-
+bles and the cell performance. It is worth noting that while in
+Conflict of Interest
+general the term impedance can refer to ohmic and ionic resis-
+tance,this study only considers the impedance based on voltage
+Theauthorsdeclarenoconflictofinterest.
+drops and therefore is focused on ohmic resistancein particular.
+The analysis shows that the calendering control variables are
+DataAvailabilityStatement
+strongly dominated by the electrode's physical characteristics.In
+fact,while the roll gap and roll temperatureboth contribute to the
+The data that support the findings of this study are available from the
+ASI and capacity prediction through the model, they are less
+corresponding author uponreasonable request.
+important than the electrode physicalcharacteristics such as
+porosity, density, and thickness. This highlights that for a deeper
+understanding of the impact of calendering control variables on
+Keywords
+the cell's performance, the electrode features should be effec-
+tively managed through asuitableDoEplan.
+calendering, electrode manufacturing, explainable machine learning,
+Considering the ASI as a performance index, the SHAP and
+impedance,lithium-ionbatteries
+ALE analysis revealed that an increase in porosity,thickness, and
+Received:August 5，2022
+calendering roll gap contributes to the cells with larger ASI val-
+Revised:September 28,2022
+ues but a local optimum and a threshold foreach variable is nec-
+Published online:
+essary. This threshold can be identified via the proposed
+(https:
+methodology.Unlike the mentioned features that have almost
+a piecewise linear impact on ASI,the roll temperature does
+[1]S.Santhanagopalan,R.White,Encyclopedia of Electrochemical Power
+not show uniform contribution and a medium value of temper-
+Sources,Elsevier Science Ltd,Amsterdam 2009,p. 110.
+rary
+ature duringcalenderingisobserved toresultin thelowestASI
+[2]T. Gunther, D.Schreiner, A.Metkar,C. Meyer,A.Kwade, G.Reinhart,
+wiley.
+in the manufactured cells.For capacity at various cycles,the
+Energy Technol.2020，8,1900026.
+com
+results are slightly different and conflicting in some cases and
+[3]J. Li, J. Fleetwood,W. Hawley, W.Kays, Cherm. Rev. 2021,122, 903.
+[4]Z. Du, D. L. Wood Ill, C. Daniel, S.Kalnaus,J. Li,J. Appl. Electrochem.
+cycles. While an increase in cathode's coating weight and thick-
+ness leads to cells with higher capacity and smaller fade at higher
+2017，47, 0405.
+anc
+[5]C.Meyer,M.Weyhe, W.Haselrieder,A.Kwade,Energy Technol. 2020,
+cycles, the impact of roll gap is the opposite and has a local opti-
+nditions)
+8, 1900175.
+mum.Furthermore,the impact of the roll temperature on the
+[6]A.Turetskyy, S. Thiede,M.Thomitzek, N.von Drachenfels,T. Pape,
+) on Wiley Online Library for rules of use; OA articles are governed 
+cell's capacity is quite different between early and late cycles,with
+C.Herrmann，Energy Technol.2020,8,1900136.
+midrange temperature being more favorable for up to 40 cycles
+[7]Y.Sheng, C.Fell, Y.Son, B. Metz,J.Jjian, B. Church, Front. Energy Res.
+and lower temperatures are more desirable for capacity fade min-
+2014, 2, 56.
+imization at 50 cycles. These findings all confirm why an optimi-
+[8]D. Schreiner,A.Klinger,G.Reinhart, Procedia CIRP 2020,93,149.
+zation of the calendering process variables for a desirable range
+[9] D. Schreiner, M. Oguntke, T. Gunther,G.Reinhart, Energy Technol.
+of ASI at various SoCs and capacities at early and late cycles are
+2019，7,1900840.
+necessary and what the role of XML is in this regard.
+[10] C. Meyer,H.Bockholt, W. Haselrieder,A.Kwade,J. Mater.Process.
+TheXML-based methodology developed inhere isbelieved to
+Technol.2017，249,172.
+not only shedlight ontheeffectof the control variables on the
+[11] B. Westphal, N. Mainusch, C. Meyer, W. Haselried, M. Indrikova,
+ASI and cell capacity fade, but also helps to gain the trust of the
+P.Titscher,H. Bockholt, W. Viol, J. Energy Storage 2017, 11, 76.
+manufacturer when using a model-based representation of
+[12]J.Gnanaraj, Y.Cohen, M.Levi, D.Aurbach,J. Electroanal. Chemm.2001,
+516, 89.
+manufacturing processes. It is showing how the ML-based find-
+[13]A.van Bommel,R.Divigalpitiya,J.Electrochem.Soc.2012,159,A1791.
+ings canbecompatiblewiththeexpectationsorempiricalobser-
+[14]A.Diener, S. Ivanov,W.Haselrieder,A.Kwade,Energy Technol. 2022,
+vations and how it can help quantifying some of those
+10,2101033.
+by
+understandings. The application of XML for battery manufactur-
+the applicable Creative
+[15] T. Marks, S.Trussler, A.Smith, D.Xiong,J. Dahn,J. Electrochem.Soc.
+ing is still at its beginning stage, and creating a comprehensive
+2010, 158, A51.
+model which is able to capture the cross-process interactions still
+[16]C. Meyer, M. Kosfeld, W. Haselrieder, A.Kwade, J. Energy Storage
+needstobeaddressed.The authors aim to address a number of
+2018, 18, 371.
+Commons
+Energy Technol.2022,2200893
+2200893 (15 of 16)
+@ 2022 The Authors. Energy Technology published by Wiley-VCH GmbH
+License
+
+[PDF PAGE 16]
+ADVANCED
+21944296,(
+EnergyTechnology
+SCIENCENEWS
+www.advancedsciencenews.com
+www.entechnol.de
+Downloaded
+[17]R.Sim,S.Lee,W.Li,A.Manthiram,ACS Appl.Mater.Interfaces 2021，
+[40] M. Faraji Niri, K. Liu, G. Apachitei, L. Roman Ramirez, D. Widanage,
+from
+13,42898.
+J.Marco,in 12th Int.Conf.on Applied Energy,Bankok,Thiland,2020.
+[18] X. Lu, S. Daemi, A. Bertei, M. Kok, K. O'Regan, L.Rasha, J. Park,
+[41] R.P. Cunha, T. Lombardo,E. N. Primo, A.A. Franco, Batteries
+https:/
+G.Hinds，E.Kendrick,D.Brett,P. Shearing,Joule 2020,4,2746.
+Supercaps 2020，3，60.
+/onlinelibrary.
+[19]C. W.Wang, Y. B.Yi, A. M.Sastry, J. Shim, J. Shim, K.A.Striebel,
+[42] M. Duquesnoy, T. Lombardo, M. Chouchane, M. Primo, A.Franco,
+J.Electrochem.Soc.2004，151,A1489.
+J.Power Sources 2020，480,229103.
+[43] E.Primo,M.Touzin,A.Franco,Batteries Supercaps 2021，4,834.
+.wiley.
+45, 85.
+[44] M.Hoque,P. Nurmi, A.Kumar, S. Varjonen, J. Song, M.Pecht,
+.com/doi/10.1002/ente.202200893 
+[21] G. Lenze, F. Roder, H. Bockholt, W. Haselrieder, A. Kwade, U. Krewer,
+S.Tarkoma,J. Power Sources 2021，513,230519.
+J.Electrochem.Soc.2017，64,A1223.
+[45] A.Besnard,T. Etiemble, O.Douillard,P. Dubrumfaut, L.Tran-Van,
+S.Gautier,J.-C.Franger, E.Badot,Adv. Mater. 2017, 7, 1602239.
+[23] L. Wen, X. Wang, X. Liu,J. Sun, J. Guo, R. Ding, X. Ren, Z. Li, G. Liang,
+[46] D.E. Stephenson， E.M.Ahrtman, J.N.Harb，D.R. Wheeler,
+D.Lv,lonics 2020,26, 2293.
+J.Electrochem.Soc.2007，154,A1146.
+[24] A. Davoodabadi, J. Li, H. Zhou, D. Wood, T. Singler, C. Jin,J. Energy
+[47] J. E. Vogel, M. M. Forouzan， E. E. Hardy, S.T. Crawford,
+Storage 2019,26,101034.
+D.R.Wheeler,B.A.Mazzeo,Electrochim.Acta 2019,297,0820.
+[25]S. Scheffler,R. Jagau, N. Muller, A.Diener,A.Kwade, Batteries 2022,
+[48] S. Ma, M. Jiang, P. Tao, C.Song, J. Wu, J. Wang, T. Deng, W. Shang,
+Test,
+8, 46.
+Prog.Nat.Sci.Mater.Int.2018，28,653.
+Wiley
+[26]E. Hosseinzadeh,J. Marco, P.Jennings,Appl. Math. Model. 2018, 61,
+[49] U.Bhatt, A.Xiang, S. Sharma, A.Weller, A. Taly,Y. Jia, J. Ghosh,
+107.
+R.Puri，J.Moura，P.Eckersley,in Proc.of the 2020 Conf. on
+Online Library
+[27] A. Ngandjong, T. Lombardo, E.Primo, M. Chouchane,A. Shodiev,
+Fairness,Accountability,and Transparency，Barcelona,Spain,January
+O.Arcelus,A.Franco,in 239th ECS Meeting Abstracts,MA2021-01,
+2020, Pp. 648-657.
+Lithium lon Batteries,Digital Meeting, IOP Publishing, May 30-
+[50] C. Molnar, Interpretable machine learning, Lulu.com, 2020.
+yon [02/11/2022]. 
+June 3 2021, p. 175.
+[51]A.K.Das,D.Saikat, Optimization Of Extraction Using Mathematical
+[28] A.Ngandjong,T. Lombardo,E.Primo, M.Chouchane,A. Shodiev,
+Models and Computation (Eds:S.Sarker,L.Nahar),Lulu.com 2018,
+O.Arcelus,A.Franco,J.Power Sources 2021，485,229320.
+pp. 75-106.
+[29] G. Wang, T. Fearn, T. Wang, K.Choy, Energy Technol. 2021，9,
+[52]Y.Chen, Y.Ma, P. Duan,H.Chen, presented at 37th Chinese Control
+See the
+2100053.
+Conf,Wuhan,China,2018.
+[30]Y.Guo, X.Yu, Y.Wang,R.Zhang,K.Huang, Energy Technol. 2022, 10,
+[53] K. Gallagher, P. Nelson,D. Dees,J. Power Sources 2011,196, 2289.
+Terms
+2200151.
+[54] Geurts, D. Ernst, L.Wehenkel, Mach. Learn.2006,63,3.
+and Conditions
+[31]Y. Liu, Y. He,H. Bian, W. Guo, X.Zhang,J. Energy Storage 2022, 52,
+[55] J. Simm,1. De April, M. Sugiyama, IEICE Trans. Inf Syst. 2014, 97,
+104664.
+1677.
+[32] T. Lombardo,M. Duquesnoy, H. El-Bouysidy,F.Aren, A.Gallo-Bueno,
+[56] D. Berrar, Encycl. Bioinformatics Comput. Biol. 2019,1, 542.
+P.B.Jorgensen，A.Bhowmik, A.Demortiere， A.Elixabete,
+[57]D.Chicco, M.Warrens,G.Jurman,PeerJ. Comput.Sci.2021,7,e623.
+(https:
+A.Francisco, M.Reynaud,J. Carrasco, A. Grimaud， C. Zhang,
+[58]S.Hart,The NewPalgrave Series in Game Theory,Palgrave Macmillan,
+T.Vegge,P.Johansson,A.A.Franco, Chem.Rev.2021，122,71.
+London 1989.
+[33] M. Niri, K.Liu, G.Apachitei, L.Ramirez,J. Cleaner Prod.2021, 324,
+[59] D.Apley,J. Zhu, J. R. Stat.Soc. B 2020, 82,1059.
+rary
+129272.
+[60]L.Merrick,A.Taly,Machine Learning and Knowledge Extraction.CD-
+wiley.
+[34] L. Roman-Ramirez, G. Apachitei, M. Faraji-Niri, M. Lain,
+MAKE 2020.Lecture NotesinComputerScience,Springer,Cham 2020.
+W.Widanage,J.Marco,J. Power Sources 2021，516, 230689.
+[61] S.Lundberg, S.Lee,Adv. Neural Inf Process. Syst. 2017, 30.
+com
+[35] M. Niri, K. Liu, G. Apachitei, L. Roman-Ramirez, M. Lain,
+[62] T. Cleophas，A.Zwinderman,Modern Bayesian Statistics in Clinical
+D.Widanage,J. Marco，Energy Al 2022,7,100129.
+Research，Springer,Cham,Switzerland 2018.
+[36] M. Duquesnoy, 1. Boyano, G. Larraitz,P. Cereijo, A. Elixabete,
+[63] C. Heubner, A. Nickol, J. Seeba, S. Reuber, N. Junker, M. Wolter,
+A.Franco，Energy Al 2021，5,100090.
+M.Schneider,A.Michaelis,J. Power Sources 2019,419, 1190.
+[37] M. Niri, C.Reynolds, L. Roman Ramirez, E. Kendrick, J. Marco, Energy
+[64]A.Boyce,X. Lu,D.Brett, P. Shearing, J.Power Sources 2022, 542,
+on
+Storage Mater.2022，51,223.
+231779.
+Wiley
+[38] K. Liu, Z. Wei,Z.Yang,K. Li,J. Cleaner Prod. 2021, 289, 125159.
+[65] J.Edge， S. O'Kane, R. Prosser, N.Kirkaldy， A.Patel， A. Hales,
+[39] K. Liu, X. Hu, H. Zhou, L. Tong, D. Widanalage, J. Marco, IEEE/ASME
+A.Ghosh, W.Ai,J. Chen,J.Yang,S. Li, Phys. Chem. Chem.Phys.
+Online I
+Trans.Mechatron.2021，26,2944.
+2021，23, 8200.
+Library
+for rules 
+use;OA a
+articles 
+are
+governed
+the applicable 
+Creative
+Energy Technol. 2022,2200893
+2200893 (16 of 16)
+2022The Authors.Energy Technology published by Wiley-VCH CmbH

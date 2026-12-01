@@ -1,0 +1,2954 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P001",
+  "bibliography": {
+    "title": "Insights into Influencing Electrode Calendering on the Battery Performance",
+    "doi": "10.1002/aenm.202300973",
+    "year": 2023,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P001-WEBPDF",
+      "paper_id": "P001",
+      "kind": "remote_pdf",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+      "page_count": 34,
+      "file": null,
+      "version": "원격 출판본 PDF; 로컬 파일 미확보"
+    },
+    {
+      "source_id": "P001-PDF",
+      "paper_id": "P001",
+      "kind": "pdf",
+      "file": "../pdfs/P001_10.1002_aenm.202300973.pdf",
+      "sha256": "5167be180ef2d245ed9ec95f21c94b3a37b71e87384b0fdd041766d1d3335228",
+      "page_count": 34,
+      "version": "사용자 제공 출판사 PDF",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P001-M001",
+      "description": "다양한 LIB 전극; 문헌 리뷰",
+      "composition_basis": null,
+      "parent_lot": null
+    },
+    {
+      "material_id": "P001-M002",
+      "description": "여러 LIB 전극에 대한 리뷰",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P001-C001",
+      "material_id": "P001-M001",
+      "stage": "기존 문헌의 습식 전극 압밀 중심",
+      "description": "원문 공통 조건; 세부 조건군 분리는 추가 검토 필요",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C002",
+      "material_id": "P001-M001",
+      "stage": "기존 문헌의 습식 전극 압밀 중심",
+      "description": "식(1); 접촉 면적 평균압과 다른 양",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C003",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "선하중은 총 롤힘을 코팅 폭으로 나눈 값으로 정의한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C004",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "롤 반경·진입/출구 두께·실제 gap이 접촉 길이를 정하며 속도와 함께 체류시간을 결정한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C005",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "롤 내부 압축과 롤 출구의 빠른 탄성 회복을 구분한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C006",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "경험적 압밀 모형은 초기 밀도와 최대 밀도 사이의 포화형 응답을 선하중·압밀저항으로 설명한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C007",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "압밀저항의 질량 로딩·롤 온도·조성 의존성을 포함하는 경험식이 소개된다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C008",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "코팅층과 집전체의 변형 차이 및 집전체 두께·강성은 주름과 전극 휨 해석에 필요하다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C009",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "CT에서는 활물질과 CBD의 분리 해상도·감쇠 차이가 구조 해석의 제약이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C010",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "CBD를 결합 브리지로 표현하는 방법과 별도 입자군으로 표현하는 DEM 방법이 공존한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C011",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "질량 로딩과 두께의 제조 편차는 셀 성능 예측에 큰 영향을 줄 수 있다고 모형 연구들을 종합한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C012",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "Si 전극에 대해 소개된 고습도 숙성 처리는 액계 전극의 특정 바인더 결합 회복 사례이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C013",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "최적 압밀은 부피용량·전자수송 개선과 이온수송·기공/입자 손상의 상충을 함께 다뤄야 한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C014",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "많은 연구가 반쪽전지에 머물러 양·음극이 상호작용하는 완전전지 검증이 더 필요하다고 지적한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P001-C015",
+      "material_id": "P001-M002",
+      "stage": "문헌 종합",
+      "description": "같은 NMC111 명칭이라도 입자 형태·진밀도·크기·바인더·도전재·로딩·코팅 면수에 따라 재최적화가 필요하다고 결론짓는다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P001-R001",
+      "paper_id": "P001",
+      "field_id": "study_type",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "공정–구조–성능 관계를 종합하는 리뷰이다.",
+      "source": {
+        "source_id": "P001-WEBPDF",
+        "pdf_page": 1,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M001",
+      "condition_id": "P001-C001",
+      "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. 리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-R001",
+        "paper_id": "P001",
+        "field_id": "study_type",
+        "claim_ko": "공정–구조–성능 관계를 종합하는 리뷰이다.",
+        "pdf_page": 1,
+        "printed_page": null,
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "source_kind": "remote_pdf",
+        "condition_description": null,
+        "material_system": "다양한 LIB 전극; 문헌 리뷰",
+        "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P001-R002",
+      "paper_id": "P001",
+      "field_id": "line_load",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "선하중은 롤 힘을 코팅 폭으로 나눈 값으로 정의한다.",
+      "source": {
+        "source_id": "P001-WEBPDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M001",
+      "condition_id": "P001-C002",
+      "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+      "value_original": "qL = FN / wC",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. 리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-R002",
+        "paper_id": "P001",
+        "field_id": "line_load",
+        "claim_ko": "선하중은 롤 힘을 코팅 폭으로 나눈 값으로 정의한다.",
+        "pdf_page": 3,
+        "printed_page": null,
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "source_kind": "remote_pdf",
+        "condition_description": "식(1); 접촉 면적 평균압과 다른 양",
+        "material_system": "다양한 LIB 전극; 문헌 리뷰",
+        "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+        "value_original": "qL = FN / wC",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction",
+        "ax_proposal": {
+          "ax_lanes": [
+            "AX-1",
+            "AX-4"
+          ],
+          "gates": [
+            "G0"
+          ],
+          "proposal_ko": "총힘·폭·선하중·접촉압을 별도 필드로 저장한다.",
+          "origin": "our_proposal_not_paper_claim"
+        }
+      }
+    },
+    {
+      "observation_id": "P001-R003",
+      "paper_id": "P001",
+      "field_id": "springback_definition",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "롤갭을 나온 직후의 빠른 탄성회복을 설명한다.",
+      "source": {
+        "source_id": "P001-WEBPDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M001",
+      "condition_id": "P001-C001",
+      "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. 리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다. 장시간 보관 후 두께회복과 동일 지표로 취급하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-R003",
+        "paper_id": "P001",
+        "field_id": "springback_definition",
+        "claim_ko": "롤갭을 나온 직후의 빠른 탄성회복을 설명한다.",
+        "pdf_page": 3,
+        "printed_page": null,
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "source_kind": "remote_pdf",
+        "condition_description": null,
+        "material_system": "다양한 LIB 전극; 문헌 리뷰",
+        "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다. 장시간 보관 후 두께회복과 동일 지표로 취급하지 않는다.",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P001-R004",
+      "paper_id": "P001",
+      "field_id": "dwell_contact_time",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "롤 반경과 입출구 두께·갭이 접촉영역을, 속도가 체류시간을 좌우한다.",
+      "source": {
+        "source_id": "P001-WEBPDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M001",
+      "condition_id": "P001-C001",
+      "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. 리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-R004",
+        "paper_id": "P001",
+        "field_id": "dwell_contact_time",
+        "claim_ko": "롤 반경과 입출구 두께·갭이 접촉영역을, 속도가 체류시간을 좌우한다.",
+        "pdf_page": 3,
+        "printed_page": null,
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "source_kind": "remote_pdf",
+        "condition_description": null,
+        "material_system": "다양한 LIB 전극; 문헌 리뷰",
+        "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P001-R005",
+      "paper_id": "P001",
+      "field_id": "optimization_definition",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "최대 압밀보다 전자·이온 수송의 균형이 중요하다고 정리한다.",
+      "source": {
+        "source_id": "P001-WEBPDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M001",
+      "condition_id": "P001-C001",
+      "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. 리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-R005",
+        "paper_id": "P001",
+        "field_id": "optimization_definition",
+        "claim_ko": "최대 압밀보다 전자·이온 수송의 균형이 중요하다고 정리한다.",
+        "pdf_page": 4,
+        "printed_page": null,
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "source_kind": "remote_pdf",
+        "condition_description": null,
+        "material_system": "다양한 LIB 전극; 문헌 리뷰",
+        "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P001-R006",
+      "paper_id": "P001",
+      "field_id": "actual_gap_method",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "실제 롤갭의 직접 측정이 장비–공정–제품 연결에 필요하다고 제안한다.",
+      "source": {
+        "source_id": "P001-WEBPDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M001",
+      "condition_id": "P001-C001",
+      "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. 리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-R006",
+        "paper_id": "P001",
+        "field_id": "actual_gap_method",
+        "claim_ko": "실제 롤갭의 직접 측정이 장비–공정–제품 연결에 필요하다고 제안한다.",
+        "pdf_page": 5,
+        "printed_page": null,
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "source_kind": "remote_pdf",
+        "condition_description": null,
+        "material_system": "다양한 LIB 전극; 문헌 리뷰",
+        "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P001-R007",
+      "paper_id": "P001",
+      "field_id": "collector_indentation",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "집전체와 코팅의 변형 차이가 주름·굴곡 발생에 관여한다고 설명한다.",
+      "source": {
+        "source_id": "P001-WEBPDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M001",
+      "condition_id": "P001-C001",
+      "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. 리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-R007",
+        "paper_id": "P001",
+        "field_id": "collector_indentation",
+        "claim_ko": "집전체와 코팅의 변형 차이가 주름·굴곡 발생에 관여한다고 설명한다.",
+        "pdf_page": 5,
+        "printed_page": null,
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "source_kind": "remote_pdf",
+        "condition_description": null,
+        "material_system": "다양한 LIB 전극; 문헌 리뷰",
+        "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P001-R008",
+      "paper_id": "P001",
+      "field_id": "proposed_change",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "두께·표면형상·결함 계측과 모델을 결합한 제어의 필요성을 논의한다.",
+      "source": {
+        "source_id": "P001-WEBPDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M001",
+      "condition_id": "P001-C001",
+      "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. 리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-R008",
+        "paper_id": "P001",
+        "field_id": "proposed_change",
+        "claim_ko": "두께·표면형상·결함 계측과 모델을 결합한 제어의 필요성을 논의한다.",
+        "pdf_page": 6,
+        "printed_page": null,
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "source_kind": "remote_pdf",
+        "condition_description": null,
+        "material_system": "다양한 LIB 전극; 문헌 리뷰",
+        "process_stage": "기존 문헌의 습식 전극 압밀 중심",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial_extraction",
+        "ax_proposal": {
+          "ax_lanes": [
+            "AX-1",
+            "AX-2",
+            "AX-4"
+          ],
+          "gates": [
+            "G0",
+            "G4"
+          ],
+          "proposal_ko": "센서 시간·위치 정합부터 검증한다.",
+          "origin": "our_proposal_not_paper_claim"
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D001",
+      "paper_id": "P001",
+      "field_id": "load_width_basis",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "선하중은 총 롤힘을 코팅 폭으로 나눈 값으로 정의한다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C003",
+      "process_stage": "문헌 종합",
+      "value_original": "qL = FN / wC",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D001",
+        "paper_id": "P001",
+        "field_id": "load_width_basis",
+        "claim_ko": "선하중은 총 롤힘을 코팅 폭으로 나눈 값으로 정의한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 3,
+        "section": null,
+        "figure_table": null,
+        "value_original": "qL = FN / wC",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "선하중은 총 롤힘을 코팅 폭으로 나눈 값으로 정의한다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "총힘과 실제 코팅 폭을 함께 저장하고 선하중의 폭 기준을 명시한다.",
+          "ax_lanes": [
+            "AX-1"
+          ],
+          "gates": [
+            "G0"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D002",
+      "paper_id": "P001",
+      "field_id": "dwell_contact_time",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "롤 반경·진입/출구 두께·실제 gap이 접촉 길이를 정하며 속도와 함께 체류시간을 결정한다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C004",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D002",
+        "paper_id": "P001",
+        "field_id": "dwell_contact_time",
+        "claim_ko": "롤 반경·진입/출구 두께·실제 gap이 접촉 길이를 정하며 속도와 함께 체류시간을 결정한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 3,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "롤 반경·진입/출구 두께·실제 gap이 접촉 길이를 정하며 속도와 함께 체류시간을 결정한다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "롤 직경과 속도를 고정 조건에도 숫자로 기록하고 설비 간 전이 변수로 사용한다.",
+          "ax_lanes": [
+            "AX-1",
+            "AX-4"
+          ],
+          "gates": [
+            "G0",
+            "G4"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D003",
+      "paper_id": "P001",
+      "field_id": "springback_definition",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "롤 내부 압축과 롤 출구의 빠른 탄성 회복을 구분한다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C005",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D003",
+        "paper_id": "P001",
+        "field_id": "springback_definition",
+        "claim_ko": "롤 내부 압축과 롤 출구의 빠른 탄성 회복을 구분한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 3,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "롤 내부 압축과 롤 출구의 빠른 탄성 회복을 구분한다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "실제 gap, 출구 두께, 정해진 시간 후 두께를 서로 다른 필드로 기록한다.",
+          "ax_lanes": [
+            "AX-1"
+          ],
+          "gates": [
+            "G0"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D004",
+      "paper_id": "P001",
+      "field_id": "model_equation",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "경험적 압밀 모형은 초기 밀도와 최대 밀도 사이의 포화형 응답을 선하중·압밀저항으로 설명한다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C006",
+      "process_stage": "문헌 종합",
+      "value_original": "rhoC=rhoC,max-(rhoC,max-rhoC,0) exp(-qL/gammaC)",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D004",
+        "paper_id": "P001",
+        "field_id": "model_equation",
+        "claim_ko": "경험적 압밀 모형은 초기 밀도와 최대 밀도 사이의 포화형 응답을 선하중·압밀저항으로 설명한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 4,
+        "section": null,
+        "figure_table": null,
+        "value_original": "rhoC=rhoC,max-(rhoC,max-rhoC,0) exp(-qL/gammaC)",
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "경험적 압밀 모형은 초기 밀도와 최대 밀도 사이의 포화형 응답을 선하중·압밀저항으로 설명한다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "현재 조성에서 피팅한 포화형 기초모델을 회차 검증하고 설정 gap 추천모델과 구별한다.",
+          "ax_lanes": [
+            "AX-4"
+          ],
+          "gates": [
+            "G4"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D005",
+      "paper_id": "P001",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "압밀저항의 질량 로딩·롤 온도·조성 의존성을 포함하는 경험식이 소개된다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C007",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D005",
+        "paper_id": "P001",
+        "field_id": "model_domain",
+        "claim_ko": "압밀저항의 질량 로딩·롤 온도·조성 의존성을 포함하는 경험식이 소개된다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 5,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "압밀저항의 질량 로딩·롤 온도·조성 의존성을 포함하는 경험식이 소개된다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "상류 로딩·바인더·온도 차이를 기록한 후 동일 조성 내부에서 우선 보정한다.",
+          "ax_lanes": [
+            "AX-1",
+            "AX-4"
+          ],
+          "gates": [
+            "G0",
+            "G4"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D006",
+      "paper_id": "P001",
+      "field_id": "roll_bending_crown",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "코팅층과 집전체의 변형 차이 및 집전체 두께·강성은 주름과 전극 휨 해석에 필요하다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C008",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D006",
+        "paper_id": "P001",
+        "field_id": "roll_bending_crown",
+        "claim_ko": "코팅층과 집전체의 변형 차이 및 집전체 두께·강성은 주름과 전극 휨 해석에 필요하다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 5,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "코팅층과 집전체의 변형 차이 및 집전체 두께·강성은 주름과 전극 휨 해석에 필요하다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "집전체 재질·두께·코팅 폭과 양면 여부를 캠페인 메타데이터에 추가한다.",
+          "ax_lanes": [
+            "AX-1"
+          ],
+          "gates": [
+            "G0"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D007",
+      "paper_id": "P001",
+      "field_id": "imaging_resolution",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "CT에서는 활물질과 CBD의 분리 해상도·감쇠 차이가 구조 해석의 제약이다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C009",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D007",
+        "paper_id": "P001",
+        "field_id": "imaging_resolution",
+        "claim_ko": "CT에서는 활물질과 CBD의 분리 해상도·감쇠 차이가 구조 해석의 제약이다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "CT에서는 활물질과 CBD의 분리 해상도·감쇠 차이가 구조 해석의 제약이다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "분할 모델뿐 아니라 영상 해상도와 CBD/SE 구분 가능성을 결과에 첨부한다.",
+          "ax_lanes": [
+            "AX-2"
+          ],
+          "gates": [
+            "G0",
+            "G2"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D008",
+      "paper_id": "P001",
+      "field_id": "model_family",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "CBD를 결합 브리지로 표현하는 방법과 별도 입자군으로 표현하는 DEM 방법이 공존한다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C010",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D008",
+        "paper_id": "P001",
+        "field_id": "model_family",
+        "claim_ko": "CBD를 결합 브리지로 표현하는 방법과 별도 입자군으로 표현하는 DEM 방법이 공존한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 9,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "CBD를 결합 브리지로 표현하는 방법과 별도 입자군으로 표현하는 DEM 방법이 공존한다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "DEM 선택 전에 실제 PTFE 섬유·SE 상의 지배 기구를 정하고 모델 가정을 기록한다.",
+          "ax_lanes": [
+            "AX-4"
+          ],
+          "gates": [
+            "G4"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D009",
+      "paper_id": "P001",
+      "field_id": "confounding",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "질량 로딩과 두께의 제조 편차는 셀 성능 예측에 큰 영향을 줄 수 있다고 모형 연구들을 종합한다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C011",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D009",
+        "paper_id": "P001",
+        "field_id": "confounding",
+        "claim_ko": "질량 로딩과 두께의 제조 편차는 셀 성능 예측에 큰 영향을 줄 수 있다고 모형 연구들을 종합한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 10,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "질량 로딩과 두께의 제조 편차는 셀 성능 예측에 큰 영향을 줄 수 있다고 모형 연구들을 종합한다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "롤프레스 전 로딩·두께를 공변량으로 보존해 gap의 효과와 분리한다.",
+          "ax_lanes": [
+            "AX-1",
+            "AX-3"
+          ],
+          "gates": [
+            "G0",
+            "G4"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D010",
+      "paper_id": "P001",
+      "field_id": "dry_wet_transfer",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "Si 전극에 대해 소개된 고습도 숙성 처리는 액계 전극의 특정 바인더 결합 회복 사례이다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 14,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C012",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 황화물 SE에 고습도 숙성을 적용하라는 근거가 아니다. 해당 사례의 수치와 절차는 SE 함유 건식 음극의 SOP로 전이하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D010",
+        "paper_id": "P001",
+        "field_id": "dry_wet_transfer",
+        "claim_ko": "Si 전극에 대해 소개된 고습도 숙성 처리는 액계 전극의 특정 바인더 결합 회복 사례이다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 14,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "Si 전극에 대해 소개된 고습도 숙성 처리는 액계 전극의 특정 바인더 결합 회복 사례이다.",
+        "process_stage": "문헌 종합",
+        "limitations": "황화물 SE에 고습도 숙성을 적용하라는 근거가 아니다. 해당 사례의 수치와 절차는 SE 함유 건식 음극의 SOP로 전이하지 않는다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "문헌 RAG에 소재·수분 민감성·공정 경로별 적용 금지 조건을 함께 검색하도록 한다.",
+          "ax_lanes": [
+            "AX-5"
+          ],
+          "gates": [
+            "G0",
+            "G1"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D011",
+      "paper_id": "P001",
+      "field_id": "author_limitations",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "최적 압밀은 부피용량·전자수송 개선과 이온수송·기공/입자 손상의 상충을 함께 다뤄야 한다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 29,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C013",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D011",
+        "paper_id": "P001",
+        "field_id": "author_limitations",
+        "claim_ko": "최적 압밀은 부피용량·전자수송 개선과 이온수송·기공/입자 손상의 상충을 함께 다뤄야 한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 29,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "최적 압밀은 부피용량·전자수송 개선과 이온수송·기공/입자 손상의 상충을 함께 다뤄야 한다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "밀도 단일 최적화 대신 결함 제약과 셀 성능을 함께 둔다.",
+          "ax_lanes": [
+            "AX-1",
+            "AX-3"
+          ],
+          "gates": [
+            "G1",
+            "G4"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D012",
+      "paper_id": "P001",
+      "field_id": "cell_architecture",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "많은 연구가 반쪽전지에 머물러 양·음극이 상호작용하는 완전전지 검증이 더 필요하다고 지적한다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 30,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C014",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D012",
+        "paper_id": "P001",
+        "field_id": "cell_architecture",
+        "claim_ko": "많은 연구가 반쪽전지에 머물러 양·음극이 상호작용하는 완전전지 검증이 더 필요하다고 지적한다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 30,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "많은 연구가 반쪽전지에 머물러 양·음극이 상호작용하는 완전전지 검증이 더 필요하다고 지적한다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "문헌의 half/full cell을 구분하고 자체 완전전지 응답으로 G4/G7을 판단한다.",
+          "ax_lanes": [
+            "AX-3",
+            "AX-5"
+          ],
+          "gates": [
+            "G4",
+            "G7"
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "P001-D013",
+      "paper_id": "P001",
+      "field_id": "scale_transfer",
+      "status": "reported",
+      "evidence_kind": "review_citation",
+      "claim_ko": "같은 NMC111 명칭이라도 입자 형태·진밀도·크기·바인더·도전재·로딩·코팅 면수에 따라 재최적화가 필요하다고 결론짓는다.",
+      "source": {
+        "source_id": "P001-PDF",
+        "pdf_page": 30,
+        "printed_page": null,
+        "section": null,
+        "figure_table": null,
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P001-M002",
+      "condition_id": "P001-C015",
+      "process_stage": "문헌 종합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P001-D013",
+        "paper_id": "P001",
+        "field_id": "scale_transfer",
+        "claim_ko": "같은 NMC111 명칭이라도 입자 형태·진밀도·크기·바인더·도전재·로딩·코팅 면수에 따라 재최적화가 필요하다고 결론짓는다.",
+        "source_kind": "local_pdf",
+        "source_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+        "pdf_page": 30,
+        "section": null,
+        "figure_table": null,
+        "value_original": null,
+        "value_kind": "reported_text",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "unit_original": null,
+        "material_system": "여러 LIB 전극에 대한 리뷰",
+        "condition_description": "같은 NMC111 명칭이라도 입자 형태·진밀도·크기·바인더·도전재·로딩·코팅 면수에 따라 재최적화가 필요하다고 결론짓는다.",
+        "process_stage": "문헌 종합",
+        "limitations": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+        "visual_check": "text_only",
+        "evidence_type": "review_citation",
+        "ax_proposal": {
+          "proposal_ko": "소재명만으로 최적 gap을 재사용하지 않고 조성·로트·설비가 바뀌면 캠페인 버전을 검토한다.",
+          "ax_lanes": [
+            "AX-1",
+            "AX-5"
+          ],
+          "gates": [
+            "G1",
+            "G5"
+          ]
+        }
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P001-AR002",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-R002"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4"
+      ],
+      "gates": [
+        "G0"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "총힘·폭·선하중·접촉압을 별도 필드로 저장한다.",
+      "transfer_limit": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AR008",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-R008"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4"
+      ],
+      "gates": [
+        "G0",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "센서 시간·위치 정합부터 검증한다.",
+      "transfer_limit": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD001",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D001"
+      ],
+      "ax_lanes": [
+        "AX-1"
+      ],
+      "gates": [
+        "G0"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "총힘과 실제 코팅 폭을 함께 저장하고 선하중의 폭 기준을 명시한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD002",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D002"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4"
+      ],
+      "gates": [
+        "G0",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "롤 직경과 속도를 고정 조건에도 숫자로 기록하고 설비 간 전이 변수로 사용한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD003",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D003"
+      ],
+      "ax_lanes": [
+        "AX-1"
+      ],
+      "gates": [
+        "G0"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "실제 gap, 출구 두께, 정해진 시간 후 두께를 서로 다른 필드로 기록한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD004",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D004"
+      ],
+      "ax_lanes": [
+        "AX-4"
+      ],
+      "gates": [
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "현재 조성에서 피팅한 포화형 기초모델을 회차 검증하고 설정 gap 추천모델과 구별한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD005",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D005"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4"
+      ],
+      "gates": [
+        "G0",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "상류 로딩·바인더·온도 차이를 기록한 후 동일 조성 내부에서 우선 보정한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD006",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D006"
+      ],
+      "ax_lanes": [
+        "AX-1"
+      ],
+      "gates": [
+        "G0"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "집전체 재질·두께·코팅 폭과 양면 여부를 캠페인 메타데이터에 추가한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD007",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D007"
+      ],
+      "ax_lanes": [
+        "AX-2"
+      ],
+      "gates": [
+        "G0",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "분할 모델뿐 아니라 영상 해상도와 CBD/SE 구분 가능성을 결과에 첨부한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD008",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D008"
+      ],
+      "ax_lanes": [
+        "AX-4"
+      ],
+      "gates": [
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "DEM 선택 전에 실제 PTFE 섬유·SE 상의 지배 기구를 정하고 모델 가정을 기록한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD009",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D009"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3"
+      ],
+      "gates": [
+        "G0",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "롤프레스 전 로딩·두께를 공변량으로 보존해 gap의 효과와 분리한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD010",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D010"
+      ],
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "문헌 RAG에 소재·수분 민감성·공정 경로별 적용 금지 조건을 함께 검색하도록 한다.",
+      "transfer_limit": "황화물 SE에 고습도 숙성을 적용하라는 근거가 아니다. 해당 사례의 수치와 절차는 SE 함유 건식 음극의 SOP로 전이하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD011",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D011"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3"
+      ],
+      "gates": [
+        "G1",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "밀도 단일 최적화 대신 결함 제약과 셀 성능을 함께 둔다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD012",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D012"
+      ],
+      "ax_lanes": [
+        "AX-3",
+        "AX-5"
+      ],
+      "gates": [
+        "G4",
+        "G7"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "문헌의 half/full cell을 구분하고 자체 완전전지 응답으로 G4/G7을 판단한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AD013",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D013"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G5"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "소재명만으로 최적 gap을 재사용하지 않고 조성·로트·설비가 바뀌면 캠페인 버전을 검토한다.",
+      "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P001-AS001",
+      "paper_id": "P001",
+      "evidence_ids": [
+        "P001-D001",
+        "P001-D002",
+        "P001-D003",
+        "P001-D004",
+        "P001-D005",
+        "P001-D006",
+        "P001-D007",
+        "P001-D008",
+        "P001-D009",
+        "P001-D010",
+        "P001-D011",
+        "P001-D012",
+        "P001-D013"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "162항목 변수 사전의 분류·단위·전이 규칙 근거로 사용하고 자체 조성별 보정에 연결한다.",
+      "transfer_limit": "리뷰 재인용은 1차 논문의 중복 관측치로 학습에 넣지 않는다. 액계 최적 공극률이나 Si 고습도 숙성을 황화물 건식 공정으로 옮기지 않는다.",
+      "local_validation": "현재 소재의 설정gap–하중–회복두께를 독립 제조 회차에서 확인한다.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "model_equation",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "confounding",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "추가 추출 초안의 조건 매칭·수치·원단위와 표/그림/SI를 재검토한다.",
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "scope": "부분 추출 초안; 본문·표·그림·SI 전수 및 162항목 전체 검토 미완료",
+      "observations_added": 8,
+      "pages_with_observations": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "PDF1–14,29–30쪽 핵심 공정·모델·흑연/Si·결론 검토. 15–28쪽 소재별 사례의 전수 수치 추출은 미완료.",
+      "observations_added": 13,
+      "pages_with_observations": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        14,
+        29,
+        30
+      ]
+    }
+  ]
+}

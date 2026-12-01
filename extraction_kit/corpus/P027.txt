@@ -1,0 +1,912 @@
+[PDF PAGE 1]
+Elimination of electrode corrugations via a two-step calendering process
+Zejun Fu a,b , Rui Zhang c,** , Zhutian Xu a,b,*
+, Linfa Peng a,b
+a State Key Laboratory of Mechanical System and Vibration, Shanghai Jiao Tong University, Shanghai 200240, People’s Republic of China b Shanghai Key Laboratory of Digital Manufacture for Thin-Walled Structures, Shanghai Jiao Tong University, Shanghai 200240, People’s Republic of China c Department of Mechanical Engineering, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong is a Special Administrative Region of China, China
+ARTICLE INFO
+Keywords:
+Lithium-ion battery electrodes
+Corrugations
+Mechanical properties
+DPC model
+Finite element simulation
+Two-step calendering process
+ABSTRACT
+Calendering is a crucial process in the manufacturing of lithium-ion batteries electrodes. Corrugations occur 
+frequently in the electrode during calendering, leading to challenges in large-scale and low-cost production of 
+lithium-ion batteries in industry. An in-depth understanding of the formation mechanism of electrode corruga￾tions during calendering process is essential to improve the process and eliminate the corrugations. To do so, 
+compression and tension experiments were first performed to obtain the mechanical properties of the porous 
+active material for electrodes. The Drucker-Prager Cap (DPC) model was calibrated based on experimental re￾sults, and employed to capture the plastic deformation of the active material in the calendering process. The 
+current collector foil was revealed to be responsible for the formation of corrugations, which hindered the 
+elongation of the calendered active material. Based on the elongation difference obtained, a novel two-step 
+process introducing a pre-elongation step was proposed. In the pre-elongation step, the rolling pressure was 
+determined by simulation to elongate the foil by 0.75 %, enabling the elongation of the foil to match that of the 
+active material in the next step. By using this new process, the corrugations of the calendered electrodes were 
+significantly suppressed without requiring large web tensions. The intensity of the corrugations was reduced by 
+>60 %, which is of great significance to reduce the calendered electrode defects, scrap rates, and manufacturing 
+costs of lithium-ion batteries.
+1. Introduction
+Lithium-ion batteries are currently the dominant energy storage 
+technology in a range of applications, including portable electronic 
+devices, electric vehicles, and grid storage [1–3]. Much efforts have been 
+made in battery manufacturing technologies in order to realize 
+high-performance and low-cost lithium-ion batteries [4–7]. The fabri￾cation of the electrodes involves the steps of slurry mixing, coating, 
+drying, calendering and slitting [8–10]. Calendering is one of the most 
+important processes in which the porous electrodes are compacted by 
+rolls to a required density [11–13]. The calendering process enhances 
+the volumetric energy density [14–16], electrical conductivity [17], 
+long-term cycling stability [18–20], and electrochemical performance of 
+lithium-ion batteries [21–23].
+However, geometrical defects of electrodes such as corrugations 
+occur frequently in the calendering process [24–26]. Those defects have 
+a detrimental effect on subsequent stacking, packaging and electrolyte 
+filling processes [27,28]. To cope with that, large web tensions are 
+applied to maintain the flatness of calendered electrodes in industry, but 
+it causes severe wrinkles and frequent electrode tearing [29,30]. The 
+method of reducing corrugations is experience-dependent and highly 
+labor-intensive, requiring long testing time and resulting in high scrap 
+rates. Guenther et al. summarized geometrical, structural and mechan￾ical defects induced by the calendering process. They evaluated the 
+detrimental impact of these defects and found that the corrugation is the 
+most deleterious defect, affecting electrolyte filling, gripping and 
+handling processes [31]. Mayer et al. investigated the mechanical 
+behavior of electrodes after calendering by an optical 3D measurement 
+machine, and they revealed that the formation of corrugations is 
+affected by compaction rate, coated active material and uncoated cur￾rent collector foil [32,33]. Although some efforts have been made to 
+reduce corrugations, the problem is not yet addressed due to the 
+complexity of the calendering process [34,35]. In the calendering pro￾cess, two areas of the electrode, i.e. the coated area of the active material 
+* Corresponding author at: State Key Laboratory of Mechanical System and Vibration, Shanghai Jiao Tong University, Shanghai 200240, People’s Republic of 
+China.
+** Corresponding author.
+E-mail addresses: ac-rui.zhang@polyu.edu.hk (R. Zhang), zhutianxu@sjtu.edu.cn (Z. Xu). 
+Contents lists available at ScienceDirect
+International Journal of Mechanical Sciences
+journal homepage: www.elsevier.com/locate/ijmecsci
+https://doi.org/10.1016/j.ijmecsci.2025.110525
+Received 13 March 2025; Received in revised form 13 June 2025; Accepted 22 June 2025 
+International Journal of Mechanical Sciences 301 (2025) 110525
+Available online 23 June 2025
+0020-7403/© 2025 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+
+[PDF PAGE 2]
+and the uncoated area of the current collector foil, have significant 
+differences in thickness, material properties, force and deformation 
+distribution, etc. The resulting differences in residual stress distribution 
+can easily lead to electrode buckling [36–38].
+Numerical simulation methods are able to provide further insights 
+into the deformation of electrodes during calendering [39,40]. Some 
+researchers have investigated the micro deformation mechanism of the 
+electrode calendering process using discrete element method (DEM) 
+[41–43]. However, the scale of DEM simulation models is only a few 
+hundred micrometers, which makes it difficult to apply DEM to the 
+study of electrode corrugations with a scale of centimeters [44–46]. 
+Continuum mechanics models for the active material have been widely 
+used in a number of publications [47,48]. The mechanical behavior of 
+the electrode is a combination of porous active material and metal foil, 
+in which the constitutive properties of the porous active material are 
+dominant [49,50]. Mechanical properties of the active material were 
+obtained by a variety of experimental methods, including uniaxial 
+compression [51,52], uniaxial tension [53,54], three-point bending 
+[55], U-shape bending [56], indentation [57,58], and zero-group ve￾locity resonances [59], etc. Some researches adopted crushable foam 
+models to describe the mechanical properties of the active material 
+[60–62]. However, such models cannot distinguish between the two 
+fundamental deformation modes of powder materials: sliding and 
+consolidation [63–65]. Zhu et al. carried out compression tests in a 
+specially designed aluminum mold to determine the mechanical prop￾erties of anode and cathode active material coatings. The sequence of 
+deformation and failure of various components of lithium-ion batteries 
+under mechanical loadings were simulated by employing the 
+Drucker-Prager Cap (DPC) plasticity model [66–68]. The DPC model is 
+able to simulate both consolidation and dilatation deformation behavior 
+of powder materials [69–71], and is widely used in numerical simula￾tions such as die compaction [72–74], powder rolling [75], and cell 
+deformation [76,77]. Therefore, the DPC model is adopted to simulate 
+the calendering process in this study.
+According to the above reviews, corrugations of the electrode are 
+critical problem in the calendering process, which affects subsequent 
+processes detrimentally and increases costs of lithium-ion battery 
+manufacturing. Nevertheless, an understanding of the formation of 
+corrugations and effective solutions are still lacking.
+This study aims to elucidate the form mechanism of corrugations and 
+provide a solution for improving the current calendering process. Firstly, 
+compression and tension experiments were carried out to obtain me￾chanical properties of the porous active material. The deformation of the 
+electrodes in the calendering process was simulated by employing the 
+calibrated DPC model. Then, the formation mechanism of corrugations 
+was revealed to be caused by a mismatch in elongation between the 
+active material and the foil. Finally, a new two-step calendering process 
+was proposed to balance the elongation of the two areas. By using the 
+Fig. 1. Schematic of the calendering process and test specimen preparation. (a) Typical battery components and electrode structure; (b) Porous active material of the 
+electrode compressed by rolls to a certain thickness; (c) Preparation procedures for active material specimens, including slurry mixing, filling, drying, demolding 
+and cutting.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+2
+
+[PDF PAGE 3]
+new process, corrugations of the calendered electrodes were signifi￾cantly improved without the requirement of large web tensions. The 
+method presented in this study is expected to shed light on the optimi￾zation of the calendering process and the reduction of the manufacturing 
+cost of lithium-ion batteries.
+2. Materials and methods
+In the electrode calendering process illustrated in Fig. 1(a, b), the 
+porous active material coated on the current collector foil was com￾pacted by rolls. The active material underwent a large plastic defor￾mation in the thickness direction. It is fundamental to obtain the 
+mechanical properties of the active material for calibrating the param￾eters of the DPC model and simulating the calendering process.
+2.1. Testing of mechanical properties of the active material
+In order to perform mechanical tests, active material specimens that 
+were not adhered to the current collector foil were prepared. The 
+preparation procedures of specimens are shown in Fig. 1(c), which 
+referred to the published literatures [78,79]. In the slurry mixing pro￾cess, the binder (PVDF hsv 900) was first dissolved in 1-Methyl-2-pyrro￾lidone (NMP) solvent. Then, Li2Ni0.5Co0.2Mn0.3 (NCM523) powder and 
+carbon black (Super P Li) were mixed with the PVDF solution with a 
+weight ratio of 95.5: 2.5: 2. The slurry was mixed by a stirring machine 
+for 10 h. After that, the slurry was filled into a PTFE mold and sent to an 
+oven to be heated for at least 10 h at a temperature of 110 ◦C. After the 
+granular specimens were completely dry, the specimens were demolded 
+and cut into smaller cylindrical specimens with a diameter of 11.6 mm 
+and a thickness of approximately 0.8 mm. It should be noted that the test 
+specimens were thicker than normal electrodes (typically ~0.2 mm), 
+which was limited by the fragile nature of the thinner specimens. Given 
+that the composition and preparation process of the specimens were 
+identical to the normal electrodes, the specimen used for testing could be 
+considered to represent the electrode of coin or pouch cells.
+Uniaxial tension, uniaxial compression and confined compression 
+experiments were conducted at room temperature to calibrate the pa￾rameters of the DPC model. The stress paths of experiments in the p-q 
+plane are presented in Fig. 2(a). The experiments were carried out by a 
+universal testing machine (Z100SH, ZwickRoell) with a maximum load 
+of 100 kN, and a 2-camera 3D digital image correlation (DIC) system, as 
+illustrated in Fig. 2(b). In the uniaxial compression experiments shown 
+in Fig. 2(c), the outer surfaces of the upper and lower punches were 
+sprayed with black speckles, which could be used to measure the exact 
+compression displacement by DIC method. A pre-load of 10 N was 
+applied to eliminate the gap between the specimen surfaces and the 
+punches. All surfaces in contact with the specimens were lubricated with 
+grease to minimize the effects of friction. The loading and unloading 
+rates were set to 0.2 mm/min until a maximum compaction of 50 % was 
+reached. The DIC system recorded the entire experiment at a rate of 1 
+image per second.
+Considering that the specimens were porous and fragile in the uni￾axial tension experiments, the rectangular specimens were first obtained 
+by punching from a larger specimen of the active material. The 
+Fig. 2. Experiments on calibration of parameters of Drucker-Prager Cap (DPC) model. (a) Yield surfaces of the DPC model in p-q plane; (b) Experimental setups for 
+mechanical testing and DIC measurement; Experiments of (c) uniaxial compression, (d) uniaxial tension, and (e) confined compression; (f) Schematic of the confined 
+compression experiment.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+3
+
+[PDF PAGE 4]
+specimens had a width of 6.1 mm and a thickness of 1.15 mm, and their 
+rough edges were trimmed with a razor blade. In the experiment, the 
+specimens were reinforced with paper tape at both ends and clipped 
+with clamps, as shown in Fig. 2(d). The loading rate was set to 0.1 mm/ 
+min until the specimen was broken.
+As shown in Fig. 2(e, f), specimens and experimental set-up in the 
+confined compression experiments were the same as those in the uni￾axial compression experiments, except that the specimens were placed 
+in an aluminum sleeve. The inner diameter of the aluminum sleeve was 
+11.6 mm, the same as the diameter of the upper punch, with a wall 
+thickness of 1 mm and a height of 2 mm. Two layers of specimens were 
+stacked inside the aluminum sleeve, and a 10 N preload was applied to 
+eliminate the air gap between the surfaces. The outer surface of the 
+aluminum sleeve was also speckled to obtain the circumferential strain 
+field by the DIC method.
+The images captured by the DIC system were used to calculate the 
+exact displacement of the punches and the strain distribution of the 
+aluminum sleeve, as illustrated in Fig. 3(a). From the load-displacement 
+curves of the uniaxial compression experiments in Fig. 3(b), it is clear 
+that the experimental results were affected by the deformation of the 
+frame. By comparing the displacement values measured by the sensors 
+with those obtained by the DIC method, the deformation displacement 
+of the frame could reach 0.16 mm at the maximum load applied. As 
+shown in the inset in Fig. 3(b), the yield load of the specimen was 
+Fig. 3. Results of mechanical experiments. (a) Measurement of axial displacement and circumferential strain by the DIC system; Load-displacement curves for (b) 
+uniaxial compression, (c) uniaxial tension, and (d) confined compression; (e) Circumferential strain curve in the confined compression experiment; (f) Curves for 
+load-unload uniaxial compression and elastic modulus evolution.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+4
+
+[PDF PAGE 5]
+located at 105 N, where the first-order derivative of the load curve un￾derwent an abrupt change. The brittle fracture of the uniaxial tension 
+specimens occurred at a load of 2.5 N, as shown in Fig. 3(c), at which 
+point the uniaxial tension yield strength was 0.36 MPa. As for the 
+confined compression experiments in Fig. 3(d), the DIC method was also 
+employed to eliminate the frame deformation and to obtain accurate 
+axial displacements of the upper and lower punches. The axial stress of 
+the specimens could be determined by the machine, while the radial and 
+circumferential stress could not be measured directly. To cope with that, 
+the circumferential strain of the aluminum sleeve was recorded by the 
+DIC system, the radial and circumferential stress could be derived from 
+the linear elasticity theory of a thin-wall sleeve. As shown in Fig. 3(e), 
+the circumferential strain was nearly zero until the axial displacement 
+was up to 0.13 mm, this is attributed to the air gap between the specimen 
+surface and the inner surface of the sleeve. Thus, only the contact area 
+was used to determine the hardening curve of the active material 
+specimen. According to the preliminary finite element simulations of the 
+electrode calendering process, the elastic modulus K of the active ma￾terial had an important influence on the elongation of calendered elec￾trodes and the formation of corrugations. The cyclic load-unload 
+uniaxial compression experiments were also carried out utilizing the 
+same experimental setup to determine the relationship between the 
+elastic modulus K and the compaction density of the active material. The 
+specimen was successively compressed by 10 %, 20 %, 30 %, 40 %, 50 % 
+and then unloaded. The slope of the tangent line to the unloading stress￾strain curve was taken as the value of the elastic modulus. The elastic 
+modulus increased rapidly with increasing compaction density, and the 
+relationship is shown in Fig. 3(f).
+2.2. Constitutive model and parameter determination
+The modified Drucker-Prager Cap plasticity model was employed to 
+describe the compaction behavior of the active material during calen￾dering process. The yield surface of the model in the p-q plane is shown 
+in Fig. 2(a), including two main segments: a shear failure surface and a 
+“cap” hardening surface [72].
+p is the hydrostatic pressure stress: 
+p = − 1
+3
+σii, (1) 
+and q is the Mises equivalent stress: 
+q =
+̅̅̅̅̅̅̅̅̅̅
+3
+2
+sijsij √
+. (2) 
+The yield function of the shear failure surface can be written as: 
+Fs = q − ptanβ − d = 0, (3) 
+Fig. 4. Verification of the calibrated DPC model. (a) Stress state evolution curve of the active material in confined compression experiments in the p-q plane; (b) 
+Hardening behavior of the cap yield surface of the active material described by pa as a function of volumetric strain εv; Experimental and simulated load-displacement 
+curves for confined compression with sleeve thicknesses of (c) 1.0 mm, and (d) 0.4 mm.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+5
+
+[PDF PAGE 6]
+where β is the material friction angle, and d is the cohesion.
+The function of the “cap” hardening surface can be written as: 
+Fc =
+̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+(p − pa)
+2 + (Rq)
+2
+√
+− R(d + patanβ) = 0, (4) 
+where R is the eccentricity of the elliptical cap surface, pa is the 
+parameter which controls the evolve of the hardening behaviors of the 
+porous active material. The parameters d, β and R are considered as 
+constants, according to existing researches [66]. The parameter pa is 
+increasing with increasing volumetric strain εv as the porous active 
+material is compacted. In shear failure surface, a non-associated po￾tential function is used: 
+Gs =
+̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+[(p − pa)tanβ]
+2 + q2
+√
+. (5) 
+In cap surface, an associated plastic flow rule is expressed as: 
+Gc =
+̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+(p − pa)
+2 + (Rq)
+2
+√
+. (6) 
+The plastic flow direction is determined by: 
+dεp
+c,s = dλc,s
+dGc,s
+dσ , (7) 
+where dλ is a positive scalar denoting the magnitude of the plastic 
+deformation.
+The shear yield surface is determined by two parameters: the cohe￾sion d and friction angle β. In the uniaxial compression and tension 
+experiments, there is a linear relationship between the equivalent stress 
+and the hydrostatic stress, q = 3p. According to the results in Section 2.1, 
+the uniaxial compression yield stress σc and uniaxial tension yield stress 
+σt were 1.0 MPa and 0.36 MPa, respectively. The two parameters could 
+be calculated by the following equations: 
+β = tan− 1
+(3(σc − σt)
+σc + σt
+)
+, (8) 
+d = 2σcσt
+σc + σt
+. (9) 
+The hardening behavior of the coating material is controlled by pa, a 
+parameter related to three-directional stress during consolidation of the 
+material. The axial stress, σz = F/A, was measured by the test machine, 
+and the radial and circumferential stress could be calculated by the 
+following equation: 
+σr = σθ = − E
+2
+b2 − a2
+a2 εθ, (10) 
+where E is the Young’s modulus of the aluminum sleeve, εθ is the 
+circumferential strain measured on the surface of the sleeve, a and b are 
+the inner and outer radius of the sleeve, respectively [80].
+From the above, hydrostatic stress p and equivalent stress q during 
+the compaction process could be derived as shown in Fig. 4(a). The 
+radial deformation of the active material was negligible comparing to 
+the large deformation in the thickness direction. By using Eqs. (6) and 
+(7), the eccentricity R and evolution parameter pa of the cap surface 
+could be obtained as: [74] 
+R =
+̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+2(p − pa)
+3q
+√
+, (11) 
+pa = − 3q − 4dtanβ + ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ 9q2 + 24dqtanβ + 8tan2β(2q2 + 3pq) √
+4tan2β . (12) 
+The eccentricity R tended to be constant for different values of p and 
+q, therefore its value was set to 0.2 in the model. The parameter α was a 
+small number used to define a small smooth transition surface between 
+these two surfaces, and its value was set to 0.01. The evolution curve of 
+pa is presented in Fig. 4(b), which shows that the hardening parameter pa 
+increases exponentially with εv. The parameters of the DPC model are 
+summarized in Table 1.
+2.3. Model verification
+In order to verify the model parameters described above, finite 
+element simulations of the confined compression were conducted by 
+using the Modified Drucker-Prager/Cap model in the ABAQUS. As 
+shown in the inlet in Fig. 4(c), the upper and lower punches were treated 
+as rigid bodies, and the mechanical properties of cylindrical specimens 
+were described by the DPC model. The thickness of specimens was 1.8 
+mm, and the compression displacement was set to 0.4 mm. The spec￾imen was surrounded by an aluminum sleeve with an elastic modulus of 
+70 GPa and a Poisson’s ratio of 0.33. The elastic modulus of the porous 
+specimens was related to the compaction density during compressing, as 
+described in Fig. 3(f), which was achieved by using the user subroutine 
+USDFLD. Two layers of elements in the wall thickness direction were 
+sufficient to accurately simulate the load-displacement curves, and 
+verification of mesh-independence could be found in Supplementary 
+Fig. 1. A static implicit solver was employed with a convergence crite￾rion of default, considering the process to be quasi-static. The simulation 
+of load-displacement curve is consistent with the experimental results, 
+when the thickness of the sleeve is 1 mm.
+To further generalize the applicability of the model to different stress 
+states, the confined compression experiment with a sleeve thickness of 
+0.4 mm was also carried out. In this case, the radial stress was lower than 
+that at a sleeve thickness of 1 mm. As presented in Fig. 4(d), the simu￾lation model predictions remain consistent with the experimental re￾sults, when the stress state is changed. It should be noted that the 
+simulation results deviate from the experimental results at the initial 
+stage, which could be attributed to the air gap between the specimen and 
+the aluminum sleeve. Considering the small deviation of the compaction 
+loads obtained by simulation from those obtained experimentally, <8 %, 
+the model is effective in simulating the compaction process of the active 
+material.
+3. Calendering experiments and corrugations analysis
+Then, it is necessary to design and carry out calendering experiments 
+to investigate the deformation of electrodes and the formation of cor￾rugations. Based on the calibrated DPC model, simulations of the 
+calendering process are able to provide detailed information to reveal 
+the form mechanism of corrugations.
+3.1. Calendering experimental setup
+The thickness of the electrodes and the line load are important factor 
+affecting the corrugations, based on our experimental observations. To 
+elucidate the effect of electrode thickness and line load on the corru￾gations, the electrode thickness was set to 120, 160, and 200 μm, and the 
+line load was set to 100, 200, and 300 N/mm. The composition of the 
+electrodes was consistent with the aforementioned cylindrical experi￾mental specimens. The electrodes, with a length and width of 200 mm, 
+were compacted by a MSK-2300E calender with a roll diameter of 200 
+mm and a rolling speed of 1 m/s. The shapes of electrodes were 
+measured before and after calendering process by a Keyence LJ-X8020 
+laser profiler mounted on a three-axis motion stage, as shown in 
+Fig. 5. Limited by the travelling range of the 3-axis motion stage and the 
+measurement range of the laser sensor, the electrode was cut into pieces 
+Table 1 
+Parameters of the DPC model.
+d (MPa) β (◦) R pa (MPa)
+0.53 54.7 0.2 See Fig. 4(b)
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+6
+
+[PDF PAGE 7]
+with a length of 50 mm. The experimental factors and levels are sum￾marized in Table 2.
+3.2. Elongation of the electrode after calendering
+The simulation of the electrode calendering process was performed 
+in ABAQUS by employing the cap model. The analytical model and 
+compacted electrode are presented in Fig. 5(a), where the roll was 
+considered as a rigid cylinder with a radius of 100 mm, and the electrode 
+was a three-layer structure with the active material coated on both sides 
+of the current collector foil. The roll was fixed in all degrees of freedom 
+except for the y-direction, and the rotation speed was set to 1 m/s. The 
+electrode was free in the rolling direction (x-direction) to allow the 
+electrode to elongate after calendering. To save the computational 
+expense, the electrode was modeled as a bilayer structure with the x-y 
+and x-z planes as the planes of symmetry. The thickness of the aluminum 
+foil tc was maintained at 8 μm, and the thickness of the active material 
+layer ta was set to 52, 72 and 92 μm. The line load applied by the rolls 
+was set to 100, 200 and 300 N/mm. The electrode was 8 mm in length 
+and 1 mm in width, and the calendering length was set to 2.5 mm. The 
+element type was C3D8R with a minimum element size of 0.05 mm. A 
+dynamic explicit solver was employed and the stabilization time incre￾ment step was controlled to be <5E-8. Mechanical properties of the foil 
+were referenced to the study by Sahraei et al. [51].
+From the simulation results, the calendered electrode underwent 
+elongation in the rolling direction in addition to compression in the 
+thickness direction. To obtain the experimental values of elongation, the 
+height profile curves along the rolling direction were taken from the 3D 
+height data and smoothed by a Savitzky-Golay filter with a smoothing 
+window of 300 data points. Then, the elongation along the rolling di￾rection was derived from the length difference δ between the initial and 
+calendered electrodes, as shown in Fig. 5(b). In the transverse direction, 
+the elongation was negligible based on both simulated and experimental 
+results.
+The simulated and experimental elongation values are compared in 
+Fig. 5(c, d), the predicted results from calendering simulation are in 
+agreement with the experimental results under different thicknesses and 
+Fig. 5. Elongation of the electrode after calendering. (a) Finite element model of the calendering process; (b) Measurement of the elongation of calendered electrodes 
+by the laser profiler; Experimental and simulated results of electrode elongation versus (c) electrode thickness, and (d) line load.
+Table 2 
+Design of calendering experiments.
+No. Initial thickness (μm) Line load (N/mm) Thickness after calendering (μm)
+1 120 100 100
+2 120 200 97
+3 120 300 94
+4 160 100 140
+5 160 200 134
+6 160 300 127
+7 200 100 173
+8 200 200 168
+9 200 300 164
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+7
+
+[PDF PAGE 8]
+line loads. The elongation of electrodes along the rolling direction is 
+ranged from 0.2 to 1 %, and is positively correlated with the thickness 
+and the line load. It is worth noting that the experimental values are 
+slightly lower than simulated values in all experimental conditions. That 
+is because the electrode sheet is not completely flat, as can be seen from 
+the height profiles in the inlet in Fig. 5(b). The electrode sheets were 
+inclined and curved, especially after calendering. As a result, the elon￾gation calculated from the length change in the horizontal direction was 
+underestimated compared with the actual value. In addition, the 
+detachment of the active material from the coating edges after calen￾dering also contributed to the lower elongations. The maximum error in 
+the simulated values of elongation is only 0.14 %, at which point the 
+relative error is <50 %. The general agreement between simulations and 
+experiments demonstrates the capabilities of the model to capture me￾chanical behaviors of the electrodes during calendering.
+3.3. Analysis of electrode corrugations
+To investigate the form mechanism of corrugations, the calendering 
+process simulation of the electrode with the current collector foil was 
+carried out. As shown in Fig. 6(a), the electrode was 150 mm in length 
+and 30 mm in width. The electrode consisted of two parts, the active 
+material area and the foil area, which were 10 and 20 mm in width, 
+respectively. The total thickness of the electrode was 200 μm, of which 
+the thickness of the current collector foil was 16 μm. The compression 
+displacements of both rolls were set to 30 μm, and the rolling distance 
+was 20 mm at a speed of 1 m/s. The element size was refined to 0.05 mm 
+in the calendering area, which was sufficient to capture structural fea￾tures such as the half wavelength and amplitude of the corrugations (see 
+Supplementary Fig. 2). The simulation was performed by explicit dy￾namic analysis, with the model being symmetric in the transverse di￾rection to reduce the number of elements and computational costs. The 
+front and back tensions were applied to both ends of the electrode with a 
+magnitude of 5 N.
+The out-of-plane deformation of the calendered electrode is pre￾sented in Fig. 6(b). It is clear that significant corrugations had been 
+induced in the coated area, with a maximum out-of-plane displacement 
+of >0.4 mm. The simulation results provided more detailed information 
+for the analysis of corrugations. When an uncoated foil area was present 
+at the edge of the electrode, the coated area buckled into a wavy shape to 
+accommodate the increased length. In contrast, the corrugation was not 
+visible when the foil was removed, with a maximum out-of-plane 
+displacement of <0.1 mm, as shown in Fig. 5(b). From the simulation 
+results, the current collector foil was stretched, especially away from the 
+junction of the coated and uncoated area. The uncoated foil was not in 
+contact with the rolls and was only subjected to a shear force in the 
+rolling direction due to the elongation of the coated area. The shear force 
+deformed the foil backwards in the junction area, but the foil was hardly 
+elongated. The formation of corrugations is attributed to the elongation 
+difference between the active material and the current collector foil after 
+calendering. And higher pressures result in increased elongation dif￾ferences, leading to more severe corrugations of the calendered 
+Fig. 6. Simulation of the formation of electrode corrugations during calendering. (a) Finite element simulation model of the calendering process; (b) Electrode 
+corrugations obtained from simulation; (c) 3D shape of the calendered electrode, with significant corrugations in the active material area, as measured by the laser 
+profiler; (d) Experimental and predicted amplitude and half wavelength of corrugations.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+8
+
+[PDF PAGE 9]
+electrode [32]. After calendering, the stress state in the coated area was 
+compressive, while that in the foil area was tensile. The differences in 
+residual stress distribution as well as the elongation lead to corrugation 
+defects [81]. Thus, eliminating residual stress and elongation difference 
+caused by uncoated foil is the key to maintaining the flatness of the 
+calendered electrode.
+In the calendering experiments, the electrode was compacted by 
+cylindrical rolls with a line load of 200 N/mm. The three-dimensional 
+shapes of calendered electrodes were measured by the laser profiler. 
+As shown in Fig. 6(c), the calendered electrode was overall warped, and 
+the coated area was significantly corrugated. The half wavelength λ and 
+amplitude A are employed to describe the shapes of corrugations, and 
+their values are 3.76 and 0.21 mm, respectively. The simulated and 
+experimental results are compared in Fig. 6(d), the prediction deviations 
+for half wavelength and amplitude are <50 %.
+4. Elimination of corrugations by a two-step calendering process
+To eliminate corrugations of calendered electrodes, the hindrance of 
+the current collector foil to electrode deformation should be removed. A 
+two-step calendering process, including pre-elongation of the current 
+collector foil and calendering of the active material, was proposed.
+The schematic of the proposed two-step process is shown in Fig. 7(a). 
+It consisted of two successive steps, rolling the foil with trapezoidal rolls 
+and calendering the active material with cylindrical rolls. In the pre￾elongation step, the current collector foil was rolled and pre-elongated 
+to match the elongation of the active material. Then, a two-step pro￾cess test setup was established by replacing the cylindrical rolls of the 
+calender with trapezoidal rolls, as presented in Fig. 7(b). The experi￾mental setup consisted of an unwinder, two calenders arranged in 
+sequence, and a rewinder.
+Fig. 7. Two-step calendering process to eliminate electrode corrugations. (a) 
+Schematic of the two-step process including pre-elongation and calendering; (b) 
+Experimental set-up for the two-step process in which trapezoidal rolls were 
+used for pre-elongation and cylindrical rolls were used for calendering.
+Fig. 8. Simulated results of electrode corrugations using the two-step process. (a) Finite element model for the pre-elongation step; (b) Elongation and required line 
+load of the foil under different conditions of compression displacement; (c) The electrode after the pre-elongation step, with the foil being elongated and wavy; (d) 
+Calendered electrode with suppressed corrugations.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+9
+
+[PDF PAGE 10]
+Firstly, the feasibility of the two-step process to limit corrugations 
+was explored through simulations. A finite element model of the pre￾elongation step was established, in which the rolls were only in con￾tact with the current collector foil, as shown in Fig. 8(a). In order to 
+determine the required load for the process, the displacements of rolls 
+along the thickness direction were set to a range of values from 0.25 to 
+1.0 μm in the simulations. The elongation of the current collector foil 
+increased with the increasing line load, as shown in Fig. 8(b). At the 
+compression displacement of 0.5 μm, the foil elongation reached 0.75 % 
+with a line load of about 1200 N, which is sufficient to match the 
+elongation of the active material. After pre-elongation step, the foil was 
+elongated and deformed into a wavy shape, while the coated area 
+remained flat, which is presented in Fig. 8(c). In step-2, the electrode 
+was compacted as in a normal calendering process, and the final elec￾trode shape is shown in Fig. 8(d). It could be seen that the wavy foil was 
+straightened and the corrugations in the coated area were reduced. The 
+flatness of electrodes was significantly improved, although a few wrin￾kles appeared in the junction area. According to the simulation results, 
+the amplitude was reduced from 0.304 to 0.227 mm, and the half 
+wavelength was increased from 2.32 to 3.84 mm, compared to the 
+normal process. The corrugations on calendered electrodes became 
+wider and shorter, with the ratio of amplitude to half wavelength 
+reduced by 55 %. The simulation results demonstrate that the proposed 
+two-step process based on the pre-elongation of the current collector foil 
+is effective in maintaining the electrode flatness.
+Then, on the basis of the simulation analyses, calendering experi￾ments adopting the two-step process were carried out. The front and 
+back tensions were controlled by the unwinder and rewinder, and were 
+set to 10 N. For comparison, experiments with normal calendering were 
+also performed and repeated at least three times. In the two-step 
+calendering process, the electrode passed through two calender suc￾cessively. In the first step, the current collector foil was rolled by a 
+customized trapezoidal roll. The trapezoidal roll was featured with two 
+rings of larger diameter at each end and the spacing of the rings was 
+equal to the width of the coated area. Only the foil was in contact with 
+the rolls and was elongated. According to the simulation results, the line 
+load was set to 1200 N/mm, resulting in a wavy edge of the foil, as 
+presented in Fig. 9(a). The elongation of the foil was approximately 0.6 
+%, slightly less than that obtained from the simulation, which is 
+attributed to the elastic deformation of the rolls. In the second step, the 
+active material was compacted by cylindrical rolls with the same line 
+load as in the normal process. As presented in Fig. 9(b), the calendered 
+electrode obtained using the two-step process was flat and without 
+corrugations, which is in accordance with the simulation result. Here, 
+amplitude to half wavelength ratio R and tortuosity C are proposed as 
+indexes to evaluate the quality of calendered electrodes. The tortuosity 
+is defined as: C = (L-L0)/L0, where L and L0 refer to the total length and 
+the projected length in the rolling direction of the corrugated electrode, 
+respectively. As illustrated in Fig. 9(c), both the amplitude to half 
+wavelength ratio and the tortuosity are reduced by >60 %, when 
+replacing the normal process with the two-step process. Smoother 
+calendered electrodes could be seen in the inset pictures in Fig. 9(c), 
+which proved that the novel two-step process is effective to eliminate 
+corrugations even in the absence of large web tensions. Calendering 
+experiments using large tension difference to eliminate corrugations, a 
+solution currently used in industry, were also carried out. The difference 
+between the front and back tensions was set to 20 N, and experimental 
+details can be found in the previous work [30]. As shown in Fig. 9(d), 
+although the electrode corrugations were reduced, severe wrinkles in 
+the current collector foil occurred under the effect of the tension dif￾ference. As a contrast, the two-step process presented in this study is not 
+only effective in eliminating corrugations, but also does not lead to other 
+electrode defects such as wrinkles. Therefore, the two-step process is 
+expected to solve the persistent problem of corrugations, and has a 
+broad prospect for application in the development of next-generation 
+calendering equipment and reduction of production costs.
+Fig. 9. Experimental validation of the two-step process for the elimination of electrode corrugations. 3D shape of (a) the elongated foil, and (b) the calendered 
+electrode using two-step calendering process; (c) Quality evaluation of calendered electrodes using the normal process and the two-step process; (d) Corrugations 
+were reduced, but severe foil wrinkles were produced by the tension difference.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+10
+
+[PDF PAGE 11]
+5. Conclusions
+In spite of the unprecedented growth in the market for commercial 
+lithium-ion batteries, improvements in manufacturing processes and 
+further cost reductions remain challenging and few studies have been 
+reported. This work introduces a novel two-step calendering process to 
+effectively address the issue of electrode corrugations by incorporating a 
+pre-elongation step to the existing calendering process. Our results 
+demonstrate: (1) The mechanical properties of the active material are 
+systematically characterized through a series of specially designed ten￾sion and compression experiments. (2) Simulations using the calibrated 
+DPC model accurately predict the elongation and corrugations of the 
+electrodes during calendering, revealing the formation mechanism of 
+corrugations: the hindrance of the current collector foil results in 
+different elongations between the active material and the foil, leading to 
+the buckling of the electrodes.
+By balancing the elongation via trapezoidal rolls in the pre￾elongation step, the corrugations of the calendered electrode are 
+significantly reduced. We achieve a >60 % reduction in both the 
+amplitude to half wavelength ratio and the tortuosity of the electrode 
+corrugations compared to the conventional calendering process 
+-without requiring large web tensions. This new process addresses a 
+critical bottleneck in electrode manufacturing, enabling electrodes with 
+thinner current collectors and more uniform structures.
+The two-step method is a promising candidate for industrial appli￾cations due to its scalability and cost-effectiveness. Future research 
+should focus on optimizing the geometric structure of trapezoidal rolls 
+to accommodate different types of electrodes and conducting industrial￾scale validation to assess the compatibility with existing production 
+lines. By bridging the gap between fundamental understanding and 
+practical application, this study advances the development of high￾performance, low-cost lithium-ion batteries.
+CRediT authorship contribution statement
+Zejun Fu: Writing – original draft, Visualization, Methodology, 
+Investigation, Formal analysis. Rui Zhang: Writing – review & editing, 
+Conceptualization. Zhutian Xu: Writing – review & editing, Supervi￾sion, Methodology. Linfa Peng: Supervision, Project administration, 
+Funding acquisition.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgments
+This work was supported by National Natural Science Foundation of 
+China (Grant No. U24A20123, 52275353, 52225504, 52422509), the 
+Center for International Cooperation and Disciplinary Innovation (111 
+center, Grant No. B25017) and the State Key Laboratory of Mechanical 
+System and Vibration (Grant No. MSVZD202402). It was also supported 
+by the Distinguish Postdoc Funding (1-YWCP) and the RIAM Funding (1- 
+CDJZ and 1-CDLL) of The Hong Kong Polytechnic University.
+Supplementary materials
+Supplementary material associated with this article can be found, in 
+the online version, at doi:10.1016/j.ijmecsci.2025.110525.
+Data availability
+Data will be made available on request.
+References
+[1] Xiao J, Shi F, Glossmann T, Burnett C, Liu Z. From laboratory innovations to 
+materials manufacturing for lithium-based batteries. Nat Energy 2023;8:329–39. 
+https://doi.org/10.1038/s41560-023-01221-y.
+[2] Foster JM, Hahn Y, Patanwala H, Oancea V, Sahraei E. Mechanical deformation in 
+lithium-ion battery electrodes: modeling and experiment. J Electrochem Energy 
+Convers Storage 2025;22:011012. https://doi.org/10.1115/1.4065534.
+[3] Qu Y, Sun Z, Spettmann C, Xing B, Xia Y, Zhou Q. Model development of laser 
+welding in lithium-ion prismatic cell for enhancing failure prediction. Int J Mech 
+Sci 2023;259:108637. https://doi.org/10.1016/j.ijmecsci.2023.108637.
+[4] Kwade A, Haselrieder W, Leithoff R, Modlinger A, Dietrich F, Droeder K. Current 
+status and challenges for automotive battery production technologies. Nat Energy 
+2018;3:290–300. https://doi.org/10.1038/s41560-018-0130-3.
+[5] Li J, Fleetwood J, Hawley WB, Kays W. From materials to cell: state-of-the-art and 
+prospective technologies for lithium-ion battery electrode processing. Chem Rev 
+2022;122:903–56. https://doi.org/10.1021/acs.chemrev.1c00565.
+[6] Hawley WB, Li J. Electrode manufacturing for lithium-ion batteries-analysis of 
+current and next generation processing. J Energy Storage 2019;25:100862. https:// 
+doi.org/10.1016/j.est.2019.100862.
+[7] Borner ¨ MF, Mohsseni AM, De N, Faber M, Krause F, Li W, et al. Manufacturing cost 
+comparison of tabless vs. standard electrodes for cylindrical lithium-ion batteries. 
+J Energy Storage 2024;77:109941. https://doi.org/10.1016/j.est.2023.109941.
+[8] Liu Y, Zhang R, Wang J, Wang Y. Current and future lithium-ion battery 
+manufacturing. iScience 2021;24:102332. https://doi.org/10.1016/j. 
+isci.2021.102332.
+[9] Hidalgo MFV, Apachitei G, Dogaru D, Faraji-Niri M, Lain M, Copley M, et al. Design 
+of experiments for optimizing the calendering process in Li-ion battery 
+manufacturing. J Power Sources 2023;573:233091. https://doi.org/10.1016/j. 
+jpowsour.2023.233091.
+[10] Chen T, Lai X, Chen F, Wang Y, Han X, Zheng Y. Empowering lithium-ion battery 
+manufacturing with big data: current status, challenges, and future. J Power 
+Sources 2024;623:235400. https://doi.org/10.1016/j.jpowsour.2024.235400.
+[11] Zhu W, Lei F, Liu J, Ding F, Zhong H. Inconsistent evolutionary analysis of multi￾level physical model for lithium-ion batteries considering calendering process 
+uncertainties. J Energy Storage 2024;87:111305. https://doi.org/10.1016/j. 
+est.2024.111305.
+[12] Dammala PK, Dermenci KB, Kathribail AR, Yadav P, Van Mierlo J, Berecibar M. 
+A critical review of future aspects of digitalization next generation Li-ion batteries 
+manufacturing process. J Energy Storage 2023;74:109209. https://doi.org/ 
+10.1016/j.est.2023.109209.
+[13] Lu XK, Daemi SR, Bertei A, Kok MDR, O’Regan KB, Rasha L, et al. Microstructural 
+evolution of battery electrodes during calendering. Joule 2020;4:2746–68. https:// 
+doi.org/10.1016/j.joule.2020.10.010.
+[14] Meyer C, Bockholt H, Haselrieder W, Kwade A. Characterization of the calendering 
+process for compaction of electrodes for lithium-ion batteries. J Mater Process 
+Technol 2017;249:172–8. https://doi.org/10.1016/j.jmatprotec.2017.05.031.
+[15] Meyer C, Kosfeld M, Haselrieder W, Kwade A. Process modeling of the electrode 
+calendering of lithium-ion batteries regarding variation of cathode active materials 
+and mass loadings. J Energy Storage 2018;18:371–9. https://doi.org/10.1016/j. 
+est.2018.05.018.
+[16] Heubner C, Nickol A, Seeba J, Reuber S, Junker N, Wolter M, et al. Understanding 
+thickness and porosity effects on the electrochemical performance of 
+LiNi0.6Co0.2Mn0.2O2-based cathodes for high energy Li-ion batteries. J Power 
+Sources 2019;419:119–26. https://doi.org/10.1016/j.jpowsour.2019.02.060.
+[17] Lenze G, Roeder F, Bockholt H, Haselrieder W, Kwade A, Krewer U. Simulation￾supported analysis of calendering impacts on the performance of lithium-ion￾batteries. J Electrochem Soc 2017;164:1223–33. https://doi.org/10.1149/ 
+2.1141706jes.
+[18] Sun W, Huang C. Elucidating the effect of electrode calendering on electrochemical 
+performance using 3D image-based modelling. J Power Sources 2024;611:234774. 
+https://doi.org/10.1016/j.jpowsour.2024.234774.
+[19] Wang Y, Su B, Yuan C. An integrated simulation and experimental study of 
+calendering process in water-based manufacturing of lithium-ion battery graphite 
+electrode. J Manuf Process 2024;131:861–5. https://doi.org/10.1016/j. 
+jmapro.2024.09.076.
+[20] Xu J, Hu H, Zhu L, Li X, Xiao L, Jung JCY, et al. Pore-scale modeling and 
+investigation on the effect of calendering on lithium-ion battery cathodes. J Energy 
+Storage 2024;77:109939. https://doi.org/10.1016/j.est.2023.109939.
+[21] Sim R, Lee S, Li WD, Manthiram A. Influence of calendering on the electrochemical 
+performance of LiNi0.9Mn0.05Al0.05O2 cathodes in lithium-ion cells. ACS Appl Mater 
+Interfaces 2021;13:42898–908. https://doi.org/10.1021/acsami.1c12543.
+[22] Kang HX, Lim C, Li TY, Fu YZ, Yan B, Houston N, et al. Geometric and 
+electrochemical characteristics of LiNi1/3Mn1/3Co1/3O2 electrode with different 
+calendering conditions. Electrochim Acta 2017;232:431–8. https://doi.org/ 
+10.1016/j.electacta.2017.02.151.
+[23] Abdollahifar M, Cavers H, Scheffler S, Diener A, Lippke M, Kwade A. Insights into 
+influencing electrode calendering on the battery performance. Adv Energy Mater 
+2023;13:2300973. https://doi.org/10.1002/aenm.202300973.
+[24] Najafabadi HM, Naeini HM, Safdarian R, Kasaei MM, Akbari D, Abbaszadeh B. 
+Effect of forming parameters on edge wrinkling in cold roll forming of wide 
+profiles. Int J Adv Manuf Technol 2019;101:181–94. https://doi.org/10.1007/ 
+s00170-018-2885-x.
+[25] Dinh Cuong T, Tardif N, Limam A. Experimental and numerical modeling of 
+flatness defects in strip cold rolling. Int J Solids Struct 2015;69-70:343–9. https:// 
+doi.org/10.1016/j.ijsolstr.2015.05.017.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+11
+
+[PDF PAGE 12]
+[26] Dinh Cuong T, Tardif N, El Khaloui H, Limam A. Thermal buckling of thin sheet 
+related to cold rolling: latent flatness defects modeling. Thin Walled Struct 2017; 
+113:129–35. https://doi.org/10.1016/j.tws.2016.12.010.
+[27] Zhang J, Sun J, Huang H, Ji C, Yan M, Yuan Z. Deformation and fracture 
+mechanisms in the calendering process of lithium-ion battery electrodes. Appl 
+Energy 2024;373:123900. https://doi.org/10.1016/j.apenergy.2024.123900.
+[28] Mayer D, Schwab B, Fleischer J. Influence of electrode corrugation after 
+calendering on the geometry of single electrode sheets in battery cell production. 
+Energy Technol 2023;11:2200870. https://doi.org/10.1002/ente.202200870.
+[29] Liu M, Xue Z, Wang Y, Li X, Wang C. Lateral constrained wrinkling of the film with 
+partial contact. Int J Mech Sci 2022;217:107022. https://doi.org/10.1016/j. 
+ijmecsci.2021.107022.
+[30] Fu Z, Xu Z, Peng L, Fu M. Analysis of wrinkles and corrugations in the electrode 
+calendering process. Mater Manuf Process 2024;40:242–53. https://doi.org/ 
+10.1080/10426914.2024.2419136.
+[31] Guenther T, Schreiner D, Metkar A, Meyer C, Kwade A, Reinhart G. Classification 
+of calendering-induced electrode defects and their influence on subsequent 
+processes of lithium-ion battery production. Energy Technol 2020;8:1900026. 
+https://doi.org/10.1002/ente.201900026.
+[32] Mayer D, Wurba AK, Bold B, Bernecker J, Smith A, Fleischer J. Investigation of the 
+mechanical behavior of electrodes after calendering and its influence on 
+singulation and cell performance. Processes 2021;9:2009. https://doi.org/ 
+10.3390/pr9112009.
+[33] Mayer D, Fleischer J. Concept for modelling the influence of electrode corrugation 
+after calendering on stacking accuracy in battery cell production. Procedia CIRP 
+2021;104:744–9. https://doi.org/10.1016/j.procir.2021.11.125.
+[34] Mayr A, Schreiner D, Stumper B, Daub R. In-line sensor-based process control of 
+the calendering process for lithium-ion batteries. Procedia CIRP 2022;107: 
+295–301. https://doi.org/10.1016/j.procir.2022.04.048.
+[35] Schreiner D, Zünd T, Günter FJ, Kraft L, Stumper B, Linsenmann F, et al. 
+Comparative evaluation of LMR-NCM and NCA cathode active materials in 
+multilayer lithium-ion pouch cells: part I. Production, electrode characterization, 
+and formation. J Electrochem Soc 2021;168:030507. https://doi.org/10.1149/ 
+1945-7111/abe50c.
+[36] Komori K. Analysis of cross and vertical buckling in sheet metal rolling. Int J Mech 
+Sci 1998;40:1235–46. https://doi.org/10.1016/S0020-7403(98)00010-1.
+[37] Wu C, Zhang L, Qu P, Li S, Jiang Z, Wang Y. A numerical strategy for predicting the 
+interface stresses in metal strip rolling with small reduction. Int J Mech Sci 2023; 
+240:107953. https://doi.org/10.1016/j.ijmecsci.2022.107953.
+[38] Yang ZY, Zhang D, Nie GC, Ding H, Zhang XM. In-situ imaging approach for 
+investigating residual stress formation in rolling process. Int J Mech Sci 2023;248: 
+108220. https://doi.org/10.1016/j.ijmecsci.2023.108220.
+[39] Sangros ´ Gim´enez C, Finke B, Schilde C, Frobose ¨ L, Kwade A. Numerical simulation 
+of the behavior of lithium-ion battery electrodes during the calendaring process via 
+the discrete element method. Powder Technol 2019;349:1–11. https://doi.org/ 
+10.1016/j.powtec.2019.03.020.
+[40] Hao P, Liu Y, Wang Z, Wang T, He D, Huang Q, et al. Analysis of force and 
+deformation parameters in corrugated clad rolling. Int J Mech Sci 2023;243: 
+108042. https://doi.org/10.1016/j.ijmecsci.2022.108042.
+[41] Lundkvist A, Larsson PL, Olsson E. A discrete element analysis of the mechanical 
+behaviour of a lithium-ion battery electrode active layer. Powder Technol 2023; 
+425:118574. https://doi.org/10.1016/j.powtec.2023.118574.
+[42] Ngandjong AC, Lombardo T, Primo EN, Chouchane M, Shodiev A, Arcelus O, et al. 
+Investigating electrode calendering and its impact on electrochemical performance 
+by means of a new discrete element method model: towards a digital twin of Li-Ion 
+battery manufacturing. J Power Sources 2021;485:229320. https://doi.org/ 
+10.1016/j.jpowsour.2020.229320.
+[43] Ge R, Boyce AM, Shui Zhang Y, Shearing PR, Cumming DJ, Smith RM. Discrete 
+element method and electrochemical modelling of lithium ion cathode structures 
+characterised by X-ray computed tomography. Chem Eng J 2023;465:142749. 
+https://doi.org/10.1016/j.cej.2023.142749.
+[44] Pamulaparthi Venkata S, Balbi V, Destrade M, Zurlo G. Designing necks and 
+wrinkles in inflated auxetic membranes. Int J Mech Sci 2024;268:109031. https:// 
+doi.org/10.1016/j.ijmecsci.2024.109031.
+[45] Sonzogni M, Vanson JM, Reynier Y, Martinet S, Ioannidou K, Radjai F. Discrete 
+modeling of the calendering process for positive electrodes of Li-ion batteries. 
+Powder Technol 2024;442:119891. https://doi.org/10.1016/j. 
+powtec.2024.119891.
+[46] Wierzbicki T, Sahraei E. Homogenized mechanical properties for the jellyroll of 
+cylindrical lithium-ion cells. J Power Sources 2013;241:467–76. https://doi.org/ 
+10.1016/j.jpowsour.2013.04.135.
+[47] Sahraei E, Meier J, Wierzbicki T. Characterizing and modeling mechanical 
+properties and onset of short circuit for three types of lithium-ion pouch cells. 
+J Power Sources 2014;247:503–16. https://doi.org/10.1016/j. 
+jpowsour.2013.08.056.
+[48] Zhu J, Zhang X, Sahraei E, Wierzbicki T. Deformation and failure mechanisms of 
+18650 battery cells under axial compression. J Power Sources 2016;336:332–40. 
+https://doi.org/10.1016/j.jpowsour.2016.10.064.
+[49] Wang L, Chen J, Li J, Li B, Wang T. A novel anisotropic model for multi-stage 
+failure threshold of lithium-ion battery subjected to impact loading. Int J Mech Sci 
+2022;236:107757. https://doi.org/10.1016/j.ijmecsci.2022.107757.
+[50] Lundkvist A, Larsson PL, Iyer AHS, Olsson E. Discrete element modelling of the 
+elastic-plastic and viscoelastic properties of a lithium-ion battery electrode layer. 
+Powder Technol 2024;443:119873. https://doi.org/10.1016/j. 
+powtec.2024.119873.
+[51] Sahraei E, Bosco E, Dixon B, Lai B. Microscale failure mechanisms leading to 
+internal short circuit in Li-ion batteries under complex loading scenarios. J Power 
+Sources 2016;319:56–65. https://doi.org/10.1016/j.jpowsour.2016.04.005.
+[52] Sahraei E, Hill R, Wierzbicki T. Calibration and finite element simulation of pouch 
+lithium-ion batteries for mechanical integrity. J Power Sources 2012;201:307–21. 
+https://doi.org/10.1016/j.jpowsour.2011.10.094.
+[53] Zhang C, Xu J, Cao L, Wu ZN, Santhanagopalan S. Constitutive behavior and 
+progressive mechanical failure of electrodes in lithium-ion batteries. J Power 
+Sources 2017;357:126–37. https://doi.org/10.1016/j.jpowsour.2017.04.103.
+[54] Zhang C, Santhanagopalan S, Sprague MA, Pesaran AA. Coupled mechanical￾electrical-thermal modeling for short-circuit prediction in a lithium-ion cell under 
+mechanical abuse. J Power Sources 2015;290:102–13. https://doi.org/10.1016/j. 
+jpowsour.2015.04.162.
+[55] Keshavarzi MM, Gilaki M, Sahraei E. Characterization of in-situ material properties 
+of pouch lithium-ion batteries in tension from three-point bending tests. Int J Mech 
+Sci 2022;219:107090. https://doi.org/10.1016/j.ijmecsci.2022.107090.
+[56] Gupta P, Üçel ˙
+IB, Gudmundson P, Olsson E. Characterization of the constitutive 
+behavior of a cathode active layer in lithium-ion batteries using a bending test 
+method. Exp Mech 2020;60:847–60. https://doi.org/10.1007/s11340-020-00613- 
+5.
+[57] Amiri S, Chen X, Manes A, Giglio M. Investigation of the mechanical behaviour of 
+lithium-ion batteries by an indentation technique. Int J Mech Sci 2016;105:1–10. 
+https://doi.org/10.1016/j.ijmecsci.2015.10.019.
+[58] Ying P, Xia Y. Elastic modulus identification of particles in particulate composite 
+through nanoindentation. Int J Mech Sci 2023;260:108660. https://doi.org/ 
+10.1016/j.ijmecsci.2023.108660.
+[59] Yao J, Cassler J, Wheeler DR, Mazzeo BA. Characterization of mechanical 
+properties of thin-film Li-ion battery electrodes from laser excitation and 
+measurements of zero group velocity resonances. J Appl Phys 2019;126:085112. 
+https://doi.org/10.1063/1.5108950.
+[60] Greve L, Fehrenbach C. Mechanical testing and macro-mechanical finite element 
+simulation of the deformation, fracture, and short circuit initiation of cylindrical 
+Lithium ion battery cells. J Power Sources 2012;214:377–85. https://doi.org/ 
+10.1016/j.jpowsour.2012.04.055.
+[61] Sahraei E, Campbell J, Wierzbicki T. Modeling and short circuit detection of 18650 
+Li-ion cells under mechanical abuse conditions. J Power Sources 2012;220:360–72. 
+https://doi.org/10.1016/j.jpowsour.2012.07.057.
+[62] Lai WJ, Ali MY, Pan J. Mechanical behavior of representative volume elements of 
+lithium-ion battery cells under compressive loading conditions. J Power Sources 
+2014;245:609–23. https://doi.org/10.1016/j.jpowsour.2013.06.134.
+[63] Lai WJ, Ali MY, Pan J. Mechanical behavior of representative volume elements of 
+lithium-ion battery modules under various loading conditions. J Power Sources 
+2014;248:789–808. https://doi.org/10.1016/j.jpowsour.2013.09.128.
+[64] Xia Y, Wierzbicki T, Sahraei E, Zhang X. Damage of cells and battery packs due to 
+ground impact. J Power Sources 2014;267:78–97. https://doi.org/10.1016/j. 
+jpowsour.2014.05.078.
+[65] Chung SH, Tancogne-Dejean T, Zhu J, Luo H, Wierzbicki T. Failure in lithium-ion 
+batteries under transverse indentation loading. J Power Sources 2018;389:148–59. 
+https://doi.org/10.1016/j.jpowsour.2018.04.003.
+[66] Zhu J, Li W, Wierzbicki T, Xia Y, Harding J. Deformation and failure of lithium-ion 
+batteries treated as a discrete layered structure. Int J Plast 2019;121:293–311. 
+https://doi.org/10.1016/j.ijplas.2019.06.011.
+[67] Zhu J, Li W, Xia Y, Sahraei E. Testing and modeling the mechanical properties of 
+the granular materials of graphite anode. J Electrochem Soc 2018;165:1160–8. 
+https://doi.org/10.1149/2.0141807jes.
+[68] Tancogne-Dejean T, Gorji MB, Zhu J, Mohr D. Recurrent neural network modeling 
+of the large deformation of lithium-ion battery cells. Int J Plast 2021;146:103072. 
+https://doi.org/10.1016/j.ijplas.2021.103072.
+[69] Khoei AR, Azami AR. A single cone-cap plasticity with an isotropic hardening rule 
+for powder materials. Int J Mech Sci 2005;47:94–109. https://doi.org/10.1016/j. 
+ijmecsci.2004.11.002.
+[70] Khoei AR, Biabanaki SOR, Parvaneh SM. Dynamic modeling of powder compaction 
+processes via a simple contact algorithm. Int J Mech Sci 2012;64:196–210. https:// 
+doi.org/10.1016/j.ijmecsci.2012.07.001.
+[71] Khoei AR, Mofatteh H, Sameti AR. A multiscale framework for 
+atomistic–continuum transition in nano-powder compaction process using a cap 
+plasticity model. Int J Mech Sci 2023;255:108482. https://doi.org/10.1016/j. 
+ijmecsci.2023.108482.
+[72] Shang C, Sinka IC, Pan J. Constitutive model calibration for powder compaction 
+using instrumented die testing. Exp Mech 2012;52:903–16. https://doi.org/ 
+10.1007/s11340-011-9542-8.
+[73] Wu CY, Hancock BC, Mills A, Bentham AC, Best SM, Elliott JA. Numerical and 
+experimental investigation of capping mechanisms during pharmaceutical tablet 
+compaction. Powder Technol 2008;181:121–9. https://doi.org/10.1016/j. 
+powtec.2006.12.017.
+[74] Han LH, Elliott JA, Bentham AC, Mills A, Amidon GE, Hancock BC. A modified 
+Drucker-Prager Cap model for die compaction simulation of pharmaceutical 
+powders. Int J Solids Struct 2008;45:3088–106. https://doi.org/10.1016/j. 
+ijsolstr.2008.01.024.
+[75] Zhang C, Jia L, Xie H, Niu R, Lu Z, Kondoh K. Simulation on the direct powder 
+rolling process of Cu powder by Drucker-Prager/Cap model and its experimental 
+verification. Metals 2022;12:1145. https://doi.org/10.3390/met12071145 (Basel).
+[76] Deng J, Kumar A, Simunovic S, Smith I, Zhu M, Rairigh P, et al. Mechanical 
+modeling and testing of pouch cells under various loading conditions. 
+J Electrochem Soc 2020;167:130537. https://doi.org/10.1149/1945-7111/ 
+abbce0.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+12
+
+[PDF PAGE 13]
+[77] Deng J, Smith I, Bae C, Rairigh P, Miller T, Surampudi B, et al. Impact modeling 
+and testing of pouch and prismatic cells. J Electrochem Soc 2020;167:090550. 
+https://doi.org/10.1149/1945-7111/ab9962.
+[78] Zheng H, Tan L, Liu G, Song X, Battaglia VS. Calendering effects on the physical 
+and electrochemical properties of Li[Ni1/3Mn1/3Co1/3]O2 cathode. J Power Sources 
+2012;208:52–7. https://doi.org/10.1016/j.jpowsour.2012.02.001.
+[79] Li B, Song J, Zhou J, Chen J, Li J, Chen J, et al. Optimization of electrode 
+manufacturing processes from the perspective of mechanical properties. 
+J Electrochem Energy Convers Storage 2025;22:020901. https://doi.org/10.1115/ 
+1.4065380.
+[80] Chocron S, Walker JD, Nicholls AE, Dannemann KA, Anderson CE. Analytical 
+model of the confined compression test used to characterize brittle materials. 
+J Appl Mech 2008;75:021006. https://doi.org/10.1115/1.2775501.
+[81] Wang D, Wang G, Xu C, Liu H. Mechanics and deformation behavior of lithium-ion 
+battery electrode during calendering process. J Energy Storage 2024;87:111521. 
+https://doi.org/10.1016/j.est.2024.111521.
+Z. Fu et al. International Journal of Mechanical Sciences 301 (2025) 110525
+13

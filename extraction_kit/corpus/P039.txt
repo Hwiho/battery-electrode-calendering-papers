@@ -1,0 +1,1088 @@
+[PDF PAGE 1]
+Journal of Energy Storage 87 (2024) 111521
+Available online 4 April 2024
+2352-152X/© 2024 Elsevier Ltd. All rights reserved.
+Research Papers 
+Mechanics and deformation behavior of lithium-ion battery electrode 
+during calendering process 
+Dongcheng Wang a,b,*
+, Guodong Wang a
+, Chengjie Xu a
+, Hongmin Liu a 
+a National Engineering Research Center for Equipment and Technology of Cold Strip Rolling, Yanshan University, Qinhuangdao 066004, Hebei, China b National Key Laboratory of Metal Forming Technology and Heavy Equipment, China National Heavy Machinery Research Institute Co., Ltd., Xi’an 710018, Shaanxi, 
+China 
+ARTICLE INFO 
+Keywords: 
+Lithium-ion battery electrode 
+Calendering pressure 
+Compression rate 
+Percentage elongation 
+Electrode cleaning 
+MIP test 
+ABSTRACT 
+The calendering process in lithium-ion battery electrode manufacturing is pivotal and significantly affects battery 
+performance and longevity. However, current research on the mechanical and deformation characteristics of 
+lithium-ion battery electrodes during calendering is limited, and a systematic theoretical foundation for 
+informing practical production is lacking. This study investigated the mechanics and deformation behavior of 
+lithium-ion battery electrodes during calendering through experimental methods. Data on the calendering 
+pressure for electrodes at varying compression rates were gathered, revealing a correlation between the calen￾dering pressure and compression rate that aligns well with the Kawakita equation commonly used in powder 
+forming. Furthermore, the study examined the effects of the roller diameter and roller surface temperature on the 
+calendering pressure. Within the typical compression rate range, a linear relationship was observed between the 
+compression rate and the percentage elongation of the battery electrode. The study also explored how the roller 
+diameter, roller surface temperature, and number of calendering passes influence the percentage of elongation. A 
+quantitative formula linking the roller diameter to the percentage elongation of the battery electrode was pro￾posed considering the effect of the roller diameter. Additionally, through electrode cleaning experiments, the 
+study identified the coordination relationship between the extension of the electrode coating and the current 
+collector. Mercury intrusion porosimetry (MIP) tests were conducted to elucidate the influence of calendering on 
+the porosity, pore size distribution and specific surface area of the electrode coating. This research offers valuable 
+insights and a theoretical basis for optimizing the calendering process in lithium-ion battery electrode 
+production. 
+1. Introduction 
+Lithium-ion batteries are widely utilized in various industries, such 
+as automotive, mobile communication, military defense, and aerospace 
+industries, due to their high capacity, long lifespan, and environmental 
+sustainability [1–3]. The battery electrode, comprising coatings and 
+current collectors, is a crucial component of lithium-ion batteries. The 
+coating consists of stacked active materials and conductive powder 
+particles bonded together by an adhesive, resulting in a porous struc￾ture. The current collector, typically made of metal foil, employs 
+aluminum foil for the cathode and copper foil for the anode. The 
+manufacturing process of lithium-ion battery electrodes includes mix￾ing, coating, drying, calendering, and slitting [4–7]. Among these 
+processes, calendering plays a pivotal role in electrode production. 
+Proper calendering enhances the density of the electrode coating, ach￾ieve an appropriate porosity, ultimately improving the electrochemical 
+performance of the battery [8–10]. 
+To date, extensive research has been dedicated to battery material 
+development and electrochemical performance analysis in the domain 
+of lithium-ion batteries. However, relatively little research has been 
+conducted on battery manufacturing processes, especially regarding the 
+mechanical and deformation characteristics observed during the calen￾dering process of lithium-ion battery electrodes. Due to the complex 
+nature of battery electrode coatings, the deformation behavior during 
+calendering has not been well characterized, and a comprehensive 
+mathematical model has yet to be established. Consequently, many 
+* Corresponding author at: National Engineering Research Center for Equipment and Technology of Cold Strip Rolling, Yanshan University, Qinhuangdao 066004, 
+Hebei, China. 
+E-mail address: wdc-731@163.com (D. Wang). 
+Contents lists available at ScienceDirect 
+Journal of Energy Storage 
+journal homepage: www.elsevier.com/locate/est 
+https://doi.org/10.1016/j.est.2024.111521 
+Received 24 January 2024; Received in revised form 20 March 2024; Accepted 27 March 2024 
+
+[PDF PAGE 2]
+Journal of Energy Storage 87 (2024) 111521
+2
+important parameters cannot be precisely determined and must be 
+continually explored through trial and error during the production 
+process. This not only increases production costs but also has negative 
+implications for the quality of lithium-ion battery products. Calendering 
+parameters, such as pressure and elongation, are crucial factors during 
+the calendering process of battery electrodes. By controlling the calen￾dering pressure, manufacturers can regulate the electrode thickness to 
+achieve the optimal porosity. Although the extension of the battery 
+electrode during calendering is minimal compared to that of dense 
+materials, this extension remains a critical consideration. Excessive 
+elongation not only compromises the flexibility of the battery electrodes 
+but also leads to quality issues, such as coating edge wrinkles and 
+electrode ear fractures. In practice, it is necessary to minimize the per￾centage elongation of the electrode, typically ensuring that it remains 
+below 5 % [11]. Therefore, the primary research focus in battery 
+manufacturing processes revolves around the calendering pressure and 
+the extension behavior of battery electrodes during the calendering 
+process. 
+Several scholars have conducted research on the calendering process 
+of battery electrodes. Meyer et al. [12–14] developed a model for the 
+relationship between porosity and calendering pressure based on the 
+Heckel index formula utilized in powder metallurgy. Gim´enez et al. 
+[15–17] focused on microscopic particles, measured the stress–strain 
+relationship of individual active material particles, and employed 
+discrete element simulation software (LIGGGHTS) to simulate the 
+calendering process of battery electrodes. Park et al. [18] performed one 
+and two passes of calendering on graphite anode electrodes, analyzing 
+the effects of calendering time on the microstructure of battery elec￾trodes, electrolyte wettability, and electrode coating peeling strength. 
+Kang et al. [19] analyzed the microstructure evolution of an electrode 
+coating during the calendering process, specifically focusing on the 
+porosity and pore size distribution, using an X-ray tomography system. 
+Haselrieder et al. [20] investigated the effect of the calendering process 
+on the surface morphology, pore structure, and electrochemical per￾formance of an electrode. Xu et al. [21] found through numerical 
+simulation that the battery achieved the best electrochemical perfor￾mance when the cathode electrode compression rate was 20 %. Bockholt 
+et al. [22] discovered that excessive calendering of NCM cathode elec￾trodes leads to reduced battery capacity at high discharge rates. Xu et al. 
+[23] experimentally confirmed through ex situ X-ray nano-tomography 
+that cracks appeared in the active material particles of NMC cathodes 
+when the calendering stress reached 150 MPa. Huttner et al. [24] found 
+through BET analysis that the fracture of active material particles in the 
+NMC cathode induced by calendering increases the surface area of the 
+coating, subsequently leading to an increase in the coating’s moisture 
+uptake. Lee et al. [25] used the multiphase lattice Boltzmann method to 
+simulate the electrolyte transport dynamics in a two-dimensional elec￾trode structure of a lithium-ion battery, revealing the effect of calen￾dering on electrode wettability: a higher compression rate resulted in 
+poorer wettability of the electrode. Sheng et al. [26], in their experi￾ments, found that mild calendering enhances the wettability of graphite 
+anode electrodes, while excessive calendering results in a decrease in 
+wettability. Primo et al. [27] evaluated electrode calendering process￾ability based on compressibility resistance, minimal attainable porosity, 
+electrode mechanical properties, pore size distribution, electrode mes￾ostructure, and C-rate electrochemical performance. Duquesnoy et al. 
+[28] determined the coating structure of battery electrodes through 
+calendering experiments and utilized machine learning methods to 
+predict the effect of calendering parameters on the coating structure. 
+Yao et al. [29] conducted noncontact nondestructive measurements of 
+electrodes utilizing the zero group velocity (ZGV) mode and revealed 
+that calendering can significantly improve the Young’s modulus of the 
+electrode coating. Zhang et al. [30] observed the morphological evolu￾tion of the deformation zone during the calendering process of an 
+electrode by scanning electron microscopy (SEM), deriving the pressure 
+distribution in the deformation zone and the calculation formula for 
+calendering pressure. Ma et al. [31] developed a model establishing the 
+relationship between calendering pressure and the compression amount 
+of the electrode, enabling the quantitative control of electrode thickness. 
+Overall, research on the calendering process of electrodes has 
+focused primarily on the effect of calendering on the structure of elec￾trode coatings, the mechanical properties of electrodes, and battery 
+performance. Although [30,31] proposed a calculation method for the 
+calendering pressure based on traditional metal rolling theory, it is 
+important to note that the mechanical properties of battery electrodes 
+differ significantly from those of dense metal materials. Additionally, 
+only a few scholars have investigated the extension behavior of elec￾trodes. While [32] established a relationship between coating compac￾tion density and the percentage elongation of electrodes, there has been 
+no systematic study on the extension behavior of electrodes. In the 
+literature [33], a novel process to reduce electrode extension was pro￾posed; however, this process has not yet been implemented in actual 
+production and requires further feasibility verification. 
+This article aims to investigate the relationship between the calen￾dering pressure and the macroscopic deformation behavior of battery 
+electrodes. Experimental methods are utilized to establish models for the 
+relationships between the calendering pressure and compression rate, as 
+well as between the compression rate and percentage elongation. These 
+models provide theoretical support for predicting the calendering 
+pressure and percentage elongation. Additionally, through an electrode 
+cleaning experiment, the coordination relationship between the coating 
+and the current collector extension was determined, thus laying the 
+groundwork for establishing a model of the extension mechanism in the 
+calendering process of battery electrodes. In view of the significant ef￾fect of porosity and pore structure on the electrochemical performance 
+of the batteries, the porosity, pore size distribution and specific surface 
+area of the electrode coatings were also evaluated by mercury MIP tests. 
+2. Materials and methods 
+2.1. Battery electrodes 
+For the calendering experiment, NMC cathode electrodes (145 μm ±
+3 μm in thickness) and graphite anode electrodes (196 μm ± 5 μm in 
+thickness) were used. The cathode electrode features an aluminum foil 
+current collector with a thickness of 12 μm, while the anode electrode 
+utilizes a copper foil current collector with a thickness of 7 μm. The 
+electrodes used in the experiment are depicted in Fig. 1. 
+2.2. Experimental equipment 
+The primary equipment employed for calendering was calender 1 
+(Fig. 2), and the different roller parameters are outlined in Table 1. 
+Calender 3 (roller 4) is equipped with a built-in heating tube capable of 
+heating the upper and lower rollers, supplying a heating power of 2 kW. 
+Electromagnetic induction heating is used to heat the upper roller of 
+calender 1, with a maximum heating power of 6 kW. The 
+Fig. 1. Battery electrode. 
+D. Wang et al. 
+
+[PDF PAGE 3]
+Journal of Energy Storage 87 (2024) 111521
+3
+electromagnetic induction heating system comprises a heating head and 
+a power supply. Thickness measurements were conducted using a spiral 
+micrometer (MDH-25MB, Mitutoyo), which has a resolution of 0.1 μm. 
+The calendering pressure is collected through the DH5922N dynamic 
+signal testing and analysis system, with a sensor range of up to 10 t. 
+The objective of the electrode coating cleaning experiment was to 
+remove the surface coating from the electrodes. The first step for pre￾paring NMC cathode electrodes is soaking them in N-methylpyrrolidone 
+solution (NMP) and cleaning them using an ultrasonic cleaning machine 
+to completely eliminate the coating. For graphite anode electrodes, the 
+surface coating can be removed by soaking them in water. The ultrasonic 
+cleaning machine has a power of 180 W. The equipment used in the MIP 
+test was the AutoPore IV 9500 mercury intrusion porosimeter, and the 
+equipment parameters were shown in Table 2. 
+2.3. Experimental methods 
+The cathode and anode electrodes were cut into rectangular strips 
+with a length of 1000 mm and a width of 50 mm. Afterward, the piles are 
+compacted using a calender, with the roller speed set to 3.67 m/min. 
+The electrodes after calendering are displayed in Fig. 3. The thickness of 
+the electrodes is controlled by adjusting the roller gap. Throughout the 
+calendering process, the calendering pressure was recorded, and the 
+thickness and length of the electrodes before and after calendering were 
+measured. Additionally, for the electrode coating cleaning experiment, 
+the length of the electrodes before cleaning and the length of the current 
+collectors after cleaning were measured separately. 
+The collected calendering pressure F fluctuates over time t during the 
+calendering process (refer to Fig. 4). To obtain a relatively accurate 
+calendering pressure, the pressure data collected within the red box of 
+Fig. 4 are averaged and considered the calendering pressure under the 
+current calendering conditions. 
+After completing the calendering experiment, the compression rate 
+and percentage elongation of the electrodes were calculated separately. 
+Heating head
+Power supply
+Fig. 2. Calender 1. 
+Table 1 
+Roller parameters. 
+Roller 
+number 
+Roller 
+diameter/mm 
+Roller 
+length/mm 
+Chromium plated 
+or not 
+Calender 
+number 
+1 130 265 yes 1 
+2 110 265 yes 1 
+3 210 265 not 2 
+4 100 200 yes 3 
+Table 2 
+Equipment parameters of mercury intrusion porosimeter. 
+Low pressure 
+station 
+High pressure station 
+Pressure variation range/psia 0–50 Atmospheric pressure ~ 
+33,000 
+Resolving power/psia 0.01 0.1 
+Measurement range of hole 
+diameter/μm 3.6–360 0.005–6 
+Fig. 3. Cathode and anode battery electrodes after calendering. 
+Fig. 4. Calendering pressure. 
+D. Wang et al. 
+
+[PDF PAGE 4]
+Journal of Energy Storage 87 (2024) 111521
+4
+The compression rate is calculated by Eq. (1): In the equation, C is the 
+compression rate, h0 is the thickness of the electrodes before calen￾dering, and h1 is the thickness of the electrodes after calendering. 
+C = (h0 − h1)/h0 (1) 
+The percentage elongation was calculated by Eq. (2): In the equation, 
+λ is the percentage elongation, l0 is the length of the electrodes before 
+calendering, and l1 is the length of the electrodes after calendering. 
+λ = (l1 − l0)/l0 (2) 
+To eliminate the influence of electrode width, the unit width pressure 
+was defined as shown in Eq. (3): In the equation, P is the unit width 
+pressure, and d is the width of the electrodes. 
+P = F/d (3) 
+The porosity of the electrode samples (including the current collec￾tor) could be obtained directly by using the mercury injection poros￾imeter, and the porosity of the electrode coating was calculated by Eq. 
+(4): In the equation, εc is the coating porosity, εsam is the sample 
+porosity, hsub is the current collector thickness, and hc is the coating 
+thickness. 
+εc = εsam(1 + hsub/hc) (4) 
+The MIP test also obtained the specific surface area (S) of the elec￾trode coating. The specific surface area was defined as the total area per 
+unit mass of the coating (refer to Eq. (5) [34]), where m is the coating 
+mass, γ is the surface tension of mercury (taken as 0.48 N/mm), θ is the 
+contact angle between mercury and the tested material (taken as 130◦), 
+V is the final volume of mercury intruded into the coating, v is the 
+volume of mercury intruded into the coating, and PHg is the mercury 
+pressure. 
+S = − 1
+mγcosθ ∫ V
+0
+PHgdv (5) 
+3. Results and discussion 
+3.1. Unit width pressure and compression rate 
+3.1.1. Basic law 
+To investigate the correlation between the unit width pressure and 
+compression rate of the battery electrodes, the electrodes were calen￾dered by roller 1 at room temperature. The results are presented in 
+Fig. 5. 
+Through analysis, the relationship between the unit width pressure 
+of electrodes and the compression rate can be effectively modeled using 
+the Kawakita equation, as shown in Eq. (6): In the equation, a and b are 
+constants. 
+C = aP/(P + b) (6) 
+After fitting, the quantitative relationship between the unit width 
+pressure of the electrodes and the compression rate is shown in Eq. (7). 
+In the equation, CCa is the cathode electrode compression rate, and CAn is 
+the anode electrode compression rate. 
+{ CCa = 0.34P/(P + 0.35)
+CAn = 0.6P/(P + 0.14) (7) 
+The Kawakita equation was initially proposed by Kawakita in 1956 
+after extensive research on the compression curves of various pharma￾ceutical powders [35]. The coating on lithium-ion battery electrodes 
+consists of active material particles and conductive agent particles, 
+which closely resemble powder formation. Thus, it is reasonable to 
+apply the powder-forming theory to the calendering process of battery 
+electrodes. The physical meaning of the constant a in the Kawakita 
+equation is the ultimate compression rate of the battery electrode when 
+the unit width pressure is infinite. Under the ultimate compression 
+condition of C = a, the porosity of the battery electrode coating de￾creases to 0, and the coating material becomes dense [35]. 
+As illustrated in Fig. 5, during the calendering process, the unit width 
+pressure of the cathode electrode is consistently greater than that of the 
+anode electrode, despite having the same compression rate. For 
+instance, when both cathode and anode electrodes have a compression 
+rate of 20 %, the unit width pressure of the cathode electrode is 
+approximately 0.5 kN/mm, while the unit width pressure of the anode 
+electrode is only approximately 0.07 kN/mm. This discrepancy sug￾gested that the anode electrode exhibited less deformation resistance 
+than the cathode electrode. These differences can be attributed to the 
+varying mechanical properties of the cathode and anode coating mate￾rials. In contrast to NMC materials, graphite particles possess lower 
+hardness and are more prone to deformation. 
+3.1.2. Influence of the roller diameter 
+To determine the effect of the roller diameter on the unit width 
+pressure, the electrodes were calendered by roller 2 and roller 3 at room 
+temperature, and the experimental data for roller 1, roller2 and roller 3 
+were compared, as shown in Fig. 6. 
+Fig. 6 clearly shows that when the compression rate of the cathode 
+electrode is <12 % and the compression rate of the anode electrode is 
+<30 %, the data points corresponding to the use of roller 1 and roller 2 to 
+guide the electrode overlap significantly. There is no noteworthy 
+disparity in the relationship between the unit width pressure and 
+compression rate. However, when the compression rate of the cathode 
+electrodes exceeds 12 % and the compression rate of the anode elec￾trodes exceeds 30 %, the unit width pressure of the cathode and anode 
+electrodes calendered by roller 2 is lower than that of roller 1 at the same 
+compression rate. The unit width pressure of roller 3 for calendering the 
+Fig. 5. Unit width pressure and compression rate of the electrodes. 
+D. Wang et al. 
+
+[PDF PAGE 5]
+Journal of Energy Storage 87 (2024) 111521
+5
+electrodes is always greater than that of roller 1 and roller 2 (under the 
+same compression rate). This finding implies that the small roller 
+diameter roller is more efficient at calendering electrodes than is the 
+large roller diameter roller. This difference in efficiency can be attrib￾uted to the varying length l of the deformation zone (refer to Fig. 7). The 
+length of the deformation zone can be calculated using Eq. (8), where D 
+represents the roller diameter. 
+Furthermore, according to Eq. (8), when the compression rate is the 
+same, the length of the deformation zone corresponding to the larger 
+roller diameter is longer. Consequently, during calendering, the contact 
+area between the roller and the electrode increases, resulting in a higher 
+unit width pressure. 
+3.1.3. Influence of the roller surface temperature 
+To investigate the effect of the roller surface temperature on the unit 
+width pressure, the electrodes were calendered by roller 2 and roller 1. 
+The upper roller is heated to temperatures of 50 ◦C and 80 ◦C using an 
+electromagnetic induction heating system. The collected data are then 
+compared with the calendering data at room temperature, as illustrated 
+in Fig. 8. 
+Figs. 8(a) and (b) (using roller 2 for calendering) demonstrate that 
+the fitting curve of the unit width pressure and compression rate for a 
+roller surface temperature of 50 ◦C is distinctly above the fitting curve 
+for room temperature. Furthermore, the fitting curve for a roller surface 
+temperature of 80 ◦C is greater than that for a roller surface temperature 
+of 50 ◦C. The cathode electrodes calendering data (using roller 1 for 
+calendering) in Fig. 8(c) also follow this pattern, with the data points at a 
+roller surface temperature of 50 ◦C above the curve at room tempera￾ture, and the data points at 80 ◦C above those at 50 ◦C. As for the anode 
+electrodes calendering data (using roller 1 for calendering) in Fig. 8(d), 
+the data points at 50 ◦C are slightly higher than the fitting curve at room 
+temperature, and the data points at 80 ◦C are noticeably above those at 
+50 ◦C, which also broadly adheres to this pattern. Hence, increasing the 
+roller surface temperature can be concluded to reduce the unit width 
+pressure of the electrodes at the same compression rate. Additionally, 
+the higher the temperature is, the lower the unit width pressure. In 
+practical production, by appropriately increasing the roller surface 
+temperature within the permissible temperature range of the electrodes, 
+the calendering pressure can be decreased. 
+3.2. Compression rate and percentage elongation 
+3.2.1. Basic law 
+The battery electrodes are calendered at room temperature by roller 
+2. The relationship between the compression rate of the cathode and 
+anode electrodes and the percentage elongation is depicted in Fig. 9. The 
+data analysis revealed that there was a strong correlation between the 
+percentage elongation and compression rate. 
+As illustrated in Fig. 9, there was a linear relationship between the 
+compression rate and percentage elongation of the cathode electrodes 
+after calendering. The percentage elongation of the anode electrodes 
+exhibited an inflection point when the compression rate reached 
+approximately 45 %. When the compression rate is <45 %, the per￾centage elongation of the anode electrodes is relatively low. However, 
+when the compression rate exceeded 45 %, the percentage elongation of 
+the anode electrodes suddenly increased (as highlighted in the box in 
+Fig. 9(b)). At a compression rate of 54.5 %, the percentage elongation of 
+the anode electrodes even reached 12.4 %. Further analysis was con￾ducted on data with an anode electrode compression rate within 45 %, 
+and it was determined that the anode electrode compression rate and 
+percentage elongation also exhibited a linear relationship (refer to 
+Fig. 10). Since the compression rate of the anode electrodes during 
+actual production is consistently <45 % (for the anode electrodes used 
+in this experiment), it can be inferred that the compression rate and 
+percentage elongation of the anode electrodes also follow a linear 
+relationship. 
+The inflection point of the anode electrodes at a compression rate of 
+45 % can be explained by the powder forming theory. The percentage 
+elongation of powder materials is highly sensitive to density. Generally, 
+as the density increases, the increase in percentage elongation is initially 
+Fig. 6. Unit width pressure and compression rate of the electrodes for different roller diameters. 
+Fig. 7. Schematic diagram of the deformation zone length. 
+l = ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ D(h0 − h1)/2 √ (8) 
+D. Wang et al. 
+
+[PDF PAGE 6]
+Journal of Energy Storage 87 (2024) 111521
+6
+slow. However, when the density reaches a critical value, the percentage 
+elongation rapidly increases [36]. Since the coating of battery electrodes 
+is composed of powder particles, it also conforms to this principle. 
+Based on the aforementioned findings, the quantitative relationship 
+between the compression rate and percentage elongation of both the 
+cathode and anode electrodes can be determined (Eq. (9)). In the 
+equation, λCa is the percentage elongation of the cathode electrode, and 
+λAn is the percentage elongation of the anode electrode. 
+{ λCa = 0.116C − 0.007(6% ≤ C ≤ 30%)
+λAn = 0.025C − 0.002 (8% ≤ C ≤ 45%)
+(9) 
+3.2.2. Influence of the roller diameter 
+In actual production, an inverse relationship has been observed be￾tween the diameter of the roller and the percentage elongation of the 
+battery electrodes during calendering. Therefore, it is common practice 
+to design the roller diameter of the calender to be relatively large to 
+minimize the percentage elongation. However, the exact quantitative 
+relationship between the roller diameter and percentage elongation is 
+not currently known. To address this, this article aims to investigate this 
+relationship. The cathode and anode electrodes were calendered using 
+rollers 2 and 3 (calender 2), as shown in Fig. 11. 
+Fig. 8. Unit width pressure and compression rate of the electrodes under the different roller surface temperatures. 
+Fig. 9. Compression rate and percentage elongation of the electrodes. 
+D. Wang et al. 
+
+[PDF PAGE 7]
+Journal of Energy Storage 87 (2024) 111521
+7
+Fig. 11 clearly shows that the electrodes calendered with roller 3 
+exhibit a significantly lower percentage elongation than do those 
+calendered with roller 2, thus confirming that increasing the roller 
+diameter reduces the percentage elongation of the electrodes. The 
+quantitative relationship between the roller diameter and percentage 
+elongation is further discussed in section 3.3. 
+3.2.3. Influence of the roller surface temperature 
+To determine the effect of the roller surface temperature on the 
+percentage elongation of the battery electrodes, a calendering experi￾ment was conducted using roller 4 (calender 3). The roller surface 
+temperature was heated to 50 ◦C and 80 ◦C for calendering, and the 
+results were compared with the data obtained at room temperature. The 
+findings are presented in Fig. 12. 
+Fig. 12 shows that when the roller surface temperature is set at 50 ◦C 
+and 80 ◦C, the percentage elongation of the cathode and anode elec￾trodes does not significantly differ from that during calendering at room 
+temperature. As a result, it can be concluded that the roller surface 
+temperature has a minimal effect on the percentage elongation of the 
+cathode and anode electrodes. 
+3.2.4. Influence of calendering passes 
+To determine the effect of calendering passes on the percentage 
+elongation of battery electrodes, roller 2 was used to perform multiple 
+passes of calendering on the electrodes, and the results were compared 
+Fig. 10. Compression rate and percentage elongation of the anode electrodes 
+(compression rate <45 %). 
+Fig. 11. Compression rate and percentage elongation of the electrodes for different roller diameters. 
+5 10 15 20 25 30
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+Room temperature
+Percentage elongation /%
+Compression rate C/%
+Fig. 12. Compression rate and percentage elongation of the electrodes at the different roller surface temperatures (roller 4). 
+D. Wang et al. 
+
+[PDF PAGE 8]
+Journal of Energy Storage 87 (2024) 111521
+8
+with single-pass calendering data. For multiple passes of calendering, 
+the relationship between the per-pass compression rate (represented by 
+Cp) and the per-pass percentage elongation rate (represented by λp) is 
+shown in Fig. 13. Fig. 13 shows that except for the first pass, the 
+compression rate of the other passes does not show a linear relationship 
+with the percentage elongation rate of that pass. 
+Fig. 14 shows the correlation between the total compression rate (Ct) 
+and the total percentage elongation (λt) during multiple passes of 
+calendering. Fig. 14 clearly shows that when multiple passes are con￾ducted, the total percentage elongation of the cathode electrodes ex￾ceeds that of a single pass under the same compression rate. 
+Furthermore, the total percentage elongation increases as the number of 
+passes increases. For the anode electrodes, the difference in the total 
+percentage elongation between multiple passes of calendering and a 
+single pass was insignificant when the total compression rate was <32.5 
+%. Conversely, when the total compression rate exceeds 32.5 %, the 
+total percentage elongation during multiple passes of calendering is 
+significantly greater than that of a single pass, and the total percentage 
+elongation increases with the number of passes. 
+3.3. Quantitative relationship between the roller diameter and percentage 
+elongation 
+3.3.1. Basic equation 
+Previous experiments have demonstrated the qualitative relationship 
+between the roller diameter and the percentage elongation of cathode 
+and anode battery electrodes. Specifically, larger roller diameters result 
+in a smaller percentage elongation during the calendering process. This 
+section further explores the quantitative relationship between the roller 
+diameter and electrode percentage elongation. 
+During the calendering process of battery electrodes, different roller 
+diameters correspond to different biting angles under the same 
+compression rate. Smaller roller diameters yield shorter deformation 
+zones and larger biting angles. Fig. 7 visually represents the biting angle 
+α, which is the central angle corresponding to the circular arc of contact 
+between the roller and the electrode. Eq. (10) presents the specific for￾mula for the biting angle α. 
+α = ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ 2(h0 − h1)/D √ (10) 
+It is speculated that at the same compression rate, the percentage 
+elongation produced by the electrodes is related to the biting angle, 
+which may follow a linear relationship, as shown in Eq. (11). In the 
+equation, λ1 and λ2 are the percentage elongations of the electrodes 
+calendered by rollers with different diameters, and α1 and α2 are the 
+biting angles corresponding to rollers of different diameters. 
+λ1/λ2 = α1/α2 (11) 
+By combining Eqs. (10) and (11), it can be concluded that: 
+λ1 = λ2
+̅̅̅̅̅̅̅̅̅̅̅̅̅
+D2/D1
+√ (12) 
+In Eq. (12), D1 and D2 are the diameters of the different rollers. This 
+equation quantitatively characterizes the relationship between the per￾centage elongation and the roller diameter. Given the same compression 
+rate, we can utilize this formula to determine the percentage elongation 
+of an electrode for any roller diameter, as long as the percentage elon￾gation for a specific roller diameter is known. 
+3.3.2. Experimental verification 
+To validate Eq. (12), we utilized the data that portrays the rela￾tionship between the compression rate and percentage elongation of 
+battery electrodes calendered by roller 2 as the reference. We then 
+applied Eq. (12) to correct the data generated when roller 3 (calender 2) 
+and a commonly used roller (with a diameter of 800 mm) were used to 
+calender the electrodes. The results are presented in Fig. 15. It is 
+important to note that the compression rate of the anode electrodes 
+remained below 45 %. Furthermore, the compression rate for calen￾dering the cathode electrodes to the desired thickness with an 800 mm 
+diameter roller was 22 % (the compression rate for the anode electrode 
+was 32 %), and the elongation rate was 0.7 % (the percentage elongation 
+for the anode electrode was 0.2 %). The experimental data were ob￾tained from an industrial site. 
+As depicted in Fig. 15, after correction, the percentage elongation 
+resulting from calendering the cathode and anode electrodes with an 
+800 mm roller closely matched that achieved with roller 2. The cor￾rected percentage elongation values for the cathode electrodes calen￾dered by roller 3 were slightly lower than those obtained with roller 2. 
+Conversely, the corrected percentage elongation for the anode elec￾trodes calendered by roller 3 closely matched the elongation achieved 
+with roller 2. This highlights the essential accuracy of the proposed 
+formula that relates the roller diameter to percentage elongation. 
+3.4. Relationship between compression rate, percentage elongation and 
+roller diameter 
+The relationship between the compression rate and percentage 
+elongation of the electrodes, as well as the relationship between per￾centage elongation and roller diameter, has already been given earlier. 
+In order to provide better guidance for actual production, the correlation 
+between electrode compression rate, roller diameter, and percentage 
+elongation was comprehensively analyzed in this section. First, the 
+compression rate and roller diameter were taken as independent vari￾ables to calculate the corresponding elongation rates. The results were 
+shown in Fig. 16(a) and (b). 
+Fig. 13. Per-pass compression rate and per-pass percentage elongation of the electrodes (roller 2). 
+D. Wang et al. 
+
+[PDF PAGE 9]
+Journal of Energy Storage 87 (2024) 111521
+9
+Fig. 16(a) and (b) clearly illustrate how electrode compression rate 
+and roller diameter influence the percentage elongation: the smaller the 
+roller diameter, the greater the compression rate, leading to a higher 
+percentage elongation of the electrode. When the compression rate is 
+small, the contour lines of the percentage elongation are essentially 
+perpendicular to the horizontal axis. This indicates that within the small 
+compression rate range, changes in roller diameter have a little impact 
+on the electrode’s percentage elongation. As the compression rate in￾creases, the angle between the contour lines and the horizontal axis 
+continuously decreases. 
+The compression rate and percentage elongation were taken as in￾dependent variables to calculate the corresponding roller diameter. The 
+results were shown in Fig. 16(c) and (d). Considering the difficulty of 
+manufacturing and the stiffness of the rollers, roller diameters that were 
+excessively large or small did not have practical significance. Therefore, 
+the roller diameter range was restricted to 200 mm–2000 mm. The 
+contour lines of roller diameter in the graph appear as straight lines, 
+consistent with the expected results. Consistent with the results obtained 
+from Fig. 16(a) and (b), when the compression rate is small, changes in 
+roller diameter have a minor impact on the percentage elongation of the 
+electrode. As the compression rate increases, however, the impact of 
+roller diameter changes on the percentage elongation of the electrode 
+becomes significant. Additionally, the contour lines of roller diameter in 
+the graph become denser as the roller diameter increases. This indicates 
+that at a specified compression rate, with the increase in roller diameter, 
+the rate of change in electrode percentage elongation decreases. 
+Fig. 16(a) and (b) can be quantitatively represented by Eq. (13). Eq. 
+(13) can be employed to guide industrial production. Once the 
+compression rate and roller diameter are determined, the percentage 
+elongation can be quantitatively predicted, facilitating the assessment of 
+whether the process requirements are met. In Eq. (13), DCa and DAn 
+respectively represent the roller diameters corresponding to the cathode 
+electrodes and anode electrodes. 
+{ λCa = (0.116C − 0.007) ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ 110/DCa √
+λAn = (0.025C − 0.002) ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅
+110/DAn √ (13) 
+Fig. 16(c) and (d) can be quantitatively represented by Eq. (14), 
+which can be utilized for the verification of design parameters of the 
+calender. For instance, if the compression rate and allowable percentage 
+elongation [λ] are given, and it is required that the percentage elonga￾tion λ ≤ [λ], then the minimum roller diameter can be determined ac￾cording to Eq. (14). In Eq. (14), [λCa] and [λAn] represent the allowable 
+percentage elongation of the cathode and anode electrode, respectively. 
+{ DCa ≥ 110/
+[[λCa]/(0.116C − 0.007)]
+2
+DAn ≥ 110/
+[[λAn]/(0.025C − 0.002)]
+2 (14) 
+It should be noted that both Eq. (13) and Eq. (14) are derived from 
+the simultaneous equations of Eq. (9) and Eq. (12). Since Eq. (9) is fitted 
+by the roller 2 calendering data, the value of D2 in Eq. (12) is set to 110 
+mm. 
+Fig. 14. Total compression rate and total percentage elongation of the electrodes (roller 2). 
+0 5 10 15 20 25 30
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5 Roller 2
+Roller 3
+Roller 3 correction
+800mm roller
+800mm roller correction
+Percentage elongation /%
+Compression rate C/%
+5 10 15 20 25 30 35 40 45
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0 Roller 2
+Roller 3
+Roller 3 correction
+800mm roller
+800mm roller correction
+Percentage elongation /%
+Compression rate C/%
+Fig. 15. Correction of the percentage elongation of the 3- and 800-mm rollers based on the percentage elongation of roller 2. 
+D. Wang et al. 
+
+[PDF PAGE 10]
+Journal of Energy Storage 87 (2024) 111521
+10
+3.5. Electrode cleaning 
+The electrodes of lithium-ion batteries are composed of a “coating +
+current collector” composite structure, and the calendering process is 
+similar to composite rolling. However, the coating is a porous structure 
+with a compressible volume, which results in complex deformation 
+during calendering. To establish a mechanism model for the percentage 
+elongation of electrodes during calendering, two key issues must be 
+addressed: whether there is shear stress between the current collector 
+and the coating after calendering and whether the current collector 
+undergoes plastic deformation. These two problems directly determine 
+the basic form of the force equilibrium equation for the electrode 
+calendering process. To investigate this phenomenon, an electrode 
+cleaning experiment was designed to remove the coating material on the 
+upper and lower surfaces of the electrode after calendering and to 
+measure any changes in the length of the current collector to determine 
+whether shear stress existed between the current collector and the 
+coating after calendering. The occurrence of plastic deformation in the 
+current collector during the calendering process was determined by 
+comparing the length of the electrode before calendering with the length 
+of the collector after cleaning. 
+As depicted in Fig. 17, there are three possible relationships: (1) the 
+extension of the current collector drives the extension of the coating; (2) 
+the extension of the coating drives the extension of the current collector; 
+and (3) both the current collector and the coating extend together. This 
+section explores these issues through electrode cleaning experiments. 
+Fig. 16. Relationship between compression rate, percentage elongation and roller diameter of the electrodes. 
+D. Wang et al. 
+
+[PDF PAGE 11]
+Journal of Energy Storage 87 (2024) 111521
+11
+The basic concept is to completely remove the coating from the elec￾trode after calendering, leaving only the current collector, and then 
+measure the length of the current collector. A longer length of the cur￾rent collector than the length of the electrode indicates that extension of 
+the current collector drives extension of the coating. A shorter length of 
+the current collector than the length of the electrode indicates that the 
+extension of the coating drives the extension of the current collector. A 
+length of the collector equal to the length of the electrode indicates that 
+both extend together. 
+3.5.1. Cathode electrode cleaning 
+Cathode electrodes with compression rates of 15.3 %, 19.3 %, 26.5 
+%, and 28.8 % were selected for cleaning. The length of the cathode 
+electrodes before and after calendering, as well as the length of the 
+current collector after cleaning, are all denoted as lCa, as shown in 
+Fig. 18. Fig. 18 clearly shows that the length of the cathode electrode 
+significantly increases after calendering, which is attributed to the 
+extension of the cathode electrode. Likewise, the length of the current 
+collector also significantly increased after cleaning, suggesting that the 
+cathode current collector underwent plastic deformation during the 
+calendering process. 
+When the compression rates are 15.3 % and 19.3 %, the length of the 
+current collector after cleaning slightly surpasses the length of the 
+electrode after calendering (refer to Fig. 18(a) and (b)). Based on pre￾vious analysis, it is evident that under these compression rates, the 
+extension of the current collector exceeds that of the coating. This 
+disparity in extension leads to shear stress at the interface between the 
+coating and the current collector, impeding the extension of the current 
+collector. However, upon removal of the coating, the shear stress is 
+relieved, resulting in further lengthening of the current collector. 
+Conversely, when the compression rates are 26.5 % and 28.8 %, the 
+length of the current collector after cleaning is shorter than the length of 
+the electrode after calendering (refer to Fig. 18(c) and (d)). It can be 
+observed that at these rates, the extension of the current collector is less 
+than that of the coating. At this stage, the shear stress at the interface 
+between the coating and the current collector impedes the extension of 
+the coating, causing a reduction in the length of the collector after the 
+coating is removed. 
+In conclusion, the extension relationship between the coating and 
+the current collector during the calendering process of the cathode 
+electrode is influenced by the compression rate. A lower compression 
+rate hindered extension of the current collector, while a higher 
+compression rate hindered extension of the coating. 
+Fig. 17. Three extension relationships between the coating and cur￾rent collector. 
+Fig. 18. The lengths of the cathode electrodes before and after calendering, and the lengths of the current collectors after cleaning. 
+D. Wang et al. 
+
+[PDF PAGE 12]
+Journal of Energy Storage 87 (2024) 111521
+12
+3.5.2. Anode electrode cleaning 
+For cleaning purposes, anode electrodes with compression rates of 
+20.3 %, 32.8 %, 39.2 %, and 49.1 % were selected. Fig. 19 displays the 
+lengths of the anode electrode before and after calendering, as well as 
+the length of the current collector after cleaning. These measurements 
+are denoted as “lAn”. 
+Like that of the cathode electrode, the length of the anode electrode 
+considerably increases after calendering owing to its extension. 
+Furthermore, the length of the current collector increases after cleaning, 
+indicating that the anode current collector also undergoes plastic 
+deformation during the calendering process. 
+Unlike the results of the cathode electrode cleaning experiment, the 
+length of the current collector always decreases after cleaning the anode 
+electrode compared to the length of the electrode after calendering. 
+Therefore, it can be inferred that during calendering, the current col￾lector of the anode electrode consistently impedes the extension of the 
+coating. 
+3.6. MIP test 
+Respectively selecting cathode electrodes with compression rates of 
+0 %, 13.8 %, 18.5 %, 23.4 %, and 26.7 %, and anode electrodes with 
+compression rates of 0 %, 18.4 %, 25 %, 34 %, and 45 %, MIP tests were 
+conducted to assess the porosity and pore structure of the electrode 
+coatings. 
+The porosity of the electrode coatings for cathode and anode elec￾trodes under different compression rates is shown in Fig. 20. It can be 
+observed that when C = 0 %, the porosity of the cathode electrode 
+coating is 45.8 %, and the porosity of the anode electrode coating is 58.7 
+%. Moreover, the porosity of the coatings decreases with the increase in 
+electrode compression rate, indicating that calendering can significantly 
+reduce the volume of coating pores, thereby enhancing the volume￾specific capacity of active material particles in the coating. 
+The pore size distribution of the electrode coatings are shown in 
+Fig. 21. From Fig. 21, it can be observed that both the cathode and anode 
+electrode pore size distribution curves exhibit peaks, with the maximum 
+peak corresponding to the most probable pore size. This size represents 
+the most developed pore size within the electrode coating, serving as a 
+crucial parameter for porous materials. The most probable pore size of 
+Fig. 19. The lengths of the anode electrodes before and after calendering, and the lengths of the current collectors after cleaning. 
+Fig. 20. The porosity of the cathode and anode electrode coatings. 
+D. Wang et al. 
+
+[PDF PAGE 13]
+Journal of Energy Storage 87 (2024) 111521
+13
+the electrode coating can be considered as the pore size between active 
+material particles [37] (compared to conductive powder particles, the 
+active material particles have a larger diameter, resulting in larger pore 
+sizes). When the compression rate is 0 %, the most probable pore size of 
+the cathode electrode coating is 0.82 μm, and for the anode electrode 
+coating, it is 3.2 μm. Additionally, as the compression rate increases, the 
+most probable pore size decreases. The most probable pore size of the 
+anode electrode coating is greater than that of the cathode electrode 
+coating, which is attributed to the difference in the active material 
+particles of the cathode and anode electrode coatings: compared to 
+spherical NMC particles, the flake-like graphite particles are more prone 
+to forming larger pores [12]. 
+Furthermore, the pore size distribution curve of the cathode elec￾trode coating exhibits peaks within the pore size range of 0.02 μm to 0.1 
+μm, as shown in Fig. 21(a). These peak pore sizes are considered to be 
+the pores between conductive powder particles [37], and these peak 
+pore sizes show little change with increasing compression rates. This 
+indirectly indicates that the volume variation of the cathode electrode 
+coating during the calendering process is mainly due to the flow of 
+active material particles into larger pores, with minimal impact on the 
+pores between conductive powder particles. When the compression rate 
+of the cathode electrode coating exceeds 23.42 %, peaks appear in the 
+pore size distribution curve within the range of 0.01 μm to 0.02 μm. This 
+is due to the excessively high compression rate causing the active ma￾terial particles to crack [38]. 
+The pore size distribution curve of the anode electrode coating does 
+not show obvious pores between conductive powder particles. However, 
+when the compression rate exceeds 34 %, peaks appear between 0.01 
+μm and 0.1 μm (refer to Fig. 21(b)), indicating that at high compression 
+rates, cracks may also occur in the active material particles of the anode 
+electrode coating. 
+The electrochemical reactions of the electrode primarily occur at the 
+interface between the coating’s active material particles and the elec￾trolyte. The larger the specific surface area of the coating, the greater the 
+contact area between the active material particles and the electrolyte, 
+facilitating electrochemical reactions. Therefore, the specific surface 
+area of the coating is a crucial parameter for electrode coatings, as 
+shown in Fig. 22. When C < 23.42 %, the specific surface area of the 
+cathode electrode coating increases with an increase in compression 
+rate. However, when C = 26.72 %, there is a slight decrease in the 
+specific surface area. In the case of the anode electrode coating, the 
+specific surface area increases with an increase in compression rate. 
+3.7. Discussion 
+As shown in Fig. 23, during the calendering process of battery elec￾trodes, the key process parameter is the compression rate. With the 
+equipment parameters of the calender and the incoming materials of the 
+battery electrodes already determined, the compression rate not only 
+determines the macroscopic mechanical parameters and deformation 
+mechanisms but also influences the microstructure of the electrode 
+coatings (porosity, pore size distribution, etc.). 
+From a microscopic perspective, moderate calendering can rearrange 
+the active material particles in the electrode coating, promoting a uni￾form distribution of the binder on the surface of the active material 
+particles and increasing adhesiveness. Specifically, with the gradual 
+0.01 0.1 1 10
+0.00
+0.05
+0.10
+0.15
+0.20
+0.25
+0.30
+0.35
+0.40
+Differential intrusion
+-dv(d
+dp)-1/[cm3/(g µm)]
+Pore diameter dp/µm
+C = 0%
+C = 13.79%
+C = 18.46%
+C = 23.42%
+C = 26.72%
+0.01 0.1 1 10
+0.00
+0.05
+0.10
+0.15
+0.20
+0.25
+0.30
+0.35
+0.40
+Differential intrusion
+-dv(d
+dp)-1/[cm3/(g µm)]
+Pore diameter dp/µm
+C = 0%
+C = 18.42%
+C = 25%
+C = 34%
+C = 44.98%
+Fig. 21. Pore size distribution of electrode coatings. 
+0 5 10 15 20 25 30
+1.75
+1.80
+1.85
+1.90
+1.95
+2.00
+2.05
+2.10
+2.15
+Specific surface area S/(m2/g)
+Compression rate C/%
+0 10 20 30 40 50
+1
+2
+3
+4
+5
+6
+Specific surface area S/(m2/g)
+Compression rate C/%
+Fig. 22. Specific surface area of electrode coatings. 
+D. Wang et al. 
+
+[PDF PAGE 14]
+Journal of Energy Storage 87 (2024) 111521
+14
+increase in compaction density and the gradual decrease in porosity, the 
+adhesiveness of the active material particles is enhanced. However, if 
+the electrode is excessively calendered, it may lead to the fracture of 
+active material particles, consequently causing a decrease in adhesive￾ness, making it prone to powder shedding and roller sticking during 
+calendering [11]. Based on the analysis presented earlier (refer to 
+Fig. 21), when the compression rate of the cathode electrodes exceed 
+23.42 % and that of the anode electrodes exceed 34 %, cracking of the 
+active material particles occurs. Therefore, it can be inferred that when 
+the compression rates of the cathode and anode electrodes are both 
+<23.42 % and 34 %, respectively, the adhesiveness between the active 
+material particles in the coating increases with increasing compression 
+rate; when the compression rates of the cathode and anode electrodes 
+are both ≥23.42 % and 34 %, respectively, the adhesiveness between the 
+active material particles in the coating decreases with increasing 
+compression rate. 
+From a macroscopic perspective, there exists a quantitative rela￾tionship among equipment parameter (roller diameter), compression 
+rate, and percentage elongation, which is also the focus of this study. By 
+analyzing the relationship among these three factors, it is possible to 
+guide the design of calender parameters and predict in advance whether 
+the percentage elongation meets the process requirements. Furthermore, 
+the relationship between the compression rate and calendering pressure 
+(Fig. 5) clearly shows that as the calendering pressure increases, the rate 
+of compression rate increase slows down, and the flowability of the 
+coating material gradually deteriorates. Similarly, the relationship be￾tween the compression rate and percentage elongation (Fig. 9(b)) re￾veals that when the compression rate exceeds a certain threshold, the 
+flowability of the coating material will exhibit characteristics similar to 
+those of dense materials. 
+4. Conclusions 
+(1) The compression rate of lithium-ion battery electrodes and the 
+unit width pressure were accurately fitted using the Kawakita equation 
+in powder-forming theory. The deformation resistance of the graphite 
+anode electrodes was lower than that of the NMC cathode electrodes. 
+(2) Under the same compression rate, the calendering pressure of the 
+battery electrode decreases when the diameter of the roller is smaller or 
+when the temperature of the roller surface is higher. 
+(3) There was a linear relationship between the compression rate and 
+the percentage elongation of the cathode electrode. The extension of the 
+anode electrode was sensitive to the material density. When the 
+compression rate was <45 %, the relationship between the compression 
+rate and the percentage elongation was essentially linear. However, 
+when the compression rate exceeded 45 %, the percentage elongation of 
+the anode electrode significantly increased. 
+(4) The percentage elongation of the battery electrode decreases with 
+increasing roller diameter. The effect of the roller surface temperature 
+on the percentage elongation of the battery electrodes was negligible. A 
+formula was proposed to describe the relationship between different 
+roller diameters and the percentage elongation of the battery electrode. 
+After experimental verification, this formula met the requirements for 
+use. 
+(5) After multiple passes, the total percentage elongation of the 
+cathode electrode was significantly greater than that after a single pass 
+under the same total compression rate. Additionally, the total percent￾age elongation increased with the number of passes. For the anode 
+electrode, when the total compression rate was <32.5 %, the total 
+percentage elongation during multiple passes of calendering was not 
+significantly different from that during a single pass. However, when the 
+compression rate exceeded 32.5 %, the total percentage elongation of 
+the anode electrode during multiple passes of calendering was signifi￾cantly greater than that during a single pass, and the total percentage 
+elongation increased with the number of passes. 
+(6) During the calendering process of both the cathode and anode 
+electrodes, substantial plastic deformation was observed in the current 
+collector. In the case of cathode electrodes, a low compression rate 
+resulted in the coating obstructing the extension of the current collector. 
+Conversely, a high compression rate caused the current collector to 
+impede the extension of the coating. With respect to the anode electrode, 
+the current collector consistently hindered the extension of the coating 
+across varying compression rates. 
+(7) Calendering significantly reduced the pore volume and most 
+probable pore size of the electrode coating. The most probable pore size 
+of the anode electrode coating was larger than that of the cathode 
+electrode coating. The decrease in the volume of the electrode coating 
+during the calendering process was mainly attributed to the reduction in 
+pores between active material particles, while the pores between 
+conductive powers particles in the cathode electrode coating remained 
+essentially unchanged. Excessive compression rates resulted in cracks 
+appearing in active material particles. In general, the specific surface 
+area of the electrode coating showed an increasing trend with an in￾crease in compression rate. However, when the compression rate of the 
+cathode electrode exceeded 23.42 %, there was a slight decrease in the 
+specific surface area. 
+CRediT authorship contribution statement 
+Dongcheng Wang: Writing – review & editing, Supervision, Re￾sources, Project administration, Methodology, Formal analysis, 
+Conceptualization. Guodong Wang: Writing – review & editing, 
+Writing – original draft, Visualization, Validation, Investigation, Formal 
+analysis, Data curation. Chengjie Xu: Visualization, Validation, Inves￾tigation, Data curation. Hongmin Liu: Supervision, Resources. 
+Declaration of competing interest 
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper. 
+Data availability 
+Data will be made available on request. 
+Acknowledgments 
+The work described herein was supported by the National Natural 
+Science Foundation of China (No. U21A20118), the Natural Science 
+Foundation of Hebei Province (No. E2023203065), and the National Key 
+Laboratory of Metal Forming Technology and Heavy Equipment, China 
+National Heavy Machinery Research Institute Co., Ltd. (No. S2208100. 
+W04). 
+Fig. 23. The connection between the macroscopic parameters of the electrodes 
+and microscopic parameters of the electrode coatings. 
+D. Wang et al. 
+
+[PDF PAGE 15]
+Journal of Energy Storage 87 (2024) 111521
+15
+References 
+[1] X. Wu, Q. Zhan, L. Zhang, S. Zhang, Progress on microstructural optimization and 
+controllable preparation technology for lithium ion battery electrodes, Chin. J. 
+Appl. Chem. 35 (2018) 1076–1092, https://doi.org/10.11944/j.issn.1000- 
+0518.2018.09.180165. 
+[2] M.F. Borner, ¨ A.M. Mohsseni, N. De, M. Faber, F. Krause, W. Li, S. Bihn, F. Ringbeck, 
+D.U. Sauer, Manufacturing cost comparison of tabless vs. standard electrodes for 
+cylindrical lithium-ion batteries, J. Energy Storage 77 (2024) 109941, https://doi. 
+org/10.1016/j.est.2023.109941. 
+[3] S. Dühnen, J. Betz, M. Kolek, R. Schmuch, M. Winter, T. Placke, Toward green 
+battery cells: perspective on materials and technologies, Small Methods 4 (2020) 
+2000039, https://doi.org/10.1002/smtd.202000039. 
+[4] Y. Liu, R. Zhang, J. Wang, Y. Wang, Current and future lithium-ion battery 
+manufacturing, iScience 24 (2021) 102332, https://doi.org/10.1016/j. 
+isci.2021.102332. 
+[5] W.B. Hawley, J. Li, Electrode manufacturing for lithium-ion batteries—analysis of 
+current and next generation processing, J. Energy Storage 25 (2019) 100862, 
+https://doi.org/10.1016/j.est.2019.100862. 
+[6] H. Liu, X. Cheng, Y. Chong, H. Yuan, J.-Q. Huang, Q. Zhang, Advanced electrode 
+processing of lithium ion batteries: a review of powder technology in battery 
+fabrication, Particuology 57 (2021) 56–71, https://doi.org/10.1016/j. 
+partic.2020.12.003. 
+[7] P.K. Dammala, K.B. Dermenci, A.R. Kathribail, P. Yadav, J. Van Mierlo, 
+M. Berecibar, A critical review of future aspects of digitalization next generation Li￾ion batteries manufacturing process, J. Energy Storage 74 (2023) 109209, https:// 
+doi.org/10.1016/j.est.2023.109209. 
+[8] D. Parikh, T. Christensen, J. Li, Correlating the influence of porosity, tortuosity, 
+and mass loading on the energy density of LiNi0.6Mn0.2Co0.2O2 cathodes under 
+extreme fast charging (XFC) conditions, J. Energy Storage 474 (2020) 228601, 
+https://doi.org/10.1016/j.jpowsour.2020.228601. 
+[9] P.-Y. Zhai, J.-Q. Huang, L. Zhu, J.-L. Shi, W. Zhu, Q. Zhang, Calendering of free￾standing electrode for lithium-sulfur batteries with high volumetric energy density, 
+Carbon 111 (2017) 493–501, https://doi.org/10.1016/j.carbon.2016.10.035. 
+[10] D. Zapata Dominguez, B. Mondal, M. Gaberscek, M. Morcrette, A.A. Franco, Impact 
+of the manufacturing process on graphite blend electrodes with silicon 
+nanoparticles for lithium-ion batteries, J. Power Sources 580 (2023) 233367, 
+https://doi.org/10.1016/j.jpowsour.2023.233367. 
+[11] S. Yang, Z. Liang, Fundementals and Applications of the Manufacturing Process of 
+Lithium Ion Batteries, Chemical Industry Press, Beijing, 2020. 
+[12] C. Meyer, H. Bockholt, W. Haselrieder, A. Kwade, Characterization of the 
+calendering process for compaction of electrodes for lithium-ion batteries, 
+J. Mater. Process. Technol. 249 (2017) 172–178, https://doi.org/10.1016/j. 
+jmatprotec.2017.05.031. 
+[13] C. Meyer, M. Kosfeld, W. Haselrieder, A. Kwade, Process modeling of the electrode 
+calendering of lithium-ion batteries regarding variation of cathode active materials 
+and mass loadings, J. Energy Storage 18 (2018) 371–379, https://doi.org/ 
+10.1016/j.est.2018.05.018. 
+[14] C. Meyer, M. Weyhe, W. Haselrieder, A. Kwade, Heated calendering of cathodes for 
+lithium-ion batteries with varied carbon black and binder contents, Energy 
+Technol. 8 (2020) 1900175, https://doi.org/10.1002/ente.201900175. 
+[15] C. Sangros ´ Gim´enez, B. Finke, C. Schilde, L. Frobose, ¨ A. Kwade, Numerical 
+simulation of the behavior of lithium-ion battery electrodes during the calendaring 
+process via the discrete element method, Powder Technol. 349 (2019) 1–11, 
+https://doi.org/10.1016/j.powtec.2019.03.020. 
+[16] C. Sangros ´ Gim´enez, C. Schilde, L. Frobose, ¨ S. Ivanov, A. Kwade, Mechanical, 
+electrical, and ionic behavior of lithium-ion battery electrodes via discrete element 
+method simulations, Energ. Technol. 8 (2020) 1900180, https://doi.org/10.1002/ 
+ente.201900180. 
+[17] C. Sangros ´ Gim´enez, B. Finke, C. Nowak, C. Schilde, A. Kwade, Structural and 
+mechanical characterization of lithium-ion battery electrodes via DEM simulations, 
+Adv. Powder Technol. 29 (2018) 2312–2321, https://doi.org/10.1016/j. 
+apt.2018.05.014. 
+[18] K. Park, S. Myeong, D. Shin, C.-W. Cho, S.C. Kim, T. Song, Improved swelling 
+behavior of Li ion batteries by microstructural engineering of anode, J. Ind. Eng. 
+Chem. 71 (2019) 270–276, https://doi.org/10.1016/j.jiec.2018.11.035. 
+[19] H. Kang, C. Lim, T. Li, Y. Fu, B. Yan, N. Houston, V. De Andrade, F. De Carlo, 
+L. Zhu, Geometric and electrochemical characteristics of LiNi1/3Mn1/3Co1/3O2 
+electrode with different calendering conditions, Electrochim. Acta 232 (2017) 
+431–438, https://doi.org/10.1016/j.electacta.2017.02.151. 
+[20] W. Haselrieder, S. Ivanov, D.K. Christen, H. Bockholt, A. Kwade, Impact of the 
+calendering process on the interfacial structure and the related electrochemical 
+performance of secondary lithium-ion batteries, ECS Trans. 50 (2013) 59–70, 
+https://doi.org/10.1149/05026.0059ecst. 
+[21] J. Xu, H. Hu, L. Zhu, X. Li, L. Xiao, J.C.-Y. Jung, R. Zhang, P.-C. Sui, Pore-scale 
+modeling and investigation on the effect of calendering on lithium-ion battery 
+cathodes, J. Energy Storage 77 (2024) 109939, https://doi.org/10.1016/j. 
+est.2023.109939. 
+[22] H. Bockholt, M. Indrikova, A. Netz, F. Golks, A. Kwade, The interaction of 
+consecutive process steps in the manufacturing of lithium-ion battery electrodes 
+with regard to structural and electrochemical properties, J. Power Sources 325 
+(2016) 140–151, https://doi.org/10.1016/j.jpowsour.2016.05.127. 
+[23] J. Xu, B. Paredes-Goyes, Z. Su, M. Scheel, T. Weitkamp, A. Demorti`ere, A.A. Franco, 
+Computational model for predicting particle fracture during electrode calendering, 
+Batteries Supercaps 6 (2023) e202300371, https://doi.org/10.1002/ 
+batt.202300371. 
+[24] F. Huttner, A. Diener, T. Heckmann, J.C. Eser, T. Abali, J.K. Mayer, P. Scharfer, 
+W. Schabel, A. Kwade, Increased moisture uptake of NCM622 cathodes after 
+calendering due to particle breakage, J. Electrochem. Soc. 168 (2021) 090539, 
+https://doi.org/10.1149/1945-7111/ac24bb. 
+[25] S.G. Lee, D.H. Jeon, Effect of electrode compression on the wettability of lithium￾ion batteries, J. Power Sources 265 (2014) 363–369, https://doi.org/10.1016/j. 
+jpowsour.2014.04.127. 
+[26] Y. Sheng, C.R. Fell, Y.K. Son, B.M. Metz, J. Jiang, B.C. Church, Effect of calendering 
+on electrode wettability in lithium-ion batteries, Front. Energy Res. 2 (2014), 
+https://doi.org/10.3389/fenrg.2014.00056. 
+[27] E.N. Primo, M. Chouchane, M. Touzin, P. Vazquez, A.A. Franco, Understanding the 
+calendering processability of Li(Ni0.33Mn0.33Co0.33)O2-based cathodes, J. Power 
+Sources 488 (2021) 229361, https://doi.org/10.1016/j.jpowsour.2020.229361. 
+[28] M. Duquesnoy, T. Lombardo, M. Chouchane, E.N. Primo, A.A. Franco, Data-driven 
+assessment of electrode calendering process by combining experimental results, in 
+silico mesostructures generation and machine learning, J. Power Sources 480 
+(2020) 229103, https://doi.org/10.1016/j.jpowsour.2020.229103. 
+[29] J. Yao, J. Cassler, D.R. Wheeler, B.A. Mazzeo, Characterization of mechanical 
+properties of thin-film Li-ion battery electrodes from laser excitation and 
+measurements of zero group velocity resonances, J. Appl. Phys. 126 (2019), 
+https://doi.org/10.1063/1.5108950. 
+[30] J. Zhang, H. Huang, J. Sun, J. Li, Z. Yuan, Microstructure evolution and process 
+modeling for calendering of lithium-ion battery electrode, Chin. J. Nonferrous Met. 
+32 (2022) 776–787, https://doi.org/10.11817/j.ysxb.1004.0609.2021-42509. 
+[31] S. Ma, L. Tian, Stiffness analysis and structure optimization of rolling mill for 
+lithium-ion battery electrode manufacturing, China Mech. Eng. 26 (2015) 
+803–808, https://doi.org/10.3969/j.issn.1004-132X.2015.06.018. 
+[32] S. Yang, J. Fan, X. Jiu, F. Liu, B. Liu, Q. Liao, G. Xie, J. Chen, Test Method for 
+Filling Performance of Battery Electrode Materials in Power Supply Technology 
+CN100385248C, 2008. 
+[33] Z. Yang, New Non-extension Precision Calender CN110404980A, 2019. 
+[34] H.M. Rootare, C.F. Prenzlow, Surface areas from mercury porosimeter 
+measurements, J. Phys. Chem. 71 (1967) 2733–2736, https://doi.org/10.1021/ 
+j100867a057. 
+[35] C. Wu, L. Zhang, Principles of Powder Forming Mechanics, Metallurgical Industry 
+Press, Beijing, 2003. 
+[36] X. Ren, Y. Kang, Principles and Applications of Power Plastic Processing, 
+Metallurgical Industry Press, Beijing, 1998. 
+[37] H. Bockholt, W. Haselrieder, A. Kwade, Intensive powder mixing for dry dispersing 
+of carbon black and its relevance for lithium-ion battery cathodes, Powder Technol. 
+297 (2016) 266–274, https://doi.org/10.1016/j.powtec.2016.04.011. 
+[38] L. Froboese, P. Titscher, B. Westphal, W. Haselrieder, A. Kwade, Mercury intrusion 
+for ion- and conversion-based battery electrodes – structure and diffusion 
+coefficient determination, Mater. Charact. 133 (2017) 102–111, https://doi.org/ 
+10.1016/j.matchar.2017.09.002. 
+D. Wang et al. 

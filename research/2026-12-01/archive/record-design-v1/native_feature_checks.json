@@ -1,0 +1,26 @@
+[
+  {
+    "entry": "xl/worksheets/sheet2.xml",
+    "panes": "<x:pane xSplit=\"3\" ySplit=\"6\" topLeftCell=\"D7\" activePane=\"bottomRight\" state=\"frozen\" xmlns:x=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" />",
+    "filter": "",
+    "validation": ""
+  },
+  {
+    "entry": "xl/worksheets/sheet3.xml",
+    "panes": "<x:pane xSplit=\"3\" ySplit=\"6\" topLeftCell=\"D7\" activePane=\"bottomRight\" state=\"frozen\" xmlns:x=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" />",
+    "filter": "",
+    "validation": "<x:dataValidation type=\"list\" sqref=\"N7:N26\" xmlns:x=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><x:formula1>\"유효,확인필요,실패,결측\"</x:formula1></x:dataValidation><x:dataValidation type=\"list\" sqref=\"H7:H26\" xmlns:x=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><x:formula1>\"설정,실측,공급사정보,계산,예측\"</x:formula1></x:dataValidation>"
+  },
+  {
+    "entry": "xl/tables/table1.xml",
+    "panes": "",
+    "filter": "<x:autoFilter ref=\"A6:N146\" xmlns:x=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" />",
+    "validation": ""
+  },
+  {
+    "entry": "xl/tables/table2.xml",
+    "panes": "",
+    "filter": "<x:autoFilter ref=\"A6:Q26\" xmlns:x=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" />",
+    "validation": ""
+  }
+]

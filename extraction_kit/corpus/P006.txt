@@ -1,0 +1,1145 @@
+[PDF PAGE 1]
+Research Papers
+Towards efficient ramp-up: A material-guided parameterization and 
+process control setup for electrode calendering
+Andreas Mayr a,*
+, Sebastian Thiem a
+, Maximilian Lechner a
+, Sophie Grabmann a
+, 
+Rüdiger Daub a,b
+a Technical University of Munich (TUM), TUM School of Engineering and Design, Institute for Machine Tools and Industrial Management (iwb), Boltzmannstrasse 15, 
+85748, Garching, Germany
+b Fraunhofer Institute for Casting, Composite and Processing Technology (IGCV), Am Technologiezentrum 10, 86159, Augsburg, Germany
+A R T I C L E I N F O
+Keywords:
+Lithium-ion battery
+Calendering
+Process control
+Parameterization
+Automation
+ABSTRACT
+The demand for lithium-ion batteries continues to rise as industries pursue electrification and emission-free 
+production. However, battery manufacturing remains a complex and resource-intensive process involving an 
+iterative optimization of both processes and products. Due to material costs accounting for a large proportion of 
+the total cost of battery cell production, scrap generated during process ramp-up represents a key economic 
+challenge. Calendering, a crucial step during electrode manufacturing, significantly impacts the mechanical and 
+electrochemical characteristics of lithium-ion battery cells. The configuration of the calendering process remains 
+predominantly guided by empirical tuning and trial-and-error approaches, resulting in inefficiencies during 
+ramp-up. This highlights the need for efficient parameterization and process control strategies in electrode 
+production, enabling faster process stabilization and minimizing scrap during the initial production phases. To 
+address these challenges, this study proposes a material-guided process control approach for calendering. Using 
+an in-line thickness measurement and a stepwise compaction strategy, a control model and an automated, 
+material-dependent parameterization routine are derived. To precisely control the thickness of the electrode, the 
+presented approach utilizes a predictive feedforward control to adjust the roll gap, complemented by a closed￾loop correction during calendering. The proposed approach is demonstrated on graphite anodes at various 
+web speeds and transferred to cathode calendering. The findings show that the developed methodology allows 
+for a streamlined ramp-up process for novel electrode formulations, thereby reducing process setup time, and 
+material scrap. This contributes to the enhancement of cost efficiency, overall productivity, and sustainability in 
+battery manufacturing.
+1. Introduction
+Lithium-ion batteries (LIBs) are essential for achieving sustainability 
+and decarbonization targets, powering key components in electro￾mobility and stationary energy storage systems [1]. The demand for 
+battery production in Europe is expected to reach around 1.0 TWh per 
+year by 2030. However, the current and planned manufacturing output 
+is not projected to meet this demand, emphasizing the urgent need for 
+increased production capacities [2]. Consequently, the establishment of 
+a resilient and self-sufficient European battery production ecosystem is 
+crucial, as the successful execution of accelerated production ramp-up 
+phases is dependent on a secure material supply, stable processes, and 
+reduced external dependencies [2,3]. Despite ongoing technological 
+advancements, production costs remain a decisive factor in achieving 
+the widespread adoption of the LIB technology across various applica￾tions, with production yield and throughput serving as key levers for 
+cost reduction [4]. This is particularly relevant since material expenses 
+account for up to 85% of the total cell costs, making scrap and yield 
+losses critical challenges for a cost-efficient manufacturing of LIBs [5]. 
+Therefore, achieving stable, high-yield production early in the devel￾opment and manufacturing phases of LIBs represents a competitive 
+advantage for European cell producers [6]. Electrode manufacturing 
+still relies largely on trial-and-error approaches and the expertise of 
+operators during the initial setup of new electrode formulations, where 
+inefficiencies in the process ramp-up directly result in increased pro￾duction costs [7,8]. The advancement of electrode manufacturing 
+* Corresponding author.
+E-mail address: andreas.mayr@iwb.tum.de (A. Mayr). 
+Contents lists available at ScienceDirect
+Journal of Energy Storage
+journal homepage: www.elsevier.com/locate/est
+https://doi.org/10.1016/j.est.2026.121286
+Received 1 December 2025; Received in revised form 17 February 2026; Accepted 20 February 2026 
+Journal of Energy Storage 155 (2026) 121286
+Available online 9 March 2026
+2352-152X/© 2026 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ). 
+
+[PDF PAGE 2]
+processes, particularly with regard to cost efficiency, reduction in ramp￾up time and overall productivity, depends not only on process expertise 
+but also on the availability of innovative machinery and equipment [9]. 
+Achieving these advances necessitates a transition from pilot-scale 
+research and development to full-scale industrial manufacturing, 
+thereby facilitating more sustainable and resource-efficient production 
+and establishing robust, scalable processes [10,11]. However, as there 
+still is insufficient understanding of process-structure relationships in 
+key electrode manufacturing steps such as calendering [12], this tran￾sition remains a critical bottleneck [7]. Calendering plays a crucial role 
+in defining the properties of electrodes, such as the porosity, the adhe￾sion, and the electrical conductivity [13,14]. However, the process is 
+susceptible to defects [15,16] and suboptimal electrode performance 
+[17], often resulting in cost-performance trade-offs. Several studies have 
+contributed to understanding the mechanical and structural evolution of 
+electrodes during calendering [13,18,19]. Meyer et al. [20] introduced 
+an exponential compaction model based on the Heckel equation relating 
+the coating density ρC,2 after compaction to the applied line load qL, the 
+initial coating density ρC,1, the maximum coating density ρC,max, and 
+defined the compaction resistance γC as a material parameter according 
+to Eq. (1.1). 
+ρC,2 = ρC,max − (
+ρC,max − ρC,1
+)
+⋅exp(
+− qL
+γC
+)
+(1.1) 
+In subsequent studies, Meyer et al. [21,22] and Scheffler et al. [23]
+extended the compaction model by incorporating temperature and 
+composition dependencies into the compaction resistance parameter. In 
+a further study, Diener et al. [24] investigated the elastic recovery and 
+deformation behavior of electrodes during calendering, introducing 
+quantifiable parameters such as the springback and roll shift effects. 
+Recent research has focused on data-driven [25,26] and simulation￾based [27,28] approaches for process analysis, leading to a more 
+detailed understanding of the calendering process dynamics. These 
+modeling approaches provide both theoretical and empirical founda￾tions for predictive process control strategies, with the potential to 
+accelerate ramp-up and reduce trial-and-error efforts during electrode 
+production. Concurrently, ongoing research on in-line monitoring 
+[29,30], and model-based control [31,32] signifies a notable shift to￾wards product-informed, closed-loop electrode manufacturing method￾ologies. However, despite these developments, calendering equipment 
+still lacks standardized quality monitoring, and predictive parameteri￾zation methods to support cost-efficient scaling and process setup. 
+Moreover, the inherent complexity of process-product interactions, the 
+introduction of novel electrode chemistries, and the ramp-up of pro￾duction lines emphasize the need for a systematic, material-guided 
+calendering strategy that integrates modeling, in-line monitoring, and 
+process control within a unified framework. To address this gap, the 
+present study introduces a holistic, material-informed process control 
+system for electrode calendering that enables the efficient ramp-up, 
+reduces the material scrap, and supports the scalable process trans￾ferability across various electrode formulations.
+In previous research, a sensor-based calendering setup utilizing laser 
+triangulation sensors for defect evaluation and chromatic-confocal 
+sensors for in-line thickness measurement was demonstrated to facili￾tate real-time monitoring, thereby establishing the foundation for 
+deriving an adaptive roll gap control strategy [30]. Complementary 
+research employed a stepwise compaction routine to characterize 
+process-structure relationships essential for achieving a well￾parameterized calendering process [12]. Building on these research 
+findings, the present study utilizes the chromatic-confocal thickness 
+measurement with the stepwise compaction approach to develop a ho￾listic, material-guided process control routine for electrode calendering. 
+Consequently, this enables improved ramp-up efficiency, reduced scrap, 
+and reproducible product quality. The presented approach directly ad￾dresses industrial demands for a cost-effective process setup and 
+supports the sustainable scale-up of lithium-ion battery production, as 
+demonstrated through a scenario-based economic evaluation.
+2. Materials and methods
+2.1. Electrode materials
+The validation of the material-guided parameterization and control 
+strategy was conducted using calendering experiments on industrially 
+produced electrode coils. For this purpose, electrodes were procured 
+from a commercial manufacturer (UniverCell GmbH, Germany). The 
+anodes were composed of 95 wt% graphite active material, 1.5 wt% 
+carbon black, and a binder system comprising 2.4 wt% styrene￾butadiene rubber (SBR) and 1.1 wt% carboxymethyl cellulose (CMC). 
+The cathodes contained 95.5 wt% lithium nickel manganese cobalt 
+oxide (NMC622), 2.25 wt% carbon black, 0.75 wt% conductive graphite 
+additive, and 1.5 wt% polyvinylidene fluoride (PVDF) binder. The 
+technical specifications of the electrodes utilized in this study are out￾lined in Table 1.
+2.2. Calendering setup
+The calendering experiments were conducted on the pilot line at iwb 
+using a GKL 600 MS calendering system (Saueressig Engineering, Ger￾many). Capable of operating at web speeds between 0.3 and 30 m⋅min−1
+, 
+the equipment provides a maximum line load of 2000 N⋅mm−1 over a 
+coating width of 400 mm. Its rolls, with a diameter of 550 mm and a width 
+of 600 mm, can be heated to temperatures of up to 120 ◦C. The web 
+tension can be adjusted between 20 and 500 N, and through the inte￾gration of two web tension decoupling units positioned before and after 
+the roll gap, the web tension can be set separately in four zones. This 
+configuration facilitates precise web guidance and ensures sufficient 
+winding quality. The calendering machine is installed within a dry room. 
+However, the experiments were conducted under ambient conditions 
+during this study. A schematic layout of the calendering system is shown 
+in Fig. 1.
+The compaction process itself is performed in the roll gap section 
+(Position 4, green roller cross-sections in Fig. 1). During operation, the 
+compaction rate can be controlled by either setting a target line load or a 
+target roll gap. The system is capable of processing both individual 
+electrode sheets and continuous roll-to-roll webs. Furthermore, the 
+calendering system has been equipped with several quality-oriented 
+enhancements, including an inductive heating unit upstream of the 
+roll gap (Position 3 in Fig. 1), designed to selectively prevent defect 
+patterns [33]. Several sensor systems are integrated into the machine 
+frame near the downstream web tension decoupling unit (Position 5 in 
+Fig. 1), facilitating process-oriented quality monitoring [33,34]. Among 
+these systems are laser triangulation sensors, which are utilized for the 
+purpose of monitoring geometric defects, and the chromatic-confocal 
+thickness measurement system employed in the present study. In addi￾tion to the in-line measurement of electrode characteristics, the calen￾dering system enables the direct determination of the roll gap. This is 
+achieved through the integration of capacitive displacement sensors 
+Table 1 
+Technical specifications of the electrodes used in this study including nominal 
+values and tolerance limits as provided by the manufacturer.
+Parameter Anode Cathode
+Active material Graphite NMC622
+Current collector foil Copper Aluminum
+Current collector foil thickness 10 μm 15 μm
+Current collector foil width 180 mm 180 mm
+Coating width 150 mm 150 mm
+Coating type Double-sided Double-sided
+Mass loading per side 9.5 mg⋅cm−2 ± 2% 18.3 mg⋅cm−2 ± 2%
+Electrode thickness (uncalendered) 217 μm ± 5 μm 173 μm ± 5 μm
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+2
+
+[PDF PAGE 3]
+(capaNCDT CSG1-CRG5.0, Micro-Epsilon Messtechnik GmbH & Co. KG, 
+Germany) positioned between the upper and the lower roller. The 
+principle of direct roll gap measurement has been previously described 
+in the literature [24,35] and is applied in a comparable manner within 
+the pilot calendering line at the iwb. The implemented sensor technology 
+allowed to capture the roll gap kinematics in real-time during electrode 
+compaction. The combination of in-line sensor technology and roll gap 
+measurement forms the foundation for the analysis of process-structure 
+relationships and material-guided parameterization in this study. The 
+essential boundary conditions within the roll gap during the compaction 
+of a single-sided coated electrode are schematically illustrated in Fig. 2
+and serve as the basis for the parameterization presented in this work 
+(see also Diener et al. [24]).
+The kinematics within the roll gap are material- and machine￾dependent [35], with the springback effect representing a key charac￾teristic. Due to the elastic behavior of the electrode coating, the total roll 
+engagement, denoted as ε, can be separated into an elastic deformation 
+component (εe) and a plastic deformation component (εp). The elastic 
+portion corresponds to the springback effect, which is defined as the fast 
+recovery of the coating thickness after leaving the roll gap [24]. 
+Following the modeling approach by Diener et al. [24], the springback 
+ratio SB in this study is expressed in relation to the final coating thick￾ness hC,2, measured directly after calendering, as outlined in Eq. (2.1). 
+SB = hC,2 − (hS − hF)
+hC,2
+(2.1) 
+The springback ratio is a critical parameter for the material-guided 
+parameterization approach proposed in this study and is a funda￾mental input for the process control. In combination with the analytical 
+model of the compaction behavior described by Meyer et al. [20] (see 
+Eq. (1.1)), these models form the basis for the implementation of a 
+material-guided process control strategy. It should be emphasized that 
+the parameters employed in the proposed control approach, such as 
+springback and compaction resistance γC, represent machine- and 
+material-specific characteristics rather than purely intrinsic material 
+constants. While these parameters strongly depend on electrode prop￾erties (e.g., particle morphology), they can also be influenced by 
+machine-specific factors. For instance, variations in roll bearing stiffness 
+or the implementation of a roll bending system can affect the vertical roll 
+displacement under load, thereby altering the mechanical boundary 
+conditions within the roll gap [35]. Consequently, the presented control 
+approach inherently integrates both material-specific and process￾dependent characteristics within a unified framework.
+2.3. Measurement technology and structure of the control system
+The optical thickness measurement of the electrodes was conducted 
+using a chromatic-confocal sensor system (CL-S015, Keyence Corpora￾tion, Japan). Following previous research [30], the mechanical inte￾gration of the sensor heads was adapted and decoupled from the 
+calendering rollers by mounting them on a separate machine frame. The 
+measurement setup was positioned within a section of constant web 
+tension in the S-winding of the downstream web tension decoupling 
+unit. This was done to minimize the influence of web vibrations or 
+geometric irregularities on the measurement accuracy. The web tension 
+FWT,2 acting within the measurement section, which can be adjusted via 
+the tension-decoupling unit after the roll gap, was considered an addi￾tional measurement parameter independent of the calendering process 
+itself. In Fig. 3 the integration of the sensor system within the tension￾decoupling mechanism of the calendering system at the iwb is illus￾trated. Fig. 3a shows a schematic representation of the experimental 
+setup, while Fig. 3b presents a photograph of the C-frame with the 
+mounted sensor heads. The direction of movement of the electrode web 
+is indicated by white arrows.
+The C-frame integrated into the calendering system at the iwb was 
+1 6
+5
+3
+2 4 2
+Fig. 1. Overview of the calendering machine at the iwb illustrating the main technical components: (1) unwinder, (2) web tension decoupling units, (3) inductive 
+heating unit, (4) rolling unit, (5) in-line measurement section for defect detection and electrode thickness, and (6) rewinder.
+Fig. 2. Schematic representation of the boundary condition given in the roll 
+gap during calendering (hF: current collector foil thickness, hC,1: coating 
+thickness before calendering, hC,2: coating thickness after calendering, hS: roll 
+gap height, FN: rolling force, vWeb: web speed, ε: roll penetration, εp: plastic 
+coating deformation, εe: elastic coating deformation).
+a) b)
+2
+1
+3
+Fig. 3. Integration of the optical sensor system: a) rendering of the C-frame and 
+sensor integration within the calendering line, and b) image showing the in￾tegrated measurement setup; including (1) the adaptable mounting fixture 
+connected to the web tension system, (2) the C-frame, and (3) the sensor heads.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+3
+
+[PDF PAGE 4]
+constructed from austenitic stainless steel and was designed to measure 
+the electrode thickness at the center of the web. The optical unit of the 
+measurement system (CL-S015N, Keyence Corporation, Japan) was 
+connected to and evaluated via a specific processing unit (CL-3000, 
+Keyence Corporation, Japan). In this study, all in-line measurements 
+were conducted with a sampling interval of 1000 μs and a moving 
+average over 1024 data points to ensure stable signal acquisition in 
+accordance with preceding research [30]. To achieve the highest 
+possible agreement between tactile and optical thickness measurements, 
+the optical system was calibrated using a tactile reference measurement 
+on an electrode with a specific thickness [34]. Within the scope of this 
+study, the electrodes were characterized by punching out samples and 
+conducting tactile thickness measurements both before and after 
+calendering using a micrometer (Micromar 40 ER, Mahr Group, 
+Germany).
+The chromatic-confocal thickness measurement system serves as the 
+foundation of the process control and thus represents a central element 
+of the overall control architecture. The GKL 600 MS calendering system 
+is a closed industrial platform equipped with a predefined OPC Unified 
+Architecture (OPC UA) interface. An industrial PC (C6650, Beckhoff 
+Automation GmbH & Co. KG, Germany) was therefore utilized to extend 
+the setup. This addition enabled independent control of the electrode 
+coating thickness and the implementation of the customized parame￾terization strategy via a dedicated programmable logic controller (PLC), 
+utilizing the software TwinCAT. Alternatively, the calendering process is 
+controlled by the operator using the human-machine interface (HMI). 
+The schematic topology of the resulting control system architecture is 
+illustrated in Fig. 4.
+In general practice, the calendering system is operated under the 
+oversight of the manufacturer's internal system control. However, for 
+safety and confidentiality reasons, no direct access to this programming 
+technology was possible. For the implementation of a research-focused 
+process control, however, it is possible to switch the specification of 
+the adjustable process setpoints, process monitoring, and communica￾tion with the control system to an integrated OPC UA server. The pre￾evaluated measurement signal from the chromatic-confocal sensor sys￾tem was transmitted to the PLC via a real-time capable EtherCAT 
+network. The implementation of an OPC UA client within the PLC pro￾gram on the industrial PC facilitated communication between the su￾pervisory controller and the machine system control, utilizing the OPC 
+UA protocol. This configuration enabled the automated adaptation of 
+process parameters based on the measured coating thickness, thereby 
+ensuring seamless closed-loop control of the calendering process.
+2.4. Methodology for material-guided process parameterization
+The strategy developed in this study for achieving an efficient ramp￾up to a target electrode property after calendering comprises three main 
+components: the material characterization as the basis for a feedforward 
+control (FFC) and system identification, the in-line measurement of the 
+current electrode thickness, and a closed-loop control (CLC) of the 
+electrode thickness based on these measurements. The proposed 
+approach is based on preceding research concerning control concepts for 
+the calendering process [30], and adopts a stepwise experimental 
+compaction procedure to characterize the respective electrode material 
+system and its process-structure relationships during calendering [12]. 
+The corresponding stages of the process control strategy are illustrated 
+schematically in Fig. 5. A comparable flowchart was implemented by 
+Bernauer et al. [36] for a height-controlled wire-based laser metal 
+deposition process.
+The procedure for a new electrode formulation begins with the 
+initialization of the process sequence followed by the routine for the 
+automated material characterization. This step is essential, as both the 
+electrode composition and the mass loading affect the material behavior 
+during compaction, particularly in terms of compaction resistance and 
+springback [22–24]. The material characterization follows the meth￾odology described in previous work, utilizing in-line and off-line mea￾surements with a stepwise experimental plan to determine the 
+compaction behavior of the electrode [12]. This approach facilitates the 
+efficient determination of material parameters within a machine- and 
+material-specific setup over a defined parameter range, while mini￾mizing material consumption. For each compaction step, the in-line 
+measured electrode thickness and the corresponding line load qL are 
+extracted for material characterization. A compaction step is defined by 
+the step length l, the corresponding target roll gap hS, the web speed 
+vWeb, and, in this study, the web tension FWT,2 within the measurement 
+section. Once the material characterization has been successfully 
+executed (either in the current setup or in a previous run), the calen￾dering process and subsequent in-line thickness measurement ensue. 
+The identified material parameters, such as compaction resistance and 
+springback behavior, serve as the input variables for the FFC algorithm, 
+which calculates an initial roll gap setpoint corresponding to the desired 
+target electrode thickness. This initial predictive adjustment is subse￾quently refined during operation by the CLC mechanism, which corrects 
+residual deviations based on the real-time thickness measurements. The 
+roll gap hS is dynamically adapted as the primary control variable, based 
+on an existing control approach [30]. The utilization of the roll gap as 
+control variable is a well-established approach in rolling machine ap￾plications [37]. The thickness of the electrode is regulated in accordance 
+Calendering system
+Internal SSD storage
+PLC
+EtherCAT
+Ethernet
+Data flow
+OPC UA client
+Switch
+OPC UA server System control
+HMI
+Industrial PC
+Thickness measuring system
+Processing unit
+Fig. 4. Schematic structure of the overall system for the thickness control in the calendering machine at iwb.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+4
+
+[PDF PAGE 5]
+with the setpoint value until the process is terminated, or until the end of 
+the electrode coil is reached.
+3. Design of the parameterization and process control strategy
+3.1. Analysis of the thickness measurement calibration
+Given the potential influence of various factors on the measurement 
+signal, including the reflective properties of the calendered electrode, 
+the surface roughness as well as sensor drift over time, a robust cali￾bration is essential for the optical measurement system. To analyze the 
+influence of surface gloss on the measured thickness values at different 
+sensor calibration levels, two automatically compacted anode profiles 
+were produced and evaluated. The experiments were conducted using 
+the target roll gap values hS listed in Table 2, at a web speed vWeb of 
+0.5 m⋅min−1
+, a step length l of 0.2 m, and an effective web tension FWT,2 
+of 50 N. The web tension was set to 30 N at both the unwinder and 
+rewinder sections.
+In the initial experiment, the sensor system was calibrated utilizing 
+an uncalendered electrode section. In a subsequent analysis, the cali￾bration was performed on an electrode section that had previously been 
+subjected to compaction at step 3, corresponding to an electrode 
+thickness of approximately 155 μm. To confirm the accuracy of the in￾line thickness measurement, the electrode thickness was measured 
+tactilely at each step of the compaction process. Fig. 6 compares the 
+tactile reference measurements with the chromatic-confocal in-line 
+measurements obtained at the different calibration levels, illustrating 
+the influence of sensor calibration, surface gloss, and electrode surface 
+condition on measurement accuracy.
+The gloss images and results in Fig. 6 indicate that the uncalendered 
+electrode surface appears matte, and that in-line measurements cali￾brated on such a surface consistently yield higher thickness values 
+compared to the tactile reference measurements. This discrepancy can 
+be attributed to the higher surface roughness of the uncalendered anode 
+and the influence of local thickness variations, given that the light-spot 
+diameter of the sensor is only 10 μm. The calibration of the measurement 
+system using an already compacted electrode section (with a higher 
+surface gloss) has been shown to markedly improve the measurement 
+accuracy. The compaction step 3 represents an acceptable compromise 
+between excessive gloss at higher compaction rates and sufficient sur￾face smoothness. In this instance, the mean absolute error between the 
+chromatic-confocal and tactile measurements was less than 1 μm, 
+demonstrating high measurement accuracy. Consequently, for all sub￾sequent investigations on graphite anodes in this study the respective 
+calibration configuration was utilized.
+3.2. Evaluation of the process behavior and material characterization
+This section provides a detailed description of the material-guided 
+characterization of the electrodes' compaction behavior, utilizing the 
+stepwise compaction approach. This routine corresponds to the material 
+Start
+End
+New Material? Material
+characterization
+End of coil?
+Calendering
+process
+Initialization
+false
+false
+true
+true
+Thickness
+measurement
+Calculation of
+roll gap
+Adjustment of
+roll gap
+Electrode thickness →
+Rolling force →
+Compaction steps →
+Electrode thickness Rolling force
+Fig. 5. Flowchart of the methodology for the material-guided parameterization 
+and the implementation of the thickness-controlled calendering process.
+Table 2 
+Setpoints for the roll gap applied during the stepwise material characterization 
+experiments for the graphite anode.
+Compaction step 1 2 3 4 5 6 7 8 9
+Roll gap hS (target 
+value) in μm
+145 125 110 95 85 75 65 55 40
+a)
+b)
+Gloss
+Gloss
+Fig. 6. Investigation of the influence of sensor calibration and electrode surface 
+gloss on the accuracy of thickness measurements for graphite anodes: a) cali￾bration using the uncalendered electrode reference, and b) calibration at 
+compaction step 3. The images on the right show a section of the respec￾tive surface.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+5
+
+[PDF PAGE 6]
+characterization outlined previously in Section 2.4 (see Fig. 5) and 
+represents the foundation for designing the control system. For this 
+investigation, a section of the graphite anode was calendered according 
+to the target roll gap setpoints listed in Table 2, and the resulting line 
+load and electrode thickness were recorded for each compaction step. 
+All other parameters, including step length, web speed, and web tension, 
+were identical to those used in the preceding experiments in Section 3.1. 
+The compaction steps and roll gap adaptations were executed auto￾matically following the manual initiation of the roll-to-roll process by 
+the operator. After completion of the final compaction step, the machine 
+stopped automatically, and the evaluation of the process-structure re￾lationships to model the compaction behavior was initiated, providing 
+the input for the process control setup. Fig. 7 illustrates the sequence of 
+compaction steps in the automated material characterization process.
+It is evident that each compaction step produces a stable and reliable 
+in-line thickness measurement, and that the line load increases pro￾portionally with decreasing roll gap and the corresponding reduction in 
+electrode thickness. The partial variation in the length of the compaction 
+steps observed in Fig. 7 is attributable to subsequent data processing, 
+during which isolated outliers were removed. With a defined step length 
+of 0.2 m, the total length of the processed electrode for material char￾acterization was therefore slightly below 2 m. Following the completion 
+of the compaction sequence shown in Fig. 7, the subsequent phase 
+involved the model-based approximation of the compaction behavior 
+based on the process-structure relationships between the values ob￾tained for the measured roll gap, the resulting electrode thickness, and 
+the corresponding line load. In this context, these characteristic values 
+were averaged for each compaction step during further data analysis, 
+thus ensuring that the minor variations in step length did not influence 
+the model fitting. This obtained measurement data was then evaluated 
+using the compaction model proposed by Meyer et al. [20] (see 
+Eq. (1.1)), while the springback behavior was quantified using a com￾parable approach to Diener et al. [24] (see Eq. (2.1)), based on the in￾line measured process and product properties. For the springback 
+behavior, a linear fit with an offset was applied. Both models were fitted 
+within the parameter range defined by the stepwise compaction routine 
+to ensure a high-quality model fit, thereby providing a robust basis for 
+the material-guided parameterization. The results of these model fits are 
+displayed in Fig. 8. Fig. 8a depicts the approximation of the compaction 
+behavior based on the in-line measured electrode thickness, while 
+Fig. 8b presents the approximation of the springback effect, both rep￾resenting key elements of the material-guided parameterization used in 
+the process control routine.
+As illustrated in Fig. 8a, the correlation between coating density and 
+line load is found to increase exponentially, in agreement with the 
+compaction model proposed by Meyer et al. [20] (see Eq. (1.1)). Within 
+the range of the parameters that were examined, a material-specific 
+compaction resistance γC of 285.5 N⋅mm−1 and a maximum coating 
+density ρC,max of 1.95 g⋅cm−3 were identified as fit parameters. The high 
+degree of the fit (R2 = 0.995) demonstrates the reliability of the model 
+within this range. As demonstrated in Fig. 8b, the empirically deter￾mined linear fit with an offset employed to describe the springback 
+behavior yielded a high fit quality (R2 = 0.94) within the characterized 
+range for the graphite anodes. The results demonstrate a discernible 
+linear correlation between springback and line load, thereby confirming 
+the validity of the selected model for the proposed control approach. 
+These findings emphasize the necessity of examining a wide range of roll 
+gaps to ensure a comprehensive characterization of the material 
+behavior and to adequately represent process-relevant electrode thick￾nesses for a robust model quality. Based on the material parameters 
+determined from the stepwise compaction experiments, the controller 
+design within the measured parameter range was subsequently derived. 
+In this context, it should be noted that the feedforward control is pri￾marily intended to operate within this characterized range, where high 
+model accuracy was demonstrated. Beyond this range, extrapolation 
+may compromise the system's predictive reliability, potentially leading 
+to deviations during the initial control cycles. However, such deviations 
+are compensated for by the closed-loop control strategy, and remain 
+limited, particularly when the characterization includes operating 
+points at small roll gaps corresponding to high compaction levels near 
+the maximum coating density.
+3.3. Control approach
+The control system was designed through experimental system 
+identification based on the stepwise compaction routine. In the context 
+of controller design, the compaction steps as determined during material 
+characterization (see Fig. 7, illustrating these steps for the graphite 
+anode) serve as the foundational element, with each transition between 
+successive compaction steps evaluated by a step response analysis 
+assuming a first-order system. Within this framework, the system 
+behavior in terms of the roll gap hS (control variable u) and the resulting 
+coating thickness hC,2 (controlled variable y) was derived, as this cor￾relation is essential for the design of the control system. Determining the 
+static process gain was of particular relevance. For the controller design, 
+it was assumed that the electrode reaches its final thickness instanta￾neously upon leaving the roll gap, thereby rendering only this steady￾state value relevant. Consequently, transient mechanical effects within 
+the roll gap were disregarded, and the static gain kP of the transfer 
+function was determined based on the steady-state final value. This 
+Fig. 7. Illustration of the subdivision of a calendered graphite anode into discrete compaction steps used for the material-guided parameterization of the calendering 
+process (l = 0.2 m, vWeb = 0.5 m⋅min−1
+, FWT,2 = 50 N).
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+6
+
+[PDF PAGE 7]
+identified steady-state model forms the basis for the process control 
+design, where the determined process gain is used to calculate the roll 
+gap adaptations required to achieve the desired electrode thickness. The 
+assumption of immediate thickness adaptation refers to the thickness 
+directly after the electrode exits the roll gap, which is captured by the in￾line thickness measurement positioned close to the roll gap. Time￾dependent thickness relaxation effects over time scales of several 
+hours to days were not considered in the control strategy, as they do not 
+directly affect the short-term roll gap control.
+Fig. 9 shows a simulated electrode thickness response based on the 
+identified static process gain of the transfer function for the graphite 
+anode, with the experimental roll gap value utilized as the input variable 
+for the simulation.
+The comparison between the simulated and measured electrode 
+thickness in Fig. 9 demonstrates a high level of agreement, thus con￾firming the accuracy of the approximated system behavior. However, it 
+should be noted that the dependency of the springback on the line load, 
+when represented by a single static gain over the entire parameter range, 
+has the potential to introduce modeling inaccuracies in the system 
+behavior. To address this limitation, a variable gain factor kP was 
+determined for each step response within the stepwise compaction 
+routine, thus allowing for a more accurate representation of the system 
+sensitivity at different operating points. In the present study, the 
+graphite anode compaction routine comprised eight distinct step tran￾sitions (see Fig. 7), each of which was used to approximate an individual 
+process gain kP. The resulting values were then linearly approximated 
+across the analyzed parameter range to describe the variable process 
+gain, as detailed in Appendix A, reflecting that the dominant influence of 
+the springback was likewise approximated using a linear fit. Deviations 
+from strict linearity may become more pronounced at high compaction 
+levels approaching the maximum coating density. However, within the 
+investigated parameter space, the linear approximation provided suffi￾cient accuracy for controller design and ensured robust interpolation 
+between the identified operating points. The electrode thickness control 
+system was subsequently designed based on the identified process 
+models and the variable gain characterization. As previously outlined, 
+this system combines a feedforward control for the roll gap adjustment 
+with a closed-loop control for the compensation of residual deviations.
+The objective of the control algorithm developed in this study is to 
+determine and stabilize the roll gap control value based on the known 
+respectively determined input material properties (e.g., mass loading, 
+springback effect or compaction resistance γC) and a specified target 
+electrode thickness. The block diagram for the overall structure of the 
+electrode thickness control system is shown in Fig. 10. In the figure, the 
+indices k and k + 1 represent the current and subsequent control cycles, 
+respectively. Since the thickness sensor is positioned downstream of the 
+calendering rollers, the electrode thickness yk is measured after the 
+corresponding roll gap setting uk has already acted on the electrode 
+material. Consequently, the control variable for the next cycle, uk+1, is 
+calculated based on the previously measured deviation. This relation￾ship is depicted in the block diagram by a delay element, which accounts 
+for the spatial and, consequently, temporal offset between measurement 
+and actuation. The variable wk+1 represents the target electrode thick￾ness, while the control error e is obtained by comparing this target value 
+with the measured electrode thickness ymeas.
+The starting point for the control design was a proportional 
+controller, serving as the basis for developing the combined 
+feedforward-feedback control structure. Utilizing the mass loading MC of 
+the electrodes together with the initial coating thickness hC,1 and the 
+target coating thickness hC,2 after calendering, the respective apparent 
+coating densities ρC,1 and ρC,2 can be calculated in accordance with 
+Fit parameters
+ρC,1 = 0.94 g·cm−3
+ρC,max = 1.95 g·cm−3
+γC = 285.5 N·mm−1
+R2 = 0.995
+a) b)
+ρC,2 = ρC,max −(ρC,max − ρC,1)·exp(−qL/γC)
+Fit model Fit model
+SB = SBLin · qL + SBOff
+Fit parameters
+SBLin = 0.0003
+SBOff = 0.1971
+R2 = 0.940
+Fig. 8. Approximation of a) the compaction behavior of the graphite anode derived from the chromatic-confocal thickness measurement, and b) the springback effect 
+determined through the automated material characterization.
+Measured electrode thickness (ymeas)
+Simulated electrode thickness
+Measured roll gap (u)
+Fig. 9. Step response of the electrode thickness following a roll gap adjustment 
+during material characterization of the graphite anode, representing the tran￾sition from compaction step 1 to step 2 and the resulting system behavior with a 
+static gain.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+7
+
+[PDF PAGE 8]
+Eq. (3.1). These parameters provide the necessary input for the FFC, 
+which calculates the roll gap setpoint required to achieve the specified 
+electrode thickness hC,2. 
+ρC,1 = MC
+hC,1
+, ρC,2 = MC
+hC,2
+(3.1) 
+Subsequently, by inverting Eq. (1.1) according to the approach 
+proposed by Meyer et al. [20] the required line load qL can be deter￾mined using Eq. (3.2). In this step, the material parameters for the 
+compaction resistance γC and the maximum coating density ρC,max, ob￾tained from the material characterization, are applied to enable the 
+parameterization of the control algorithm for the corresponding elec￾trode formulation. 
+qL = − γC⋅ln(ρC,max − ρC,2
+ρC,max − ρC,1
+)
+(3.2) 
+Given the required line load qL, the material-specific springback can 
+be approximated using Eq. (3.3), based on the linear fit obtained during 
+material characterization (see Fig. 8b). 
+SB = SBLin⋅qL + SBOff (3.3) 
+The material-dependent parameters required to calculate the control 
+variable were input into the FFC as variables. Considering the deter￾mined springback value SB and the thickness of the current collector foil 
+ℎF, the required roll gap height hS can be calculated as the control 
+variable uFFC of the FFC according to Eq. (3.4). 
+uFFC = hS = hC,2⋅(1 − SB) + hF (3.4) 
+The overall control law of the electrode thickness control system is 
+defined as the sum of the FFC and CLC signals, as expressed in Eq. (3.5). 
+u = uFFC + uCLC (3.5) 
+In the proposed control strategy, the closed-loop control component 
+is designed to correct the feedforward control output in the subsequent 
+control cycle. To compute a new control compensation, it is first 
+necessary to measure the system's response to the previous roll gap 
+adjustment. Accordingly, the cycle time of the controller intervention 
+was defined as a function of the electrode web speed and the distance 
+between the measurement point and the roll gap. This ensured that each 
+control action was based on the corresponding measured response.
+The implemented closed-loop controller corresponds to a propor￾tional control structure operating in a discrete cycle-based manner. To 
+achieve full compensation of the control deviation within a single 
+correction step, the reciprocal of the static process gain kP, determined 
+during the system identification, was selected as the proportional gain 
+factor of the controller. In theory, this selection cancels the static process 
+gain, enabling direct steady-state compensation of thickness deviations 
+within one correction cycle. To prevent excessive or abrupt roll gap 
+changes and mitigate potential overshoot caused by model un￾certainties, a saturation limit was implemented, as indicated by the 
+saturation block in Fig. 10. Furthermore, to suppress oscillations of the 
+controlled variable around the setpoint, an effect factor η was intro￾duced, thereby reducing controller activity for small deviations. A 
+similar approach was proposed by Bernauer et al. [38] for a control 
+application in the field of laser metal deposition. The resulting propor￾tional control correction uCLC is defined by Eq. (3.6). 
+uCLC = η⋅
+1
+kP
+⋅e (3.6) 
+The effect factor η and the corresponding reduction of the controller 
+output were implemented as a nonlinear function based on the hyper￾bolic tangent function and determined as a function of the control error 
+e. Within the safety tolerance band of |e| < ered = 2 μm, this function 
+reduces the controller response according to the relation given in 
+Eq. (3.7), preventing oscillations around the setpoint. 
+η =
+⃒
+⃒
+⃒
+⃒
+tanh(2⋅e
+ered) ⃒
+⃒
+⃒
+⃒
+(3.7) 
+Within this safety tolerance band, η takes values between 0 ≤ η ≤ 1, 
+resulting in a gradual attenuation of the control action for small control 
+errors. Consequently, the controller response is softened in the vicinity 
+of the setpoint to suppress the formation of oscillations. For larger de￾viations (|e| ≥ 2 μm), η approaches 1, and the full control action is 
+applied to enable a fast correction of substantial process deviations. 
+With regard to the active control range for calendering cathodes, the 
+tolerance band for the effect factor η was widened to |e| < ered = 5 μm in 
+comparison with the graphite anode experiments. This adjustment was 
+made to mitigate non-representative defect-induced deviations, as geo￾metric deformations are known to negatively affect the thickness mea￾surement of cathodes [30], and thus to prevent unnecessary corrective 
+actions by the controller caused by measurement artefacts. The imple￾mented control architecture was deployed on the industrial PC (see 
+Fig. 4) and subsequently validated through experimental investigations, 
+as discussed in the following section.
+4. Results and discussion
+To evaluate the performance of the implemented material-guided 
+parameterization routine and the developed control system, both 
+graphite anodes and NMC622 cathodes were calendered to achieve a 
+defined target electrode thickness, and the corresponding ramp-up 
+behavior was analyzed. In addition, the economic potential of an 
+Fig. 10. Block diagram of the electrode thickness control system, including feedforward and closed-loop control. The setpoint wk+1 represents the desired electrode 
+thickness for the next cycle, while the measured electrode thickness ymeas is delayed by 1 time step due to the sensor's position downstream of the roll gap. The 
+feedforward control (uFFC,k+1) and closed-loop control (uCLC,k+1) are combined to determine the target roll gap uk+1 as the manipulated variable based on the control 
+error e.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+8
+
+[PDF PAGE 9]
+efficient ramp-up process during the early production phases was 
+assessed to demonstrate the practical relevance and scalability of the 
+proposed approach.
+4.1. Parameterization and thickness control for anodes
+The electrode thickness profiles for the graphite anodes during 
+automated ramp-up at different web speeds vweb are presented in Fig. 11. 
+The ramp-up experiment depicted in Fig. 11a was conducted at a web 
+speed of 2 m⋅min−1
+, while in Fig. 11b the web speed was increased to 
+10 m⋅min−1 to examine potential scaling effects. The target electrode 
+thickness was set to approximately 137.5 μm for both experiments. To 
+calculate the control correction for each subsequent cycle, the current 
+electrode thickness was measured over a section length of 0.2 m at 
+2 m⋅min−1 and 0.5 m at 10 m⋅min−1
+, and the average thickness of each 
+section was used. The tolerance range for the electrode thickness was set 
+to ±2 μm, in accordance with the effect factor η, and in line with pub￾lished tolerance values in the literature (±3 μm) [39]. The control cy￾cles, each corresponding to a roll gap adjustment, were numbered 
+sequentially from 1 to 5 at the bottom of the figure.
+As demonstrated in Fig. 11, the developed control system efficiently 
+guided the calendering process into the gray-shaded tolerance range of 
+±2 μm around the target electrode thickness following the initial control 
+intervention, subsequently maintaining the process within this range 
+throughout the ramp-up. The control framework facilitated a reliable 
+regulation of the electrode thickness when the web speed was increased 
+to 10 m⋅min−1
+. As illustrated in Fig. 11b, an increase in web speed, while 
+maintaining the same measurement sampling frequency, leads to a 
+smoother measurement signal for the electrode thickness. The deviation 
+observed in the initial control cycle (see no. 1 in Fig. 11), where the 
+measured electrode thickness remained outside the tolerance range, 
+underscores the necessity of the CLC to compensate for modeling inac￾curacies in the FFC. The initial decrease in electrode thickness marks the 
+transition from the uncalendered to the calendered region, which was 
+recorded as a result of the downstream placement of the sensor system 
+and the timely initiation of the measurement.
+A minor oscillation of the controlled variable around the setpoint, 
+independent of controller activity, was observed. Based on the oscilla￾tion period, this effect was attributed to the roll concentricity of the 
+calendering rollers (diameter d = 550 mm), a phenomenon that has also 
+been reported in comparable calendering systems [40]. As the electrode 
+thickness remained within the tolerance band, this effect was not 
+analyzed further. Subsequent to the initial control correction, the elec￾trode thickness successfully attained and sustained the target range at 
+both web speeds, thereby substantiating the efficiency of the 
+implemented control strategy. Furthermore, no controller-induced os￾cillations of the electrode thickness around the setpoint were detected, 
+thereby validating the introduction of the nonlinear effect factor η, 
+which limits controller activity near the setpoint.
+For both experiments, the parameters obtained during the 
+material-guided parameterization demonstrated in Section 3 were 
+employed. The material characterization, performed at low web speed 
+(vweb = 0.5 m⋅min−1
+, see Fig. 7), could be effectively translated to higher 
+web speeds when combined with the CLC, thereby demonstrating the 
+scalability of the approach. This procedure led to a considerable 
+reduction in material consumption, as the characterization process 
+previously depicted in Fig. 7 necessitated less than 2 m of electrode 
+material. Consequently, the material-specific parameters, in this case 
+those identified for the graphite anode, can be formulated as a recipe for 
+any recurring start-up operations of the same or similar electrode for￾mulations. As the material characterization is only required on a single 
+occasion, subsequent ramp-up phases can be directly based on these pre￾determined parameters. Thus, this approach contributes to a reduction 
+in material scrap and setup time in recurring production cycles.
+It should be noted that the present measurements were performed as 
+line measurements to validate the characterization and control routine. 
+The application of a traversing measurement setup has the potential to 
+further enhance the holistic assessment of product quality. However, 
+this requires further research in terms of necessary adaptations of the 
+control algorithm. Furthermore, the time-dependent springback effect, 
+as observed by Kollenda et al. [41] over periods ranging from several 
+hours to days, was not considered when determining the target roll gap, 
+as it does not directly affect the short-term control process. It is proposed 
+that any long-term relaxation effects may instead be addressed during 
+the cell design stage, for example by applying a correlation-based 
+adjustment of the roll gap to compensate for predictable thickness 
+changes. In conclusion, the experiments demonstrated the efficiency and 
+stability of the proposed ramp-up control strategy. The control approach 
+exhibited adequate dynamic performance, characterized by consistent 
+behavior and minimal overshoot. Additionally, its practical application 
+at elevated web speeds highlights its relevance for industrial environ￾ments and demonstrates the potential for scalability.
+4.2. Transferability to cathodes
+In previous research, the in-line thickness measurement of cathodes 
+proved to be challenging due to geometric defects, such as electrode 
+corrugations, which compromise the measurement signal quality [30]. 
+This limitation was a key motivation for placing the thickness mea￾surement system within the S-winding section of the web tension 
+Web speed
+vWeb = 10 m·min−1
+a)
+Web speed
+vWeb = 2 m·min−1
+b)
+1 2 3 4 5 1 2 3 4 5
+Fig. 11. Evaluation of the start-up process of the calendering operation towards a target electrode thickness for graphite anodes using the developed control strategy 
+at web speeds of a) 2 m⋅min−1 and b) 10 m⋅min−1
+. The numbers 1–5 presented at the bottom of the figure correspond to the sequential control cycles.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+9
+
+[PDF PAGE 10]
+decoupling unit, where the mechanical stability of the electrode web is 
+enhanced. The objective of this analysis therefore was to transfer the 
+developed material-guided control approach to the calendering of 
+NMC622 cathodes. To mitigate the influence of corrugations and ensure 
+stable chromatic-confocal measurements over a broad range of 
+compaction parameters, particularly as corrugation intensity increases 
+with the degree of compaction [12], the web tension FWT,2 within the 
+tension-decoupled measurement zone was increased from 50 N to 100 N. 
+Subsequent to this adjustment, the previously established framework 
+was applied identically for the transferability study.
+Initially, the optical thickness measurement was calibrated on a 
+previously compacted cathode section to reduce the potential impact of 
+gloss effects. Subsequently, the electrode formulation was characterized 
+through the stepwise compaction routine, and the material-specific pa￾rameters (e.g., springback effect, compaction resistance γC, and 
+maximum coating density ρC,max) were determined within the analyzed 
+parameter range using the corresponding process models. The auto￾mated material characterization of the cathode was carried out at a web 
+speed of 0.5 m⋅min−1 and a step length of 0.25 m. Following the suc￾cessful calibration of the optical system, a mean absolute error of 
+approximately 1 μm was achieved between tactile and in-line mea￾surements during material characterization.
+The transferability of the automated ramp-up routine to the NMC622 
+cathode was validated by calendering to a target electrode thickness of 
+approximately 140.5 μm. The measurement section length prior to each 
+control intervention was maintained at a consistent level with that uti￾lized in the material characterization. The resulting electrode thickness 
+profile obtained during the validation experiment is presented in Fig. 12.
+As demonstrated in Fig. 12, the developed control system effectively 
+adjusted the cathode electrode thickness to the specified target value, 
+thereby demonstrating the applicability of the in-line thickness mea￾surement combined with the automated process parameter adjustment 
+to cathode formulations. Compared to the graphite anode experiments, a 
+comparable steady-state thickness accuracy within the tolerance band 
+was achieved, although the convergence required additional correction 
+cycles. The widening of the effect factor η to 5 μm was found to enhance 
+overall process stability and robustness against possible measurement 
+artefacts, although this resulted in a moderate reduction in dynamic 
+response. This explains why three control corrections were required 
+during the experiment presented in Fig. 12 to reach the tolerance range 
+of ±2 μm, rather than achieving it after the first control intervention as 
+was the case in the anode experiments. The low deviation between the 
+chromatic-confocal and tactile thickness measurements validated the 
+suitability of the optical measurement approach for in-line monitoring 
+of NMC622 cathodes. Consequently, this result confirms that increasing 
+web tension FWT,2 from 50 N to 100 N in the tension-decoupled mea￾surement section effectively stabilizes the thickness measurement 
+signal. The successful determination of cathode-specific material pa￾rameters, validated by the stable thickness-control behavior observed in 
+Fig. 12, supports the cross-material transferability of the proposed 
+characterization and ramp-up control strategy. Future research should 
+examine whether the effect factor η needs to be characterized within a 
+material-specific range and investigate possible correlations between 
+electrode formulation, surface corrugation, and control parameter tun￾ing. In particular, the influence of electrode chemistry and calendering￾induced surface irregularities on measurement stability and control 
+sensitivity warrants further investigation. The findings conclusively 
+demonstrate the successful transferability of the developed measure￾ment and control framework to the calendering of cathodes.
+4.3. Evaluation of economic potential
+The economic potential of the streamlined ramp-up and process 
+control routine developed in this study was evaluated through a ramp￾up cost analysis for the calendering process employing the cost model 
+framework proposed by Lechner et al. [5]. This analysis facilitated the 
+quantification of the potential cost savings realized through the imple￾mentation of the material-guided ramp-up strategy. As outlined in this 
+work, the presented approach primarily aims to achieve a more efficient 
+ramp-up process for calendering by reducing ramp-up time, improving 
+product quality, and thereby lowering material waste and personnel 
+requirements. This approach is particularly beneficial during the early 
+development phases of LIB production, specifically the B-, C-, and 
+D-sample phases, since products are already manufactured on larger test 
+or series lines and the process design freeze is typically targeted [7]. 
+These assumptions formed the reference for the base scenario utilized in 
+the economic potential evaluation.
+According to Orüm Aydin et al. ¨ [7], a ramp-up phase of approxi￾mately three months typically follows the approval of D-samples. This 
+was adopted as the ramp-up period for the base scenario. The reference 
+cell type employed was a cylindrical 4680 cell. The material throughput 
+and material costs were calculated based on the electrode formulations 
+investigated in this study for the anode and cathode. For this purpose, 
+the cost model and coil specifications provided by Lechner et al. [5]
+were utilized. The operating scenario followed the assumptions of the 
+referenced model, corresponding to a 10 GWh annual production ca￾pacity operated in a single-shift mode during ramp-up. The material 
+throughput resulting from this calculation was then utilized to deter￾mine the number of calendering machines required for both the anode 
+and cathode production lines, with a total of four units specified for each 
+line. As reduced process speeds are generally employed during the ramp￾up phase, a reference web speed of 10 m⋅min−1 was assumed for the cost 
+evaluation, with the personnel allocation per calendering unit defined as 
+two process engineers and two assistants, based on expert consultation.
+On the basis of the established baseline, two optimized scenarios for 
+the calendering process were derived to quantify the potential cost 
+savings achieved through the material-guided ramp-up strategy devel￾oped in this study. In the optimized scenario S1, the personnel 
+requirement per calendering unit was reduced to one process engineer 
+and 0.5 assistants, reflecting the expected level of automation enabled 
+by the control strategy. In the further optimized scenario S2, both the 
+reduced personnel effort and a shortened ramp-up duration of 2.5 
+months (instead of three) were considered to quantify the combined 
+impact on resource reduction. The total ramp-up costs for the calen￾dering process accumulated for each of the three scenarios analyzed are 
+presented in Fig. 13.
+Web speed
+vWeb = 0.5 m·min−1
+1 2 3 4 5
+Fig. 12. Demonstration of the cross-material applicability of the developed 
+control strategy by transferring the electrode thickness control from graphite 
+anodes to NMC622 cathodes at a web speed of 0.5 m⋅min−1
+. The numbers 1–5 
+presented at the bottom of the figure correspond to the sequential control cycles.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+10
+
+[PDF PAGE 11]
+The evaluation of the cost distribution across the three evaluated 
+scenarios in Fig. 13 demonstrates that material costs, accounting for 
+more than 90% of total ramp-up expenses, as anticipated, represent the 
+most significant cost component. In the base scenario, total ramp-up 
+costs of approximately $11.2 million were determined, of which 
+approximately $1 million were attributed to personnel. In the optimized 
+scenario S1, the reduction in personnel requirements resulted in a po￾tential personnel cost saving of approximately 61% (around $0.6 
+million), lowering the total ramp-up cost to around $10.6 million. 
+However, the most substantial improvement in cost efficiency is 
+attributable to a reduction in material consumption, reflected by the 
+shortened ramp-up duration in the optimized scenario S2. A reduction in 
+the ramp-up time to 2.5 months is estimated to generate material-related 
+savings of approximately $1.7 million (corresponding to a reduction of 
+about 17%), exclusively during the projected ramp-up phase.
+The framework developed in this study can also be applied in earlier 
+production and development phases (B-, C-, and D-sample phases [7]), 
+thereby offering further potential for efficiency improvements. Conse￾quently, the industrial implementation of a sensor-based and quality￾optimized calendering process, which reduces the reliance on trial￾and-error efforts, provides additional opportunities for cost savings, 
+particularly with respect to material resource efficiency. The presented 
+results contribute to the ongoing efforts towards increased digitalization 
+and automation in battery electrode manufacturing and provide a basis 
+for further scaling of characterization-based process control strategies. 
+In this context, multi-strip electrode calendering, as well as traversing or 
+multi-line electrode thickness measurements, should be investigated in 
+future studies.
+5. Conclusion and outlook
+This work presented a holistic, material-guided parameterization 
+and process control framework for the electrode calendering process, 
+designed to support a more resource-efficient process ramp-up. By 
+combining a mechanically decoupled and vibration-stabilized in-line 
+thickness measurement system with a stepwise compaction strategy, the 
+compaction and springback behavior of electrodes was successfully 
+characterized and integrated into an automated parameterization 
+routine, significantly reducing operator dependency and trial-and-error 
+effort. The combination of a feedforward and a closed-loop control 
+enabled reliable calendering to a target electrode thickness at web 
+speeds of up to 10 m⋅min−1
+, requiring only minor corrective actions. 
+This approach was successfully transferred to cathode calendering with 
+small adjustments based on the material-specific behavior. Furthermore, 
+the economic assessment revealed considerable potential for cost sav￾ings of up to $1.7 million during the production ramp-up phase, pri￾marily due to reduced personnel requirements and material scrap, which 
+supports an accelerated time-to-production in industrial settings. This 
+finding motivates further research into the industrial implementation of 
+the proposed approach.
+Future work should investigate the robustness of the proposed pro￾cess control across varying electrode formulations, particularly with 
+respect to changes in mass loading. This includes examining whether 
+parameterization settings defined for one configuration remain valid 
+within a certain tolerance for similar electrode designs, with the 
+closed-loop control compensating for deviations. Additionally, 
+including the roll temperature into the parameterization routine may 
+further improve the compaction behavior and the springback compen￾sation, as many electrode materials exhibit pronounced temperature 
+sensitivity. Evaluating the scalability of the approach at higher web 
+speeds (≥ 30 m⋅min−1
+) also represents an important step towards in￾dustrial deployment. Furthermore, linking the calendering parameteri￾zation to downstream outcomes such as electrochemical performance in 
+the cell (e.g., interfacial conductivity, capacity) or processability in 
+subsequent manufacturing steps affected by calendering-induced defects 
+could enable function-oriented process control. Overall, the presented 
+approach offers substantial potential for a more sustainable and cost￾efficient calendering process.
+CRediT authorship contribution statement
+Andreas Mayr: Writing – review & editing, Writing – original draft, 
+Visualization, Validation, Software, Methodology, Investigation, Formal 
+analysis, Data curation, Conceptualization. Sebastian Thiem: Writing – 
+original draft, Visualization, Validation, Software, Methodology, 
+Investigation, Formal analysis, Data curation. Maximilian Lechner: 
+Writing – original draft, Methodology, Formal analysis, Data curation. 
+Sophie Grabmann: Writing – review & editing, Supervision. Rüdiger 
+Daub: Writing – review & editing, Supervision, Resources, Project 
+administration.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgments
+We express our gratitude towards the Federal Ministry of Education 
+and Research (BMBF) for funding the research. The content presented in 
+this paper has been achieved within the scope of the project InteKal 
+(FKZ: 03XP0348B). Furthermore, we would like to thank our research 
+partners and project coordinator Juelich for their trustful cooperation 
+and support within the project. Many thanks to Pawel Garkusha, Julian 
+Link, and Jakob Reinwald for their support during the discussions, the 
+experimental sessions and the visualization. The authors would also like 
+to express their sincere gratitude to the experts who took the time to 
+complete the questionnaire and share their valuable knowledge. Open 
+Access funding enabled and organized by Projekt DEAL.
+$ 11.2 M $ 10.6 M
+$ 8.8 M
+Fig. 13. Comparison of ramp-up cost contributions for three production sce￾narios of the electrode calendering process for a cylindrical 4680 cell, reflecting 
+the impact of the material-guided ramp-up and process control strategy.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+11
+
+[PDF PAGE 12]
+Appendix A. Supporting information on experimental system identification
+To account for the influence of the springback effect on the accuracy of the transfer function modeling derived from the stepwise compaction 
+routine, it was necessary to determine the process gain factor kP for each individual step transition during the experimental system identification. The 
+compaction routine for the graphite anode, as illustrated in Fig. 7, encompassed eight distinct step-response transitions, for which the gain was 
+determined on an individual basis. Subsequently, these values were utilized to establish a linear approximation through an empirical fit (linear with 
+offset). The resulting variable gain kP was approximated as a linear function of the coating density after calendering, as illustrated in Fig. A1.
+Fit model
+kP =p1 · C,2 +p2
+Fit parameters
+p1 = 0.25
+p2 = 0.98
+R2 = 0.910
+Fig. A1. Determination of the static gain kP during automated material characterization by means of a linear approximation, reflecting the correlation between the 
+springback effect and the applied line load.
+This relationship facilitates the determination of a variable process gain and the corresponding controller gain, depending on the target electrode 
+thickness. Consequently, this improves the accuracy of the process control across the analyzed parameter range. The fit achieved a high coefficient of 
+determination (R2 = 0.910), indicating strong agreement. The determination of the variable gain and the linear approximation of kP as a function of 
+the calendered coating density were integrated into the automated material characterization routine developed in this work. Within the investigated 
+parameter space, this approach enhances the efficiency of the process control for the respective material systems. Although alternative nonlinear 
+representations may be applicable, the achieved fit quality and satisfactory control performance did not justify additional model complexity within the 
+analyzed range.
+Data availability
+Data will be made available on request.
+References
+[1] C.P. Grey, J.M. Tarascon, Sustainability and in situ monitoring in battery 
+development, Nat. Mater. 16 (2016) 45–56, https://doi.org/10.1038/NMAT4777.
+[2] S. Link, L. Schneider, A. Stephan, L. Weymann, P. Plotz, Feasibility of meeting ¨
+future battery demand via domestic cell production in Europe, Nat. Energy 10 
+(2025) 526–534, https://doi.org/10.1038/s41560-025-01722-y.
+[3] J. Fleischmann, M. Hanicke, E. Horetsky, D. Ibrahim, S. Jautelat, M. Linder, 
+P. Schaufuss, L. Torscht, A. van de Rijt, Battery 2030: Resilient, Sustainable, and 
+Circular, McKinsey & Company, 2023, p. 16.
+[4] R. Schmuch, R. Wagner, G. Horpel, T. Placke, M. Winter, Performance and cost of ¨
+materials for lithium-based rechargeable automotive batteries, Nat. Energy 3 
+(2018) 267–278, https://doi.org/10.1038/s41560-018-0107-2.
+[5] M. Lechner, A. Kollenda, K. Bendzuck, J.K. Burmeister, K. Mahin, J. Keilhofer, 
+L. Kemmer, M.J. Blaschke, G. Friedl, R. Daub, A. Kwade, Cost modeling for the 
+GWh-scale production of modern lithium-ion battery cells, Commun. Eng. 3 
+(2024), https://doi.org/10.1038/s44172-024-00306-0.
+[6] P.M. Attia, E. Moch, P.K. Herring, Challenges and opportunities for high-quality 
+battery production at scale, Nat. Commun. 16 (2025) 611, https://doi.org/ 
+10.1038/s41467-025-55861-7.
+[7] A. Orüm Aydin, F. Zajonz, T. Günther, K. Dermenci, M. Berecibar, L. Urrutia, ¨
+Lithium-ion battery manufacturing: industrial view on processing challenges, 
+possible solutions and recent advances, Batteries 9 (2023) 555, https://doi.org/ 
+10.3390/batteries9110555.
+[8] M. Kehrer, M. Locke, C. Offermanns, H. Heimes, A. Kampker, Analysis of possible 
+reductions of rejects in battery cell production during switch-on and operating 
+processes, Energy Tech. 9 (2021) 2001113, https://doi.org/10.1002/ 
+ente.202001113.
+[9] A. Nekahi, E. Feyzi, M. Srivastava, F. Yeganehdoust, A.K. Madikere Raghunagtha 
+Reddy, K. Zaghib, Advanced lithium-ion battery process manufacturing equipment 
+for gigafactories: past, present, and future perspectives, iScience 28 (2025) 
+112691, https://doi.org/10.1016/j.isci.2025.112691.
+[10] M. Keppeler, H.-Y. Tran, W. Braunwarth, The role of pilot lines in bridging the gap 
+between fundamental research and industrial production for lithium-ion battery 
+cells relevant to sustainable electromobility: a review, Energy Tech. 9 (2021) 
+2100132, https://doi.org/10.1002/ente.202100132.
+[11] M. Keppeler, S. Roessler, W. Braunwarth, Production research as key factor for 
+successful establishment of battery production on the example of large-scale 
+automotive cells containing nickel-rich LiNi0.8Mn0.1Co0.1O2 electrodes, Energy 
+Tech. 8 (2020) 2000183, https://doi.org/10.1002/ente.202000183.
+[12] A. Mayr, A. Sommer, J. Link, J. Schachtl, R. Daub, Analysis of quality-relevant 
+process-structure relationships through tracking and tracing: a comprehensive 
+study on the calendering process in lithium-ion battery production, Batteries 
+Supercaps 8 (2025) e202500133, https://doi.org/10.1002/batt.202500133.
+[13] M. Abdollahifar, H. Cavers, S. Scheffler, A. Diener, M. Lippke, A. Kwade, Insights 
+into influencing electrode calendering on the battery performance, Adv. Energy 
+Mater. 13 (2023) 2300973, https://doi.org/10.1002/aenm.202300973.
+[14] W. Haselrieder, S. Ivanov, D.K. Christen, H. Bockholt, A. Kwade, Impact of the 
+calendering process on the interfacial structure and the related electrochemical 
+performance of secondary lithium-ion batteries, ECS Trans. 50 (2013) 59–70, 
+https://doi.org/10.1149/05026.0059ecst.
+[15] T. Günther, D. Schreiner, A. Metkar, C. Meyer, A. Kwade, G. Reinhart, 
+Classification of calendering-induced electrode defects and their influence on 
+subsequent processes of lithium-ion battery production, Energy Tech. 8 (2020) 
+1900026, https://doi.org/10.1002/ente.201900026.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+12
+
+[PDF PAGE 13]
+[16] H.-Y. Tran, A. Lindner, W. Menesklou, W. Braunwarth, Toward calenderability of 
+high-energy cathode based on NMC622 during the roll-to-roll process, Energy 
+Tech. 11 (2023) 2201092, https://doi.org/10.1002/ente.202201092.
+[17] H. Zheng, L. Tan, G. Liu, X. Song, V.S. Battaglia, Calendering effects on the physical 
+and electrochemical properties of Li[Ni1/3Mn1/3Co1/3]O2 cathode, J. Power 
+Sources 208 (2012) 52–57, https://doi.org/10.1016/j.jpowsour.2012.02.001.
+[18] C. Schilcher, C. Meyer, A. Kwade, Structural and electrochemical properties of 
+calendered lithium manganese oxide cathodes, Energy Tech. 4 (2016) 1604–1610, 
+https://doi.org/10.1002/ente.201600130.
+[19] X. Lu, S.R. Daemi, A. Bertei, M.D. Kok, K.B. O’Regan, L. Rasha, J. Park, G. Hinds, 
+E. Kendrick, D.J. Brett, P.R. Shearing, Microstructural evolution of battery 
+electrodes during calendering, Joule 4 (2020) 2746–2768, https://doi.org/ 
+10.1016/j.joule.2020.10.010.
+[20] C. Meyer, H. Bockholt, W. Haselrieder, A. Kwade, Characterization of the 
+calendering process for compaction of electrodes for lithium-ion batteries, 
+J. Mater. Process. Technol. 249 (2017) 172–178, https://doi.org/10.1016/j. 
+jmatprotec.2017.05.031.
+[21] C. Meyer, M. Kosfeld, W. Haselrieder, A. Kwade, Process modeling of the electrode 
+calendering of lithium-ion batteries regarding variation of cathode active materials 
+and mass loadings, J. Energy Storage 18 (2018) 371–379, https://doi.org/ 
+10.1016/j.est.2018.05.018.
+[22] C. Meyer, M. Weyhe, W. Haselrieder, A. Kwade, Heated calendering of cathodes for 
+lithium-ion batteries with varied carbon black and binder contents, Energy Tech. 8 
+(2020) 1900175, https://doi.org/10.1002/ente.201900175.
+[23] S. Scheffler, R. Jagau, N. Müller, A. Diener, A. Kwade, Calendering of silicon￾containing electrodes and their influence on the mechanical and electrochemical 
+properties, Batteries 8 (2022) 46, https://doi.org/10.3390/batteries8050046.
+[24] A. Diener, S. Ivanov, W. Haselrieder, A. Kwade, Evaluation of deformation 
+behavior and fast elastic recovery of lithium-ion battery cathodes via direct roll￾gap detection during calendering, Energy Tech. 10 (2022) 2101033, https://doi. 
+org/10.1002/ente.202101033.
+[25] M. Duquesnoy, T. Lombardo, M. Chouchane, E.N. Primo, A.A. Franco, Data-driven 
+assessment of electrode calendering process by combining experimental results, in 
+silico mesostructures generation and machine learning, J. Power Sources 480 
+(2020) 229103, https://doi.org/10.1016/j.jpowsour.2020.229103.
+[26] M. Duquesnoy, C. Liu, V. Kumar, E. Ayerbe, A.A. Franco, Toward high-performance 
+energy and power battery cells with machine learning-based optimization of 
+electrode manufacturing, J. Power Sources 590 (2024) 233674, https://doi.org/ 
+10.1016/j.jpowsour.2023.233674.
+[27] D. Schreiner, J. Lindenblatt, R. Daub, G. Reinhart, Simulation of the calendering 
+process of NMC-622 cathodes for lithium-ion batteries, Energy Tech. 11 (2023) 
+2200442, https://doi.org/10.1002/ente.202200442.
+[28] C. Sangros Gim ´ ´enez, B. Finke, C. Schilde, L. Frobose, A. Kwade, Numerical ¨
+simulation of the behavior of lithium-ion battery electrodes during the calendaring 
+process via the discrete element method, Powder Technol. 349 (2019) 1–11, 
+https://doi.org/10.1016/j.powtec.2019.03.020.
+[29] A. Schoo, R. Moschner, J. Hülsmann, A. Kwade, Coating defects of lithium-ion 
+battery electrodes and their inline detection and tracking, Batteries 9 (2023) 111, 
+https://doi.org/10.3390/batteries9020111.
+[30] A. Mayr, D. Schreiner, B. Stumper, R. Daub, In-line sensor-based process control of 
+the calendering process for lithium-ion batteries, Procedia CIRP 107 (2022) 
+295–301, https://doi.org/10.1016/j.procir.2022.04.048.
+[31] H. Chen, J. Ni, Y. Lou, Material lateral position guiding during calendering process 
+via material width change modeling and model predictive control, J. Manuf. Sci. 
+Eng. 147 (2025) 051008, https://doi.org/10.1115/1.4067612.
+[32] E. Rohkohl, M. Schonemann, Y. Bodrov, C. Herrmann, Multi-criteria and real-time ¨
+control of continuous battery cell production steps using deep learning, Adv. Ind. 
+Manuf. Eng. 6 (2023) 100108, https://doi.org/10.1016/j.aime.2022.100108.
+[33] A. Mayr, J. Link, R. Daub, Modification of edge zone properties of the current 
+collector foil during calendering of lithium-ion battery electrodes using induction, 
+in: H. Kohl, G. Seliger, F. Dietrich, H.T. Vien (Eds.), Decarbonizing Value Chains, 
+Springer Nature Switzerland, Cham, 2025, pp. 434–442, https://doi.org/10.1007/ 
+978-3-031-93891-7_48.
+[34] F. Ko¨ßler, J. Fleischer, A. Diener, C. Willuhn, A. Kwade, A. Mayr, R. Daub, 
+Effizientes Kalandrieren von Batterieelektroden/Efficient calendering of battery 
+electrodes, wt 115 (2025) 326–333, https://doi.org/10.37544/1436-4980-2025- 
+05-16.
+[35] D. Schreiner, M. Oguntke, T. Günther, G. Reinhart, Modelling of the calendering 
+process of NMC-622 cathodes in battery production analyzing machine/ 
+material–process–structure correlations, Energy Tech. 7 (2019) 1900840, https:// 
+doi.org/10.1002/ente.201900840.
+[36] C. Bernauer, P. Leitner, A. Zapata, P. Garkusha, S. Grabmann, M. Schmoeller, M. 
+F. Zaeh, Segmentation-based closed-loop layer height control for enhancing 
+stability and dimensional accuracy in wire-based laser metal deposition, Robot. 
+Comput. Integr. Manuf. 86 (2024) 102683, https://doi.org/10.1016/j. 
+rcim.2023.102683.
+[37] O. Gamal, M.I.P. Mohamed, C.G. Patel, H. Roth, Data-driven model-free intelligent 
+roll gap control of bar and wire hot rolling process using reinforcement learning, 
+IJMERR (2021) 349–356, https://doi.org/10.18178/ijmerr.10.7.349-356.
+[38] C. Bernauer, S. Thiem, P. Garkusha, C. Geiger, M.F. Zaeh, Real-time monitoring 
+and control of the layer height in laser metal deposition with coaxial wire feeding 
+using optical coherence tomography, J. Laser Appl. 36 (2024) 042028, https://doi. 
+org/10.2351/7.0001545.
+[39] W. Yourey, Theoretical impact of manufacturing tolerance on lithium-ion electrode 
+and cell physical properties, Batteries 6 (2020) 23, https://doi.org/10.3390/ 
+batteries6020023.
+[40] F. Ko¨ßler, R. Hertweck, J. Fleischer, Wechselwirkungserfassung zwischen 
+Walzenrundlauf und Elektrodendicke [Sensor integration in a battery calender for 
+interaction detection between roll concentricity and electrode thickness], wt 113 
+(2023) 469–474, https://doi.org/10.37544/1436-4980-2023-11-12-5.
+[41] A. Kollenda, M. Lechner, A. Sommer, R. Daub, Time-sensitivity of intermediate 
+product properties in lithium-ion battery cell production, Procedia CIRP 130 
+(2024) 470–478, https://doi.org/10.1016/j.procir.2024.10.116.
+A. Mayr et al. Journal of Energy Storage 155 (2026) 121286
+13

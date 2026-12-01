@@ -1,0 +1,1486 @@
+[PDF PAGE 1]
+Strategies for optimizing dry battery electrode performance
+Korbinian Huber a,b,*
+, Michael Wolf a
+, Stefan Stojcevic a
+, Volker Lewandowski a
+, Arno Kwade b,c
+a BMW Group, Battery Cell Competence Centre, 80788, Munich, Germany b TU Braunschweig, Institute for Particle Technology, 38104, Braunschweig, Germany c Battery LabFactory Braunschweig, TU Braunschweig, 38106, Braunschweig, Germany
+ARTICLE INFO
+Keywords:
+Lithium-ion battery
+Dry battery electrode
+Solvent-free processing
+Asymmetric calendering
+Sustainability
+ABSTRACT
+The growing interest in dry battery electrode (DBE) production as a sustainable and cost-effective alternative to 
+conventional wet coating processes for lithium-ion batteries (LIBs) necessitates strategies to enhance electrode 
+performance and fully realize the technology's potential. This study investigates the impact of different current 
+collector pretreatments and an advanced asymmetric calendering process on the electrochemical performance of 
+dry-coated NMC622-based cathodes. We explore how the surface properties of the current collector influence the 
+adhesion and contact resistance of the dry-coated electrodes, deriving guidelines for the design of suitable 
+pretreatments. The asymmetric calendering method, which employs a difference in the circumferential speed of 
+the calender rolls, allows to effectively control electrode thickness and porosity, enabling the production of 
+electrodes suitable for high-energy and high-power applications. Notably, electrodes with a low PTFE binder 
+content of 1 wt% can be produced using this approach, improving electrical conductivity and tortuosity, and 
+consequently leading to enhanced rate capabilities and cycling stability compared to wet-coated electrodes.
+1. Introduction
+Switching from a conventional wet coating process for lithium-ion 
+battery (LIB) electrodes to a dry battery electrode (DBE) production 
+process is widely considered a key technological advancement in 
+reducing the costs and environmental footprint of battery cell produc￾tion [1–7]. While numerous dry coating methods are being actively 
+explored in both scientific and industrial contexts [1,6–8], this study 
+concentrates on the approach with the highest technological readiness 
+level, commonly known as direct calendering [1]. Increasingly, cell 
+manufacturers are announcing plans to implement dry coating in their 
+upcoming factories, while machine suppliers are offering turn-key so￾lutions on production scale [9–12]. This marks a transition of the 
+technology from a promise for the (distant) future to a consequential 
+evolutionary step that is entering the market. Consequentially, there is a 
+growing interest in both the production processes involved in DBE 
+[13–16], but also the impact of these processes on electrode and cell 
+properties [17–25].
+Recently, we demonstrated that a twin-screw extruder can be used to 
+produce powder mixtures suitable for a subsequent dry coating process 
+[13]. However, the dry-coated electrodes did not meet the design re￾quirements for automotive applications, as the electrode areal weight 
+was too high and the electrical resistance was significantly increased 
+compared to wet-coated electrodes with similar composition, an issue 
+frequently reported in head-to-head comparisons of dry- and wet-coated 
+electrodes [16,17]. Since it is challenging to dry-coat thin electrodes, 
+thick, dry coated electrodes with high areal weights, which promise high 
+energy densities, often suffer from poor rate performance [26,27]. In 
+this work, we (i) systematically compare industrially relevant current 
+collector pretreatments for PTFE-based dry coating, (ii) develop an 
+asymmetric calendering strategy that enables low binder contents and 
+controllable electrode loading, and (iii) investigate how the resulting 
+microstructure affects the electrochemical performance of high-loading 
+NMC622 cathodes. Together, these aspects are intended to provide 
+practical guidelines for the design of dry-coated electrodes suitable for 
+high-energy and high-power lithium-ion cells.
+Studying the influence of current collector pretreatments on the 
+properties of dry-coated electrodes is necessary, as to the best of our 
+knowledge, no technically mature PTFE-based dry coating approach 
+exists that can be performed without such treatment. Intuitively, the 
+interactions enabling adhesion between the electrode layer and the 
+current collector surface are fundamentally different in dry-coated 
+electrodes compared to wet-coated electrodes. In wet coating, the dis￾solved polymeric binder material wets the surfaces of the metallic 
+* Corresponding author at: BMW Group, Battery Cell Competence Centre, 80788, Munich, Germany.
+E-mail address: korbinian.huber@bmw.de (K. Huber). 
+Contents lists available at ScienceDirect
+Chemical Engineering Journal
+journal homepage: www.elsevier.com/locate/cej
+https://doi.org/10.1016/j.cej.2026.176987
+Received 24 January 2026; Received in revised form 29 April 2026; Accepted 2 May 2026 
+Chemical Engineering Journal 538 (2026) 176987
+Available online 4 May 2026
+1385-8947/© 2026 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+
+[PDF PAGE 2]
+current collector foil and adjacent electrode particles, bridging in be￾tween the metal foil and the active material layer as the solvent evap￾orates. Sometimes, the polymers used for wet coating are functionalized 
+(e.g. by grafting with functional groups) to enhance interaction with the 
+surface of the metal substrate, such as the oxidized surface of an 
+aluminum foil [28,29]. In dry-coated electrodes, adhesion between the 
+current collector surface and the electrode layer is established solely 
+during the lamination process, typically enhanced by a pretreatment of 
+the current collector [13,14,20,30,31]. This is often achieved using a 
+primer coating as an adhesion promoter or by roughening the metal 
+surface. Primer coatings on current collector foils, which usually consist 
+of at least one polymer and one high-surface area carbon species, are 
+sometimes also used for wet-coated electrodes. For wet-coated elec￾trodes, primer coatings aim to enhance properties such as electrode 
+conductivity, adhesion to the active material, and electrochemical sta￾bility of the current collector surface [32]. These effects are typically 
+achieved because the carbon species provides a large surface area for 
+interaction with the electrode material and facilitates fast electron 
+movement at the interface, while the uniform coating on the metal 
+surface helps to prevent corrosion during cell operation [32–34]. 
+Eventually, these advantages improve the cycling life and rate capability 
+of the battery cell [33–35]. Primed aluminum foils are for example often 
+used for lithium‑iron phosphate (LFP) cathodes because of the poor 
+electrical conductivity of LFP [36–38]. For dry-coated electrodes, 
+however, the focus shifts primarily to the adhesion promotion, which is 
+critical for a successful electrode production, while other potential 
+benefits are secondary. That said, primer coatings and other surface 
+pretreatments working well for wet-coated electrodes may not be suit￾able for dry-coated electrodes, necessitating the establishment of opti￾mized primers for dry coating applications. Because the adhesion 
+promotion effect of surface treatments is dominant, also current col￾lectors with a roughened surface, e.g. generated by chemically etching 
+the current collector foil, have been successfully employed for dry 
+coating [20,31]. These warrant further study due to their different 
+adhesion promotion mechanism. In addition to performance implica￾tions, which are addressed in this publication, other factors such as 
+material and production costs, suitability for high-speed production 
+processes, and limitations in minimal thickness for etched current col￾lector foils must also be considered. The environmental impact of sur￾face pretreatments is another important aspect; therefore, organic 
+solvent-based primer applications and fluorinated polymers as binders 
+should be avoided. For etched foils, the production process, which often 
+includes dipping the foils into strong acids like sulfuric and hydrochloric 
+acid, requires critical assessment [39].
+Dry coating is typically considered an ideal method for producing 
+thick electrodes for cost-effective cell designs with high energy density 
+[20,23,26,40]. Despite the potential benefits of dry coating on the rate 
+performance of the electrodes, ultra-high loadings will not be compat￾ible with performance requirements of LIB used in battery-electric ve￾hicles. Furthermore, the coating method should not limit the design 
+flexibility but should provide the necessary adaptability of a production 
+line to meet variable requirements. However, producing thin electrodes 
+using a dry coating process is challenging. Hence, in this study we aim to 
+demonstrate that by employing a calendering approach that involves a 
+speed difference between the calender rolls, the electrode thickness and 
+porosity can be controlled much better while binder contents as low as 1 
+wt% can be enabled [6]. This approach is inherently well suited for a 
+scalable roll-to-roll (R2R) dry coating process with a multi-roll calender, 
+which is currently much sought-after in battery manufacturing.
+We therefore investigate several complementary process and design 
+strategies for improving dry-coated NMC622 cathodes in this study: 
+current collector pretreatment, advanced film-formation via asymmetric 
+calendering, and reduced binder content. For each of these levers, we 
+focus on the relevant relationships, namely material-performance re￾lationships (choice of current collector pretreatment and binder content) 
+and an exemplary process-structure-performance relationship 
+(asymmetric calendering) under practically meaningful conditions, and 
+we discuss interdependencies (e.g., between calendering strategy and 
+binder content) where appropriate. The aim is to provide experimentally 
+grounded guidance on these key design concepts.
+2. Methods
+2.1. Electrode manufacturing
+The electrode compositions are summarized in Table 1. All materials 
+except the PTFE binder used in this study are commercially available.
+Polycrystalline NMC622 with spherical particles (d50 ~ 12 μm) and a 
+typical initial charge capacity of 198.6 mAh g− 1
+AM at a cut-off voltage of 
+4.3 V vs. Li/Li+ was employed as the cathode active material. For the 
+dry-coated electrode, an R&D grade PTFE binder from Daikin Chemical 
+Europe GmbH specifically designed for DBE application (POLYFLON 
+PTFE BDP) was used. The PTFE is a type I, grade 1, and class B material 
+according to the ASTM D4895 standard with a bulk density of 550 ±
+150 g L− 1
+, an average particle size of 500 ± 200 μm, and a standard 
+specific gravity of 2.14–2.18. Polyvinylidene difluoride (PVDF, Solef 
+5130, Solvay, Belgium) was used as the binder for wet-coated electrodes 
+with NMP (battery grade, BASF, Germany) as a solvent / dispersing 
+medium. Carbon black (CB, Super C65, Imerys, France) was used as a 
+conductive additive for the anode and both dry- and wet-coated cath￾odes. An artificial, flakelike graphite with a typical lithium storage ca￾pacity of 350 mAh g− 1
+AM at a cut-off voltage of 0.1 V vs. Li/Li+ was used as 
+the anode active material. A binder combination of carboxymethyl 
+cellulose (CMC, MAC500LC, Nippon Paper Chemical, Japan) and 
+styrene-butadiene rubber (SBR, BM451-B, Zeon, Japan) was used for the 
+anode with deionized water (Millipore® Water) as a solvent / dispersing 
+medium.
+2.1.1. Dry mixing and coating of electrodes
+NMC622, carbon black and PTFE were first premixed in a tumbling 
+mixer for 30 min at 20 rpm to distribute all material without fibrillating 
+the PTFE. The homogeneous powder mixture was then fed to a twin￾screw extruder with a diameter of 20 mm and a length to diameter 
+ratio (L/D) of 40 (Bühler AG, Switzerland) at a gravimetric feed of 4 kg 
+h− 1 and a barrel temperature of 130 ◦C. The screws rotated at a speed of 
+420 rpm. The screw configuration is shown in the supplementary in￾formation (Fig. S1). The powder mixing approach is based on results of 
+our previous work [13].
+Two different dry coating approaches were performed in this study 
+for the two different performance improvement strategies.
+For the current collector study, electrodes were produced as 
+described in our previous work [13]. To prepare the electrode films at a 
+width of approximately 150 mm, 150 g of the extruded powder blend 
+were introduced into a calender nip (GK 300 L, Saueressig, Germany) 
+equipped with horizontally aligned calender rolls, each having a diam￾eter of 200 mm and heated to 90 ◦C. The powder was compressed within 
+the calender gap, applying a force of 15 kN, which corresponded to a line 
+load of approximately 100 N mm− 1 at a line speed of 0.2 m min− 1
+. The 
+calender operated in force-mode, meaning it adjusted the gap to 
+Table 1 
+Electrode compositions and densities of the active materials (AM), conductive 
+additive (CA) and binders as provided by the manufacturers.
+electrode type material mass fraction w density ρ [g cm− 3
+]
+cathode
+AM NMC622 95–96 wt% 4.75
+CA Super C65 3 wt% 1.9
+binder PVDF (wet) 1–2 wt% 1.77
+PTFE (dry) 2.15
+anode
+AM graphite 96 wt% 2.23
+CA Super C65 1 wt% 1.9
+binder CMC 1.5 wt% 1.6
+binder SBR 1.5 wt% 1.05
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+2
+
+[PDF PAGE 3]
+maintain the pre-set force, while the rolls rotated at similar circumfer￾ential speeds. The films subsequently underwent multiple calendering 
+cycles under similar conditions to reach the targeted areal weights and 
+thicknesses. The free-standing films were then trimmed to a width of 60 
+mm and laminated onto the three different commercially available 
+current collectors, which are specified in Table 2.
+For both the CB and the CNT coated foil, the primer layer also in￾cludes a low melting point polymer. The primer has been coated on the 
+foils with a water-based slurry. Lamination was performed using a two￾roll calender (Sumet CA9, Germany) at a roll temperature of 150 ◦C, 
+with a maximum line load capacity of 6000 N mm− 1
+, and a line speed of 
+0.1 m min− 1
+. The calender gap was set to be 10 μm less than the com￾bined thickness of the free-standing film and the current collector.
+For the loading variation study, initial free-standing electrodes 
+(prefilms) were formed as described for the current collector study and 
+trimmed to a width of 14 cm. However, the films were subsequently 
+shaped to the desired areal weight (and therefore areal capacity) and 
+thickness by asymmetric calendering, in this case achieved by different 
+circumferential speeds of the rolls, which were heated to 110 ◦C. The roll 
+speed and line loads to achieve different areal capacities of the elec￾trodes are discussed in the results and shown in Table 3. The electrode 
+films were subsequently trimmed to a width of 60 mm and laminated to 
+the CB-primed current collector using a two-roll calender (Sumet CA9, 
+Germany) at a roll temperature of 150 ◦C, with a maximum line load 
+capacity of 6000 N mm− 1
+, and a line speed of 0.1 m min− 1
+. The calender 
+gap during lamination was adjusted as needed to reach the desired 
+electrode porosity.
+2.1.2. Wet coating of electrodes
+A centrifugal mixer (Thinky ARE-250, Japan) was employed for the 
+slurry preparation.
+For the cathode, a binder solution was first prepared by mixing 1.5 g 
+of PVDF and 42.25 g of NMP for 60 min at 2000 rpm. Subsequently, 
+2.25 g of carbon black were added, and a premix was created by mixing 
+the components for 20 min at 2000 rpm. Thereafter, 71.34 g of NMC622 
+were incorporated, and the final cathode slurry was obtained by mixing 
+the components for an additional 15 min at 2000 rpm.
+For the anode, 1 g of CMC was dissolved in 70.66 g of water by 
+mixing for 60 min at 2000 rpm. Then, 0.66 g of carbon black were added 
+to the mixture and mixed for 30 min at 2000 rpm. Afterwards, 63.95 g of 
+graphite were dispersed by mixing for 30 min at 1000 rpm. Finally, 2.5 g 
+of a 40 wt% SBR dispersion in water were incorporated by mixing for 4 
+min at 500 rpm to complete the anode slurry preparation.
+The prepared slurries were coated on current collector foils using a 
+doctor blade film applicator. For the anodes, a 10 μm thick copper foil 
+(Schlenk, Germany) was used, while the CB primed current collector 
+also used for the dry coating was utilized for the cathodes. The coated 
+films were dried for 30 min at room temperature, followed by an addi￾tional drying step of at least 2 h at 60 ◦C in an oven. The doctor blade gap 
+width was adjusted as needed to reach the demanded areal weight. 
+Finally, the electrode sheets were compressed to the desired porosities 
+(Ɛ) using a calender (CA9, Sumet, Germany).
+2.2. Scanning electron microscopy and ion milling
+Scanning electron microscopy (SEM) was performed using a ZEISS 
+GeminiSEM 450 (Zeiss, Germany) scanning electron microscope equip￾ped with a field emission gun operated at an accelerating voltage of 2–3 
+kV. The working distance was set between 3.5 and 8.5 mm.
+For cross-section analysis, the electrode samples were prepared using 
+an ion beam milling system (Ar-Blade 5000, Hitachi, Japan). The milling 
+was carried out at an accelerating voltage of 7 kV and an argon gas 
+stream of 0.12 cm3 min− 1 for a duration of 45 min and across an area of 
+25 mm of the electrode cross section.
+2.3. Electrode resistance measurement
+The electrode resistance was measured using a Hioki RM2610 
+(Japan) measurement system. The system is capable of isolating and 
+quantifying the composite layer resistance Rcomposite within the elec￾trode coating and the contact resistance Rcontact between the electrode 
+coating and the current collector. The measurement involves applying a 
+constant current to the electrode sheet and measuring the resulting 
+potential distribution across the surface on multiple points with micro￾scopic probes. From the potential distribution, both Rcomposite and 
+Rcontact are calculated using a proprietary model developed by the 
+manufacturer [41].
+2.4. Tortuosity determination with electrochemical impedance 
+spectroscopy
+The tortuosity of the cathodes was determined using an electro￾chemical impedance spectroscopy (EIS) based method introduced by 
+Landesfeind et al. [42]. This approach involves measuring the effective 
+ionic resistance RIon of a non-intercalating, blocking electrolyte in the 
+porous network of the electrode. The RIon was determined by measuring 
+the impedance of a symmetric cell at 25 ◦C and fitting the impedance 
+data to a simplified transmission line model (TLM). The tortuosity τ was 
+then calculated with RIon as one of the resulting fit parameters: 
+τ = RIon⋅Ɛ⋅A⋅κbulk
+2⋅dcoat
+(1) 
+Herein, A is the cross section of the electrode sample with an electrode 
+layer thickness dcoat (excluding the current collector foil) and a porosity 
+Ɛ and κbulk is the bulk conductivity of the blocking electrolyte. The di￾vision by 2 accounts for the symmetry of the experimental setup. 
+Additional details on the experimental setup, the fitting approach and 
+the error estimation can be found in the Supplementary Information.
+2.5. Pull-off strength test electrode
+The adhesion strength of the electrode film to the current collector 
+foils was measured using a Zwick Roell Z010 static testing machine 
+following guidelines outlined by Haselrieder et al. [43]. For the mea￾surement, two stamps were adhered to the opposite sides of the elec￾trode samples with a diameter of 16 mm using a double-sided tape 
+(TESA, Germany). The two stamps were then pulled apart from each 
+Table 2 
+Specifications of the cathode current collector foils for dry coating.
+Name Pretreatment Conductive 
+additive
+Thickness 
+Al
+Thickness 
+primer
+CB Primer Carbon black 15 μm < 1 μm
+CNT Primer Carbon 
+nanotubes 15 μm << 1 μm
+Etched Chemically 
+etched – 25 μm –
+Table 3 
+Dry coating parameters for different electrode designs.
+Run v1 
+in m 
+min− 1
+v2 
+in m 
+min− 1
+Δvrel 
+in %
+Gap 
+force 
+in kN
+Line load 
+in N 
+mm− 1
+Qareal
+theoretical 
+in mAh 
+cm− 2
+1st 0.1 0.1 0 15 100 33
+2nd 0.25 0.5 − 50 10 71 13
+3rd 0.15 0.5 − 70 5 36 2.7
+3rd 0.25 0.5 − 50 5 36 4.6
+3rd 0.33 0.5 − 34 5 36 6.0
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+3
+
+[PDF PAGE 4]
+other at a constant speed of 100 mm min− 1 while the required force was 
+recorded. The (ultimate) pull-off strength is the maximum force 
+measured until a fracture of the electrode occurred (i.e., the highest 
+point on the stress-strain curve), normalized to the area of the samples. 
+Notably, the electrode can also fail cohesively within the active layer 
+itself, rather than exclusively at the interface between the current col￾lector and the coating.
+2.6. Tensile strength test free-standing electrode
+Tensile strength measurements of free-standing electrode films were 
+conducted using a Zwick Roell Z010 static testing machine. The mea￾surement was designed following guidelines of DIN 50154 describing 
+the tensile strength test of thin aluminum foils [44]. The electrode film 
+samples were cut to a length of 15 cm and a width of 15 mm. The strips 
+were fixed in clamps (compare Fig. 4B) and pulled apart until failure, 
+with the maximum force recorded. The pull-off velocity was 100 mm 
+min− 1 with a pre-tension of 0.03 N at the beginning of the measurement.
+2.7. Laser scanning microscopy
+A confocal laser scanning microscope (ZEISS LSM 800, Germany) 
+was used to determine the surface roughness and a height profile of the 
+current collectors. An area of 250 μm × 250 μm was investigated for 
+each measurement. The arithmetic mean surface roughness, Sa, was 
+calculated as the characteristic value to compare the surface roughness 
+of the foils. Sa is defined as the arithmetic mean of the absolute values of 
+the deviations from the mean height within the evaluation area, and is 
+calculated as: 
+Sa = 1
+n
+∑n
+i=1
+|hi − h| (2) 
+Herein, hi is the height at the i
+th measured point, h is the mean height, 
+and n is the total number of measured points.
+2.8. Pouch cell fabrication
+The single layer pouch cells were assembled in a dry room with a dew 
+point of − 50 ◦C or lower. The electrodes were punched out using a 
+hydraulic punching tool (M¨
+ader Pressen GmbH, Germany). The active 
+areas of the anode and cathode were 29.13 cm2 and 24.97 cm2
+, 
+respectively. An aluminum (cathode) or nickel (anode) tab was welded 
+onto the electrode punchouts using an ultrasonic welding machine 
+(Branson, USA). The anodes and cathodes were matched to reach a 
+desired nominal areal capacity balancing factor of 1.07 ± 0.03.
+The electrodes were placed inside a pouch foil, separated by a three￾layered polyolefin separator (Celgard, USA), and dried overnight in a 
+vacuum drying cabinet at 60 ◦C. The cells were filled with 600 μL of 
+electrolyte (Capchem, China) consisting of 1 mol L− 1 LiPF₆ and 0.2 mol 
+L− 1 lithium bis(fluorosulfonyl)imide (LiFSI) in a mixture of EC/DMC/ 
+EMC with a gravimetric ratio of 1:1:1. The cells were then sealed under 
+50 mbar pressure and clamped between two pressure plates at 4.1 bar in 
+a custom-made cell holder.
+2.9. Electrochemical analysis
+All cell tests were conducted on a battery test system (Keysight 
+Technologies, USA) at 25 ◦C. The upper and lower cut-off voltages were 
+set to 4.2 V and 2.8 V, respectively. For the constant voltage (CV) phases, 
+the test was stopped when the current dropped below 0.05C or after 3 h, 
+whichever occurred first.
+After the electrolyte filling, the cells were allowed to soak for 3 h. 
+Then, the cells underwent a formation cycle with a C-rate of 0.1C 
+(constant current constant voltage (CC-CV) charging, constant current 
+(CC) discharging). Following this, the cells were charged to 4.2 V and 
+discharged to a 50% state of charge (SOC) at a C-rate of 0.1C. The cells 
+then rested for 5 days for further wetting.
+The initial cell capacity needed for calculating the current during 
+formation was estimated using the mass loading of NMC622 in the 
+cathode and a typical reversible theoretical specific discharge capacity 
+of 178 mAh g− 1
+. At the beginning of the cell test, the actual cell ca￾pacities were determined with three cycles at a C-rate of 0.1C in both 
+charge (CC-CV) and discharge (CC) directions. The C-rates for the 
+following steps were calculated with the obtained discharge capacity of 
+the last of these three cycles.
+Subsequently, a rate discharge test was performed with C-rates of 
+0.1C, 0.33C, 0.66C, 1C, 2C, 3C, and 5C, always charging the cells with a 
+C-rate of 0.33C (CC-CV). Three cycles were conducted for each discharge 
+rate.
+Finally, the cells were cycled with a C-rate of 0.5C in both charge 
+(CC-CV) and discharge (CC) directions for 75 cycles, with a 20-min 
+relaxation period after each charging step. A capacity check at a C￾rate of 0.1C, as described above, was performed at the end to detect 
+irreversible capacity losses induced by cyclic aging. The cells containing 
+cathodes with approximately 4.6 mAh cm− 2 areal capacity (medium 
+loading) were additionally long-term cycled at a C-rate of 0.5C (charge 
+and discharge).
+3. Results
+3.1. Current collectors for dry coating
+Three different types of current collector foils with different surface 
+pretreatments have been tested for their suitability in a dry coating 
+process. The three current collectors were selected to represent a se￾lection of the most relevant and technically mature pretreatment con￾cepts currently used or considered for DBE manufacturing. CB-primed Al 
+foil is widely applied in commercial cathodes (e.g., for LFP) and thus 
+serves as an industry-relevant benchmark for primer-based adhesion 
+promotion. CNT-primed foil represents an alternative primer concept 
+that is specifically designed to minimize contact resistance by using a 
+high-aspect-ratio conductive network. In contrast, the chemically etched 
+Al is a primer-free, roughness-based approach that promotes adhesion 
+via mechanical interlocking. Together, these three substrates cover the 
+two main industrial strategies for improving dry-electrode adhesion and 
+contact (primer coating vs. surface roughening) and span a realistic 
+range of commercial solutions. The relevant properties of the current 
+collectors, as provided by the suppliers, are listed in the methods in 
+Table 2. SEM images of the foil surfaces are shown in Fig. 1.
+The carbon black primary particles on the surface of the CB-primed 
+foil (Fig. 1A) are relatively large (200 nm) compared to carbon black 
+particles typically used as conductive additives within the electrode 
+layer (usually 50 nm or smaller). Additionally, the primer coating is 
+quite porous, with parts of the metal foil surface being covered only by 
+the polymer binder (black areas). In contrast, the surface of the CNT￾primed current collector (Fig. 1B) is smoothly covered by a CNT-layer 
+that appears densely packed. Because the CNT layer is very thin, the 
+current collector foil surface covered with polymer binder can be seen 
+underneath the CNTs. Deep pits are visible on the surface of the chem￾ically etched current collector (Fig. 1C).
+All three current collector foils facilitated the production of dry￾coated electrodes by laminating free-standing electrode films onto the 
+foils. Qualitatively, all electrodes were flexible and mechanically robust 
+enough to allow laboratory handling. The mechanical strength of the 
+electrodes was characterized by a pull-off strength test. For a weak 
+adhesion of the electrode towards the current collectors, one would 
+expect an adhesive failure of the electrode. However, only for the CNT￾primed current collector an adhesive failure (Fig. S2B) at a pull-off 
+strength of 19 ± 3 N cm− 2 was observed, whereas both the CB-primed 
+(30 ± 2 N cm− 2
+) as well as the etched foil (36 ± 14 N cm− 2
+) exhibited 
+cohesive failure (Fig. S2A). This indicates that adhesion is not limiting 
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+4
+
+[PDF PAGE 5]
+the mechanical stability of the electrodes and that these current collector 
+foils are well-suited to produce dry-coated battery electrodes. Since 
+cohesion within the electrode film is limiting the pull-off strength, no 
+rating of the adhesion-promoting performance of the CB-primed and 
+chemically etched foil is possible. While the pull-off tests clearly show 
+cohesive rather than adhesive failure for the CB-primed and etched foils, 
+localizing the cohesive failure within the thickness of the coating (i.e., 
+close to the current collector versus near the electrode surface) is not 
+possible. However, in combination with the tensile tests on free-standing 
+films (Section 3.2), the systematically lower pull-off strengths of dry￾coated versus wet-coated electrodes indicate that the PTFE fibril 
+network, and thus the cohesion within the composite layer itself, is the 
+limiting factor rather than the adhesion at the current collector 
+interface.
+Notably, the lower adhesion for the CNT-primed foil does not 
+necessarily imply poor electrochemical performance for electrodes with 
+this foil, but an interdependency with the contact resistance between the 
+current collector and the electrode layer seems nevertheless reasonable. 
+The cohesion within the electrode layer, which is limiting for the CB￾primed foil and the etched foil, as well as a comparison with wet￾coated cathodes, will be discussed later.
+For the etched foil, the standard deviation (three measurements) is 
+high. We believe that for this foil, the deep pits in the foil might result in 
+locally altered electrode properties, suggesting that the properties of the 
+current collector impact the electrode film. This concept can potentially 
+be utilized to tune the electrode properties but might also result in 
+inhomogeneous aging of a battery cell triggered by inhomogeneous 
+electrode properties [45,46]. Within the observed uncertainty, the pull￾off strength of the electrodes with cohesive failures is similar which is 
+consistent because identical free-standing films have been used for the 
+lamination.
+To better understand the adhesion of the electrode film (i.e., the 
+adhesive) on the current collector (i.e., the adherend) and the difference 
+in the adhesion strength, cross sections of the electrodes focusing on the 
+interface between the current collector and the electrode layer were 
+analyzed by SEM imaging (Fig. 2). For the electrode with a CB-coated 
+foil (Fig. 2A), a thin layer of carbon black coating can be seen at the 
+interphase (< 1 μm), which varies significantly in thickness even within 
+the small observation area. Examining the contact area between the 
+primer coating and the electrode layer, some of the active material 
+particles appear to have penetrated the coating layer and are partially 
+enclosed by the primer, indicating that during lamination the primer 
+layer is soft enough to deform and embed adjacent particles. Addition￾ally, a short section shows a CB agglomerate (marked in Fig. 2A) from 
+the electrode layer in contact with the primer layer. The boundary line 
+between the primer coating and the CB from the electrode itself is 
+difficult to distinguish. Overall, the cross-section indicates a strong bond 
+between the current collector and the electrode layer.
+In contrast, for the CNT-primed foil (Fig. 2B), a separation between 
+the foil and electrode layer is observed. The connection between the 
+free-standing film and the CNT-coating (<< 1 μm) is apparently weak, 
+which agrees with the pull-off strength of the electrodes. The separation 
+Fig. 1. SEM images of the surfaces of the current collectors used for lamination trials, A: carbon black primer (CB), B: carbon nanotube primer (CNT), and C: 
+chemically etched aluminum. D: The pull-off strength of electrodes produced with the three foils, using similar free-standing electrodes and lamination parameters. 
+Error bars indicate the standard deviation of three measurements. An adhesive failure of the electrode was detected only for the CNT-based primer (*).
+Fig. 2. SEM images of electrode cross sections, focusing on the interface between the current collector (A: CB, B: CNT, C: Etched aluminum) and the active material 
+layer. D -F: LSM images of the surfaces of the current collector foils primed with CB (D) and CNT (E), as well as the chemically etched aluminum foil (F). The colors in 
+the heatmap indicate the height difference between the current position and the mean height of the sample in the evaluated area. The scaling of the heatmap, which 
+is consistent across all samples, is shown on the right side of each LSM image.
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+5
+
+[PDF PAGE 6]
+seen in the cross-section image likely occurred during sample prepara￾tion, which includes cutting the electrode with a razor blade and pol￾ishing the surface with an argon-ion mill. In the left part of the interface 
+shown here, none of the particles from the electrode layer adhere to the 
+CNT surface, but some PTFE fibrils are visible in the gap between the 
+electrode layer and the current collector foil. Noteworthy, the PTFE fi￾brils within the electrode, crucial for its mechanical stability, mostly 
+dissipate during the cross-section polishing. In the right part of Fig. 2B, 
+some crystallites that disassociated from a larger polycrystalline NMC￾particle remain connected to the CNT coating, indicating that smaller 
+particles might connect more easily to a primed current collector than 
+bulkier particles. Likely, this is because a larger portion of a small par￾ticle's surface can permeate the primer coating compared to larger 
+particles, thus the specific contact area is higher for smaller particle. The 
+CNT-coating is even thinner than the CB-coating, so the electrode par￾ticles cannot penetrate as deeply into the coating. However, we believe 
+that this is not the only factor limiting the adhesion for the CNT-primer, 
+which will be discussed later. As a sidenote, the small NMC-crystallites 
+are found in all three cross-sections and likely originate from the 
+rather harsh mixing and film-formation conditions that cause some of 
+the polycrystalline NMC-particles to crack.
+Examining the interface between the chemically etched current 
+collector foil and the electrode layer (Fig. 2C) reveals that the electrode 
+materials, especially the small NMC-crystallites and carbon black par￾ticles, have been pressed into some of the pits of the etched foil during 
+the lamination process. Not all the pits are available to be filled with 
+active material for the foil used in this study (i.e., there is a bottleneck 
+that clogs the pit), but apparently the degree of mechanical interlocking 
+is sufficient for a good adhesion.
+Because the mechanical interlocking of the active material layer and 
+the surface of the current collector foil seems to be a dominant adhesion 
+mechanism, the surface roughness, which should correlate with the 
+capability of a foil to mechanically interlock with the electrode layer, 
+was measured via LSM. The LSM images (Fig. 2D-F) show a topo￾graphical profile of each current collector surface. The colors indicate 
+the deviation of the position's height from the average height of the 
+considered sector (250 μm × 250 μm), which can be considered large 
+enough to be representative of the entire surface of the foil. When 
+considering the CB-coated foil (Fig. 2D), relatively well distributed 
+carbon black agglomerates of different sizes can be identified, which 
+agrees well with the SEM image shown in Fig. 1A. The surface shows an 
+arithmetic mean height Sa of 0.187 μm as a measure for the surface 
+roughness. For comparison, the surface of a typical battery-grade 
+aluminum foil in our labs without a primer coating or etched surface 
+(LSM image not shown) has a roughness of Sa = 0.110 μm. Even though 
+the Sa for the CNT-coated foil is exactly similar (0.187 μm) to the CB￾coated foil, the surface for this foil (Fig. 2E) can be considered much 
+smoother because the Sa is somewhat dominated by the presence of 
+larger agglomerates that appear as dark red spikes in the LSM image. 
+The arithmetic mean height cannot differentiate between a smooth 
+surface with some height spikes and a rough surface with moderate 
+maxima. As a sidenote, one can also see streaks on the surface, indicating 
+the direction of the solvent-based coating of the CNT-primer. In contrast 
+to the pre-coated foils that are dominated by particles sticking out of the 
+surface, for the chemically etched foil (Fig. 2F) the corrosion pits 
+generated during the etching of the foil can clearly be seen. The corro￾sion pits are significantly deeper than the coating sticking out of the 
+surface as evident by the high surface roughness Sa = 0.742 μm. 
+Notably, the high surface roughness achieved by etching rather deep pits 
+into the foil demands a high thickness of the foil (25 μm in this case, 
+compare Table 2) to avoid pinholes and a low tensile strength of the foil, 
+which is potentially problematic during R2R processing. For the etched 
+foil, this high surface roughness evidently offers enough “anchor points” 
+for the mechanical interlocking of the electrode layer. However, also the 
+CB-coated foil with much lower surface roughness results in sufficient 
+adhesion, meaning that for this foil, adhesion is likely not dominated by 
+a mechanical interlocking mechanism. For the primer-coated current 
+collectors, multiple factors influencing the adhesion need to be consid￾ered. Intuitively, a thicker primer coating, which is not favored in terms 
+of the cell's energy density, can embed the electrodes' particles better 
+and hence increase the adhesion. Also, the primer needs to be flexible/ 
+soft enough to embed the particles, meaning that a rigid coating seems 
+less suited to promote adhesion. We believe that for the two primer￾coated foils studied, the CNT-primer is too thin, too smooth, and too 
+rigid to develop sufficient adhesion to the electrode film, even though 
+the specific surface area of the CNTs might be higher than that of the CB. 
+The CB primer, which appears slightly thicker, rougher and more flex￾ible, promotes the adhesion to the electrode layer well.
+If the mechanical stability of an electrode is good enough for the 
+subsequent cell manufacturing steps, the adhesion between current 
+collector foil and the electrode layer becomes less important, and the 
+electrical contacting of the foil with the active material becomes more 
+relevant. One could expect, however, that a mechanically poorly con￾nected foil and electrode layer also show a poor electrical contact. 
+Therefore, we measured the contact resistance Rcontact between the 
+current collector and the electrode layer (Fig. 3, upper panel). The 
+contact resistance of the electrode with the CB-coated foil is higher than 
+that of the CNT-coated foil and the etched foil. Although the measure￾ment uncertainty is high for all dry coated electrodes and the difference 
+is not substantial, we attribute the higher contact resistance of the 
+electrode with the CB-coated foil to the thicker primer layer, which 
+contains an insulating polymer. Without knowing the exact formulation 
+of the primer layers, it is likely that the ratio of binder to the surface area 
+of the conductive additive (i.e., the average binder layer thickness sur￾rounding the conductive additive in the primer) is higher for the (softer) 
+CB coated foil compared to the CNT-coated foil. This could explain the 
+superior adhesion-promoting effect but inferior conductivity-promoting 
+effect of the CB coated foil. This observation also aligns with the low 
+contact resistance between the CNT-coated foil and the electrode layer, 
+despite the poorer mechanical contact is poor. Furthermore, for both the 
+CB and CNT primers, which in wet coating applications are typically 
+used to reduce the contact resistance, no improvement in electrical 
+contacting was observed compared to the etched current collector.
+Fig. 3 also shows the contact resistance of a wet-coated reference 
+cathode with similar composition and electrode design to the dry-coated 
+electrodes using the CB-primed current collector. Notably, a PVDF 
+binder system was used for the wet-coated electrodes, as PTFE cannot be 
+employed as a binder in wet coating. The reasons why PTFE is almost 
+Fig. 3. Contact resistance (Rcontact, upper panel) between the active material 
+layer and the current collector, and composite resistivity (Rcomposite, lower 
+panel) within the active material layer of dry-coated cathodes using different 
+current collectors (blue: CB, grey: CNT, orange: etched) and a wet-coated 
+reference cathode coated on the CB primer substrate (beige) [13]. Error bars 
+indicate the standard deviation of eight measurements at different spots of 
+the electrode.
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+6
+
+[PDF PAGE 7]
+exclusively used as a binder in dry coating, and why comparing dry and 
+wet coatings with similar binders is not appropriate, have been dis￾cussed previously [13]. The Rcontact of the wet-coated reference is 
+significantly lower (approximately 0.03 Ω cm2
+) than the Rcontact of all 
+dry-coated electrodes (e.g. approximately 0.1 Ω cm2 for the etched foil). 
+However, as will be shown later, the high contact resistance for the dry￾coated electrodes is mostly caused by the properties of the free-standing 
+electrode. The same applies to the composite resistance Rcomposite (Fig. 3, 
+lower panel) within the electrode layer of the dry-coated electrodes, 
+which is also much higher (approximately 10 Ω cm) than for the wet￾coated electrode (approximately 4 Ω cm). The trapping of carbon 
+black particles in the PTFE fibril network of dry-coated cathodes is a 
+possible explanation for the higher electrical resistance compared to 
+wet-coated electrodes [13]. For the three dry-coated electrodes with 
+different current collectors examined in this work, the composite resis￾tance is similar within the measurement uncertainty since identical free￾standing electrode films have been used. Notably, for the dry-coated 
+electrodes, the standard deviation of the eight measurements at 
+different electrode positions for both Rcontact and Rcomposite is much 
+higher than for the wet-coated electrode, indicating a more inhomoge￾neous carbon-binder distribution of the dry-coated electrodes. This is 
+likely rooted in local variations of the PTFE fibril network and the 
+associated carbon black distribution, as well as possible trapping of 
+carbon black in fibrils, both most likely caused by a mixing process that 
+has not been fully optimized, resulting in local differences in percola￾tion. We expect that further optimization of the mixing and fibrillation 
+steps will reduce this variability.
+Conclusively, we find that both etched and primer-coated current 
+collector foils can be used to promote adhesion to a free-standing elec￾trode film in a dry coating process. A high surface roughness of the foil 
+supports the adhesion of the current collector, but for the economically 
+and ecologically more promising primer-coated foils, for which adhesion 
+is not solely dominated by mechanical interlocking of the foil surface 
+and the electrode layer, the design of the primer layer is crucial. The 
+thickness and mechanical properties, such as the softness of the primer 
+allowing penetration into the electrode layer [32], should be considered 
+as well as the properties of the polymer (melting point, functional 
+groups for polar interactions with the oxidized aluminum surface and 
+active material particles) and the conductive additive (specific surface 
+area, surface energies). Importantly, the primer should not only be 
+designed to maximize adhesion but also ensure low contact resistance 
+between the current collector and the electrode layer. Because the CB￾primed current collector provided good adhesion and sufficient elec￾trical contact while also being economically and ecologically more 
+favorable, the electrodes discussed in section 3.3 were produced with 
+this foil. In contrast, chemically etched foils typically require acids like 
+hydrochloric or sulfuric acid during their production, increasing envi￾ronmental and cost concerns [39]. Additionally, etched foils are typi￾cally thicker to maintain mechanical stability even after the etching, 
+negatively impacting the cell energy density. Hence, electrodes with the 
+chemically etched foils were not further considered. To further improve 
+adhesion and the electrical contact between the collector foil and the 
+electrode layer for CB-primed foils, the adhesive (i.e., the electrode film) 
+needs to be considered, e.g. by varying the composition, thickness, and 
+porosity of the electrode film before lamination. In section 3.3, we will 
+show that the electric resistance can be improved for dry-coated elec￾trodes by reducing the PTFE binder content. Adding co-binders to the 
+active electrode layer that interact well with the current collector sur￾face (e.g., by forming hydrogen bonds) might be another promising 
+approach to improve the adhesion of the electrode and to potentially 
+eliminate the need for current collector pretreatments altogether [47].
+3.2. Controlling electrode design with advanced film formation 
+calendering process
+Having identified a suitable current collector pretreatment, we next 
+focus on the film-formation and calendering strategy to control elec￾trode thickness, porosity, and binder content. The design of the dry￾coated electrodes discussed in section 3.1 is not suitable for applica￾tions demanding higher rates, such as automotive cells. The thickness 
+and areal weight of the electrodes are too high, while the porosity is low. 
+As described in section 2.1.1, the electrodes have been produced by 
+forming a free-standing electrode film from a powder mixture and 
+calendering the free-standing film repeatedly with similar circumfer￾ential speed of the calender rolls to reduce the thickness. At similar 
+circumferential speed of the calender rolls, the continuous formation of 
+an electrode sheet – approximated as a solid mass - from a granular 
+material can be numerically described by a model initially proposed by 
+Johanson [48]. Although the Johanson model and related approaches 
+rely on simplifications that are not fully applicable to the dry coating of 
+battery electrodes [49], it remains valid that the mass of the electrode is 
+largely determined by the mass of the material within the calender nip at 
+the nip angle, which marks the transition from the feed zone to the nip 
+zone where no relative movement among the powder particles occurs (i. 
+e., only densification occurs). The mass at the nip angle is influenced by 
+multiple factors, including the roll surface morphology and material 
+properties, roll diameter, working pressure and speed, as well as particle 
+characteristics such as size distribution and morphology [50]. More 
+graphically speaking, at similar circumferential speed of the calender 
+rolls the film will preferentially be compressed (i.e., the porosity will be 
+decreased), while there will only be limited stretching of the film to also 
+reduce the areal weight. The reduction of the areal weight, however, is 
+crucial to meet the design criteria of automotive-relevant cells. It is 
+therefore essential to switch from preferential compression of the elec￾trode film in the calender nip to preferential stretching and thinning of 
+the electrode, which can be achieved by creating high shear forces 
+through different circumferential speeds of the calender rolls.
+To the best of our knowledge, currently no numerical solution exists 
+that allows to predict the necessary difference in the circumferential 
+speed of the two calender rolls to achieve the desired areal weight 
+loading in dry coating. Although work connecting powder properties 
+(such as the internal friction coefficient, Hausner ratio, and particle size 
+distribution) with the mechanics in the calender nip is increasingly 
+emerging, the fundamental process-property relationships governing 
+the dry coating process remain difficult to describe [14,49,51,52]. In 
+principle, assuming almost no slip of the powder on the faster roll, the 
+high shear stresses in the nip reduce the bulk density (as known from 
+shear tests [53]) and flow resistance of the powder, so that the particles 
+can shear past one another more easily. This enhanced shear flow pro￾motes stretching and thus the formation of thinner electrode films 
+within the gap. The set of parameters presented herein has been estab￾lished empirically and will likely only yield the desired electrode 
+properties within the framework of this publication. The focus of this 
+section is not to describe the complex mechanical processes in the 
+calender nip or to present guidelines to find the right processing con￾ditions but to demonstrate that dry coating is suitable for not only thick 
+electrodes, but also for thin electrodes needed for performance-oriented 
+cell designs.
+As shown in Table 3, initially formed electrode films (prefilms) with 
+a theoretical areal capacity of approximately 33 mAh cm− 2 (or 193 mg 
+cm− 2
+) were expanded in a second calendering step to an areal capacity 
+of roughly 13 mAh cm− 2 (or 76 mg cm− 2
+) at a shearing ratio Δvrel of 
+− 50% (with v1 set to 0.25 m min− 1 and v2 set to 0.5 m min− 1
+) at a gap 
+force of 10 kN (corresponding to a line load of 71 N mm− 1
+). This was 
+done irrespective of the desired areal capacity at the end of the process. 
+Only for the third run, the speed difference was varied to achieve 
+varying areal capacities of the electrode films. The circumferential speed 
+of the second roll v2 was fixed at 0.5 m min− 1
+, while the speed of the first 
+roll v1 was set to 0.15 m min− 1 (− 70% of v2), 0.25 m min− 1 (− 50% of 
+v2), and 0.33 m min− 1 (− 34% of v2), resulting in nominal areal capac￾ities of 2.7 mAh cm− 2 (or 16 mg cm− 2
+), 4.6 mAh cm− 2 (or 27 mg cm− 2
+), 
+and 6.0 mAh cm− 2 (or 35 mg cm− 2
+). The gap force was always set to 5 
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+7
+
+[PDF PAGE 8]
+kN (i.e., 36 N mm− 1
+). The speed difference between the rolls creates a 
+speed and shear stress profile of the particles across the width of the 
+calender nip, with material close to the faster roll being pulled into the 
+nip more quickly than particles close to the slower roll. As a result, the 
+powder layer is stretched as particles shear over each other, causing the 
+feed zone to increase and the nip zone to decrease, effectively reducing 
+the areal weight of the electrode. This effect becomes more pronounced 
+with increasing shearing ratio Δvrel, explaining the observed reduction 
+in areal weight as Δvrel increases. We hence demonstrate that achieving 
+areal weights spanning from high-power oriented to high-energy ori￾ented cell design is possible with dry coating.
+Importantly, the process presented here is best applicable on a lab￾oratory scale, because it includes handling free-standing electrode films 
+as intermediate products. Even though these films are surprisingly 
+robust and can be handled without much caution in the laboratory, for a 
+scalable R2R dry coating process with a multi-roll calender, the elec￾trode films will likely not be handled free-standing but will be attached 
+to calender rolls throughout the entire process before being laminated to 
+the current collector foil. The electrode film usually adheres to the faster 
+rotating calender roll. Because of that, the film formation step in such a 
+R2R process will be carried out with a speed difference of the rolls as 
+well. Nevertheless, in the last years industrial solutions for a process 
+layout including the handling of free-standing films in a scalable R2R 
+process have also emerged [54].
+Nevertheless, analyzing the free-standing films as intermediate 
+products (Fig. 4A) can provide valuable insight into the process and the 
+final electrode. The tensile strength of free-standing electrodes (test 
+setup shown in Fig. 4B and described in section 2.6) can, for example, 
+indicate how effectively the PTFE fibril network establishes a cohesive 
+structure within the electrode composite. This can help to understand 
+the influence of mixing parameters, electrode components and electrode 
+composition on the processability and properties of an electrode film 
+and is also indicative for the pull-off strength of the electrode after 
+lamination. Notably, in the following discussion, the tensile force is 
+expressed in units of newtons (N) without normalizing the tensile force 
+at the point of failure to the sample's cross-sectional area (e.g., N cm− 2
+), 
+which is the conventional definition of tensile strength. Since we 
+intentionally aim to observe the influence of electrode thickness, we 
+consider simply the maximum force in the stress-strain curve rather than 
+the normalized value.
+In Fig. 4C-E, the ultimate tensile force of free-standing electrode 
+films with different binder contents (1.0 wt%, 2.0 wt%), different areal 
+capacities (low: 2.7 mAh cm2
+, medium: 4.6 mAh cm2
+, high: 6.1 mAh 
+cm2
+), and in different stretch directions is shown. Notably, the free￾standing electrodes showed porosities of ~40% after the film forma￾tion process described in Table 3 and hence were subsequently calen￾dered to reach porosities closer to the electrodes after lamination (~ 
+30%).
+Intuitively, an increase in the PTFE binder content results in an in￾crease of the ultimate tensile force of a free-standing electrode film 
+(Fig. 4C), simply because more PTFE fibrils connect and embed the 
+active material and conductive additive particles (see Fig. 4G and H for 
+electrodes with 1 wt% and 2 wt% of PTFE, respectively). Increasing the 
+binder content by a factor of 2 also results in an increase of the tensile 
+force roughly by a factor of 2.
+At similar PTFE binder contents and electrode porosities, the tensile 
+force of electrode films intuitively increases with higher areal loading 
+(and therefore also thickness) of the film (Fig. 4C). However, the tensile 
+force of the films does not increase linearly with the areal capacity, and 
+the film with the highest loading shows only a slightly higher tensile 
+force than the film with medium loading. Considering the film formation 
+conditions (Table 3), the film with the highest loading was produced 
+with the lowest shearing ratio (i.e., difference in the circumferential 
+speed) in the third step of the production process. The difference in 
+circumferential speed of the calender rolls results in the fibrillation of 
+PTFE binder that has not yet or not fully been fibrillated during the 
+mixing process and likely also in an alignment of existing fibrils along 
+the calendering direction. This preferential fibril orientation can be seen 
+when comparing the SEM images in Fig. 4F and G, which show the 
+surface of a film produced with similar circumferential speed of the 
+calender rolls (F, prefilm after film formation step) and an electrode 
+after two film-thinning steps that included a difference in the circum￾ferential speed (G). For the free-standing film with higher loading, less 
+PTFE fibrillation and orientation will occur due to the smaller shearing 
+ratio needed to achieve this high loading. If the tensile strength in the 
+direction of preferred fibril orientation increases the more distinct the 
+fibrillation and fibril alignment is, the tensile strength of an electrode 
+film reduces for smaller shearing ratios during the film production 
+Fig. 4. A: Exemplary free-standing electrode film. B: Setup for tensile strength tests of the free-standing electrode films. C-E: Tensile force of electrodes with varying 
+PTFE binder-contents at an areal capacity of 4.5 mAh cm− 2 (C), different areal capacities at 1 wt% PTFE binder (D), and in different tensile stress directions at an areal 
+capacity of 4.5 mAh cm− 2 (E). The porosity of the films was 30% ± 2%. Error bars represent the standard deviation of three measurements. F-H: SEM images of the 
+surfaces of free-standing electrode films; F: Prefilm formed in a powder-to-film step without friction induced by unequal roll speeds; G: Electrode films containing 1 
+wt% (); and E: 2 wt% PTFE binder.
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+8
+
+[PDF PAGE 9]
+(assuming otherwise identical electrode design). Hence, the tensile force 
+of the film with high loading is only slightly higher than the tensile force 
+of the medium loading film. That said, it is reasonable to assume that the 
+degree of fibrillation and fibril alignment is not increasing linearly with 
+the shearing ratio and that a threshold in the shearing ratio needs to be 
+exceeded to promote a distinct fibril orientation.
+To demonstrate that the tensile force of the free-standing film 
+strongly depends on the preferential fibril orientation, the tensile force 
+of the electrode parallel and perpendicular to the flow direction of the 
+film in the calender are compared (Fig. 4E). The two stress directions are 
+also marked in the SEM-image in Fig. 4G. The tensile force of the film 
+perpendicular to the PTFE orientation is significantly lower than in the 
+orientation direction of the fibrils. Also, the tensile force of the film 
+perpendicular to the fibril orientation only slightly increases with 
+increasing binder content, suggesting that a) the strength perpendicular 
+to the fibril orientation is not improved by the fibril alignment occurring 
+during the electrode production process, and b) the fibrillation gener￾ated during the mixing process has only a small influence on the me￾chanical strength of the electrode film.
+Importantly, the cohesive pull-off strength of the electrode after 
+lamination is most likely resembling the tensile strength of a free￾standing electrode perpendicular to the fibril orientation. It is there￾fore not reasonable to design processes and electrode compositions for 
+increased tensile strength of free-standing electrodes in calendering di￾rection, as long as the tensile strength is high enough to allow R2R 
+processing without tearing apart the film. Additionally, the electrode 
+films in the currently most advanced R2R processes are usually not free￾standing, and hence specific strength requirements do not exist. 
+Handling free-standing electrode films in a R2R process would require 
+the film to tolerate the necessary web tensions, which are typically much 
+higher than the tensile strength of the electrode films tested in this work. 
+For example, the slitting machine at our prototype plant usually requires 
+web tensions of at least 50 N at a foil width of approximately 200 mm, 
+resulting in a line tension requirement of at least 0.25 N mm− 1
+, which is 
+much higher than the measured maximum line tension of approximately 
+0.06 N mm− 1 for the electrode film with 2 wt% of binder (~0.9 N at a 
+width of 15 mm). A R2R dry coating process that handles free-standing 
+films would likely require much higher tensile strength in the electrode 
+films, which could probably only be achieved by increasing the binder 
+content. Nevertheless, as stated before, industrial approaches for R2R 
+dry coating that involve handling free-standing electrode films do exist 
+[54]. For such processes, the tensile strength of free-standing films is 
+very important and needs to be optimized compared to the free-standing 
+films in this work. Avoiding the handling of electrodes as free-standing 
+films in a dry coating process—by utilizing different circumferential 
+speeds of the calender rolls—allows the use of low binder contents 
+without compromising processability. The low binder content of 1 wt% 
+PTFE achieved in this work promises improved electrochemical prop￾erties of the electrodes (section 3.3), and even lower binder contents 
+could be attainable with further processes optimization.
+Conclusively, the advanced film formation process demonstrates that 
+dry coating can effectively produce electrodes with varying areal 
+weights, suitable for both high-power and high-energy cell designs. We 
+achieve robust free-standing films even with low binder contents, which 
+promise improved microstructural properties.
+3.3. Microstructural properties and electrochemical performance of 
+electrodes with improved design
+Next, the implications of low binder contents and an improved 
+electrode design allowed by an advanced film formation process on 
+microstructural and electrochemical properties of dry-coated cathodes 
+will be discussed.
+Fig. 5 A shows the high-frequency corrected Nyquist plots of exem￾plary symmetric cells in blocking conditions containing dry (cyan) and 
+wet (grey) coated cathodes with low loading (~2.7 mAh cm− 2
+) and a 
+low binder content of 1 wt% PTFE and PVDF, respectively. The 
+impedance at the characteristic kink, indicating a transition from a 
+diffusive region at high frequencies to a capacitive region at low fre￾quencies, is indicative for the effective ionic resistance of the electrolyte 
+Fig. 5. A: Exemplary high-frequency corrected Nyquist plots of symmetric cells in blocking conditions containing dry (cyan) and wet (grey) coated cathodes (~2.7 
+mAh cm− 2
+). The calculated porosities (dry: 27%, wet: 27%) and layer thicknesses (dry: 48 μm, wet: 49 μm) are within a similar range. Symbols represent measured 
+data and lines the fit to the TLM. The inset shows the resulting tortuosity plotted against the porosity of the electrodes analyzed in this work with 1 wt% binder, 
+electrodes with similar materials and 2 wt% binder [13], and the Bruggeman correlation τ = Ɛ− 0.5. Error bars represent a superposition of the statistical (3 cells) and 
+systematic error. B-D: Electrode characterization of dry and wet-coated electrodes containing 1 wt% binder (dry: light blue, wet: black) and 2 wt% binder (dry: blue, 
+wet: beige) [13]. B: Pull-off strength, with error bars indicating the standard deviation of three measurements. C: Contact resistance (Rcontact) between the active 
+material layer and the current collector. D: composite resistivity (Rcomposite) within the active material layer. Error bars in C and D indicate the standard deviation of 
+eight measurements at different spots of the electrode.
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+9
+
+[PDF PAGE 10]
+filling the porous electrode and shifts towards higher impedances with 
+increasing effective ionic resistance. Since the measurement conditions 
+are identical and similar porosities (dry: 27%, wet: 27%) and layer 
+thicknesses (dry: 48 μm, wet: 49 μm) of the electrodes are considered, 
+the significantly higher impedance at the kink for the wet-coated elec￾trode is due to an increased tortuosity of this electrode. The inset shows 
+the averaged calculated effective tortuosities (eq. 1) of three cells each 
+(for more information on the experimental setup and the fitting 
+approach, see methods 2.4 and supplementary information). As ex￾pected based on the Nyquist representation, the dry-coated electrodes 
+with 1 wt% binder show lower tortuosities than the wet-coated elec￾trodes. Previously, we justified the improved mass transport within the 
+electrolyte filling a dry-coated electrode by the presence of PTFE-fibrils 
+as a binder that do not clog pores, while the binder in wet-coated 
+electrodes potentially clogs pores or forms bottlenecks [13]. Lower 
+tortuosities of dry-coated electrodes compared to wet-coated counter￾parts have been reported by others, irrespective of the active material 
+properties (e.g. particle size and shape) [17,22]. Interestingly, both dry￾and wet-coated cathodes with 1 wt% binder feature lower tortuosities 
+than electrodes with 2 wt% binder and similar mass fraction of 
+conductive additives that we reported on before [13]. For wet-coated 
+electrodes, Landesfeind et al. found that with reducing binder layer 
+thickness the tortuosity of electrodes also decreases [55]. Assuming a 
+similar carbon black content, lower binder contents result in thinner 
+binder layers. Hence, the reduced tortuosity observed for the wet-coated 
+electrode with 1 wt% PVDF reported in this work can be attributed to the 
+thinner binder layer and consequently fewer binder bridges between the 
+active material particles. However, for dry-coated electrodes, PTFE 
+Fig. 6. Cell data for single layer pouch cells containing dry (high loading: dark blue, medium loading: blue, low loading: cyan, comparison with prior work: blue) 
+[13] and wet (high loading: grey, medium loading: black, low loading: dark grey) coated cathodes, combined with wet-coated graphite anodes. A-C: Discharge rate 
+tests at discharge C-rates of 0.1C, 0.33C, 0.66C, 1C, 2C, 3C, and 5C, with areal capacity decreasing from A to C. D-E: Cycling performance of the cells at 0.5C (charge 
+and discharge), including a capacity check at 0.1C (charge and discharge) before and after 75 cycles, with areal capacity decreasing from D to E. G: Cell voltages 
+during the formation cycle plotted against the specific capacity of the cells with high loading (≥ 6 mAh cm− 2
+, compare A) based on the net weight of NMC in each 
+cell. Voltage curves of three cells each are shown. H: Long term cycling at 0.5C (charge and discharge) of the cells with medium loading containing wet and dry￾coated electrodes. Error bars show the standard deviation of three cells each.
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+10
+
+[PDF PAGE 11]
+binder fibrils do not form continuous binder layers. Nonetheless, a 
+reduced amount of these fibrils is expected to improve mass transport 
+within the electrolyte, as the fibrils—although not forming bot￾tlenecks—may elongate the diffusion path through the electrode. The 
+tortuosity of the dry-coated electrode with 1 wt% PTFE binder agrees 
+well with the Bruggeman correlation for spherical particles (τ = Ɛ− 0.5), 
+indicating that the tortuosity of this electrode is close to a theoretical 
+optimum. The reduced tortuosity for electrodes with low binder content 
+promises an improved rate performance of the resulting battery cells, 
+which will be discussed further in Fig. 6.
+Reducing the binder content, however, can lead to a deteriorated 
+mechanical strength of the electrode. Fig. 5B shows the pull-off strength 
+of dry- and wet-coated cathodes with 1 wt% and 2 wt% binder [13]. 
+Intuitively, when reducing the binder content by 50% from 2 wt% to 1 
+wt% for both dry- and wet-coated electrodes, the pull-off strength also 
+reduces by roughly 50% (dry: 30 N cm− 2 to 14 N cm− 2
+, wet: 153 N cm− 2 
+to 73 N cm− 2
+). The wet-coated cathodes both show a much higher pull￾off strength than the dry-coated electrodes. Importantly, the dry-coated 
+electrode failed cohesively during the pull-off strength test. Apparently, 
+the PTFE network is essential for the formation of electrode films and 
+hence facilitates the dry coating process but is less effective in cohesively 
+stabilizing the electrode than the PVDF binder used in wet coating. In 
+principle, the mechanical failure results either from the breaking of 
+PTFE fibrils or from a loss of contact between NMC particles and PTFE 
+fibrils, caused by overcoming the van der Waals forces acting between 
+the electrode components. Since the pull-off direction is perpendicular 
+to the predominant fibril orientation, the latter mechanism is more 
+likely to occur. The tensile strength of PTFE tapes, which are also pro￾duced by a calendering process, in transverse direction (i.e., perpen￾dicular to the machine direction) is somewhat higher (0.8 MPa equaling 
+80 N cm− 2
+) than the pull-off strength of the dry-coated battery elec￾trodes (14 N cm− 2 for 1 wt% PTFE) but does not differ by orders of 
+magnitude and is lower than the pull-off strength of the wet-coated 
+electrode with 2 wt% of PVDF binder [56]. Despite the low pull-off 
+strength, both dry-coated electrodes were mechanically stable enough 
+to be handled easily in the laboratory during the cell manufacturing 
+process. When scaling the cell manufacturing to R2R processes, the pull￾off strength of the electrodes is less important than the ability of the 
+electrodes to tolerate bending at pulleys (e.g. in winding machines) or in 
+the center of a jelly-roll. The dry-coated electrodes are highly flexible 
+and can withstand folding of the electrode without damaging the 
+coating, which is usually not possible with wet-coated electrodes that 
+are much more brittle. Hence, the authors believe that the lower pull-off 
+strength of dry-coated electrodes, which seems to be a characteristic 
+property, is not necessarily a disadvantage. The effect of the differing 
+mechanical properties of the electrodes on mechanically induced aging 
+phenomena in cell operation (e.g. loss in contact of particles, foil tearing 
+due to volume changes) is yet unknown and needs to be addressed in 
+more detail in future studies.
+The electrical resistance of dry-coated cathodes was identified as a 
+major disadvantage [13]. PTFE fibrils tend to trap carbon black particles 
+and detain the conductive additive from electrically connecting the 
+NMC particles, as discussed in more detail previously [13]. In addition, 
+it is challenging to establish good electrical contact between current 
+collector foil and composite layer. When reducing the PTFE content 
+from 2 wt% to 1 wt%, the composite resistance of the electrode reduced 
+significantly from 12.3 Ω cm to 4.2 Ω cm. Likely, reducing the binder 
+content—and thus the amount of fibrils that can trap carbon black 
+particles, causing electrical isolation of CAM particles—allows more 
+“free” carbon black particles to remain, facilitating the formation of a 
+well-functioning percolation network within the electrode. The contact 
+resistance also reduces significantly when reducing the binder content 
+from 1 wt% to 2 wt% from 0.139 Ω cm2 to 0.014 Ω cm2
+, which can also 
+be justified by the missing conductive additive and higher amounts of 
+isolating PTFE at the interface for the electrode with 2 wt% binder. For 
+the wet-coated electrodes, a reduction of the binder content from 2 wt% 
+to 1 wt% did not significantly change the conductivity of the electrode. 
+Wet coating binders such as PVDF do not trap CB particles like PTFE 
+fibrils but potentially can surround and electrically isolate them. How￾ever, at 2 wt% of PVDF and 3 wt% CB content, the binder layer thickness 
+is likely low enough to prevent excessive isolation of the CB particles. 
+Also, for the solvent-based electrode manufacturing process the amount 
+of binder can significantly influence the mixing and coating process 
+because of e.g. changes in the viscosity of the slurry, potentially dete￾riorating the electrode conductivity for low binder contents and unfa￾vorable processability. When comparing the resistance of the dry and 
+wet-coated electrode with 1 wt% of binder, in contrast to earlier find￾ings with 2 wt% of binder the dry-coated electrode now shows a reduced 
+contact and a similar composite resistance [13]. In combination with the 
+lower tortuosity of the dry-coated electrodes, this should result in an 
+improved rate performance of cells containing the dry-coated electrode.
+Conclusively, reducing the PTFE-binder content to 1 wt% in dry￾coated electrodes resulted in an improved tortuosity and electrical 
+resistance compared to earlier findings with 2 wt% of PTFE binder, 
+while maintaining enough mechanical stability to allow a facile 
+handling of the electrodes.
+In the following, implications of the improved microstructural 
+properties on the electrochemical performance of battery cells that 
+utilize dry-coated electrodes will be discussed. Additionally, we will 
+investigate the influence of mass loading variations enabled by the 
+advanced film formation process, demonstrating that dry coating does 
+not limit the cell design to high-energy density applications with high 
+mass loading. Table 4 summarizes the cell specifications and key per￾formance indicators (KPIs) of single layer pouch cells containing both 
+dry- and wet-coated cathodes, each with 1 wt% binder and varying areal 
+capacities.
+The coulombic efficiency (CE) of all cells (~87%) is typical for single 
+layer pouch cells using these materials and electrode designs, with no 
+significant difference observed due to the coating method. The specific 
+capacity charged during the formation cycle Qspecific
+charge,formation (1st cycle) 
+serves as a reliable indicator of the lithium available in the cathode 
+active material (CAM) at the corresponding cut-off voltage (4.2 V cell 
+voltage, or approximately 4.3 V vs. Li/Li+).
+Previously, we reported that cells with dry-coated cathodes con￾taining the same CAM used in this work showed lower (189 mAh g− 1
+AM) 
+specific initial charge capacities than wet-coated references (194 
+mAh g− 1
+AM) [13]. All cells with dry-coated cathodes in this work, however, 
+feature specific initial charge capacities of approximately 194 mAh g− 1
+AM 
+or higher, which is comparable to their wet-coated counterparts and 
+aligns closely with the CAM manufacturer's specification.
+The cell voltage plotted against the specific capacity of the CAM 
+(Fig. 6 G) illustrates this finding: The upper curves (charge) of the cells 
+with dry and wet-coated electrodes with 1 wt% of binder (solid dark 
+blue and dashed grey lines, respectively) reach higher capacities than 
+the cells containing 2 wt% PTFE binder (dotted blue line) reported 
+previously [13]. Notably, the voltage profiles of three cells each are 
+shown. Furthermore, the cells with dry-coated cathodes containing 1 wt 
+% PTFE do not exhibit the characteristic increase in voltage at the 
+beginning of charging, which was observed in cells with dry-coated 
+cathodes containing 2 wt% PTFE. This increase in voltage is indicative 
+of the presence of surface impurities that can form during the handling 
+and storage of the NMC at ambient conditions, leading to irreversible 
+consumption of Li [57]. As mentioned earlier, the dry-coated electrode 
+films in this study were produced at different circumferential speeds of 
+the calender roll, significantly reducing the number of calendering steps 
+required to achieve the desired thickness and areal weight of the elec￾trode films (only 3 steps, compared to film production at similar roll 
+speeds, which requires more than 20 steps). Consequently, the handling 
+time of the CAM at the elevated temperatures of the calender rolls, 
+which can promote the formation of surface impurities, is minimized. 
+Additionally, the CAM particles experience less mechanical stress due to 
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+11
+
+[PDF PAGE 12]
+the reduced number of calendering steps, which decreases the likeliness 
+of particle cracking in the polycrystalline NMC particles. Particle 
+cracking and the concomitant exposure of new surfaces increase the 
+available surface area for the formation of impurities. The lower elec￾trical and ionic resistance of dry-coated electrodes with 1 wt% of PTFE, 
+compared to those with 2 wt% of PTFE (see Fig. 5), is likely not related 
+to the voltage feature observed during charging. An increased over￾potential due to higher resistance would result in greater hysteresis 
+across the entire capacity (i.e., SOC) and is not expected at the low C-rate 
+during formation (0.1C).
+Fig. 6 shows the discharge rate capability at the begin-of-life (A-C) 
+and the cyclic aging performance over 75 cycles (D–F) at a rate of 0.5C 
+(both charge and discharge) for cells with dry and wet-coated elec￾trodes, with areal capacities decreasing from left to right. All cathodes 
+contain 1 wt% of binder, except for the reference data with high loading 
+(7.1 mAh cm− 2
+, A and D, blue spheres) from our earlier work, where the 
+cathode contained 2 wt% of PTFE binder [13]. Regardless of the areal 
+capacity, the rate capability of cells with dry-coated electrodes consis￾tently outperforms that of cells with wet-coated electrodes at similar 
+loading. For the highest loading (~ 6 mAh cm− 2, Fig. 6 A) the enhanced 
+rate capability becomes evident starting at discharge rates of 0.66C. At 
+discharge rates of 3C and higher, where mass transport becomes limiting 
+due to the high loading of the electrodes, no significant differences are 
+observed. At 1C, the cells with dry-coated electrodes (dark blue spheres) 
+exhibit a specific discharge capacity that is approximately 20 mAh g− 1
+AM 
+higher than that of the cells with wet-coated electrodes (grey spheres), 
+representing a difference of more than 10% of the theoretical capacity of 
+the active material. Compared to cells with dry-coated cathodes con￾taining the same CAM, which were produced without varying the 
+circumferential speed of the calender rolls and contained 2 wt% PTFE 
+binder at an areal capacity of approximately 7 mAh cm− 2 (blue spheres) 
+[13], the improvement at 1C is roughly 50 mAh g− 1
+AM. The enhanced rate 
+capability of cells with dry-coated compared to those with wet-coated 
+cathodes can be attributed to their lower tortuosity and electrical 
+resistance, as demonstrated in Fig. 5. The performance of cells con￾taining cathodes with 2 wt% of PTFE is deteriorated by a significantly 
+higher electrical resistance (Fig. 5) and the increased areal capacity of 
+the electrodes. Additionally, the suspected presence of surface impu￾rities on the CAM resulting from to the electrode manufacturing process 
+may also affect the rate capability. For areal capacities of 4.6 mAh cm− 2 
+(Fig. 6 B, medium loading) and 2.7 mAh cm− 2 (Fig. 6 C, low loading), the 
+overall rate performance intuitively improves with decreasing loading, 
+thereby shifting the advantage of the microstructural benefits of the dry￾coated cathodes towards higher C-rates. For medium loading, the cells 
+with dry cathodes (light blue spheres) start to outperform those with 
+wet-coated cathodes (black triangles) at 2C, while for low loading, dry 
+coating (cyan spheres) is beneficial at 5C. Importantly, electrode in￾homogeneities in the wet-coated electrodes, resulting from binder 
+migration during the drying step, which can limit the electrode perfor￾mance [58–60], are not expected to influence the performance of the 
+wet-coated electrodes in this study, as the drying conditions (see section 
+2.1.2) are moderate, and the resulting drying rate is likely insufficient to 
+trigger binder migration, even at high loadings. Improved rate perfor￾mances of PTFE-based dry-coated cathodes compared to their wet￾coated counterparts have been reported previously, with Grant et al. 
+also arguing that an enhanced ionic diffusion improves the rate capa￾bility, while Meng et al. identified an advantageous carbon-binder￾distribution as the root-cause [17,20]. The discharge-rate tests in sum￾mary highlight that dry coating is promising for enabling thick elec￾trodes for high energy density, cost-down cell designs as well as high￾power oriented cell designs with thin electrodes.
+The cyclic aging over 75 cycles at a charge and discharge C-rate of 
+0.5C does not reveal significant differences between cells with wet and 
+dry-coated cathodes of low (2.7 mAh cm− 2, Fig. 6 F) and medium 
+loading (4.6 mAh cm− 2, Fig. 6 E). This behavior is intuitive, as no dif￾ferences were found in the rate discharge test at this C-rate, and typical 
+long-term aging phenomena are not expected to occur within 75 cycles. 
+The irreversible capacity loss (i.e., loss of lithium inventory) during 
+these 75 cycles, estimated by considering the capacities at 0.1C before 
+and after cycling, is relatively small and similar for cells with dry and 
+wet-coated electrodes. For cells with high electrode loading (~6 
+mAh cm− 2, Fig. 6 D), however, significant differences in aging over just 
+75 cycles between cells with wet- and dry-coated electrodes are 
+observed, which aligns with our earlier findings of electrodes with even 
+higher areal capacities [13]. At the beginning of cycling at 0.5C, the cells 
+with dry (dark blue spheres) and wet (grey triangles) coated electrodes 
+show almost identical discharge capacities (159 mAh g− 1
+AM and 158 
+mAh g− 1
+AM, respectively). After only a few cycles, the discharge capacity of 
+the cells with wet-coated cathodes fades a lot stronger than that of the 
+cells with dry-coated cathodes. After 75 cycles, a difference of 14 
+mAh g− 1
+AM (133 mAh g− 1
+AM vs. 119 mAh g− 1
+AM) emerges. Interestingly, the 
+capacity check-up after cycling at 0.1C reveals that a large fraction of the 
+capacity is lost irreversibly (difference between dry and wet: 10 
+mAh g− 1
+AM). Considering the capacity check-up cycles at 0.1C before and 
+after cycling, the cells with wet-coated cathodes lost 14 mAh g− 1
+AM, 
+whereas those with dry-coated cathodes only lost 5 mAh g− 1
+AM. As previ￾ously argued [13], we believe that the greater irreversible capacity loss 
+for cells with wet-coated electrodes is due to parasitic side reactions 
+induced by a strong cell polarization, which is significantly higher for 
+cells with wet-coated electrodes that show a much higher tortuosity and, 
+consequentially, a more sluggish mass transport within the electrolyte. 
+This argumentation implies that the cell polarization is dominated by 
+mass transport limitations in the liquid electrolyte, which is plausible 
+given the high areal capacities and electrode thickness (~110 μm for the 
+single-sided coated cathode). The capacity recovery observed during the 
+three check-up cycles at 0.1C after the 75 cycles indicates strong cell 
+polarization, which decreases at the lower C-rate. Whatever material 
+degradation phenomenon is occurring likely also affects the rate capa￾bility of the cell, causing an additional reversible capacity loss at 0.5C 
+compared to the check-up cycles at 0.1C. Interestingly, when comparing 
+the cyclic aging of cells containing dry-coated electrodes with 2 wt% 
+(blue spheres) and 1 wt% (dark blue spheres) PTFE, no significant dif￾ference in capacity fading is evident, despite the fact that the dry-coated 
+electrodes with 2 wt% PTFE show a higher electrical resistance, an 
+Table 4 
+Single layer pouch cell specifications and formation KPIs.
+Qareal
+theoretical 
+in mAh cm− 2
+Porosity Ɛ cathode in % Thickness cathode in μm Number of cells Qspecific
+charge,formation 
+in mAh g− 1
+AM
+CE in %
+Dry Coating
+High Loading 6.04 ± 0.06 27.4 ± 1.7 110.3 ± 1.5 3 193.7 ± 0.3 87.49 ± 0.10
+Medium Loading 4.57 ± 0.01 23.7 ± 1.3 78 ± 0.5 3 194.5 ± 0.2 87.77 ± 0.07
+Low Loading 2.68 ± 0.04 27.4 ± 1.7 48 ± 0.5 3 196.8 ± 0.4 87.39 ± 0.20
+Wet Coating
+High Loading 6.17 ± 0.03 27.6 ± 1.2 111.5 ± 0.9 3 193.7 ± 0.2 87.23 ± 0.18
+Medium Loading 4.61 ± 0.17 23.2 ± 1.6 78.4 ± 2.5 3 194.0 ± 0.9 87.26 ± 0.16
+Low Loading 2.73 ± 0.02 27.3 ± 0.6 48.8 ± 0.8 3 195.9 ± 0.3 87.61 ± 0.03
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+12
+
+[PDF PAGE 13]
+increased areal capacity, and consequentially poorer rate capability. 
+Notably, the current density during cycling is reduced due to the lower 
+capacity of these cells in the initial capacity check-up (the measured 
+capacity determines the current at a given C-rate), which counterbal￾ances the higher (nominal) areal capacity of these cells. Considering the 
+cycling behavior of the different electrode loadings, the advantage of 
+dry-coated electrodes over wet-coated electrodes appears to be critical 
+only when the C-rate during cycling is similar to the C-rate at which 
+differences in the rate performance are emerging. Since we have only 
+considered 75 cycles thus far, it remains unclear whether differences in 
+capacity retention will begin to emerge during long-term cycling for 
+medium and low loading.
+Therefore, the cells with medium loading (4.6 mAh cm− 2) were 
+cycled continuously under similar conditions until they reached a spe￾cific discharge capacity below 80% of the nominal specific discharge 
+capacity at the respective cut-off potential of the material as provided by 
+the manufacturer (178 mAh g− 1
+AM). This occurred at 820 cycles with a C￾rate of 0.5C for the cells containing wet-coated cathodes (~141 ± 1 
+mAh g− 1
+AM). Importantly, the negligible difference in cycling stability 
+between cells with wet and dry-coated cathodes seen for the first 75 
+cycles perpetuates and the cells with dry-coated cathodes show only a 
+slightly higher capacity of ~146 ± 3 mAh g− 1
+AM after 820 cycles. For both 
+cells with dry and wet-coated cathodes, the state-of-health with respect 
+to the first cycle at a C-rate of 0.5C is roughly 90%. Thus, dry coating 
+NMC cathodes and using PTFE as a binder does not have a detrimental 
+effect on the long-term cycling stability of these electrodes, nor is it 
+necessarily advantageous if the cells are cycled at moderate C-rates. Tao 
+et al. reported that the presence of PTFE in the cathode leads to side 
+reactions affecting interphase-formation on the CAM, which might 
+impact the cycling stability of the cathodes [19]. Our cycling data does 
+not support this finding (or at least does not reveal a detrimental effect of 
+an altered interphase on cycling stability), but a detailed post-mortem 
+analysis of the CAM of dry- and wet-coated cathodes could clarify the 
+influence of the binder on interphase formation in the future. Impor￾tantly, PTFE is considered more stable towards oxidation than PVDF, 
+and hence no additional parasitic side reactions stemming from the use 
+of PTFE are expected for positive LIB electrodes [61]. Only if the C-rate 
+during cycling is high enough to effectuate the improved rate capability 
+of dry-coated electrodes, an improved cyclic aging can be achieved. Our 
+findings hence suggest that cells with dry-coated electrodes can be 
+operated under more stressful conditions (higher C-rates) without 
+negatively impacting cycle life. This suggests that cells with dry-coated 
+cathodes and anodes may achieve improved fast-charging capability and 
+power output (e.g., during acceleration of a battery electric vehicle) 
+while maintaining a long cycle life. While the findings and projections 
+discussed in this study are promising, they should be validated in larger 
+cell formats and with both dry coating for cathode and anode to assess 
+their applicability and performance in real-world applications.
+4. Conclusions
+This study demonstrates significant advancements in dry battery 
+electrode (DBE) production, focusing on optimizing current collector 
+pretreatments and employing an advanced asymmetric calendering 
+process. The investigation revealed that both primer-coated and chem￾ically etched current collectors can be used to produce dry-coated 
+NMC622-based cathodes. While a high surface roughness of the foil 
+supports adhesion between the current collector and the electrode film, 
+the design of the primer layer is also crucial.
+The asymmetric calendering method, which utilizes a difference in 
+the circumferential speed of the calender rolls, allows for precise control 
+over electrode thickness, loading, and porosity, demonstrating that dry 
+coating does not limit the design flexibility to thick electrodes for high 
+energy density applications. Also, this approach enabled the successful 
+production of electrodes with a low PTFE binder content of 1 wt%, 
+resulting in improved electrical conductivity and reduced tortuosity. 
+Consequently, these electrodes exhibited enhanced rate capabilities 
+compared to their wet-coated counterparts, regardless of the areal ca￾pacity. While no significant difference in the long-term cyclic aging was 
+found between cells with wet and dry-coated cathodes under moderate 
+cycling conditions, dry coating demonstrated superior aging character￾istics under more demanding conditions. Overall, the study highlights 
+the potential of dry-coated electrodes to meet the demands of high￾energy and high-power applications in LIBs and encourages further 
+optimization of dry coating as it moves towards large-scale application 
+to fully realize the technology's potential.
+CRediT authorship contribution statement
+Korbinian Huber: Writing – original draft, Visualization, Valida￾tion, Methodology, Investigation, Data curation, Conceptualization. 
+Michael Wolf: Writing – review & editing, Methodology, Investigation, 
+Data curation, Conceptualization. Stefan Stojcevic: Writing – review & 
+editing, Methodology, Investigation, Data curation, Conceptualization. 
+Volker Lewandowski: Writing – review & editing, Investigation, Data 
+curation. Arno Kwade: Writing – review & editing, Supervision, 
+Conceptualization.
+Declaration of competing interest
+The authors declare the following financial interests/personal re￾lationships which may be considered as potential competing interests: 
+Korbinian Huber reports financial support was provided by German 
+Federal Ministry for Economic Affairs and Climate Action. Korbinian 
+Huber reports financial support was provided by Bavarian Ministry of 
+Economic Affairs Regional Development and Energy. Korbinian Huber 
+has patent #US20250062309A1 pending to Bayerische Motoren Werke 
+AG. If there are other authors, they declare that they have no known 
+competing financial interests or personal relationships that could have 
+appeared to influence the work reported in this paper.
+Acknowledgements
+The BMW authors wish to thank the German Federal Ministry for 
+Economic Affairs and Climate Action and the Bavarian Ministry of 
+Economic Affairs, Regional Development and Energy for funding this 
+work in the BMW project “IPCEI EuBatIn” (16BZF205). Thanks to 
+Fabienne Biggoer for helping with LSM measurements.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.cej.2026.176987.
+Data availability
+Data will be made available on request.
+References
+[1] F. Degen, O. Kratzig, Future in battery production: an extensive benchmarking of 
+novel production technologies as guidance for decision making in engineering, 
+IEEE Trans. Eng. Manag. (2022) 1–19, https://doi.org/10.1109/ 
+TEM.2022.3144882.
+[2] W. Jin, G. Song, J.-K. Yoo, S.-K. Jung, T.-H. Kim, J. Kim, Advancements in dry 
+electrode technologies: towards sustainable and efficient battery manufacturing, 
+ChemElectroChem 11 (2024) e202400288, https://doi.org/10.1002/ 
+celc.202400288.
+[3] Y. Zhang, S. Lu, Z. Wang, V. Volkov, F. Lou, Z. Yu, Recent technology development 
+in solvent-free electrode fabrication for lithium-ion batteries, Renew. Sust. Energ. 
+Rev. 183 (2023) 113515, https://doi.org/10.1016/j.rser.2023.113515.
+[4] P.S. Grant, D. Greenwood, K. Pardikar, R. Smith, T. Entwistle, L.A. Middlemiss, 
+G. Murray, S.A. Cussen, M.J. Lain, M.J. Capener, M. Copley, C.D. Reynolds, S. 
+D. Hare, M.J.H. Simmons, E. Kendrick, S.P. Zankowski, S. Wheeler, P. Zhu, P. 
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+13
+
+[PDF PAGE 14]
+R. Slater, Y.S. Zhang, A.R.T. Morrison, W. Dawson, J. Li, P.R. Shearing, D.J.L. Brett, 
+G. Matthews, R. Ge, R. Drummond, E.C. Tredenick, C. Cheng, S.R. Duncan, A. 
+M. Boyce, M. Faraji-Niri, J. Marco, L.A. Roman-Ramirez, C. Harper, P. Blackmore, 
+T. Shelley, A. Mohsseni, D.J. Cumming, Roadmap on Li-ion battery manufacturing 
+research, J. Phys. Energy 4 (2022) 42006, https://doi.org/10.1088/2515-7655/ 
+ac8e30.
+[5] J. Xiao, X. Cao, B. Gridley, W. Golden, Y. Ji, S. Johnson, D. Lu, F. Lin, J. Liu, Y. Liu, 
+Z. Liu, H.N. Ramesh, F. Shi, J. Schrooten, M.J. Sims, S. Sun, Y. Shao, A. Vaisman, 
+J. Yang, M.S. Whittingham, From mining to manufacturing: scientific challenges 
+and opportunities behind battery production, Chem. Rev. 125 (2025) 6397–6431, 
+https://doi.org/10.1021/acs.chemrev.4c00980.
+[6] B. Schumm, A. Dupuy, M. Lux, C. Girsule, S. Dorfler, ¨ F. Schmidt, M. Fiedler, 
+M. Rosner, F. Hippauf, S. Kaskel, Dry battery electrode technology: from early 
+concepts to industrial applications, Adv. Energy Mater. 15 (2025) 2406011, 
+https://doi.org/10.1002/aenm.202406011.
+[7] R. Tao, Y. Gu, Z. Du, X. Lyu, J. Li, Advanced electrode processing for lithium-ion 
+battery manufacturing, Nat. Rev. Clean Technol. 1 (2025) 116–131, https://doi. 
+org/10.1038/s44359-024-00018-w.
+[8] X. Wang, S. Chen, K. Zhang, L. Huang, H. Shen, Z. Chen, C. Rong, G. Wang, 
+Z. Jiang, A polytetrafluoroethylene-based solvent-free procedure for the 
+manufacturing of Lithium-ion batteries, Materials 16 (2023), https://doi.org/ 
+10.3390/ma16227232.
+[9] H. Kim, G. Coppola, LG Sees Battery Breakthrough by 2028 that Has Eluded Tesla. 
+https://www.japantimes.co.jp/business/2024/07/04/tech/lg-battery-breakthrou 
+gh-tesla/, 2024.
+[10] [SDI Focus] Why Is Dry Electrode Process in the Spotlight?. https://news.sams 
+ungsdi.com/global/articleView?seq=196, 2024. (Accessed 18 August 2025).
+[11] LEAD launches high-speed dry coating line — cutting energy use, Boosting Battery 
+Performance. https://www.leadintelligent.com/en/lead-launches-dry-coating￾system-cutting-energy-use-and-cost/, 2025.
+[12] China's First Automated Dry Battery Electrode Production Line. https://tynk-tech. 
+com/en/Case/index.html, 2024. (Accessed 18 August 2025).
+[13] K. Huber, S. Stojcevic, Y.-C. Hsieh, E.B. Müftügil, J. Terada, C. Schriever, A. Kwade, 
+Dry battery electrode production enabled by a scalable, continuous powder mixing, 
+J. Energy Storage 124 (2025) 116850, https://doi.org/10.1016/j.est.2025.116850.
+[14] M. Horst, F. Beverborg, L. Bahlmann, S. Schreiber, J. Gerk, P. Michalowski, 
+A. Kwade, Effect of active material morphology on PTFE-fibrillation, powder 
+characteristics and electrode properties in dry electrode coating processes, Powder 
+Technol. 451 (2025) 120451, https://doi.org/10.1016/j.powtec.2024.120451.
+[15] R. Tao, B. Steinhoff, C.H. Sawicki, J. Sharma, K. Sardo, A. Bishtawi, T. Gibbs, J. Li, 
+Unraveling the impact of the degree of dry mixing on dry-processed lithium-ion 
+battery electrodes, J. Power Sources 580 (2023) 233379, https://doi.org/10.1016/ 
+j.jpowsour.2023.233379.
+[16] E. Qu´erel, V. Dolder, C. Hansel, ¨ P. Stoessel, C. Girsule, S. Tschocke, ¨ P. Ziemianski, 
+B. Schumm, C. Battaglia, Industrial Dry Coating of NMC Battery Electrodes Enabled 
+by Continuous Extrusion Mixing, 2025.
+[17] G.A.B. Matthews, S. Wheeler, J. Ramírez-Gonz´
+alez, P.S. Grant, Solvent-free NMC 
+electrodes for Li-ion batteries: unravelling the microstructure and formation of the 
+PTFE nano-fibril network, Front. Energy Res. 11 (2024) 1336344, https://doi.org/ 
+10.3389/fenrg.2023.1336344.
+[18] R. Tao, B. Steinhoff, K. Uzun, B. La Riviere, K. Sardo, B. Skelly, R. Hill, Y.-T. Cheng, 
+J. Li, Correlation among porosity, mechanical properties, morphology, electronic 
+conductivity and electrochemical kinetics of dry-processed electrodes, J. Power 
+Sources 581 (2023) 233481, https://doi.org/10.1016/j.jpowsour.2023.233481.
+[19] R. Tao, S. Tan, H.M. Meyer Iii, X.-G. Sun, B. Steinhoff, K. Sardo, A. Bishtawi, 
+T. Gibbs, J. Li, Insights into the chemistry of the cathodic electrolyte interphase for 
+PTFE-based dry-processed cathodes, ACS Appl. Mater. Interfaces 15 (2023) 
+40488–40495, https://doi.org/10.1021/acsami.3c07225.
+[20] W. Yao, M. Chouchane, W. Li, S. Bai, Z. Liu, L. Li, A.X. Chen, B. Sayahpour, 
+R. Shimizu, G. Raghavendran, M.A. Schroeder, Y.-T. Chen, D.H.S. Tan, 
+B. Sreenarayanan, C.K. Waters, A. Sichler, B. Gould, D.J. Kountz, D.J. Lipomi, 
+M. Zhang, Y.S. Meng, A 5 V-class cobalt-free battery cathode with high loading 
+enabled by dry coating, Energy Environ. Sci. 16 (2023) 1620–1630, https://doi. 
+org/10.1039/D2EE03840D.
+[21] J.H. Hwang, H. Yoo, S. Oh, H. Kim, Relationship between particle shape and fast￾charging capability of a dry-processed graphite electrode in lithium-ion batteries, 
+Electrochem. Commun. 165 (2024) 107761, https://doi.org/10.1016/j. 
+elecom.2024.107761.
+[22] Y. Suh, J.K. Koo, H. Im, Y.-J. Kim, Astonishing performance improvements of dry￾film graphite anode for reliable lithium-ion batteries, Chem. Eng. J. 476 (2023) 
+146299, https://doi.org/10.1016/j.cej.2023.146299.
+[23] K. Kwon, J. Kim, S. Han, J. Lee, H. Lee, J. Kwon, J. Lee, J. Seo, P.J. Kim, T. Song, 
+J. Choi, Low-resistance LiFePO4 thick film electrode processed with dry electrode 
+Technology for High-Energy-Density Lithium-ion Batteries, Small Sci. 4 (2024) 
+2300302, https://doi.org/10.1002/smsc.202300302.
+[24] S.Z. Damnali, K. Mazloumi, B. Tekin, T. Woehrle, A. Hoffmann, M. Hoelzle, Effect 
+of carbon black properties on dry electrode processing of cathodes for lithium-ion 
+batteries, J. Power Sources 646 (2025) 237243, https://doi.org/10.1016/j. 
+jpowsour.2025.237243.
+[25] S.Z. Damnali, B. Villard, M. Leeb, B. Tekin, T. Woehrle, R. Daub, A. Hoffmann, 
+M. Hoelzle, Impact of carbon black distribution on dry coating and PTFE￾fibrillation in cathodes for lithium-ion batteries, J. Power Sources 663 (2026) 
+238924, https://doi.org/10.1016/j.jpowsour.2025.238924.
+[26] J. Kim, K. Park, M. Kim, H. Lee, J. Choi, H.B. Park, H. Kim, J. Jang, Y.-H. Kim, 
+T. Song, U. Paik, 10 mAh cm − 2 cathode by roll-to-roll process for low cost and 
+high energy density Li-ion batteries, Adv. Energy Mater. 14 (2024) 2303455, 
+https://doi.org/10.1002/aenm.202303455.
+[27] R. Tao, B. Steinhoff, X.-G. Sun, K. Sardo, B. Skelly, H.M. Meyer, C. Sawicki, 
+G. Polizos, X. Lyu, Z. Du, J. Yang, K. Hong, J. Li, High-throughput and high￾performance Lithium-ion batteries via dry processing, Chem. Eng. J. 471 (2023) 
+144300, https://doi.org/10.1016/j.cej.2023.144300.
+[28] C.R. Jarvis, W.J. Macklin, A.J. Macklin, N.J. Mattingley, E. Kronfli, Use of grafted 
+PVdF-based polymers in lithium batteries, J. Power Sources 97-98 (2001) 664–666, 
+https://doi.org/10.1016/S0378-7753(01)00696-6.
+[29] T. Qin, H. Yang, Q. Li, X. Yu, H. Li, Design of functional binders for high-specific￾energy lithium-ion batteries: from molecular structure to electrode properties, Ind. 
+Chem. Mater. 2 (2024) 191–225, https://doi.org/10.1039/D3IM00089C.
+[30] Y. Zhang, S. Lu, F. Lou, Z. Yu, Solvent-free lithium iron phosphate cathode 
+fabrication with fibrillation of polytetrafluoroethylene, Electrochim. Acta 456 
+(2023) 142469, https://doi.org/10.1016/j.electacta.2023.142469.
+[31] F. Wang, S. Tang, Q. Han, S. Ji, J. Wang, B. Du, L. Xu, M. Guan, P. Lou, W. Zhang, 
+Y.-C. Cao, S. Cheng, Unraveling the impact of the design of current collector on 
+dry-processed lithium-ion battery electrodes, J. Colloid Interface Sci. 678 (2025) 
+57–65, https://doi.org/10.1016/j.jcis.2024.09.085.
+[32] T. Knecht, M. Turner, K. Kramer, Whitepaper - Conductive Coating: Enabling Dry 
+Battery Manufacturing, 2024.
+[33] R. Diehm, M. Müller, D. Burger, J. Kumberg, S. Spiegel, W. Bauer, P. Scharfer, 
+W. Schabel, High-speed coating of primer layer for Li-ion battery electrodes by 
+using slot-die coating, Energy Tech 8 (2020) 2000259, https://doi.org/10.1002/ 
+ente.202000259.
+[34] E.-C. Cho, C.-W. Chang-Jian, Y.-J. Wu, S.-H. Chao, J.-H. Huang, K.-C. Lee, H. 
+C. Weng, S.-C. Hsu, Modification of aluminum current collectors with laser-scribed 
+graphene for enhancing the performance of lithium ion batteries, J. Power Sources 
+506 (2021) 230060, https://doi.org/10.1016/j.jpowsour.2021.230060.
+[35] M. Yamada, T. Watanabe, T. Gunji, J. Wu, F. Matsumoto, Review of the Design of 
+Current Collectors for improving the battery performance in Lithium-ion and post￾Lithium-ion batteries, Electrochem 1 (2020) 124–159, https://doi.org/10.3390/ 
+electrochem1020011.
+[36] H.-C. Wu, H.-C. Wu, E. Lee, N.-L. Wu, High-temperature carbon-coated aluminum 
+current collector for enhanced power performance of LiFePO4 electrode of Li-ion 
+batteries, Electrochem. Commun. 12 (2010) 488–491, https://doi.org/10.1016/j. 
+elecom.2010.01.028.
+[37] C. Busson, M.-A. Blin, P. Guichard, P. Soudan, O. Crosnier, D. Guyomard, 
+B. Lestriez, A primed current collector for high performance carbon-coated 
+LiFePO4 electrodes with no carbon additive, J. Power Sources 406 (2018) 7–17, 
+https://doi.org/10.1016/j.jpowsour.2018.10.018.
+[38] K. Striebel, J. Shim, A. Sierra, H. Yang, X. Song, R. Kostecki, K. McCarthy, The 
+development of low cost LiFePO4-based high power lithium-ion batteries, J. Power 
+Sources 146 (2005) 33–38, https://doi.org/10.1016/j.jpowsour.2005.03.119.
+[39] T. Zhu, G. Feng, L. Ning, N. Peng, Review: recent advancements of etched 
+aluminum foil for aluminum electrolytic capacitors, J. Mater. Sci. (2025), https:// 
+doi.org/10.1007/s10853-025-10879-6.
+[40] M. Ryu, Y.-K. Hong, S.-Y. Lee, J.H. Park, Ultrahigh loading dry-process for solvent￾free lithium-ion battery electrode fabrication, Nat. Commun. 14 (2023) 1316, 
+https://doi.org/10.1038/s41467-023-37009-7.
+[41] Hioki E.E. Corporation, Catalog: Electrode Resistance Measurement System 
+RM2610. https://www.hioki.com/file/cmw/hdCatalog/4860/pdf/?action=brow 
+ser&log=1&lang=en, 2019.
+[42] J. Landesfeind, J. Hattendorff, A. Ehrl, W.A. Wall, H.A. Gasteiger, Tortuosity 
+determination of battery electrodes and separators by impedance spectroscopy, 
+J. Electrochem. Soc. 163 (2016) A1373–A1387, https://doi.org/10.1149/ 
+2.1141607jes.
+[43] W. Haselrieder, B. Westphal, H. Bockholt, A. Diener, S. Hoft, ¨ A. Kwade, Measuring 
+the coating adhesion strength of electrodes for lithium-ion batteries, Int. J. Adhes. 
+Adhes. 60 (2015) 1–8, https://doi.org/10.1016/j.ijadhadh.2015.03.002.
+[44] DIN 50154:2019–09, Zugversuch an Folien und B¨
+andern aus Aluminium und 
+Aluminium-Knetlegierungen mit einer Nenndicke kleiner 0,200_mm, DIN Media 
+GmbH, Berlin, 2019.
+[45] S. Xu, S. Heights, R.C. Sekol, G.P. Woods, J. Liu, E.D. Huemiller, N.P. Irish, 
+D. Bruder, US, 2023, 0027323 A1.
+[46] S. Müller, J. Eller, M. Ebner, C. Burns, J. Dahn, V. Wood, Quantifying 
+inhomogeneity of Lithium ion battery electrodes and its influence on 
+electrochemical performance, J. Electrochem. Soc. 165 (2018) A339–A344, 
+https://doi.org/10.1149/2.0311802jes.
+[47] K.-E. Sung, I. Hwang, J. Choi, S.-K. Jung, J. Yoon, Enhanced adhesion in PTFE￾based dry electrodes with hydrogen bonding co-binder integration for advanced 
+lithium-ion batteries, Chem. Eng. J. 511 (2025) 161789, https://doi.org/10.1016/ 
+j.cej.2025.161789.
+[48] J.R. Johanson, A rolling theory for granular solids, J. Appl. Mech. 32 (1965) 
+842–848, https://doi.org/10.1115/1.3627325.
+[49] A. Gyulai, W. Bauer, H. Ehrenberg, Dry electrode manufacturing in a Calender: the 
+role of powder premixing for electrode quality and electrochemical performance, 
+ACS Appl. Energy Mater. 6 (2023) 5122–5134, https://doi.org/10.1021/ 
+acsaem.2c03755.
+[50] W. Herrmann, Das Verdichten von Pulverns zwischen zwei Walzen, Verlag Chemie 
+GmbH, Weinheim, 1973.
+[51] M. Lux, C. Hansel, ¨ A. Dupuy, C. Girsule, B. Schumm, S. Kaskel, C. Leyens, Process￾property relationships in dry powder extrusion and dry electrode coating of 
+lithium-iron-phosphate cathodes, Powder Technol. 476 (2026) 122401, https:// 
+doi.org/10.1016/j.powtec.2026.122401.
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+14
+
+[PDF PAGE 15]
+[52] M. Nickl, T. Grenda, P. Michalowski, A. Kwade, The interdependence of single 
+crystal content and polytetrafluoroethylene fibrillation in dry-coated nickel-rich 
+lithium-ion cathodes, J. Energy Storage 148 (2026) 120316, https://doi.org/ 
+10.1016/j.est.2025.120316.
+[53] T.A. Simons, R. Weiler, S. Strege, S. Bensmann, M. Schilling, A. Kwade, A ring 
+shear tester as calibration experiment for DEM simulations in agitated mixers – a 
+sensitivity study, Procedia Eng. 102 (2015) 741–748, https://doi.org/10.1016/j. 
+proeng.2015.01.178.
+[54] X.Cellify DC – Dry coating for electrode production. https://www.durr.com/en/pr 
+oducts/electromobility-battery/electrode-manufacturing/electrode-coating/dry-c 
+oating, 2025 accessed 26 March 2026.
+[55] J. Landesfeind, A. Eldiven, H.A. Gasteiger, Influence of the binder on Lithium ion 
+battery electrode tortuosity and performance, J. Electrochem. Soc. 165 (2018) 
+A1122–A1128, https://doi.org/10.1149/2.0971805jes.
+[56] S. Ebnesajjad, Expanded PTFE Applications Handbook: Technology, Manufacturing 
+and Applications, William Andrew an imprint of Elsevier, Amsterdam, Boston, 
+Heidelberg, 2017.
+[57] R. Jung, R. Morasch, P. Karayaylali, K. Phillips, F. Maglia, C. Stinner, Y. Shao-Horn, 
+H.A. Gasteiger, Effect of ambient storage on the degradation of Ni-rich positive 
+electrode materials (NMC811) for Li-ion batteries, J. Electrochem. Soc. 165 (2018) 
+A132–A141, https://doi.org/10.1149/2.0401802jes.
+[58] B.G. Westphal, A. Kwade, Critical electrode properties and drying conditions 
+causing component segregation in graphitic anodes for lithium-ion batteries, 
+J. Energy Storage 18 (2018) 509–517, https://doi.org/10.1016/j.est.2018.06.009.
+[59] Y.S. Zhang, N.E. Courtier, Z. Zhang, K. Liu, J.J. Bailey, A.M. Boyce, G. Richardson, 
+P.R. Shearing, E. Kendrick, D.J.L. Brett, A review of Lithium-ion battery electrode 
+drying: mechanisms and metrology, Adv. Energy Mater. 12 (2022) 2102233, 
+https://doi.org/10.1002/aenm.202102233.
+[60] B. Westphal, H. Bockholt, T. Günther, W. Haselrieder, A. Kwade, Influence of 
+convective drying parameters on electrode performance and physical electrode 
+properties, ECS Trans. 64 (2015) 57–68, https://doi.org/10.1149/06422.0057ecst.
+[61] M. Yoshio, R.J. Brodd, A. Kozawa, Lithium-Ion Batteries, Springer New York, New 
+York, NY, 2009.
+K. Huber et al. Chemical Engineering Journal 538 (2026) 176987
+15

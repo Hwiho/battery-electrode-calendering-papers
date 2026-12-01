@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-01",
+  "assigned_papers": 13,
+  "local_pdfs_acquired": 0,
+  "remote_pdf_text_available": 2,
+  "publisher_index_only": 1,
+  "complete_extractions": 0,
+  "evidence_records": 140,
+  "evidence_by_paper": {
+    "P017": 86,
+    "P022": 42,
+    "P018": 12
+  },
+  "dictionary_fields": 162,
+  "fields_covered_by_paper": {
+    "P017": 46,
+    "P022": 18,
+    "P018": 11
+  },
+  "validation_errors": [],
+  "scope_ko": "본문에 명시된 조건·방법·수치·한계를 부분 전사한 검토 전 초안. 원문 확보/전문 전체 검토/162항목 추출 완료로 집계하지 않는다. 도표 수치의 시각검증 및 SI 확인 미완료.",
+  "critical_caveats_ko": [
+    "P017 셀 양극 800 MPa 5분, 이온전도 시편 683 MPa 5분과 적층 525 MPa 5분은 롤프레스 후 별도 성형이다.",
+    "P017 운전 구속압 12 MPa와 전자전도 측정 구속압 24 MPa는 다르다. 압출 스크루 합산 토크 약 1.2 Nm는 셀 구속압이 아니다.",
+    "P017 힘 제어와 차속 공정은 우리 설정 gap 제어와 구분해야 한다. SI 전단비 정의식 미확보.",
+    "P022는 NMC/CBD 모델이며 SE 상을 포함하지 않는다. 피팅 계수·감육 구간을 전고체 최적값으로 이전하지 않는다.",
+    "P022 본문 산업/축소 R,V로 계산한 Froude 수가 정확히 같지 않아 본문/수식/가정을 재확인해야 한다.",
+    "P018은 검색 색인에 노출된 본문 일부이며 직접 원문 전체 검토가 아니다."
+  ]
+}

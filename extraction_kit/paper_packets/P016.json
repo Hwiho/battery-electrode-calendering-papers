@@ -1,0 +1,2549 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P016",
+  "bibliography": {
+    "title": "A multi-scale road map for dry electrode technology from microstructural control to large-scale manufacturing",
+    "doi": "10.1016/j.xcrp.2026.103259",
+    "year": 2026,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P016-PDF",
+      "paper_id": "P016",
+      "kind": "pdf",
+      "file": "../pdfs/P016_10.1016_j.xcrp.2026.103259.pdf",
+      "sha256": "5a1d0bb4d20f84516aa29517cc2cb5b3bbcb61cb21a667bc6e4cca080db4b078",
+      "page_count": 10,
+      "version": "사용자 제공 출판사 PDF",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666386426001657"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P016-M001",
+      "description": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P016-C001",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "제목은 roadmap이지만 6-roll 다단 압연 시스템과 graphite 음극을 평가한 원저 실험논문이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C002",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "파우치용 graphite:CB:PTFE는 97:1:2 중량비이며 CV 코인셀은 CB 없이 98:2이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C003",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "graphite와 CB를 20분 예비 분산 후 PTFE 첨가 30분 혼합하며 12°C 미만으로 냉각했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C004",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "후속 고속 혼합은 40m s−1, 70°C, 10분이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C005",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "6개 롤의 5개 닙으로 초기 전단·성형과 후속 점진 치밀화를 분리한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C006",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "후속 갭은 D2<D1, D3<D2, D4<D3, D5<D4로 감소시키며 초기 D1은 공급·압축 영역을 조절한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C007",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "전체 롤 온도를 110°C로 유지했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C008",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "초기 롤쌍만의 실험에서 속도비 1.6→3.2로 두께는 감소하지만 인장강도는 2.4 부근 최대 후 감소한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C009",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "속도비 1.2에서는 롤 접착력이 입자 응집력보다 커 성형이 방해받았다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C010",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "전체 SRMC에서는 전단 누적 때문에 초기 최적 속도비를 낮추되 1.6–2.4 범위를 제안한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C011",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "장비 가압 수준은 본문 6–14T, 그림 Pressure/t로 표시되어 있다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C012",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "대기 중 preset gap와 운전 중 actual gap의 차이 Δh1을 정의하고 높은 가압이 이를 줄인다고 설명한다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C013",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "SRMC 밀도는 10T에서 1.17g cm−3, 더 높은 가압에서는 1.15로 소폭 감소했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C014",
+      "material_id": "P016-M001",
+      "stage": "post-SRMC",
+      "description": "SRMC 후 추가 압연으로 약 1.5g cm−3까지 밀도를 올렸다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C015",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "B02는 B01 PTFE를 5분 ball milling한 사전 섬유화 바인더이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C016",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "nano-CT 공극률은 B01 22.16%, B02 22.76%로 유사하지만 B02의 공간 분포가 더 균일했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C017",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "nano-CT가 carbon-binder상과 pore를 완전히 구별하지 못한다고 명시했다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C018",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "4.8Ah급 graphite/LFP 파우치는 1C 충방전 1000사이클 후 88.5% 유지율을 보였다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P016-C019",
+      "material_id": "P016-M001",
+      "stage": "electrode manufacturing",
+      "description": "12Ah 셀 194.3Wh kg−1는 전해액 37.4g 포함 총질량 206.5g 기준 에너지밀도이다.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P016-D001",
+      "paper_id": "P016",
+      "field_id": "study_type",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "제목은 roadmap이지만 6-roll 다단 압연 시스템과 graphite 음극을 평가한 원저 실험논문이다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "Summary/Results",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C001",
+      "process_stage": "electrode manufacturing",
+      "value_original": "experimental SRMC",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D001",
+        "field_id": "study_type",
+        "claim_ko": "제목은 roadmap이지만 6-roll 다단 압연 시스템과 graphite 음극을 평가한 원저 실험논문이다.",
+        "pdf_page": 2,
+        "section": "Summary/Results",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "제목은 roadmap이지만 6-roll 다단 압연 시스템과 graphite 음극을 평가한 원저 실험논문이다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "experimental SRMC",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D002",
+      "paper_id": "P016",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "파우치용 graphite:CB:PTFE는 97:1:2 중량비이며 CV 코인셀은 CB 없이 98:2이다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "Methods",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C002",
+      "process_stage": "electrode manufacturing",
+      "value_original": "pouch97:1:2;CV98:2",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "wt ratio",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. CV와 파우치의 조성이 달라 동일 전극 검증으로 합치지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D002",
+        "field_id": "composition_fractions",
+        "claim_ko": "파우치용 graphite:CB:PTFE는 97:1:2 중량비이며 CV 코인셀은 CB 없이 98:2이다.",
+        "pdf_page": 8,
+        "section": "Methods",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "파우치용 graphite:CB:PTFE는 97:1:2 중량비이며 CV 코인셀은 CB 없이 98:2이다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "pouch97:1:2;CV98:2",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "wt ratio",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "CV와 파우치의 조성이 달라 동일 전극 검증으로 합치지 않는다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D003",
+      "paper_id": "P016",
+      "field_id": "mixing_sequence",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "graphite와 CB를 20분 예비 분산 후 PTFE 첨가 30분 혼합하며 12°C 미만으로 냉각했다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "Methods",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C003",
+      "process_stage": "electrode manufacturing",
+      "value_original": "20min+30min;<12°C",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D003",
+        "field_id": "mixing_sequence",
+        "claim_ko": "graphite와 CB를 20분 예비 분산 후 PTFE 첨가 30분 혼합하며 12°C 미만으로 냉각했다.",
+        "pdf_page": 8,
+        "section": "Methods",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "graphite와 CB를 20분 예비 분산 후 PTFE 첨가 30분 혼합하며 12°C 미만으로 냉각했다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "20min+30min;<12°C",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D004",
+      "paper_id": "P016",
+      "field_id": "fibrillation_history",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "후속 고속 혼합은 40m s−1, 70°C, 10분이다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "Methods",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C004",
+      "process_stage": "electrode manufacturing",
+      "value_original": "40m/s;70°C;10min",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D004",
+        "field_id": "fibrillation_history",
+        "claim_ko": "후속 고속 혼합은 40m s−1, 70°C, 10분이다.",
+        "pdf_page": 8,
+        "section": "Methods",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "후속 고속 혼합은 40m s−1, 70°C, 10분이다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "40m/s;70°C;10min",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D005",
+      "paper_id": "P016",
+      "field_id": "pass_sequence",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "6개 롤의 5개 닙으로 초기 전단·성형과 후속 점진 치밀화를 분리한다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "Design principles",
+        "figure_table": "Figure1",
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C005",
+      "process_stage": "electrode manufacturing",
+      "value_original": "R1–R6;D1–D5",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D005",
+        "field_id": "pass_sequence",
+        "claim_ko": "6개 롤의 5개 닙으로 초기 전단·성형과 후속 점진 치밀화를 분리한다.",
+        "pdf_page": 3,
+        "section": "Design principles",
+        "figure_table": "Figure1",
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "6개 롤의 5개 닙으로 초기 전단·성형과 후속 점진 치밀화를 분리한다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "R1–R6;D1–D5",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D006",
+      "paper_id": "P016",
+      "field_id": "set_gap",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "후속 갭은 D2<D1, D3<D2, D4<D3, D5<D4로 감소시키며 초기 D1은 공급·압축 영역을 조절한다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "Stage2",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C006",
+      "process_stage": "electrode manufacturing",
+      "value_original": "D1>D2>D3>D4>D5",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 절대 갭 값은 SI Tables S1/S2 확인 필요.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D006",
+        "field_id": "set_gap",
+        "claim_ko": "후속 갭은 D2<D1, D3<D2, D4<D3, D5<D4로 감소시키며 초기 D1은 공급·압축 영역을 조절한다.",
+        "pdf_page": 4,
+        "section": "Stage2",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "후속 갭은 D2<D1, D3<D2, D4<D3, D5<D4로 감소시키며 초기 D1은 공급·압축 영역을 조절한다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "D1>D2>D3>D4>D5",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "절대 갭 값은 SI Tables S1/S2 확인 필요.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D007",
+      "paper_id": "P016",
+      "field_id": "roll_temperature",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "전체 롤 온도를 110°C로 유지했다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "Stage2",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C007",
+      "process_stage": "electrode manufacturing",
+      "value_original": "110",
+      "value_number": 110,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "°C",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D007",
+        "field_id": "roll_temperature",
+        "claim_ko": "전체 롤 온도를 110°C로 유지했다.",
+        "pdf_page": 4,
+        "section": "Stage2",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "전체 롤 온도를 110°C로 유지했다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "110",
+        "value_number": 110,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_scalar",
+        "unit_original": "°C",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D008",
+      "paper_id": "P016",
+      "field_id": "roll_speed_ratio",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "초기 롤쌍만의 실험에서 속도비 1.6→3.2로 두께는 감소하지만 인장강도는 2.4 부근 최대 후 감소한다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "",
+        "figure_table": "Figure2A/B",
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C008",
+      "process_stage": "electrode manufacturing",
+      "value_original": "v1/v2=1.6–3.2;strength peak~2.4",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 전체 6-roll의 최적값을 2.4로 고정하는 결과가 아니다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D008",
+        "field_id": "roll_speed_ratio",
+        "claim_ko": "초기 롤쌍만의 실험에서 속도비 1.6→3.2로 두께는 감소하지만 인장강도는 2.4 부근 최대 후 감소한다.",
+        "pdf_page": 5,
+        "section": "",
+        "figure_table": "Figure2A/B",
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "초기 롤쌍만의 실험에서 속도비 1.6→3.2로 두께는 감소하지만 인장강도는 2.4 부근 최대 후 감소한다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "v1/v2=1.6–3.2;strength peak~2.4",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "verified",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "전체 6-roll의 최적값을 2.4로 고정하는 결과가 아니다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D009",
+      "paper_id": "P016",
+      "field_id": "processable_window",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "속도비 1.2에서는 롤 접착력이 입자 응집력보다 커 성형이 방해받았다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "Film-forming speed ratio",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C009",
+      "process_stage": "electrode manufacturing",
+      "value_original": "v1/v2=1.2",
+      "value_number": 1.2,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "dimensionless",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D009",
+        "field_id": "processable_window",
+        "claim_ko": "속도비 1.2에서는 롤 접착력이 입자 응집력보다 커 성형이 방해받았다.",
+        "pdf_page": 4,
+        "section": "Film-forming speed ratio",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "속도비 1.2에서는 롤 접착력이 입자 응집력보다 커 성형이 방해받았다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "v1/v2=1.2",
+        "value_number": 1.2,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_scalar",
+        "unit_original": "dimensionless",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D010",
+      "paper_id": "P016",
+      "field_id": "author_limitations",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "전체 SRMC에서는 전단 누적 때문에 초기 최적 속도비를 낮추되 1.6–2.4 범위를 제안한다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "Film-forming speed ratio",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C010",
+      "process_stage": "electrode manufacturing",
+      "value_original": "1.6–2.4",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D010",
+        "field_id": "author_limitations",
+        "claim_ko": "전체 SRMC에서는 전단 누적 때문에 초기 최적 속도비를 낮추되 1.6–2.4 범위를 제안한다.",
+        "pdf_page": 4,
+        "section": "Film-forming speed ratio",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "전체 SRMC에서는 전단 누적 때문에 초기 최적 속도비를 낮추되 1.6–2.4 범위를 제안한다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "1.6–2.4",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "author_interpretation",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D011",
+      "paper_id": "P016",
+      "field_id": "roll_force",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "장비 가압 수준은 본문 6–14T, 그림 Pressure/t로 표시되어 있다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "",
+        "figure_table": "Figure2C",
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C011",
+      "process_stage": "electrode manufacturing",
+      "value_original": "6–14T(text);Pressure/t(figure)",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "T/t original",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 톤힘/질량 표기와 작동폭·하중 정의 미확인. MPa나 N/mm로 변환하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D011",
+        "field_id": "roll_force",
+        "claim_ko": "장비 가압 수준은 본문 6–14T, 그림 Pressure/t로 표시되어 있다.",
+        "pdf_page": 5,
+        "section": "",
+        "figure_table": "Figure2C",
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "장비 가압 수준은 본문 6–14T, 그림 Pressure/t로 표시되어 있다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "6–14T(text);Pressure/t(figure)",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "T/t original",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "verified",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "톤힘/질량 표기와 작동폭·하중 정의 미확인. MPa나 N/mm로 변환하지 않는다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D012",
+      "paper_id": "P016",
+      "field_id": "machine_compliance",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "대기 중 preset gap와 운전 중 actual gap의 차이 Δh1을 정의하고 높은 가압이 이를 줄인다고 설명한다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "Applied pressure",
+        "figure_table": "Figure1",
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C012",
+      "process_stage": "electrode manufacturing",
+      "value_original": "operational gap deviation Δh1",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 센서 교정과 프레임 강성 수치를 보고한 것은 아니다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D012",
+        "field_id": "machine_compliance",
+        "claim_ko": "대기 중 preset gap와 운전 중 actual gap의 차이 Δh1을 정의하고 높은 가압이 이를 줄인다고 설명한다.",
+        "pdf_page": 4,
+        "section": "Applied pressure",
+        "figure_table": "Figure1",
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "대기 중 preset gap와 운전 중 actual gap의 차이 Δh1을 정의하고 높은 가압이 이를 줄인다고 설명한다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "operational gap deviation Δh1",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "author_interpretation",
+        "limitations": "센서 교정과 프레임 강성 수치를 보고한 것은 아니다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D013",
+      "paper_id": "P016",
+      "field_id": "density_result",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "SRMC 밀도는 10T에서 1.17g cm−3, 더 높은 가압에서는 1.15로 소폭 감소했다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "Applied pressure",
+        "figure_table": "Figure2C",
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C013",
+      "process_stage": "electrode manufacturing",
+      "value_original": "1.17 at10T;1.15 at higher pressure",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "g cm−3",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 원문 tap density 용어. 분말 탭밀도와 동일 시험이라고 간주하지 않는다. 감소 기전은 저자 가설.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D013",
+        "field_id": "density_result",
+        "claim_ko": "SRMC 밀도는 10T에서 1.17g cm−3, 더 높은 가압에서는 1.15로 소폭 감소했다.",
+        "pdf_page": 4,
+        "section": "Applied pressure",
+        "figure_table": "Figure2C",
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "SRMC 밀도는 10T에서 1.17g cm−3, 더 높은 가압에서는 1.15로 소폭 감소했다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "1.17 at10T;1.15 at higher pressure",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "g cm−3",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "원문 tap density 용어. 분말 탭밀도와 동일 시험이라고 간주하지 않는다. 감소 기전은 저자 가설.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D014",
+      "paper_id": "P016",
+      "field_id": "post_press",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "SRMC 후 추가 압연으로 약 1.5g cm−3까지 밀도를 올렸다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "Applied pressure",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C014",
+      "process_stage": "post-SRMC",
+      "value_original": "~1.5",
+      "value_number": 1.5,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "g cm−3",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. SRMC 단독 출구와 최종 전극의 상태를 구분한다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": true,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D014",
+        "field_id": "post_press",
+        "claim_ko": "SRMC 후 추가 압연으로 약 1.5g cm−3까지 밀도를 올렸다.",
+        "pdf_page": 4,
+        "section": "Applied pressure",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "SRMC 후 추가 압연으로 약 1.5g cm−3까지 밀도를 올렸다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "post-SRMC",
+        "value_original": "~1.5",
+        "value_number": 1.5,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_scalar",
+        "unit_original": "g cm−3",
+        "comparison_operator": null,
+        "approximate": true,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "SRMC 단독 출구와 최종 전극의 상태를 구분한다.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D015",
+      "paper_id": "P016",
+      "field_id": "fibrillation_history",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "B02는 B01 PTFE를 5분 ball milling한 사전 섬유화 바인더이다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "Fibrillation degree",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C015",
+      "process_stage": "electrode manufacturing",
+      "value_original": "5",
+      "value_number": 5,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "min",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D015",
+        "field_id": "fibrillation_history",
+        "claim_ko": "B02는 B01 PTFE를 5분 ball milling한 사전 섬유화 바인더이다.",
+        "pdf_page": 5,
+        "section": "Fibrillation degree",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "B02는 B01 PTFE를 5분 ball milling한 사전 섬유화 바인더이다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "5",
+        "value_number": 5,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_scalar",
+        "unit_original": "min",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "verified",
+        "review_status": "needs_check",
+        "evidence_type": "method",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D016",
+      "paper_id": "P016",
+      "field_id": "porosity_result",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "nano-CT 공극률은 B01 22.16%, B02 22.76%로 유사하지만 B02의 공간 분포가 더 균일했다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "Fibrillation degree",
+        "figure_table": "Figure3H/I",
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C016",
+      "process_stage": "electrode manufacturing",
+      "value_original": "B01=22.16%;B02=22.76%",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D016",
+        "field_id": "porosity_result",
+        "claim_ko": "nano-CT 공극률은 B01 22.16%, B02 22.76%로 유사하지만 B02의 공간 분포가 더 균일했다.",
+        "pdf_page": 6,
+        "section": "Fibrillation degree",
+        "figure_table": "Figure3H/I",
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "nano-CT 공극률은 B01 22.16%, B02 22.76%로 유사하지만 B02의 공간 분포가 더 균일했다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "B01=22.16%;B02=22.76%",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D017",
+      "paper_id": "P016",
+      "field_id": "segmentation_protocol",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "nano-CT가 carbon-binder상과 pore를 완전히 구별하지 못한다고 명시했다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "Fibrillation degree",
+        "figure_table": null,
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C017",
+      "process_stage": "electrode manufacturing",
+      "value_original": "CBD/pore incomplete contrast",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D017",
+        "field_id": "segmentation_protocol",
+        "claim_ko": "nano-CT가 carbon-binder상과 pore를 완전히 구별하지 못한다고 명시했다.",
+        "pdf_page": 6,
+        "section": "Fibrillation degree",
+        "figure_table": null,
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "nano-CT가 carbon-binder상과 pore를 완전히 구별하지 못한다고 명시했다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "CBD/pore incomplete contrast",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "author_interpretation",
+        "limitations": "주본문 기반 부분 추출. SI 및 독립 원자료 미검토. 논문 조건을 자체 공정의 최적값으로 직접 전이하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D018",
+      "paper_id": "P016",
+      "field_id": "cycle_life",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "4.8Ah급 graphite/LFP 파우치는 1C 충방전 1000사이클 후 88.5% 유지율을 보였다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "Electrochemical performance",
+        "figure_table": "Figure4C",
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C018",
+      "process_stage": "electrode manufacturing",
+      "value_original": "88.5% at1000cycles;1C;4.8Ah",
+      "value_number": 88.5,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. Si-Gr+SE 또는 황화물의 수명 근거가 아니며 독립 제조 반복 수는 명확하지 않음.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D018",
+        "field_id": "cycle_life",
+        "claim_ko": "4.8Ah급 graphite/LFP 파우치는 1C 충방전 1000사이클 후 88.5% 유지율을 보였다.",
+        "pdf_page": 7,
+        "section": "Electrochemical performance",
+        "figure_table": "Figure4C",
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "4.8Ah급 graphite/LFP 파우치는 1C 충방전 1000사이클 후 88.5% 유지율을 보였다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "88.5% at1000cycles;1C;4.8Ah",
+        "value_number": 88.5,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_scalar",
+        "unit_original": "%",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "Si-Gr+SE 또는 황화물의 수명 근거가 아니며 독립 제조 반복 수는 명확하지 않음.",
+        "ax_proposal": null
+      }
+    },
+    {
+      "observation_id": "P016-D019",
+      "paper_id": "P016",
+      "field_id": "gravimetric_energy",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "12Ah 셀 194.3Wh kg−1는 전해액 37.4g 포함 총질량 206.5g 기준 에너지밀도이다.",
+      "source": {
+        "source_id": "P016-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "",
+        "figure_table": "Figure4D",
+        "url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P016-M001",
+      "condition_id": "P016-C019",
+      "process_stage": "electrode manufacturing",
+      "value_original": "194.3Wh/kg;206.5g total;37.4g electrolyte",
+      "value_number": 194.3,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "Wh kg−1",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 표지의 specific capacity 명칭과 달리 Wh/kg는 에너지밀도이다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P016",
+        "evidence_id": "P016-D019",
+        "field_id": "gravimetric_energy",
+        "claim_ko": "12Ah 셀 194.3Wh kg−1는 전해액 37.4g 포함 총질량 206.5g 기준 에너지밀도이다.",
+        "pdf_page": 8,
+        "section": "",
+        "figure_table": "Figure4D",
+        "source_url": "https://doi.org/10.1016/j.xcrp.2026.103259",
+        "source_kind": "local_pdf",
+        "source_status": "local_fulltext",
+        "condition_description": "12Ah 셀 194.3Wh kg−1는 전해액 37.4g 포함 총질량 206.5g 기준 에너지밀도이다.",
+        "material_system": "액계 graphite/CB/PTFE 건식 음극; wet LFP 양극",
+        "process_stage": "electrode manufacturing",
+        "value_original": "194.3Wh/kg;206.5g total;37.4g electrolyte",
+        "value_number": 194.3,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_scalar",
+        "unit_original": "Wh kg−1",
+        "comparison_operator": null,
+        "approximate": false,
+        "visual_check": "text_only",
+        "review_status": "needs_check",
+        "evidence_type": "reported_relation",
+        "limitations": "표지의 specific capacity 명칭과 달리 Wh/kg는 에너지밀도이다.",
+        "ax_proposal": null
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P016-AS001",
+      "paper_id": "P016",
+      "evidence_ids": [
+        "P016-D001",
+        "P016-D002",
+        "P016-D003",
+        "P016-D004",
+        "P016-D005",
+        "P016-D006",
+        "P016-D007",
+        "P016-D008",
+        "P016-D009",
+        "P016-D010",
+        "P016-D011",
+        "P016-D012",
+        "P016-D013",
+        "P016-D014",
+        "P016-D015",
+        "P016-D016",
+        "P016-D017",
+        "P016-D018",
+        "P016-D019"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4"
+      ],
+      "gates": [
+        "G0",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "설정 갭, 운전 실측 갭, DS/OS 하중, 롤 온도, 입출구 두께를 같은 시각/MD 위치로 연결한다. 단계별 닙과 후압연 상태를 별도 저장한다.",
+      "transfer_limit": "황화물 SE나 Si-Gr를 포함하지 않는다. 셀 성능 수치를 사용자의 조성에 직접 적용할 수 없다. nano-CT가 CBD와 pore를 완전히 구별하지 못한다고 저자가 명시한다. SRMC 출구 밀도 약 1.17 g/cm3와 별도 후압연 후 약 1.5 g/cm3는 서로 다른 상태다. 연속 600 mm 폭 시연은 있으나 장기 수율·연속 운전 시간·독립 제조 반복 수를 충분히 확인할 수 없다.",
+      "local_validation": "동일 설정 갭 반복에서 열 평형·접근 방향을 고정한 뒤 실측 갭 편차와 하중의 관계를 확인한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P016-AS002",
+      "paper_id": "P016",
+      "evidence_ids": [
+        "P016-D001",
+        "P016-D002",
+        "P016-D003",
+        "P016-D004",
+        "P016-D005",
+        "P016-D006",
+        "P016-D007",
+        "P016-D008",
+        "P016-D009",
+        "P016-D010",
+        "P016-D011",
+        "P016-D012",
+        "P016-D013",
+        "P016-D014",
+        "P016-D015",
+        "P016-D016",
+        "P016-D017",
+        "P016-D018",
+        "P016-D019"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G5"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "PTFE 사전 섬유화·전처리 배치와 총 패스 이력을 공변량으로 등록한다. 차속은 바로 조작 변수로 늘리지 않고 영향 확인 후 캠페인 버전을 바꾼다.",
+      "transfer_limit": "황화물 SE나 Si-Gr를 포함하지 않는다. 셀 성능 수치를 사용자의 조성에 직접 적용할 수 없다. nano-CT가 CBD와 pore를 완전히 구별하지 못한다고 저자가 명시한다. SRMC 출구 밀도 약 1.17 g/cm3와 별도 후압연 후 약 1.5 g/cm3는 서로 다른 상태다. 연속 600 mm 폭 시연은 있으나 장기 수율·연속 운전 시간·독립 제조 반복 수를 충분히 확인할 수 없다.",
+      "local_validation": "현재 조성을 고정하고 독립 제조 회차 2개 이상에서 전처리 효과와 측정 노이즈를 구분한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P016-AS003",
+      "paper_id": "P016",
+      "evidence_ids": [
+        "P016-D001",
+        "P016-D002",
+        "P016-D003",
+        "P016-D004",
+        "P016-D005",
+        "P016-D006",
+        "P016-D007",
+        "P016-D008",
+        "P016-D009",
+        "P016-D010",
+        "P016-D011",
+        "P016-D012",
+        "P016-D013",
+        "P016-D014",
+        "P016-D015",
+        "P016-D016",
+        "P016-D017",
+        "P016-D018",
+        "P016-D019"
+      ],
+      "ax_lanes": [
+        "AX-2"
+      ],
+      "gates": [
+        "G0",
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "영상 지표를 전체 공극률과 공간 균일도/상별 연결성으로 나눠 관리한다.",
+      "transfer_limit": "황화물 SE나 Si-Gr를 포함하지 않는다. 셀 성능 수치를 사용자의 조성에 직접 적용할 수 없다. nano-CT가 CBD와 pore를 완전히 구별하지 못한다고 저자가 명시한다. SRMC 출구 밀도 약 1.17 g/cm3와 별도 후압연 후 약 1.5 g/cm3는 서로 다른 상태다. 연속 600 mm 폭 시연은 있으나 장기 수율·연속 운전 시간·독립 제조 반복 수를 충분히 확인할 수 없다.",
+      "local_validation": "CBD/pore 혼동률을 수동 마스크와 비교하고 동일 평균 공극률 시편의 수송·셀 차이를 검증한다.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "PDF 10쪽 중 표지와 주본문 PDF pp.2–8 전체, 데이터/코드 안내 p.9를 읽음. p.5 Figure2를 렌더해 속도비·힘 축·비단조 강도 경향을 확인. SI 및 동영상 미검토.",
+      "observations_added": 19,
+      "pages_with_observations": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

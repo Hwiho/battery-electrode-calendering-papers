@@ -1,0 +1,38 @@
+{
+  "completed_at": "2026-12-01T07:17:13.718972+00:00",
+  "configuration": "서로 다른 롤 세트 3개를 순서대로 통과",
+  "status": "requested_card_news_and_document_design_complete",
+  "card_pages": 12,
+  "pdfs_target_reviewed": 74,
+  "metadata_only_excluded": 64,
+  "record_design_items": 124,
+  "independent_criticisms_addressed": 14,
+  "reviewed_file_integrity": [
+    {
+      "path": "D:\\Codex\\2026-12-01\\rollpress-dx-cardnews-v2\\outputs\\RECORD_PLAN_v2.json",
+      "matches_reviewed_hash": true
+    },
+    {
+      "path": "D:\\Codex\\2026-12-01\\rollpress-dx-cardnews-v2\\outputs\\review\\ALL_PAPERS_REVIEW.json",
+      "matches_reviewed_hash": true
+    },
+    {
+      "path": "D:\\Codex\\2026-12-01\\rollpress-dx-cardnews-v2\\work\\card_copy_draft.json",
+      "matches_reviewed_hash": false,
+      "only_approved_final_status_footer_changed": true
+    }
+  ],
+  "remaining_field_work": [
+    "세트별 제어 모드와 독립 조절 범위",
+    "시트/R2R 및 단계 사이 이송 방식",
+    "중간 계측기·힘 센서·온도 센서의 실제 위치와 신호 의미",
+    "승인된 운전 범위·검사 주기·수집 담당"
+  ],
+  "not_claimed": [
+    "논문 모든 수치·도표 전수 검증",
+    "64편의 미보유 원문 검토",
+    "실제 3세트 공정 또는 모델 성능 검증",
+    "설비 데이터 자동 수집 연결 완료"
+  ],
+  "local_storage_physical": "D:/Workspaces/Codex/2026-12-01/rollpress-dx-cardnews-v2"
+}

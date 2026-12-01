@@ -1,0 +1,5124 @@
+[
+  {
+    "application_id": "P001-AR002",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-R002"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "총힘·폭·선하중·접촉압을 별도 필드로 저장한다.",
+    "transfer_limit": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AR008",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-R008"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "센서 시간·위치 정합부터 검증한다.",
+    "transfer_limit": "리뷰의 종합·인용 주장이다. 개별 실험의 독립 관측치로 재집계하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD001",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D001"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "총힘과 실제 코팅 폭을 함께 저장하고 선하중의 폭 기준을 명시한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD002",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D002"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "롤 직경과 속도를 고정 조건에도 숫자로 기록하고 설비 간 전이 변수로 사용한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD003",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D003"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "실제 gap, 출구 두께, 정해진 시간 후 두께를 서로 다른 필드로 기록한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD004",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D004"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "현재 조성에서 피팅한 포화형 기초모델을 회차 검증하고 설정 gap 추천모델과 구별한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD005",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D005"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "상류 로딩·바인더·온도 차이를 기록한 후 동일 조성 내부에서 우선 보정한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD006",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D006"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "집전체 재질·두께·코팅 폭과 양면 여부를 캠페인 메타데이터에 추가한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD007",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D007"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "분할 모델뿐 아니라 영상 해상도와 CBD/SE 구분 가능성을 결과에 첨부한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD008",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D008"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "DEM 선택 전에 실제 PTFE 섬유·SE 상의 지배 기구를 정하고 모델 가정을 기록한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD009",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D009"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "롤프레스 전 로딩·두께를 공변량으로 보존해 gap의 효과와 분리한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD010",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D010"
+    ],
+    "ax_lanes": [
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "문헌 RAG에 소재·수분 민감성·공정 경로별 적용 금지 조건을 함께 검색하도록 한다.",
+    "transfer_limit": "황화물 SE에 고습도 숙성을 적용하라는 근거가 아니다. 해당 사례의 수치와 절차는 SE 함유 건식 음극의 SOP로 전이하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD011",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D011"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G1",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "밀도 단일 최적화 대신 결함 제약과 셀 성능을 함께 둔다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD012",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D012"
+    ],
+    "ax_lanes": [
+      "AX-3",
+      "AX-5"
+    ],
+    "gates": [
+      "G4",
+      "G7"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "문헌의 half/full cell을 구분하고 자체 완전전지 응답으로 G4/G7을 판단한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AD013",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D013"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G5"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "소재명만으로 최적 gap을 재사용하지 않고 조성·로트·설비가 바뀌면 캠페인 버전을 검토한다.",
+    "transfer_limit": "리뷰의 종합·인용 근거이며 독립 실험 데이터가 아니다. 해당 1차 문헌 조건을 확인해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P001-AS001",
+    "paper_id": "P001",
+    "evidence_ids": [
+      "P001-D001",
+      "P001-D002",
+      "P001-D003",
+      "P001-D004",
+      "P001-D005",
+      "P001-D006",
+      "P001-D007",
+      "P001-D008",
+      "P001-D009",
+      "P001-D010",
+      "P001-D011",
+      "P001-D012",
+      "P001-D013"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "162항목 변수 사전의 분류·단위·전이 규칙 근거로 사용하고 자체 조성별 보정에 연결한다.",
+    "transfer_limit": "리뷰 재인용은 1차 논문의 중복 관측치로 학습에 넣지 않는다. 액계 최적 공극률이나 Si 고습도 숙성을 황화물 건식 공정으로 옮기지 않는다.",
+    "local_validation": "현재 소재의 설정gap–하중–회복두께를 독립 제조 회차에서 확인한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A01",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E01"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "데이터 사전에 힘(N), 선하중(N/mm), 접촉압력(MPa), 유압(bar)을 별도 필드로 두고 코팅 폭과 힘 환산 경로를 저장한다. 선하중을 접촉압력으로 바꾸려면 별도의 접촉길이 또는 접촉모델이 필요하며 이 식만으로 변환하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A02",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E02"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "총두께만으로 공극률을 라벨링하지 말고 질량, 시편 면적, 집전체 보정, 조성 및 진밀도 버전을 연결한다. 단면·양면에서 질량과 두께가 같은 범위를 나타내는지 확인한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A03",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E03"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "감육률, 설정갭 감소율, 공극률을 별개 변수로 저장한다. 두께 기준이 총 전극인지 코팅만인지 논문 간 비교 시 함께 기록한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A04",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E04"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "중앙 단일 센서값을 전체 폭 대표값으로 취급하지 않는다. 원시 데이터에 폭 위치와 반복 종류를 저장하고, 본문의 세 번 측정을 독립 소재 배치 세 개로 해석하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A05",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E05"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "오프라인 두께 라벨에 MD·TD 좌표를 남기고 평균뿐 아니라 폭 방향·길이 방향 분포를 분리한다. 20×3 배열은 이 논문의 표본설계로 자체 시편 길이와 결함 규모에 맞게 검증한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A06",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E06"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "설정갭·실제갭·출구 두께를 각각 저장하고 시작·끝·정상부 구간을 나눈다. 본 논문은 실제갭 측정에 의한 탄성회복 평가를 후속 방향으로 제시한 것이므로 여기서 SB 수치를 직접 추출하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A07",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E07"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "장비별 하중–변위 보정과 지지·벤딩·제어모드 메타데이터를 둔다. 여러 설비 요소가 동시에 다른 비교이므로 강성 또는 롤 직경 하나의 독립 인과효과로 학습시키지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A08",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E08"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "속도를 무관 변수로 삭제하지 않는다. 여기서 응답은 해당 파일럿 설비의 롤 변위이며 전극 성능 전체가 아니다. 변수 확장 단계⑥에서 자체 양산 속도 범위와 온도·접촉시간의 교호작용을 다시 확인한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A09",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E09"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "온도 변경 시 같은 설정갭만 비교하지 말고 실제 달성 공극률 및 선하중을 함께 비교한다. 도표의 정성 경향을 우선 사용하고 개별 점의 정확한 값과 오차막대는 별도 추출한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A10",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E10"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "두께·공극률 목표 달성이 접착력 개선을 보장한다고 가정하지 않는다. 35%를 보편 임계값으로 사용하지 말고 해당 조성·제조 배치의 경향을 자체 박리/인장 시험으로 재검증한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A11",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E11"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "온도 최적화에 단조 증가 제약을 무조건 부여하지 않는다. 변수 확장 단계⑥에서 바인더 종류와 온도 범위를 고정한 뒤 비선형 응답을 확인한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P002-A12",
+    "paper_id": "P002",
+    "evidence_ids": [
+      "P002-E12"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "롤 직경 변경 시 접촉길이·체류시간과 설비 강성도 함께 기록한다. 서로 다른 세 장비 비교이므로 직경만의 효과나 보편 최적 온도 90°C로 전용하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A01",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E01"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "조성·로딩·집전체 사양을 공정 데이터의 고정 조건으로 보관하는 예시다. 단일 상용 재료계의 결과이므로 다른 조성·로딩·집전체에 수치를 직접 적용하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A02",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E02"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "힘을 조정하는 실험으로 분류하고 고정 갭 실험으로 해석하지 않는다. 목표값 100 kN과 실측 약 120 kN을 별도 열에 보관하며, 온도·속도·장력의 효과를 이 실험에서 검증한 것으로 간주하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A03",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E03"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "코일→DMC→전극 구간→폭 방향 위치→시험편→측정의 연결키를 설계하는 근거다. 100 mm 마킹 간격을 모든 시험의 독립 표본 간격이나 모든 센서의 공간 해상도로 치환하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A04",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E04"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "ES 식별자와 목표 압연력의 매핑에 사용한다. ES6의 실제 약 120 kN은 P003-E02를 참조하며, 0 kN ES7은 롤 갭을 열어 확보한 미압연 기준이다. 원시 DMC 전체 목록은 본 파일럿에서 전사하지 않았다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A05",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E05"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "폭 방향 위치를 TD 좌표와 위치명으로 보관하고 MD 구간과 분리한다. 본문의 인라인·오프라인 위치 대응을 저장하되, 서로 다른 길이 척도에서 얻은 인라인 이미지와 오프라인 시편을 동일한 독립 표본으로 합치지 않는다. 전이 구간 제외 규칙을 데이터 선별 이력에 남긴다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A06",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E06"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "25개는 ES당 채취 시편수로 저장한다. 이를 25회의 독립 공정 반복이나 각각 분리 측정한 기공률 25개로 간주하지 않는다. 수렴 판정에 사용하는 3회 측정과 시편수, 독립 코일 반복수를 분리한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A07",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E07"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G4",
+      "G7"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "반복수는 unresolved로 유지한다. 문장에 보고된 9/ES는 메모로 남기되, 세 DMC·세 위치·세 측정을 기계적으로 곱해 27로 확정하지 않는다. 원시 데이터 또는 저자 확인 전에는 평균·오차막대의 유효 n과 독립성을 재구성할 수 없다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A08",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E08"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "접착 강도 결과를 비교할 때 시험 정의·면적·압축 이력·속도를 함께 저장한다. 시편 채취 구조 3 DMC×3 위치를 독립 공정 9회 반복으로 해석하지 않는다. peel 시험값과 직접 합치지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A09",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E09"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "DEI를 RMS 거칠기나 평균 주름 높이로 바꾸지 않는다. 논문은 인라인 프로파일의 TD 위치와 오프라인 채취 위치가 대응한다고 설명한다. 약 열 이미지 및 이미지당 세 선은 독립 제조 반복수가 아니므로 이미지·프로파일·DMC·시편의 계층을 별도로 보관한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A10",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E10"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "힘→실측 갭 관계는 해당 장비·재료의 경험적 prior 후보로만 사용한다. ES7 값을 0 µm나 정상 측정값으로 채우지 않는다. 다른 기계 강성·베어링·재료·로딩에 같은 선형식을 적용할 근거는 없다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A11",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E11"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "350 kN에서 약 25%라는 점은 해당 전극·장비·조건의 결과다. '약 2%'는 원문 표현을 유지하며 %p로 임의 변환하거나 통계적 동등성 검정 결과로 해석하지 않는다. 폐기공에 대한 설명은 저자의 해석으로 분리해 추가 추출할 항목이다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A12",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E12"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "주름 지표를 품질 응답으로 사용할 때 장력·지지 길이·웹 진동 조건도 기록한다. ES7의 0.9 mm를 재료의 고유 주름 크기나 모든 조건에 공통인 빼기 보정값으로 정하지 않는다. 진동 원인 설명은 저자 해석이다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A13",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E13"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "접촉 상태의 전기적 응답 후보로 사용하되, 전극 전체 저항·셀 DCIR·수명으로 치환하지 않는다. 최소값의 정확한 시편 조건과 오차막대는 그림/원시 데이터의 추가 확인 대상이며, 반복수의 모호성은 P003-E07에 연결한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A14",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E14"
+    ],
+    "ax_lanes": [
+      "AX-3",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G3",
+      "G4",
+      "G5"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "접착 강도 최저점을 공정 최적점으로 간주하지 않는다. 비단조 응답을 허용하는 모델과 다목적 품질 평가의 근거로 활용하며, 접착 응력의 그래프 수치 및 다른 재료의 임계 압연력은 확정하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A15",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E15"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G4",
+      "G7"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "압흔 개수를 실제 접촉 면적과 동일하게 사용하지 않는다. 이번 파일럿은 전문 전체 추출 완료 상태가 아니며, 압흔 분석 원시 이미지·정량 알고리즘·보충자료 및 원시 데이터는 추가 검토 대상이다. 원시 데이터 공개 다운로드 가능 상태로 표시하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P003-A16",
+    "paper_id": "P003",
+    "evidence_ids": [
+      "P003-E16"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G4",
+      "G7"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "캘린더링 전의 TD 로딩·두께 분포를 입력 특성으로 보관하고 압연력 하나만으로 결과를 설명하지 않는다. 보충자료를 읽지 않았으므로 TD 위치별 수치·분포·통계적 유의성은 확정하지 않는다. 독립 코일 반복 여부도 원시 자료 확인 전에는 미상으로 둔다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A01",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E01"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "이 연구의 SB 모델 적용범위에 고정 속도를 명시한다. 네 압축 단계는 조건 수준을 뜻하므로 동일 시편 네 번 통과한 다중 패스로 자동 변환하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A02",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E02"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "PLC 갭값의 실제 측정 대상을 먼저 확인한다. 네 센서 신호와 위치·영점·교정 이력을 보존하고, 상부 베어링 위치를 실제 상하 롤 간격의 정답으로 두지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A03",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E03"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "설정값·베어링 간접값·직접 롤갭·출구 두께의 센서 출처를 각각 표시한다. 갭 제어 오차와 소재 회복을 한 잔차에 섞지 말고 기계 변위와 전극 회복을 나누어 추정한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A04",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E04"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "문헌의 기울기를 자사 설비에 그대로 이식하지 않고 장비·정비 상태별 하중–갭 보정을 측정한다. 코팅 폭이 달라지면 하중 분포와 휨도 함께 검토한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A05",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E05"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "즉시 SB와 분·시간·일 단위 보관 후 두께 회복을 별도 응답으로 설계한다. 본문의 '직후'에는 정확한 지연 초수가 없으므로 임의 시간을 입력하지 않는다. 후속 두께를 분모로 한 회복률과도 구분한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A06",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E06"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "갭 기반 SB를 절대 기준 정답으로 고정하지 말고 기계변형 추정 오차를 함께 관리한다. 이 레코드는 본문 한계 진술만 추출하며 Table 3의 롤 평탄화 수치는 확정하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A07",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E07"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "갭 내부 두께 기준 SB와 최대 침입깊이 기준 탄성변형률은 분모가 달라 별도 저장한다. 원문의 δEl와 코팅 두께 표현이 혼용되는 부분은 전체 추출에서 집전체 포함 범위를 원식·도식과 다시 대조한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A08",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E08"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "선형성과 원점 통과는 모델 가정으로 저장하고 데이터 자체와 분리한다. 높은 바인더 함량의 최대 압축 조건에는 예외가 있으므로 무제한 외삽이나 모든 레시피 공통계수를 피한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A09",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E09"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "로딩을 외란·공변량으로 포함하고 동일 선하중, 동일 최종 공극률, 동일 감육률 비교를 구분한다. 로딩 증가 시 저 SB가 모든 품질·성능의 우위를 뜻하지는 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A10",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E10"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "바인더 종류·함량을 모델 도메인에 포함한다. PVDF 습식 양극에서 얻은 방향을 PTFE 건식 전극, 수계 바인더 또는 고체전해질 혼합물에 바로 적용하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A11",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E11"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "학습·검증 데이터의 포함/제외 조건과 근거를 남기고 4 wt% 최대압축점을 실패/예외 사례로 보존한다. 저자의 산업적 관련성 판단을 현재 자사 적용 범위로 자동 채택하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P005-A12",
+    "paper_id": "P005",
+    "evidence_ids": [
+      "P005-E12"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G4",
+      "G7"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "계수·입력 단위를 재확인하고 자사 설비·소재 데이터로 재보정한다. wCB를 0–1 질량분율로 쓰는지 wt% 수치로 쓰는지 원모델 단위와 일치시켜야 한다. 본 레코드는 식의 구조만 추출하며 계수 수치·예측정확도·장기 회복성은 확정하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P009-AS001",
+    "paper_id": "P009",
+    "evidence_ids": [
+      "P009-D001",
+      "P009-D002",
+      "P009-D003",
+      "P009-D004",
+      "P009-D005",
+      "P009-D006",
+      "P009-D007",
+      "P009-D008",
+      "P009-D009",
+      "P009-D010",
+      "P009-D011",
+      "P009-D012",
+      "P009-D013",
+      "P009-D014",
+      "P009-D015",
+      "P009-D016",
+      "P009-D017",
+      "P009-D018",
+      "P009-D019"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "gap×온도×속도 실험에서 각 응답 평균과 분산을 따로 모델링하고 온도 안정화·배치 블록을 기록한다.",
+    "transfer_limit": "압력은 film 센서 힘/접촉 면적이며 유압 설정과 다름. 상관/분산 설명 모델로 외부 예측 검증이 아님. PVDF 함침 팽윤은 고체전해질 건식계에 직접 전이 불가.",
+    "local_validation": "독립 제조 회차를 분리해 단순 회귀와 비선형 모델을 검증.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P009-AS002",
+    "paper_id": "P009",
+    "evidence_ids": [
+      "P009-D001",
+      "P009-D002",
+      "P009-D003",
+      "P009-D004",
+      "P009-D005",
+      "P009-D006",
+      "P009-D007",
+      "P009-D008",
+      "P009-D009",
+      "P009-D010",
+      "P009-D011",
+      "P009-D012",
+      "P009-D013",
+      "P009-D014",
+      "P009-D015",
+      "P009-D016",
+      "P009-D017",
+      "P009-D018",
+      "P009-D019"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "공극률 하나로 축약하지 말고 공정 경로와 측정 상태(건조/함침/화성)를 남긴다.",
+    "transfer_limit": "압력은 film 센서 힘/접촉 면적이며 유압 설정과 다름. 상관/분산 설명 모델로 외부 예측 검증이 아님. PVDF 함침 팽윤은 고체전해질 건식계에 직접 전이 불가.",
+    "local_validation": "같은 후 두께/밀도지만 다른 온도·gap 경로의 결과 비교.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P010-AS001",
+    "paper_id": "P010",
+    "evidence_ids": [
+      "P010-D001",
+      "P010-D002",
+      "P010-D003",
+      "P010-D004",
+      "P010-D005",
+      "P010-D006",
+      "P010-D007",
+      "P010-D008",
+      "P010-D009",
+      "P010-D010",
+      "P010-D011",
+      "P010-D012",
+      "P010-D013",
+      "P010-D014"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "set gap·실측 힘·코팅 폭·회복 후 두께를 별도 컬럼으로 저장한다.",
+    "transfer_limit": "습식 액계 전극의 경험식이며 조성·형상이 양음극 사이에 함께 달라 단일 소재 인과효과로 해석할 수 없다. 2~5 m/min 결과를 고속·건식·SE 복합전극에 외삽하지 않는다.",
+    "local_validation": "한 소재·한 로트에서 갭 단계별 힘과 두께 반복 측정",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P010-AS002",
+    "paper_id": "P010",
+    "evidence_ids": [
+      "P010-D001",
+      "P010-D002",
+      "P010-D003",
+      "P010-D004",
+      "P010-D005",
+      "P010-D006",
+      "P010-D007",
+      "P010-D008",
+      "P010-D009",
+      "P010-D010",
+      "P010-D011",
+      "P010-D012",
+      "P010-D013",
+      "P010-D014"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 조성별 지수 압밀식을 기준모델로 피팅하고 속도 외삽은 검증 후 허용한다.",
+    "transfer_limit": "습식 액계 전극의 경험식이며 조성·형상이 양음극 사이에 함께 달라 단일 소재 인과효과로 해석할 수 없다. 2~5 m/min 결과를 고속·건식·SE 복합전극에 외삽하지 않는다.",
+    "local_validation": "온도·속도 고정 후 조성별 독립 회차 검증",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P011-AS001",
+    "paper_id": "P011",
+    "evidence_ids": [
+      "P011-D001",
+      "P011-D002",
+      "P011-D003",
+      "P011-D004",
+      "P011-D005",
+      "P011-D006",
+      "P011-D007",
+      "P011-D008",
+      "P011-D009",
+      "P011-D010",
+      "P011-D011",
+      "P011-D012",
+      "P011-D013",
+      "P011-D014"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "AX 기준모델에 초기 공극률과 로딩을 공변량으로 추가한다.",
+    "transfer_limit": "구형 활물질·첨가제 10 wt% 이하와 해당 로딩 범위에 한정한 모델이다. 공급사·제조법이 달라 Ni 함량만으로 입자강도를 일반화할 수 없다.",
+    "local_validation": "동일 혼합배치에서 로딩만 바꾸어 독립 검증",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P011-AS002",
+    "paper_id": "P011",
+    "evidence_ids": [
+      "P011-D001",
+      "P011-D002",
+      "P011-D003",
+      "P011-D004",
+      "P011-D005",
+      "P011-D006",
+      "P011-D007",
+      "P011-D008",
+      "P011-D009",
+      "P011-D010",
+      "P011-D011",
+      "P011-D012",
+      "P011-D013",
+      "P011-D014"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "최소 공극률 비율을 문헌 상수로 고정하지 않고 조성별 추정한다.",
+    "transfer_limit": "구형 활물질·첨가제 10 wt% 이하와 해당 로딩 범위에 한정한 모델이다. 공급사·제조법이 달라 Ni 함량만으로 입자강도를 일반화할 수 없다.",
+    "local_validation": "건식 SE 포함 전극별 압밀 하한과 파손 시작을 함께 측정",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P012-AS001",
+    "paper_id": "P012",
+    "evidence_ids": [
+      "P012-D001",
+      "P012-D002",
+      "P012-D003",
+      "P012-D004",
+      "P012-D005",
+      "P012-D006",
+      "P012-D007",
+      "P012-D008",
+      "P012-D009",
+      "P012-D010",
+      "P012-D011",
+      "P012-D012",
+      "P012-D013",
+      "P012-D014",
+      "P012-D015",
+      "P012-D016",
+      "P012-D017"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "갭×온도 실험에 접착력·파괴위치를 필수 응답으로 추가한다.",
+    "transfer_limit": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+    "local_validation": "같은 로트로 온도 블록과 갭 레벨을 교차하고 접착테이프 파괴를 별도 라벨링",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P012-AS002",
+    "paper_id": "P012",
+    "evidence_ids": [
+      "P012-D001",
+      "P012-D002",
+      "P012-D003",
+      "P012-D004",
+      "P012-D005",
+      "P012-D006",
+      "P012-D007",
+      "P012-D008",
+      "P012-D009",
+      "P012-D010",
+      "P012-D011",
+      "P012-D012",
+      "P012-D013",
+      "P012-D014",
+      "P012-D015",
+      "P012-D016",
+      "P012-D017"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "건조 이력과 바인더 종류를 모델 적용범위에 포함한다.",
+    "transfer_limit": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+    "local_validation": "습식 SE막과 건식 전극 모델을 분리해 검증",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P016-AS001",
+    "paper_id": "P016",
+    "evidence_ids": [
+      "P016-D001",
+      "P016-D002",
+      "P016-D003",
+      "P016-D004",
+      "P016-D005",
+      "P016-D006",
+      "P016-D007",
+      "P016-D008",
+      "P016-D009",
+      "P016-D010",
+      "P016-D011",
+      "P016-D012",
+      "P016-D013",
+      "P016-D014",
+      "P016-D015",
+      "P016-D016",
+      "P016-D017",
+      "P016-D018",
+      "P016-D019"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "설정 갭, 운전 실측 갭, DS/OS 하중, 롤 온도, 입출구 두께를 같은 시각/MD 위치로 연결한다. 단계별 닙과 후압연 상태를 별도 저장한다.",
+    "transfer_limit": "황화물 SE나 Si-Gr를 포함하지 않는다. 셀 성능 수치를 사용자의 조성에 직접 적용할 수 없다. nano-CT가 CBD와 pore를 완전히 구별하지 못한다고 저자가 명시한다. SRMC 출구 밀도 약 1.17 g/cm3와 별도 후압연 후 약 1.5 g/cm3는 서로 다른 상태다. 연속 600 mm 폭 시연은 있으나 장기 수율·연속 운전 시간·독립 제조 반복 수를 충분히 확인할 수 없다.",
+    "local_validation": "동일 설정 갭 반복에서 열 평형·접근 방향을 고정한 뒤 실측 갭 편차와 하중의 관계를 확인한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P016-AS002",
+    "paper_id": "P016",
+    "evidence_ids": [
+      "P016-D001",
+      "P016-D002",
+      "P016-D003",
+      "P016-D004",
+      "P016-D005",
+      "P016-D006",
+      "P016-D007",
+      "P016-D008",
+      "P016-D009",
+      "P016-D010",
+      "P016-D011",
+      "P016-D012",
+      "P016-D013",
+      "P016-D014",
+      "P016-D015",
+      "P016-D016",
+      "P016-D017",
+      "P016-D018",
+      "P016-D019"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G5"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "PTFE 사전 섬유화·전처리 배치와 총 패스 이력을 공변량으로 등록한다. 차속은 바로 조작 변수로 늘리지 않고 영향 확인 후 캠페인 버전을 바꾼다.",
+    "transfer_limit": "황화물 SE나 Si-Gr를 포함하지 않는다. 셀 성능 수치를 사용자의 조성에 직접 적용할 수 없다. nano-CT가 CBD와 pore를 완전히 구별하지 못한다고 저자가 명시한다. SRMC 출구 밀도 약 1.17 g/cm3와 별도 후압연 후 약 1.5 g/cm3는 서로 다른 상태다. 연속 600 mm 폭 시연은 있으나 장기 수율·연속 운전 시간·독립 제조 반복 수를 충분히 확인할 수 없다.",
+    "local_validation": "현재 조성을 고정하고 독립 제조 회차 2개 이상에서 전처리 효과와 측정 노이즈를 구분한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P016-AS003",
+    "paper_id": "P016",
+    "evidence_ids": [
+      "P016-D001",
+      "P016-D002",
+      "P016-D003",
+      "P016-D004",
+      "P016-D005",
+      "P016-D006",
+      "P016-D007",
+      "P016-D008",
+      "P016-D009",
+      "P016-D010",
+      "P016-D011",
+      "P016-D012",
+      "P016-D013",
+      "P016-D014",
+      "P016-D015",
+      "P016-D016",
+      "P016-D017",
+      "P016-D018",
+      "P016-D019"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "영상 지표를 전체 공극률과 공간 균일도/상별 연결성으로 나눠 관리한다.",
+    "transfer_limit": "황화물 SE나 Si-Gr를 포함하지 않는다. 셀 성능 수치를 사용자의 조성에 직접 적용할 수 없다. nano-CT가 CBD와 pore를 완전히 구별하지 못한다고 저자가 명시한다. SRMC 출구 밀도 약 1.17 g/cm3와 별도 후압연 후 약 1.5 g/cm3는 서로 다른 상태다. 연속 600 mm 폭 시연은 있으나 장기 수율·연속 운전 시간·독립 제조 반복 수를 충분히 확인할 수 없다.",
+    "local_validation": "CBD/pore 혼동률을 수동 마스크와 비교하고 동일 평균 공극률 시편의 수송·셀 차이를 검증한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR027",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R027"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안(원문 결과와 별도): AX-1/AX-4, G0/G1에서 설정 gap, 실측 gap, 선하중 및 제어모드를 별도 기록하고 힘 제어 문헌을 gap 제어의 직접 최적값으로 옮기지 않는다.",
+    "transfer_limit": "설정 gap 조작 AX 장비와 제어변수 역할이 다르다. 선압 최적값을 설정 gap 목표로 직접 이전할 수 없다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR055",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R055"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-1/AX-3, G0/G4에서 후속 일축 성형의 압력·시간·접촉면적·시편상태를 롤 조건과 분리해 성능 라벨 계보에 연결한다.",
+    "transfer_limit": "롤프레스 이후의 별도 일축 가압이다. 셀 성능을 롤 조건 단독 효과로 학습하면 교란된다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR056",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R056"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-1/AX-3, G0/G4에서 후속 일축 성형의 압력·시간·접촉면적·시편상태를 롤 조건과 분리해 성능 라벨 계보에 연결한다.",
+    "transfer_limit": "본문에 명시된 내용만 전사한 부분 추출 초안. 표·그림 이미지와 SI 미검토; 로컬 PDF 미확보.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR057",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R057"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-1/AX-3, G0/G4에서 후속 일축 성형의 압력·시간·접촉면적·시편상태를 롤 조건과 분리해 성능 라벨 계보에 연결한다.",
+    "transfer_limit": "원문 하중 단위 보존. 접촉면적 선택 없이 MPa로 환산하지 않음.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR058",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R058"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-1/AX-3, G0/G4에서 후속 일축 성형의 압력·시간·접촉면적·시편상태를 롤 조건과 분리해 성능 라벨 계보에 연결한다.",
+    "transfer_limit": "하중을 임의로 압력으로 변환하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR059",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R059"
+    ],
+    "ax_lanes": [
+      "AX-3"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-3, G4에서 운전 구속압과 측정 구속압을 별도 조건으로 저장한다.",
+    "transfer_limit": "본문에 명시된 내용만 전사한 부분 추출 초안. 표·그림 이미지와 SI 미검토; 로컬 PDF 미확보.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR065",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R065"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-1/AX-3, G0/G4에서 후속 일축 성형의 압력·시간·접촉면적·시편상태를 롤 조건과 분리해 성능 라벨 계보에 연결한다.",
+    "transfer_limit": "본문에 명시된 내용만 전사한 부분 추출 초안. 표·그림 이미지와 SI 미검토; 로컬 PDF 미확보.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR066",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R066"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-1/AX-3, G0/G4에서 후속 일축 성형의 압력·시간·접촉면적·시편상태를 롤 조건과 분리해 성능 라벨 계보에 연결한다.",
+    "transfer_limit": "본문에 명시된 내용만 전사한 부분 추출 초안. 표·그림 이미지와 SI 미검토; 로컬 PDF 미확보.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR067",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R067"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-1/AX-3, G0/G4에서 후속 일축 성형의 압력·시간·접촉면적·시편상태를 롤 조건과 분리해 성능 라벨 계보에 연결한다.",
+    "transfer_limit": "본문에 명시된 내용만 전사한 부분 추출 초안. 표·그림 이미지와 SI 미검토; 로컬 PDF 미확보.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR072",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R072"
+    ],
+    "ax_lanes": [
+      "AX-3"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-3, G4에서 운전 구속압과 측정 구속압을 별도 조건으로 저장한다.",
+    "transfer_limit": "예비 12MPa의 접촉 오차를 줄이기 위해 올렸다. 이온전도·셀시험의 12MPa와 분리.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AR075",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-R075"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-2, G0/G4에서 SEM 영상의 상태를 롤 직후/추가 성형 후로 구분한다.",
+    "transfer_limit": "캡션의 텍스트에 명시된 준비조건. 원본 이미지 시각검증 미완료. AX-2 라벨을 압연 직후 구조로 취급하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AS001",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-D001",
+      "P017-D002",
+      "P017-D003",
+      "P017-D004",
+      "P017-D005",
+      "P017-D006",
+      "P017-D007",
+      "P017-D008",
+      "P017-D009",
+      "P017-D010",
+      "P017-D011",
+      "P017-D012",
+      "P017-D013",
+      "P017-D014",
+      "P017-D015",
+      "P017-D016",
+      "P017-D017",
+      "P017-D018",
+      "P017-D019",
+      "P017-D020",
+      "P017-D021",
+      "P017-D022"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "성형 선하중, 라미네이션 선하중, cathode 후가압, separator 후가압, stack 압축, 운전 구속압을 독립 항목으로 저장한다.",
+    "transfer_limit": "온도 변경 시 스크루 속도도 달라져 온도 단독 인과 효과가 아니다. 건식 PTFE 0.5%와 습식 PIB 4%의 차이, 용매 노출과 조립·후가압이 함께 결과에 기여한다. force-mode 성형의 선하중 최적값은 set-gap 제어 설비의 최적 갭이 아니다. 장기 cycling은 후속 연구로 남아 있다. 수명 최적 조건이라고 해석할 수 없다. 본문의 습식 1 C 비교값은 문단별 39와 34 mAh/gNCM이 나타나므로 패널·군별 출처를 유지해야 한다.",
+    "local_validation": "동일 전극의 서로 다른 평가용 분기마다 압력·시간·면적·단위를 검수한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AS002",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-D001",
+      "P017-D002",
+      "P017-D003",
+      "P017-D004",
+      "P017-D005",
+      "P017-D006",
+      "P017-D007",
+      "P017-D008",
+      "P017-D009",
+      "P017-D010",
+      "P017-D011",
+      "P017-D012",
+      "P017-D013",
+      "P017-D014",
+      "P017-D015",
+      "P017-D016",
+      "P017-D017",
+      "P017-D018",
+      "P017-D019",
+      "P017-D020",
+      "P017-D021",
+      "P017-D022"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3"
+    ],
+    "gates": [
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "같은 설정 갭 조건에서도 입자 크랙률, CAM-SE 접촉률, SE 열화 지표를 함께 기록해 높은 치밀화가 성능 저하를 숨기는지 확인한다.",
+    "transfer_limit": "온도 변경 시 스크루 속도도 달라져 온도 단독 인과 효과가 아니다. 건식 PTFE 0.5%와 습식 PIB 4%의 차이, 용매 노출과 조립·후가압이 함께 결과에 기여한다. force-mode 성형의 선하중 최적값은 set-gap 제어 설비의 최적 갭이 아니다. 장기 cycling은 후속 연구로 남아 있다. 수명 최적 조건이라고 해석할 수 없다. 본문의 습식 1 C 비교값은 문단별 39와 34 mAh/gNCM이 나타나므로 패널·군별 출처를 유지해야 한다.",
+    "local_validation": "대표 조건과 성능 극단 시편을 무노출 단면 분석하고 전도도·율특성과 연결한다. 촬영 전 후가압 상태를 고정한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P017-AS003",
+    "paper_id": "P017",
+    "evidence_ids": [
+      "P017-D001",
+      "P017-D002",
+      "P017-D003",
+      "P017-D004",
+      "P017-D005",
+      "P017-D006",
+      "P017-D007",
+      "P017-D008",
+      "P017-D009",
+      "P017-D010",
+      "P017-D011",
+      "P017-D012",
+      "P017-D013",
+      "P017-D014",
+      "P017-D015",
+      "P017-D016",
+      "P017-D017",
+      "P017-D018",
+      "P017-D019",
+      "P017-D020",
+      "P017-D021",
+      "P017-D022"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G5"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "압출 이력, 노점, 고온 노출 시간, 보관 시간을 우선 공변량에 추가한다. 온도를 새 X로 확대할 때 균일성 개선과 SE 열화를 동시에 검증한다.",
+    "transfer_limit": "온도 변경 시 스크루 속도도 달라져 온도 단독 인과 효과가 아니다. 건식 PTFE 0.5%와 습식 PIB 4%의 차이, 용매 노출과 조립·후가압이 함께 결과에 기여한다. force-mode 성형의 선하중 최적값은 set-gap 제어 설비의 최적 갭이 아니다. 장기 cycling은 후속 연구로 남아 있다. 수명 최적 조건이라고 해석할 수 없다. 본문의 습식 1 C 비교값은 문단별 39와 34 mAh/gNCM이 나타나므로 패널·군별 출처를 유지해야 한다.",
+    "local_validation": "제조 회차를 분리해 동일 온도에서 노출/기계 이력 변동을 평가한 뒤 G1/G4를 재판정한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P018-AS001",
+    "paper_id": "P018",
+    "evidence_ids": [
+      "P018-D001",
+      "P018-D002",
+      "P018-D003",
+      "P018-D004",
+      "P018-D005",
+      "P018-D006",
+      "P018-D007",
+      "P018-D008",
+      "P018-D009",
+      "P018-D010",
+      "P018-D011",
+      "P018-D012",
+      "P018-D013",
+      "P018-D014",
+      "P018-D015",
+      "P018-D016",
+      "P018-D017",
+      "P018-D018",
+      "P018-D019",
+      "P018-D020",
+      "P018-D021",
+      "P018-D022",
+      "P018-D023",
+      "P018-D024"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "집전체 사양과 primer lot·두께·거칠기, 파괴 위치(adhesive/cohesive), 접촉저항을 별도 항목으로 추가한다.",
+    "transfer_limit": "NMC622/액계 이온 수송 연구이며 황화물 SE 연속 경로와 다르다. 차속·필름 패스 수·바인더 함량이 함께 바뀐 비교를 단일 인과 효과로 해석할 수 없다. 차속 조건은 경험적으로 얻었으며 저자도 보편적 로딩 예측법으로 주장하지 않는다. 3개 셀·3개 기계시험·8개 공간 측정은 서로 다른 반복 단위다. 독립 제조 배치 수와 같지 않다. 장비 최대 선하중 6000 N/mm는 실제 라미네이션 운전값이 아니다. p.11 접촉저항 문단은 바인더 저감 방향을 from 1 to 2wt%로 거꾸로 표기한다. .139→.014Ωcm2의 조성 매핑은 Figure5/원자료 확인 전 사용하지 않는다.",
+    "local_validation": "동일 필름을 서로 다른 집전체에 라미네이션해 계면 효과와 필름 응집 효과를 분리한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P018-AS002",
+    "paper_id": "P018",
+    "evidence_ids": [
+      "P018-D001",
+      "P018-D002",
+      "P018-D003",
+      "P018-D004",
+      "P018-D005",
+      "P018-D006",
+      "P018-D007",
+      "P018-D008",
+      "P018-D009",
+      "P018-D010",
+      "P018-D011",
+      "P018-D012",
+      "P018-D013",
+      "P018-D014",
+      "P018-D015",
+      "P018-D016",
+      "P018-D017",
+      "P018-D018",
+      "P018-D019",
+      "P018-D020",
+      "P018-D021",
+      "P018-D022",
+      "P018-D023",
+      "P018-D024"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "필름 인장시험에 MD/TD 방향·폭·두께·시험 속도를 기록하고 N와 MPa를 구분한다.",
+    "transfer_limit": "NMC622/액계 이온 수송 연구이며 황화물 SE 연속 경로와 다르다. 차속·필름 패스 수·바인더 함량이 함께 바뀐 비교를 단일 인과 효과로 해석할 수 없다. 차속 조건은 경험적으로 얻었으며 저자도 보편적 로딩 예측법으로 주장하지 않는다. 3개 셀·3개 기계시험·8개 공간 측정은 서로 다른 반복 단위다. 독립 제조 배치 수와 같지 않다. 장비 최대 선하중 6000 N/mm는 실제 라미네이션 운전값이 아니다. p.11 접촉저항 문단은 바인더 저감 방향을 from 1 to 2wt%로 거꾸로 표기한다. .139→.014Ωcm2의 조성 매핑은 Figure5/원자료 확인 전 사용하지 않는다.",
+    "local_validation": "실제 경로의 장력 요구와 필름 파단 하중을 같은 폭 기준으로 비교한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P018-AS003",
+    "paper_id": "P018",
+    "evidence_ids": [
+      "P018-D001",
+      "P018-D002",
+      "P018-D003",
+      "P018-D004",
+      "P018-D005",
+      "P018-D006",
+      "P018-D007",
+      "P018-D008",
+      "P018-D009",
+      "P018-D010",
+      "P018-D011",
+      "P018-D012",
+      "P018-D013",
+      "P018-D014",
+      "P018-D015",
+      "P018-D016",
+      "P018-D017",
+      "P018-D018",
+      "P018-D019",
+      "P018-D020",
+      "P018-D021",
+      "P018-D022",
+      "P018-D023",
+      "P018-D024"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G4",
+      "G5"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "로딩·바인더·패스 이력을 공변량으로 기록한 뒤 현재 set-gap 최적화와 분리해 차속 확장을 검토한다.",
+    "transfer_limit": "NMC622/액계 이온 수송 연구이며 황화물 SE 연속 경로와 다르다. 차속·필름 패스 수·바인더 함량이 함께 바뀐 비교를 단일 인과 효과로 해석할 수 없다. 차속 조건은 경험적으로 얻었으며 저자도 보편적 로딩 예측법으로 주장하지 않는다. 3개 셀·3개 기계시험·8개 공간 측정은 서로 다른 반복 단위다. 독립 제조 배치 수와 같지 않다. 장비 최대 선하중 6000 N/mm는 실제 라미네이션 운전값이 아니다. p.11 접촉저항 문단은 바인더 저감 방향을 from 1 to 2wt%로 거꾸로 표기한다. .139→.014Ωcm2의 조성 매핑은 Figure5/원자료 확인 전 사용하지 않는다.",
+    "local_validation": "기존 모델과 공변량 추가 모델을 제조 회차 단위로 비교하고 효과 확인 후 새 캠페인으로 전환한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P018-AS004",
+    "paper_id": "P018",
+    "evidence_ids": [
+      "P018-D001",
+      "P018-D002",
+      "P018-D003",
+      "P018-D004",
+      "P018-D005",
+      "P018-D006",
+      "P018-D007",
+      "P018-D008",
+      "P018-D009",
+      "P018-D010",
+      "P018-D011",
+      "P018-D012",
+      "P018-D013",
+      "P018-D014",
+      "P018-D015",
+      "P018-D016",
+      "P018-D017",
+      "P018-D018",
+      "P018-D019",
+      "P018-D020",
+      "P018-D021",
+      "P018-D022",
+      "P018-D023",
+      "P018-D024"
+    ],
+    "ax_lanes": [
+      "AX-3",
+      "AX-1"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "수명에는 절대 용량과 유지율 분모를 함께 저장한다.",
+    "transfer_limit": "NMC622/액계 이온 수송 연구이며 황화물 SE 연속 경로와 다르다. 차속·필름 패스 수·바인더 함량이 함께 바뀐 비교를 단일 인과 효과로 해석할 수 없다. 차속 조건은 경험적으로 얻었으며 저자도 보편적 로딩 예측법으로 주장하지 않는다. 3개 셀·3개 기계시험·8개 공간 측정은 서로 다른 반복 단위다. 독립 제조 배치 수와 같지 않다. 장비 최대 선하중 6000 N/mm는 실제 라미네이션 운전값이 아니다. p.11 접촉저항 문단은 바인더 저감 방향을 from 1 to 2wt%로 거꾸로 표기한다. .139→.014Ωcm2의 조성 매핑은 Figure5/원자료 확인 전 사용하지 않는다.",
+    "local_validation": "nominal 기준 80%와 첫 사이클 기준 90%를 별도 계산해 P3 착시를 방지한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P019-AS001",
+    "paper_id": "P019",
+    "evidence_ids": [
+      "P019-D001",
+      "P019-D002",
+      "P019-D003",
+      "P019-D004",
+      "P019-D005",
+      "P019-D006",
+      "P019-D007",
+      "P019-D008",
+      "P019-D009",
+      "P019-D010",
+      "P019-D011",
+      "P019-D012",
+      "P019-D013",
+      "P019-D014",
+      "P019-D015"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "권출/권취 장력을 별도 저장하고 장력차를 파생변수로 만든다.",
+    "transfer_limit": "국소 모델이며 강체 롤·완전접합·등방성·상온·고정 마찰 가정이다. 절대 진폭·파장은 반정량 지표이며 독립적인 전폭 양산 검증이 아니다. 건식 제작은 직접 관련이 있지만 SE 없는 PVDF 전극이므로 황화물 SE/PTFE 시스템과 구분한다.",
+    "local_validation": "안전 운전범위에서 장력차만 바꾸며 가장자리 진폭·파단을 동시 측정",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P019-AS002",
+    "paper_id": "P019",
+    "evidence_ids": [
+      "P019-D001",
+      "P019-D002",
+      "P019-D003",
+      "P019-D004",
+      "P019-D005",
+      "P019-D006",
+      "P019-D007",
+      "P019-D008",
+      "P019-D009",
+      "P019-D010",
+      "P019-D011",
+      "P019-D012",
+      "P019-D013",
+      "P019-D014",
+      "P019-D015"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-4"
+    ],
+    "gates": [
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "중앙 물결과 가장자리 주름을 서로 다른 결함 클래스로 둔다.",
+    "transfer_limit": "국소 모델이며 강체 롤·완전접합·등방성·상온·고정 마찰 가정이다. 절대 진폭·파장은 반정량 지표이며 독립적인 전폭 양산 검증이 아니다. 건식 제작은 직접 관련이 있지만 SE 없는 PVDF 전극이므로 황화물 SE/PTFE 시스템과 구분한다.",
+    "local_validation": "동일 구간의 코팅경계·비접촉 폭과 결함 지도를 정렬",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P020-AS001",
+    "paper_id": "P020",
+    "evidence_ids": [
+      "P020-D001",
+      "P020-D002",
+      "P020-D003",
+      "P020-D004",
+      "P020-D005",
+      "P020-D006",
+      "P020-D007",
+      "P020-D008",
+      "P020-D009",
+      "P020-D010",
+      "P020-D011",
+      "P020-D012",
+      "P020-D013",
+      "P020-D014"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "상하 롤 설정·실측온도,입구 웹온도,출구 웹온도를 구분해 기록한다.",
+    "transfer_limit": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+    "local_validation": "열평형 전후와 속도변경 구간에서 온도·실측갭·두께 동기 측정",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P020-AS002",
+    "paper_id": "P020",
+    "evidence_ids": [
+      "P020-D001",
+      "P020-D002",
+      "P020-D003",
+      "P020-D004",
+      "P020-D005",
+      "P020-D006",
+      "P020-D007",
+      "P020-D008",
+      "P020-D009",
+      "P020-D010",
+      "P020-D011",
+      "P020-D012",
+      "P020-D013",
+      "P020-D014"
+    ],
+    "ax_lanes": [
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "온도 확장은 자체 SE·바인더 열안정성과 저항 결과로 제한한다.",
+    "transfer_limit": "열전달과 압축·저항 검증 중심으로 실제 연속공정 결함 제거와 셀 성능의 완결 검증은 아니다. PVDF 열상한을 황화물 SE/PTFE 허용온도로 전이하지 않는다.",
+    "local_validation": "온도 블록별 무노출 저항·접착·셀 검증",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P022-AR024",
+    "paper_id": "P022",
+    "evidence_ids": [
+      "P022-R024"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-1/AX-4, G0/P1에서 초기·최대압축·회복 두께와 측정 시점을 저장하고 분모가 다른 회복률을 혼합하지 않는다.",
+    "transfer_limit": "원문 용어는 specific elastic recovery이다. 압축두께나 감육량을 분모로 한 다른 스프링백 지표와 혼용하지 않음. 식 이미지 미검증.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P022-AR028",
+    "paper_id": "P022",
+    "evidence_ids": [
+      "P022-R028"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 적용 제안: AX-4, G0/G1에서 평균 접촉압, 선하중, 유압을 독립 변수 정의로 관리한다.",
+    "transfer_limit": "유압·총하중·선하중과 다른 양이다. 롤 직경이 접촉면적과 이 압력에 영향을 준다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P022-AS001",
+    "paper_id": "P022",
+    "evidence_ids": [
+      "P022-D001",
+      "P022-D002",
+      "P022-D003",
+      "P022-D004",
+      "P022-D005",
+      "P022-D006",
+      "P022-D007",
+      "P022-D008",
+      "P022-D009",
+      "P022-D010",
+      "P022-D011",
+      "P022-D012",
+      "P022-D013",
+      "P022-D014",
+      "P022-D015"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "일축 압밀과 롤 압연의 자료를 압력 단위가 같다는 이유로 합치지 말고 loading path와 접촉압 정의를 보존한다.",
+    "transfer_limit": "SE상·CAM-SE 계면·PTFE 섬유화·화학 열화가 없다. 구형 입자와 접촉 모델 보정 결과이며 실제 입자 파괴의 상세 검증이나 직접 셀 성능 평가가 없다. 접촉면적 분석은 CBD를 제외한 별도 모델이다. 평판과 롤 검증에 서로 다른 문헌 자료를 쓰며 자체 독립 제조 회차의 예측 오차 검증이 아니다. Fr 불일치는 분석자의 원문 수치 재계산 결과로, 논문 자체가 이를 오류라고 인정한 것은 아니다.",
+    "local_validation": "같은 조성에서 평판 몇 점과 실제 롤의 공극률·두께를 나란히 비교해 별도 보정식을 만든다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P022-AS002",
+    "paper_id": "P022",
+    "evidence_ids": [
+      "P022-D001",
+      "P022-D002",
+      "P022-D003",
+      "P022-D004",
+      "P022-D005",
+      "P022-D006",
+      "P022-D007",
+      "P022-D008",
+      "P022-D009",
+      "P022-D010",
+      "P022-D011",
+      "P022-D012",
+      "P022-D013",
+      "P022-D014",
+      "P022-D015"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [
+      "G4",
+      "G5"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "AX-4에서는 단순 갭-밀도·설비 강성 보정을 우선하고, DEM 계수는 메커니즘 가설과 추후 확장 자료로 둔다.",
+    "transfer_limit": "SE상·CAM-SE 계면·PTFE 섬유화·화학 열화가 없다. 구형 입자와 접촉 모델 보정 결과이며 실제 입자 파괴의 상세 검증이나 직접 셀 성능 평가가 없다. 접촉면적 분석은 CBD를 제외한 별도 모델이다. 평판과 롤 검증에 서로 다른 문헌 자료를 쓰며 자체 독립 제조 회차의 예측 오차 검증이 아니다. Fr 불일치는 분석자의 원문 수치 재계산 결과로, 논문 자체가 이를 오류라고 인정한 것은 아니다.",
+    "local_validation": "물리 prior 없이/있이 제조 회차 교차검증을 비교한다. 보류 중인 DEM을 현 BO 필수 구성으로 추가하지 않는다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P022-AS003",
+    "paper_id": "P022",
+    "evidence_ids": [
+      "P022-D001",
+      "P022-D002",
+      "P022-D003",
+      "P022-D004",
+      "P022-D005",
+      "P022-D006",
+      "P022-D007",
+      "P022-D008",
+      "P022-D009",
+      "P022-D010",
+      "P022-D011",
+      "P022-D012",
+      "P022-D013",
+      "P022-D014",
+      "P022-D015"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "스프링백 식·분모·측정 시점을 변수 사전에 강제한다.",
+    "transfer_limit": "SE상·CAM-SE 계면·PTFE 섬유화·화학 열화가 없다. 구형 입자와 접촉 모델 보정 결과이며 실제 입자 파괴의 상세 검증이나 직접 셀 성능 평가가 없다. 접촉면적 분석은 CBD를 제외한 별도 모델이다. 평판과 롤 검증에 서로 다른 문헌 자료를 쓰며 자체 독립 제조 회차의 예측 오차 검증이 아니다. Fr 불일치는 분석자의 원문 수치 재계산 결과로, 논문 자체가 이를 오류라고 인정한 것은 아니다.",
+    "local_validation": "초기 두께 분모와 압축두께 분모 값을 구분해 P1 시계열 실측에 사용한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P023-AR016",
+    "paper_id": "P023",
+    "evidence_ids": [
+      "P023-R016"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "점도와 고형분을 자체 제조 데이터의 공변량으로 계측하는 가설·SOP 후보.",
+    "transfer_limit": "최종 슬러리 고형분·정량 점도는 이 절차 문장에 제시되지 않았다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P023-AR025",
+    "paper_id": "P023",
+    "evidence_ids": [
+      "P023-R025"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "목표 기공률→목표 두께 계산과 갭·하중 실제값을 분리 저장하는 방법 참고.",
+    "transfer_limit": "목표 두께·갭 조정 절차와 실제 하중 제어를 구분해야 한다. 실측 갭 시계열은 확보하지 않았다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P023-AR030",
+    "paper_id": "P023",
+    "evidence_ids": [
+      "P023-R030"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "집전체 제외 여부와 진밀도 출처를 기공률 계산 이력에 반드시 남기는 SOP 후보.",
+    "transfer_limit": "기체 흡착이나 3D 영상으로 직접 측정한 총기공률과 구분한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P023-AR041",
+    "paper_id": "P023",
+    "evidence_ids": [
+      "P023-R041"
+    ],
+    "ax_lanes": [
+      "AX-3"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "조기 전극 성능 스크리닝 프로토콜 후보이며 실제 공정·셀에 재검증 필요.",
+    "transfer_limit": "캘린더링 공정 소요시간이 아니다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P023-AR046",
+    "paper_id": "P023",
+    "evidence_ids": [
+      "P023-R046"
+    ],
+    "ax_lanes": [
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "확산계수 라벨에 모델·면적 정의와 한계를 붙여 surrogate 입력의 물리적 의미를 보존.",
+    "transfer_limit": "Sand 유효 확산계수를 곧바로 재료 고유 확산계수로 해석하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P023-AR102",
+    "paper_id": "P023",
+    "evidence_ids": [
+      "P023-R102"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "기공률×도전재 함량의 교호작용을 실험·모델에 포함하는 가설.",
+    "transfer_limit": "정성 경향은 본문 기준이며 그래프 수치·통계 검정은 미추출.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P023-AR128",
+    "paper_id": "P023",
+    "evidence_ids": [
+      "P023-R128"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "셀·전극 성능 데이터에 C-rate,전류밀도,로딩을 함께 저장.",
+    "transfer_limit": "C-rate 차이를 그대로 고유 수송 물성 차이로 해석하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P023-AR145",
+    "paper_id": "P023",
+    "evidence_ids": [
+      "P023-R145"
+    ],
+    "ax_lanes": [
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "전극 조성·로딩·온도에 따른 복수 임피던스 근거로 반원 할당 검증.",
+    "transfer_limit": "비검출을 물리적 부재로 바꾸지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A01",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E01"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 NCM+SE 건식 양극의 비교 소재로 활용하되 NCM 결정형·SE 공급사/PSD·도전재·바인더와 조성 차이를 기록해야 한다. Si–Gr+SE 건식 음극이나 SE+바인더 습식건조막에 공정 최적값을 직접 전이하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A02",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E02"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "우리 SE+바인더 습식건조막과는 바인더 네트워크 및 제조 경로가 다르다. 건식 PTFE 분리막의 공정창을 습식건조막의 압밀창으로 간주하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A03",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E03"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "동일 설정 gap 편차를 설명하는 입력으로 혼합·섬유화·해쇄·체질 이력을 기록한다. 180 s는 해당 장비·재료에 대해 선택한 조건이며 보편적 섬유화 완료시간이나 우리 설비 기준값이 아니다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A04",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E04"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "온도뿐 아니라 가스·이슬점·노출시간을 AX-1 입력으로 관리해야 한다. −50°C를 무열화 보장 기준으로 해석하지 않으며 전기화학 조립 시의 별도 Ar 분위기와 구분한다. 원문의 음수 부호는 렌더 이미지로도 확인했다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A05",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E05"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "전단비·속도비·전단률(s−1)을 별도 필드로 보존하고 식을 저장한다. 우리 현재 제어 구조인 설정 gap 조작과 선압·실측 gap 관측을 변경하는 근거로 쓰지 않으며, 차속 실험은 별도 장비 가용성·실험 목적 검토가 필요하다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A06",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E06"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "G2에서 조건별 제조 가능 영역을 설계하는 틀로 활용한다. 단일 전극의 동일 gap 반복 실험과 다조성·다gap 공정창 실험을 구분하며 해당 수치 범위를 우리 설비 안전범위나 권장범위로 사용하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A07",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E07"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "정상력 kN, 유압 bar, 선압 N/mm, 접촉압 MPa는 서로 다른 값으로 보존한다. 접촉 폭·장비 기하·보정 정보 없이 서로 환산하거나 현재 실험의 선압 정답값으로 넣지 않는다. 결과절의 고/저 하중 비교는 이 공통조건 문장에 덮어쓰지 않고 별도 condition_id로 추가 추출해야 한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A08",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E08"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G1",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "성형 gap과 라미네이션 gap을 별도 필드로 저장하고 값이 같다는 제약을 기록한다. 우리 습식건조 SE막 롤프레스는 분말→필름 성형·전사와 공정 단계가 다르므로 해당 gap 조건을 직접 전이하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A09",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E09"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "G2에서 성형 가능/불가, 롤 부착/자립, 응집/파손을 구분하는 관찰 라벨을 도입하는 데 활용한다. 본문에는 그림 번호 참조가 실제 캡션과 불일치하는 곳이 있어 숫자 경계를 추출할 때 실제 Fig. 5(c)를 재확인해야 한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A10",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E10"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "P4 동일 설정 gap 편차에 대해 공급량·실측 gap·선압·두께를 동기화하는 검증 가설로 사용한다. 단순 설정 gap−회복후 두께 차이를 곧바로 장비 gap opening 또는 스프링백으로 확정하지 않는다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A11",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E11"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "G0·P4에서 MD/CD 위치 좌표·타발 면적·질량·두께·측정시점·측정하중을 연결하는 구조로 가져온다. 논문에 없는 반복 수나 두께 측정하중을 추정해 채우지 말고 전체 추출 때 SI와 장비법을 추가 확인한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A12",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E12"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "350 MPa·30 s는 롤 닙 압력이나 원래 롤프레스 조건이 아니다. 이후 성능과 압축 후 두께는 재압축을 거친 결과로 태깅한다. 3 Nm는 체결토크이며 지그 기하·마찰·교정 없이는 구속압 MPa로 환산하지 않는다. 우리 G4 검증에서도 후처리·구속조건을 맞추거나 별도 요인으로 기록한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A13",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E13"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3",
+      "AX-5"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "Table 4를 렌더하여 열 제목·행·수치·단위를 확인했다. 2.08은 해당 재료·후압축·환경 이력에서 얻은 결과이므로 우리 롤프레스의 목표 전도도 또는 롤 직후 구조의 정답 라벨로 직접 사용하지 않는다. 분말군은 바인더가 없으므로 공정 차이만의 인과 비교도 아니다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P025-A14",
+    "paper_id": "P025",
+    "evidence_ids": [
+      "P025-E14"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "AX-1에 노출시간·이슬점·온도를 함께 기록하고 AX-3에서 압밀 효과와 수분 열화를 구분한다. 5 min을 우리 공정의 검증된 허용시간으로 채택하지 말고 원 인용문헌을 별도 확인한다. 약 1 h 노출과 성능 저하의 연결은 저자 해석임을 유지한다.",
+    "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+    "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P027-AS001",
+    "paper_id": "P027",
+    "evidence_ids": [
+      "P027-D001",
+      "P027-D002",
+      "P027-D003",
+      "P027-D004",
+      "P027-D005",
+      "P027-D006",
+      "P027-D007",
+      "P027-D008",
+      "P027-D009",
+      "P027-D010",
+      "P027-D011",
+      "P027-D012",
+      "P027-D013",
+      "P027-D014",
+      "P027-D015",
+      "P027-D016",
+      "P027-D017"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "압연 전후 MD 연신과 물결 진폭·파장을 함께 라벨링한다.",
+    "transfer_limit": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+    "local_validation": "레이저·마커 길이와 단면 두께를 동일 구간에서 비교",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P027-AS002",
+    "paper_id": "P027",
+    "evidence_ids": [
+      "P027-D001",
+      "P027-D002",
+      "P027-D003",
+      "P027-D004",
+      "P027-D005",
+      "P027-D006",
+      "P027-D007",
+      "P027-D008",
+      "P027-D009",
+      "P027-D010",
+      "P027-D011",
+      "P027-D012",
+      "P027-D013",
+      "P027-D014",
+      "P027-D015",
+      "P027-D016",
+      "P027-D017"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "다단 압연은 별도 실험 후보로만 등록하고 파단·주름·치밀화의 동시 제약으로 평가한다.",
+    "transfer_limit": "소형 실험과 DPC 연속체 모델로 얻은 결과다. 0.8 mm급 재료시험편을 얇은 전극에 대표시켰고 양산 호환성과 롤형상 최적화는 후속 과제다.",
+    "local_validation": "기존롤 조건 대조군과 독립 회차 반복 후 채택",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P031-AS001",
+    "paper_id": "P031",
+    "evidence_ids": [
+      "P031-D001",
+      "P031-D002",
+      "P031-D003",
+      "P031-D004",
+      "P031-D005",
+      "P031-D006",
+      "P031-D007",
+      "P031-D008",
+      "P031-D009",
+      "P031-D010",
+      "P031-D011",
+      "P031-D012",
+      "P031-D013",
+      "P031-D014",
+      "P031-D015",
+      "P031-D016",
+      "P031-D017",
+      "P031-D018",
+      "P031-D019",
+      "P031-D020"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "크랙률을 독립 불량 정답으로 고정하지 말고 접촉·저항·수명과 연결해 소재별 허용창을 정한다.",
+    "transfer_limit": "소재 화학·입도·결정형·질량 로딩이 동시에 변함. 수명 중 온도 변동과 Li 상대전극 교란. 액계셀 및 높은 전해액량, SI 미검토.",
+    "local_validation": "동일 소재·로딩·구속압을 유지한 갭 대조 실험과 완전셀 확인.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P031-AS002",
+    "paper_id": "P031",
+    "evidence_ids": [
+      "P031-D001",
+      "P031-D002",
+      "P031-D003",
+      "P031-D004",
+      "P031-D005",
+      "P031-D006",
+      "P031-D007",
+      "P031-D008",
+      "P031-D009",
+      "P031-D010",
+      "P031-D011",
+      "P031-D012",
+      "P031-D013",
+      "P031-D014",
+      "P031-D015",
+      "P031-D016",
+      "P031-D017",
+      "P031-D018",
+      "P031-D019",
+      "P031-D020"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "셀 형식·상대전극·전해액량·온도 이력을 성능 데이터 필수 맥락으로 저장한다.",
+    "transfer_limit": "소재 화학·입도·결정형·질량 로딩이 동시에 변함. 수명 중 온도 변동과 Li 상대전극 교란. 액계셀 및 높은 전해액량, SI 미검토.",
+    "local_validation": "반쪽셀 순위와 완전셀 순위의 교차 검증.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P032-AS001",
+    "paper_id": "P032",
+    "evidence_ids": [
+      "P032-D001",
+      "P032-D002",
+      "P032-D003",
+      "P032-D004",
+      "P032-D005",
+      "P032-D006",
+      "P032-D007",
+      "P032-D008",
+      "P032-D009",
+      "P032-D010",
+      "P032-D011",
+      "P032-D012",
+      "P032-D013",
+      "P032-D014",
+      "P032-D015",
+      "P032-D016"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "현재 set-gap 최적화에서 총 감육률뿐 아니라 패스별 입력 두께·출력 두께·하중과 전단 이력을 저장한다.",
+    "transfer_limit": "액계 NCA 양극 결과로 황화물 NCM+SE와 수송 경로가 다르다. 실험 상세 전체가 SI에 있어 본문만으로 제조 재현 조건을 완결할 수 없다. 온도·도전재·압연 단계가 동시에 개선되어 최종 성능 차이를 압연 단독 효과로 해석하면 안 된다. 내부 유지율 불일치와 계산 에너지밀도 분모 미확인은 데이터 품질 플래그로 남긴다.",
+    "local_validation": "최종 두께를 맞춘 단패스/다패스 시편을 독립 제조 회차로 비교하고 크랙률과 접촉 지표를 측정한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P032-AS002",
+    "paper_id": "P032",
+    "evidence_ids": [
+      "P032-D001",
+      "P032-D002",
+      "P032-D003",
+      "P032-D004",
+      "P032-D005",
+      "P032-D006",
+      "P032-D007",
+      "P032-D008",
+      "P032-D009",
+      "P032-D010",
+      "P032-D011",
+      "P032-D012",
+      "P032-D013",
+      "P032-D014",
+      "P032-D015",
+      "P032-D016"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "상류 혼련 온도와 PTFE 등급·도전재 배합을 공변량으로 유지한다.",
+    "transfer_limit": "액계 NCA 양극 결과로 황화물 NCM+SE와 수송 경로가 다르다. 실험 상세 전체가 SI에 있어 본문만으로 제조 재현 조건을 완결할 수 없다. 온도·도전재·압연 단계가 동시에 개선되어 최종 성능 차이를 압연 단독 효과로 해석하면 안 된다. 내부 유지율 불일치와 계산 에너지밀도 분모 미확인은 데이터 품질 플래그로 남긴다.",
+    "local_validation": "조성을 고정한 갭 실험과 조성 변경 실험을 캠페인으로 분리한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P032-AS003",
+    "paper_id": "P032",
+    "evidence_ids": [
+      "P032-D001",
+      "P032-D002",
+      "P032-D003",
+      "P032-D004",
+      "P032-D005",
+      "P032-D006",
+      "P032-D007",
+      "P032-D008",
+      "P032-D009",
+      "P032-D010",
+      "P032-D011",
+      "P032-D012",
+      "P032-D013",
+      "P032-D014",
+      "P032-D015",
+      "P032-D016"
+    ],
+    "ax_lanes": [
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "문헌 불일치는 양쪽 값과 원문 페이지를 보존하고 검증 전 응답 학습값에서 제외한다.",
+    "transfer_limit": "액계 NCA 양극 결과로 황화물 NCM+SE와 수송 경로가 다르다. 실험 상세 전체가 SI에 있어 본문만으로 제조 재현 조건을 완결할 수 없다. 온도·도전재·압연 단계가 동시에 개선되어 최종 성능 차이를 압연 단독 효과로 해석하면 안 된다. 내부 유지율 불일치와 계산 에너지밀도 분모 미확인은 데이터 품질 플래그로 남긴다.",
+    "local_validation": "SI 또는 정정/원자료 확인 후만 확정값 상태로 바꾼다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P033-AS001",
+    "paper_id": "P033",
+    "evidence_ids": [
+      "P033-D001",
+      "P033-D002",
+      "P033-D003",
+      "P033-D004",
+      "P033-D005",
+      "P033-D006",
+      "P033-D007",
+      "P033-D008",
+      "P033-D009",
+      "P033-D010",
+      "P033-D011",
+      "P033-D012",
+      "P033-D013",
+      "P033-D014",
+      "P033-D015"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "첫 패스에서 깨지는 시편도 별도 실패/미측정 사유로 저장하고 성공 시편과 동일한 계보 ID를 유지한다.",
+    "transfer_limit": "SiO/PTFE이며 사용자 Si-Gr+SE 조성과 다르다. SE상 및 전기화학 안정성 검증이 없다. 입자 파쇄가 필름 형성에 기여했다는 해석을 NCM 파쇄나 수명 향상으로 일반화하면 안 된다. 정확한 롤 온도·속도·갭별 순서와 표준화된 모델 오차가 충분히 보고되지 않았다. 측정 불가 초기 시편을 제외한 성공 자료만 쓰면 공정창이 왜곡된다.",
+    "local_validation": "실패 시편의 두께·외관·가능한 이미지 데이터를 남기고 0 강도나 0 용량으로 대체하지 않는다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P033-AS002",
+    "paper_id": "P033",
+    "evidence_ids": [
+      "P033-D001",
+      "P033-D002",
+      "P033-D003",
+      "P033-D004",
+      "P033-D005",
+      "P033-D006",
+      "P033-D007",
+      "P033-D008",
+      "P033-D009",
+      "P033-D010",
+      "P033-D011",
+      "P033-D012",
+      "P033-D013",
+      "P033-D014",
+      "P033-D015"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3"
+    ],
+    "gates": [
+      "G2",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "Si-Gr 음극에서는 파쇄율·PTFE 분포·응집력과 셀 특성을 별도 연결해 가설을 검증한다.",
+    "transfer_limit": "SiO/PTFE이며 사용자 Si-Gr+SE 조성과 다르다. SE상 및 전기화학 안정성 검증이 없다. 입자 파쇄가 필름 형성에 기여했다는 해석을 NCM 파쇄나 수명 향상으로 일반화하면 안 된다. 정확한 롤 온도·속도·갭별 순서와 표준화된 모델 오차가 충분히 보고되지 않았다. 측정 불가 초기 시편을 제외한 성공 자료만 쓰면 공정창이 왜곡된다.",
+    "local_validation": "NCM 양극 지표 임계값을 공유하지 않고 음극 전용 기준·반복수로 평가한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P033-AS003",
+    "paper_id": "P033",
+    "evidence_ids": [
+      "P033-D001",
+      "P033-D002",
+      "P033-D003",
+      "P033-D004",
+      "P033-D005",
+      "P033-D006",
+      "P033-D007",
+      "P033-D008",
+      "P033-D009",
+      "P033-D010",
+      "P033-D011",
+      "P033-D012",
+      "P033-D013",
+      "P033-D014",
+      "P033-D015"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "MPFEM 수치를 바로 prior로 쓰지 않고 미완결 조성·계수·압연 조건 확인 항목으로 등록한다.",
+    "transfer_limit": "SiO/PTFE이며 사용자 Si-Gr+SE 조성과 다르다. SE상 및 전기화학 안정성 검증이 없다. 입자 파쇄가 필름 형성에 기여했다는 해석을 NCM 파쇄나 수명 향상으로 일반화하면 안 된다. 정확한 롤 온도·속도·갭별 순서와 표준화된 모델 오차가 충분히 보고되지 않았다. 측정 불가 초기 시편을 제외한 성공 자료만 쓰면 공정창이 왜곡된다.",
+    "local_validation": "검증 가능한 자체 계수와 압밀 곡선을 확보하기 전 모델 도입을 보류한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P034-AS001",
+    "paper_id": "P034",
+    "evidence_ids": [
+      "P034-D001",
+      "P034-D002",
+      "P034-D003",
+      "P034-D004",
+      "P034-D005",
+      "P034-D006",
+      "P034-D007",
+      "P034-D008",
+      "P034-D009",
+      "P034-D010",
+      "P034-D011",
+      "P034-D012",
+      "P034-D013",
+      "P034-D014",
+      "P034-D015",
+      "P034-D016",
+      "P034-D017",
+      "P034-D018",
+      "P034-D019",
+      "P034-D020"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "혼련 torque-time 원곡선, peak·적분 에너지, 배치 질량, PTFE 등급, 과립 D50/분산을 rollpress 입력 lot과 연결한다.",
+    "transfer_limit": "액계 단결정 NCM811 결과이며 황화물이나 Si-Gr+SE의 직접 근거는 아니다. 20분·20초는 특정 100g 배치와 장비 조건이므로 규모가 바뀌면 동일 에너지·전단 이력이 아니다. 평가용 굴곡도는 액계 blocking electrolyte 대칭셀 기준이다. 2.8m 연속 필름 시연은 장시간 양산 수율 검증이 아니며 roll 조건 상세는 SI에 남아 있다.",
+    "local_validation": "질량당 에너지와 누적 전단의 정의를 먼저 동결하고 같은 설정 갭 반복에서 상류 공변량의 설명력을 확인한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P034-AS002",
+    "paper_id": "P034",
+    "evidence_ids": [
+      "P034-D001",
+      "P034-D002",
+      "P034-D003",
+      "P034-D004",
+      "P034-D005",
+      "P034-D006",
+      "P034-D007",
+      "P034-D008",
+      "P034-D009",
+      "P034-D010",
+      "P034-D011",
+      "P034-D012",
+      "P034-D013",
+      "P034-D014",
+      "P034-D015",
+      "P034-D016",
+      "P034-D017",
+      "P034-D018",
+      "P034-D019",
+      "P034-D020"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "성형 전 과립, 성형 필름, 치밀화 필름, 라미네이션 전극을 별도 부모-자식 제품 상태로 관리한다.",
+    "transfer_limit": "액계 단결정 NCM811 결과이며 황화물이나 Si-Gr+SE의 직접 근거는 아니다. 20분·20초는 특정 100g 배치와 장비 조건이므로 규모가 바뀌면 동일 에너지·전단 이력이 아니다. 평가용 굴곡도는 액계 blocking electrolyte 대칭셀 기준이다. 2.8m 연속 필름 시연은 장시간 양산 수율 검증이 아니며 roll 조건 상세는 SI에 남아 있다.",
+    "local_validation": "상태별 두께·로딩·밀도 기준과 파괴 위치를 검수해 단계 혼합을 방지한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P034-AS003",
+    "paper_id": "P034",
+    "evidence_ids": [
+      "P034-D001",
+      "P034-D002",
+      "P034-D003",
+      "P034-D004",
+      "P034-D005",
+      "P034-D006",
+      "P034-D007",
+      "P034-D008",
+      "P034-D009",
+      "P034-D010",
+      "P034-D011",
+      "P034-D012",
+      "P034-D013",
+      "P034-D014",
+      "P034-D015",
+      "P034-D016",
+      "P034-D017",
+      "P034-D018",
+      "P034-D019",
+      "P034-D020"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "edge roughness와 응집강도를 빠른 루프 후보로 두되 실제 hard constraint는 자체 공정과 반복성 검증 후 정한다.",
+    "transfer_limit": "액계 단결정 NCM811 결과이며 황화물이나 Si-Gr+SE의 직접 근거는 아니다. 20분·20초는 특정 100g 배치와 장비 조건이므로 규모가 바뀌면 동일 에너지·전단 이력이 아니다. 평가용 굴곡도는 액계 blocking electrolyte 대칭셀 기준이다. 2.8m 연속 필름 시연은 장시간 양산 수율 검증이 아니며 roll 조건 상세는 SI에 남아 있다.",
+    "local_validation": "현장 외관 기준 사진 및 폭/단면 정규화 인장시험을 만들고 셀 결과와 연계해 선별력을 검증한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P035-AR017",
+    "paper_id": "P035",
+    "evidence_ids": [
+      "P035-R017"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "성형 pass와 라미네이션 pass의 조건·출력을 구분한다.",
+    "transfer_limit": "학위논문의 선택 범위 검토이다. 통상적인 건조 코팅의 압밀과 직접 분말 성형을 구분해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P035-AR032",
+    "paper_id": "P035",
+    "evidence_ids": [
+      "P035-R032"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "설정 갭·운전 중 실제 갭·출구 두께를 별도로 측정한다.",
+    "transfer_limit": "학위논문의 선택 범위 검토이다. 통상적인 건조 코팅의 압밀과 직접 분말 성형을 구분해야 한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P037-AR020",
+    "paper_id": "P037",
+    "evidence_ids": [
+      "P037-R020"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "결함 위치 변화에 따른 분할 실패율을 추적하고 실패를 0으로 대체하지 않는다.",
+    "transfer_limit": "장치 개념 검증의 제한된 조건이다. 독립 배치 반복 및 장기 연속 운전 검증이 필요하다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P039-AS001",
+    "paper_id": "P039",
+    "evidence_ids": [
+      "P039-D001",
+      "P039-D002",
+      "P039-D003",
+      "P039-D004",
+      "P039-D005",
+      "P039-D006",
+      "P039-D007",
+      "P039-D008",
+      "P039-D009",
+      "P039-D010",
+      "P039-D011",
+      "P039-D012",
+      "P039-D013",
+      "P039-D014",
+      "P039-D015"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "각 패스의 입출 두께·갭·하중·MD 연신과 누적 감육률을 저장한다.",
+    "transfer_limit": "초기 양극145±3 μm·음극196±5 μm의 해당 시편 경험관계이다. 직경 비교에서 롤 도금·설비도 함께 달라 순수 직경효과 분리가 제한된다.",
+    "local_validation": "같은 최종 두께의 1패스와 2패스를 독립 제조회차로 반복 비교한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P039-AS002",
+    "paper_id": "P039",
+    "evidence_ids": [
+      "P039-D001",
+      "P039-D002",
+      "P039-D003",
+      "P039-D004",
+      "P039-D005",
+      "P039-D006",
+      "P039-D007",
+      "P039-D008",
+      "P039-D009",
+      "P039-D010",
+      "P039-D011",
+      "P039-D012",
+      "P039-D013",
+      "P039-D014",
+      "P039-D015"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "롤 직경·도금·설비 ID를 모델 적용범위에 포함한다.",
+    "transfer_limit": "초기 양극145±3 μm·음극196±5 μm의 해당 시편 경험관계이다. 직경 비교에서 롤 도금·설비도 함께 달라 순수 직경효과 분리가 제한된다.",
+    "local_validation": "설비 간 비교에서 로트·온도·속도를 맞춰 검증한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P040-AS001",
+    "paper_id": "P040",
+    "evidence_ids": [
+      "P040-D001",
+      "P040-D002",
+      "P040-D003",
+      "P040-D004",
+      "P040-D005",
+      "P040-D006",
+      "P040-D007",
+      "P040-D008",
+      "P040-D009",
+      "P040-D010",
+      "P040-D011",
+      "P040-D012",
+      "P040-D013",
+      "P040-D014",
+      "P040-D015"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "두께·저항 최적화에 집전체 압입·인장 연신·파괴에너지 제약을 추가한다.",
+    "transfer_limit": "특정 액계 양음극의 고하중 결과이며980 N/mm를 다른조성·폭·설비의 최적값으로 전이할 수 없다. 두께가 포화되어도 손상이 계속 증가할 수 있다.",
+    "local_validation": "갭 단계별 동일 구간에서 단면·인장·셀 결과를 함께 검증한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P040-AS002",
+    "paper_id": "P040",
+    "evidence_ids": [
+      "P040-D001",
+      "P040-D002",
+      "P040-D003",
+      "P040-D004",
+      "P040-D005",
+      "P040-D006",
+      "P040-D007",
+      "P040-D008",
+      "P040-D009",
+      "P040-D010",
+      "P040-D011",
+      "P040-D012",
+      "P040-D013",
+      "P040-D014",
+      "P040-D015"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "박리각도·속도·파괴면을 측정 메타데이터로 고정한다.",
+    "transfer_limit": "특정 액계 양음극의 고하중 결과이며980 N/mm를 다른조성·폭·설비의 최적값으로 전이할 수 없다. 두께가 포화되어도 손상이 계속 증가할 수 있다.",
+    "local_validation": "측정 반복과 독립 제조 반복을 분리해 기록한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P041-AS001",
+    "paper_id": "P041",
+    "evidence_ids": [
+      "P041-D001",
+      "P041-D002",
+      "P041-D003",
+      "P041-D004",
+      "P041-D005",
+      "P041-D006",
+      "P041-D007",
+      "P041-D008",
+      "P041-D009",
+      "P041-D010",
+      "P041-D011",
+      "P041-D012",
+      "P041-D013",
+      "P041-D014"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "속도를 바꿀 때 두께뿐 아니라 MD 연신과 결함을 확인한다.",
+    "transfer_limit": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+    "local_validation": "동일 최종 두께로 맞춘 속도 대조실험을 수행한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P041-AS002",
+    "paper_id": "P041",
+    "evidence_ids": [
+      "P041-D001",
+      "P041-D002",
+      "P041-D003",
+      "P041-D004",
+      "P041-D005",
+      "P041-D006",
+      "P041-D007",
+      "P041-D008",
+      "P041-D009",
+      "P041-D010",
+      "P041-D011",
+      "P041-D012",
+      "P041-D013",
+      "P041-D014"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "전자저항·SE 이온전도·접촉망을 각각 응답으로 둔다.",
+    "transfer_limit": "구형입자·균일 CBD박막·강체집전체·입자파쇄 미포함이다. 액계 공극의 이온전도 결론을 황화물 SE 고체전도망에 그대로 쓰지 않는다.",
+    "local_validation": "자체 SE 시스템에서 수송 방향과 구속압을 고정해 검증한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P043-AS001",
+    "paper_id": "P043",
+    "evidence_ids": [
+      "P043-D001",
+      "P043-D002",
+      "P043-D003",
+      "P043-D004",
+      "P043-D005",
+      "P043-D006",
+      "P043-D007",
+      "P043-D008",
+      "P043-D009",
+      "P043-D010",
+      "P043-D011",
+      "P043-D012",
+      "P043-D013",
+      "P043-D014"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "원실험 DOI와 자료 재사용 관계를 기록해 중복 학습을 막는다.",
+    "transfer_limit": "여러선행논문실험값을비교기준으로사용한모델연구이며독립신규실험조건으로중복집계하지않는다. 롤회전·전단을평판근사하고DEM공극률은CBD를별도고체상으로포함하지않는다.",
+    "local_validation": "같은 Zheng 실험을 사용한 모델 논문은 동일 출처 그룹으로 분리한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P043-AS002",
+    "paper_id": "P043",
+    "evidence_ids": [
+      "P043-D001",
+      "P043-D002",
+      "P043-D003",
+      "P043-D004",
+      "P043-D005",
+      "P043-D006",
+      "P043-D007",
+      "P043-D008",
+      "P043-D009",
+      "P043-D010",
+      "P043-D011",
+      "P043-D012",
+      "P043-D013",
+      "P043-D014"
+    ],
+    "ax_lanes": [
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "AX3 예측은 저율과 고율을 분리 검증한다.",
+    "transfer_limit": "여러선행논문실험값을비교기준으로사용한모델연구이며독립신규실험조건으로중복집계하지않는다. 롤회전·전단을평판근사하고DEM공극률은CBD를별도고체상으로포함하지않는다.",
+    "local_validation": "실제 SE 복합전극의 수송망·운전압으로 검증하고 액계 젖음 메커니즘을 직접 전이하지 않는다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P044-AS001",
+    "paper_id": "P044",
+    "evidence_ids": [
+      "P044-D001",
+      "P044-D002",
+      "P044-D003",
+      "P044-D004",
+      "P044-D005",
+      "P044-D006",
+      "P044-D007",
+      "P044-D008",
+      "P044-D009",
+      "P044-D010",
+      "P044-D011",
+      "P044-D012",
+      "P044-D013",
+      "P044-D014",
+      "P044-D015",
+      "P044-D016",
+      "P044-D017",
+      "P044-D018",
+      "P044-D019",
+      "P044-D020",
+      "P044-D021"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "논문 하중·압력의 단위와 계산/실측 출처를 필수 태그로 저장한다.",
+    "transfer_limit": "SI 모델 경계조건 미검토; 하중은 계산값이며 실측값이 아니다. 집전체 10mm 표기 및 rate 유지율 불일치. 수계 graphite 액계 반쪽셀로 건식 Si-Gr+SE와 다름.",
+    "local_validation": "N/m·N/mm·N·MPa를 원단위로 보존하고 폭·접촉 길이 근거 없이 상호 변환 금지.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P044-AS002",
+    "paper_id": "P044",
+    "evidence_ids": [
+      "P044-D001",
+      "P044-D002",
+      "P044-D003",
+      "P044-D004",
+      "P044-D005",
+      "P044-D006",
+      "P044-D007",
+      "P044-D008",
+      "P044-D009",
+      "P044-D010",
+      "P044-D011",
+      "P044-D012",
+      "P044-D013",
+      "P044-D014",
+      "P044-D015",
+      "P044-D016",
+      "P044-D017",
+      "P044-D018",
+      "P044-D019",
+      "P044-D020",
+      "P044-D021"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "수치열-요약문-그림 간 일관성 검사 후 문헌 데이터를 모델 후보에 반영한다.",
+    "transfer_limit": "SI 모델 경계조건 미검토; 하중은 계산값이며 실측값이 아니다. 집전체 10mm 표기 및 rate 유지율 불일치. 수계 graphite 액계 반쪽셀로 건식 Si-Gr+SE와 다름.",
+    "local_validation": "모순값은 격리하고 자체 센서/셀 데이터로 모델 보정.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P045-AS001",
+    "paper_id": "P045",
+    "evidence_ids": [
+      "P045-D001",
+      "P045-D002",
+      "P045-D003",
+      "P045-D004",
+      "P045-D005",
+      "P045-D006",
+      "P045-D007",
+      "P045-D008",
+      "P045-D009",
+      "P045-D010",
+      "P045-D011",
+      "P045-D012",
+      "P045-D013",
+      "P045-D014",
+      "P045-D015",
+      "P045-D016",
+      "P045-D017",
+      "P045-D018"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-3"
+    ],
+    "gates": [
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "Si-Gr계는 압연 직후뿐 아니라 화성 후 두께·균열·접촉 저항을 같은 시편 계보로 추적한다.",
+    "transfer_limit": "비활물질 50%이며 Si-Gr+SE 건식 전극과 거리가 큼. 광학셀은 자유 굽힘 및 낮은 SOC/2nd cycle이고 산업셀 구속과 다름. 결론의 CAL1/CAL2 strain·modulus 서술 불일치.",
+    "local_validation": "우리 Si 함량·SE·구속압에서 화성 전후 영상/두께 대조.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P045-AS002",
+    "paper_id": "P045",
+    "evidence_ids": [
+      "P045-D001",
+      "P045-D002",
+      "P045-D003",
+      "P045-D004",
+      "P045-D005",
+      "P045-D006",
+      "P045-D007",
+      "P045-D008",
+      "P045-D009",
+      "P045-D010",
+      "P045-D011",
+      "P045-D012",
+      "P045-D013",
+      "P045-D014",
+      "P045-D015",
+      "P045-D016",
+      "P045-D017",
+      "P045-D018"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "역학 추정 응력은 직접 측정 필드와 분리하고 가정·적용 SOC·계산 버전을 저장한다.",
+    "transfer_limit": "비활물질 50%이며 Si-Gr+SE 건식 전극과 거리가 큼. 광학셀은 자유 굽힘 및 낮은 SOC/2nd cycle이고 산업셀 구속과 다름. 결론의 CAL1/CAL2 strain·modulus 서술 불일치.",
+    "local_validation": "실측 변형과 예측 변형을 독립 시편에서 검증.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P048-AR005",
+    "paper_id": "P048",
+    "evidence_ids": [
+      "P048-R005"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "장비 사양과 실제 공정값을 구분하고 미계측값을 표시한다.",
+    "transfer_limit": "두 소재·두 장비 조건이며 완전한 요인분리 실험이 아니다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P048-AR011",
+    "paper_id": "P048",
+    "evidence_ids": [
+      "P048-R011"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "원단위와 정규화 단위를 나누고 원문 단위 충돌을 검토 대상으로 둔다.",
+    "transfer_limit": "두 소재·두 장비 조건이며 완전한 요인분리 실험이 아니다. 오자를 추정하여 mg/cm²로 자동 정규화하지 않았다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P048-AR028",
+    "paper_id": "P048",
+    "evidence_ids": [
+      "P048-R028"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "분석자·수동 수정 로그와 실패 사례를 저장한다.",
+    "transfer_limit": "두 소재·두 장비 조건이며 완전한 요인분리 실험이 아니다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P048-AR029",
+    "paper_id": "P048",
+    "evidence_ids": [
+      "P048-R029"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "같은 위치의 검증쌍 확보 전에는 센서 간 오차를 직접 비교하지 않는다.",
+    "transfer_limit": "두 소재·두 장비 조건이며 완전한 요인분리 실험이 아니다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P051-AS001",
+    "paper_id": "P051",
+    "evidence_ids": [
+      "P051-D001",
+      "P051-D002",
+      "P051-D003",
+      "P051-D004",
+      "P051-D005",
+      "P051-D006",
+      "P051-D007",
+      "P051-D008",
+      "P051-D009",
+      "P051-D010",
+      "P051-D011",
+      "P051-D012",
+      "P051-D013",
+      "P051-D014",
+      "P051-D015",
+      "P051-D016",
+      "P051-D017",
+      "P051-D018"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "Si-Gr 입도·Si 함량·바인더·혼합/코팅 이력을 압연 실험의 블록 변수로 둔다.",
+    "transfer_limit": "CMC 7% 수계/액계이며 건식 Si-Gr+SE에 최적 공극률 전이 불가. CB/CMC 뒤바뀐 문장, 전극 면적 단위 불일치. SI 굴곡도 원시 수치 미검토.",
+    "local_validation": "동일 상류 배치 내 갭 변화와 별도 배치 검증을 분리.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P051-AS002",
+    "paper_id": "P051",
+    "evidence_ids": [
+      "P051-D001",
+      "P051-D002",
+      "P051-D003",
+      "P051-D004",
+      "P051-D005",
+      "P051-D006",
+      "P051-D007",
+      "P051-D008",
+      "P051-D009",
+      "P051-D010",
+      "P051-D011",
+      "P051-D012",
+      "P051-D013",
+      "P051-D014",
+      "P051-D015",
+      "P051-D016",
+      "P051-D017",
+      "P051-D018"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3"
+    ],
+    "gates": [
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "접착·크랙이 좋아도 수송/화성 후 성능이 나쁠 수 있도록 다중 품질 게이트를 설계한다.",
+    "transfer_limit": "CMC 7% 수계/액계이며 건식 Si-Gr+SE에 최적 공극률 전이 불가. CB/CMC 뒤바뀐 문장, 전극 면적 단위 불일치. SI 굴곡도 원시 수치 미검토.",
+    "local_validation": "화성 후 이온/전자 저항·두께·셀 성능을 같은 계보로 추적.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P052-AS001",
+    "paper_id": "P052",
+    "evidence_ids": [
+      "P052-D001",
+      "P052-D002",
+      "P052-D003",
+      "P052-D004",
+      "P052-D005",
+      "P052-D006",
+      "P052-D007",
+      "P052-D008",
+      "P052-D009",
+      "P052-D010",
+      "P052-D011",
+      "P052-D012",
+      "P052-D013",
+      "P052-D014",
+      "P052-D015",
+      "P052-D016",
+      "P052-D017",
+      "P052-D018",
+      "P052-D019",
+      "P052-D020"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "조성별 동일 밀도 달성 하중과 springback을 따로 학습한다.",
+    "transfer_limit": "HC 혼합으로 Si-Gr+SE와 직접 소재 동일성이 없음. rate 20°C와 도금 0°C 시험을 혼합하면 오해. 수명 장기 최적점보다 충전율별 성능 비교.",
+    "local_validation": "set gap → 하중/실제 갭 → 출구 두께 → 지연 두께를 같은 구간 ID로 연결.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P052-AS002",
+    "paper_id": "P052",
+    "evidence_ids": [
+      "P052-D001",
+      "P052-D002",
+      "P052-D003",
+      "P052-D004",
+      "P052-D005",
+      "P052-D006",
+      "P052-D007",
+      "P052-D008",
+      "P052-D009",
+      "P052-D010",
+      "P052-D011",
+      "P052-D012",
+      "P052-D013",
+      "P052-D014",
+      "P052-D015",
+      "P052-D016",
+      "P052-D017",
+      "P052-D018",
+      "P052-D019",
+      "P052-D020"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "성능 목표에 충전율·온도·초기 CE·체적 에너지밀도 분모를 명시한다.",
+    "transfer_limit": "HC 혼합으로 Si-Gr+SE와 직접 소재 동일성이 없음. rate 20°C와 도금 0°C 시험을 혼합하면 오해. 수명 장기 최적점보다 충전율별 성능 비교.",
+    "local_validation": "동일 셀 설계에서 온도별 rate 및 화성 손실 비교.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P053-AR004",
+    "paper_id": "P053",
+    "evidence_ids": [
+      "P053-R004"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "AX-1에서 유압·롤힘·선하중·접촉압을 다른 필드로 분리하고 환산계수 출처를 저장한다.",
+    "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P053-AR005",
+    "paper_id": "P053",
+    "evidence_ids": [
+      "P053-R005"
+    ],
+    "ax_lanes": [
+      "AX-5"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "설정 gap과 압연 후 공극률을 조작값과 응답값으로 구분한다.",
+    "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P053-AR006",
+    "paper_id": "P053",
+    "evidence_ids": [
+      "P053-R006"
+    ],
+    "ax_lanes": [
+      "AX-5"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "보조판 두께·예열·층구성을 기록하여 설정 gap을 전극 최종두께로 오해하지 않도록 한다.",
+    "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P053-AR007",
+    "paper_id": "P053",
+    "evidence_ids": [
+      "P053-R007"
+    ],
+    "ax_lanes": [
+      "AX-5"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "각 패스의 방향·반복 결정·목표두께 판정 이력을 분리해 기록한다.",
+    "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P053-AR008",
+    "paper_id": "P053",
+    "evidence_ids": [
+      "P053-R008"
+    ],
+    "ax_lanes": [
+      "AX-5"
+    ],
+    "gates": [
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "G2 초기 DOE 예시로 삼되 로딩·온도·목표공극률과 실제 조작 gap의 역할을 구별한다.",
+    "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P053-AR013",
+    "paper_id": "P053",
+    "evidence_ids": [
+      "P053-R013"
+    ],
+    "ax_lanes": [
+      "AX-5"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "셀 반복과 제조 반복의 수를 별도로 저장하고 모델 검증을 제조 조건·배치 단위로 설계한다.",
+    "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P053-AR018",
+    "paper_id": "P053",
+    "evidence_ids": [
+      "P053-R018"
+    ],
+    "ax_lanes": [
+      "AX-3"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "AX-3 평가후 성능예측 모델과 설정값 추천 모델을 구분한다. 압연 후에만 얻는 두께·공극률·밀도를 추천 시점 입력으로 그대로 넣지 않는다.",
+    "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P053-AR019",
+    "paper_id": "P053",
+    "evidence_ids": [
+      "P053-R019"
+    ],
+    "ax_lanes": [
+      "AX-5"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "회차·조건을 묶어 분리하는 검증과 독립 제조 배치 외부검증을 별도로 추가한다.",
+    "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P053-AR020",
+    "paper_id": "P053",
+    "evidence_ids": [
+      "P053-R020"
+    ],
+    "ax_lanes": [
+      "AX-5"
+    ],
+    "gates": [],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "SHAP 중요도를 독립 인과효과로 해석하지 않고, 물리적 관계와 통제 실험으로 확인한다.",
+    "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P055-AS001",
+    "paper_id": "P055",
+    "evidence_ids": [
+      "P055-D001",
+      "P055-D002",
+      "P055-D003",
+      "P055-D004",
+      "P055-D005",
+      "P055-D006",
+      "P055-D007",
+      "P055-D008",
+      "P055-D009",
+      "P055-D010",
+      "P055-D011",
+      "P055-D012",
+      "P055-D013",
+      "P055-D014",
+      "P055-D015"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "로트별 하중–두께 곡선을 피팅하고 계측오차를 예측구간에 반영한다.",
+    "transfer_limit": "평판 RVE 압축으로 롤접촉을 근사하고 집전체 변형력을 하중합산에서 제외한다. 피팅과 보정에 쓴 실험을 별도 독립검증으로 과대해석하지 않는다.",
+    "local_validation": "독립 회차의 두께·질량 반복 측정으로 오차 범위를 검증한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P055-AS002",
+    "paper_id": "P055",
+    "evidence_ids": [
+      "P055-D001",
+      "P055-D002",
+      "P055-D003",
+      "P055-D004",
+      "P055-D005",
+      "P055-D006",
+      "P055-D007",
+      "P055-D008",
+      "P055-D009",
+      "P055-D010",
+      "P055-D011",
+      "P055-D012",
+      "P055-D013",
+      "P055-D014",
+      "P055-D015"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "저항 포화 이후의 갭 축소는 파쇄·집전체 손상·셀 효과를 함께 평가한다.",
+    "transfer_limit": "평판 RVE 압축으로 롤접촉을 근사하고 집전체 변형력을 하중합산에서 제외한다. 피팅과 보정에 쓴 실험을 별도 독립검증으로 과대해석하지 않는다.",
+    "local_validation": "동일 시편 계보에서 저항·결함·셀 결과를 연결한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P060-AS001",
+    "paper_id": "P060",
+    "evidence_ids": [
+      "P060-D001",
+      "P060-D002",
+      "P060-D003",
+      "P060-D004",
+      "P060-D005",
+      "P060-D006",
+      "P060-D007",
+      "P060-D008",
+      "P060-D009",
+      "P060-D010",
+      "P060-D011",
+      "P060-D012",
+      "P060-D013"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "AX4 보정에서 로딩과 언로딩 오차를 별도 목적함수로 둔다.",
+    "transfer_limit": "OFAT와상관계수는해당기준점·탐색범위의민감도이며교호작용·글로벌중요도·모든조성의변수순위가아니다. 결과는최종자동최적화완성보다보정변수선별방법에초점이다.",
+    "local_validation": "최종 두께만 맞춘 모델과 하중·회복을 함께 맞춘 모델을 독립 회차로 비교한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P060-AS002",
+    "paper_id": "P060",
+    "evidence_ids": [
+      "P060-D001",
+      "P060-D002",
+      "P060-D003",
+      "P060-D004",
+      "P060-D005",
+      "P060-D006",
+      "P060-D007",
+      "P060-D008",
+      "P060-D009",
+      "P060-D010",
+      "P060-D011",
+      "P060-D012",
+      "P060-D013"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "문헌의 변수 선별 절차를 실험설계 축소에 활용한다.",
+    "transfer_limit": "OFAT와상관계수는해당기준점·탐색범위의민감도이며교호작용·글로벌중요도·모든조성의변수순위가아니다. 결과는최종자동최적화완성보다보정변수선별방법에초점이다.",
+    "local_validation": "온도×갭과 바인더×로딩 교호작용은 추가 DOE로 검증한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P061-AS001",
+    "paper_id": "P061",
+    "evidence_ids": [
+      "P061-D001",
+      "P061-D002",
+      "P061-D003",
+      "P061-D004",
+      "P061-D005",
+      "P061-D006",
+      "P061-D007",
+      "P061-D008",
+      "P061-D009",
+      "P061-D010",
+      "P061-D011",
+      "P061-D012",
+      "P061-D013",
+      "P061-D014",
+      "P061-D015",
+      "P061-D016",
+      "P061-D017",
+      "P061-D018",
+      "P061-D019",
+      "P061-D020"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "AX4 물리 모델은 최소 두께/회복과 하중/기계 응답을 함께 보정하고, 전도·셀 성능을 별도의 검증 계층으로 둔다.",
+    "transfer_limit": "실제 회전 롤 대신 평면 압축을 사용하며 입자 파쇄는 미포함이다. 정규화 압입 일치는 절대 하중 예측 검증과 다르다. NMC111/PVDF 액계 모델로 SE 접촉·파괴·건식 섬유화를 보정하지 않았다.",
+    "local_validation": "독립 배치에서 실제 gap·하중·압연 직후/지연 두께를 검증하고 영상·저항을 추가 대조한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P061-AS002",
+    "paper_id": "P061",
+    "evidence_ids": [
+      "P061-D001",
+      "P061-D002",
+      "P061-D003",
+      "P061-D004",
+      "P061-D005",
+      "P061-D006",
+      "P061-D007",
+      "P061-D008",
+      "P061-D009",
+      "P061-D010",
+      "P061-D011",
+      "P061-D012",
+      "P061-D013",
+      "P061-D014",
+      "P061-D015",
+      "P061-D016",
+      "P061-D017",
+      "P061-D018",
+      "P061-D019",
+      "P061-D020"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "시뮬레이션 결과에는 경계조건, 접촉 법칙, 수렴용 변경 물성, 포함하지 않은 파괴 기구를 저장한다.",
+    "transfer_limit": "실제 회전 롤 대신 평면 압축을 사용하며 입자 파쇄는 미포함이다. 정규화 압입 일치는 절대 하중 예측 검증과 다르다. NMC111/PVDF 액계 모델로 SE 접촉·파괴·건식 섬유화를 보정하지 않았다.",
+    "local_validation": "단순 압축 모델과 회전 롤 모델의 차이를 별도 실험으로 평가한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P062-AR019",
+    "paper_id": "P062",
+    "evidence_ids": [
+      "P062-R019"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "수분의 기준질량과 공정시점을 함께 저장한다.",
+    "transfer_limit": "한 배치의 고로딩 NCM622 조건이다. 수분과 구조 변화의 영향을 분리하지 못한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P062-AR033",
+    "paper_id": "P062",
+    "evidence_ids": [
+      "P062-R033"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "수치와 함께 파괴 위치를 기록하고 집전체 접착력으로 단정하지 않는다.",
+    "transfer_limit": "한 배치의 고로딩 NCM622 조건이다. 수분과 구조 변화의 영향을 분리하지 못한다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P063-AS001",
+    "paper_id": "P063",
+    "evidence_ids": [
+      "P063-D001",
+      "P063-D002",
+      "P063-D003",
+      "P063-D004",
+      "P063-D005",
+      "P063-D006",
+      "P063-D007",
+      "P063-D008",
+      "P063-D009",
+      "P063-D010",
+      "P063-D011",
+      "P063-D012",
+      "P063-D013",
+      "P063-D014",
+      "P063-D015",
+      "P063-D016",
+      "P063-D017",
+      "P063-D018"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "원료·혼합·건조 이력을 압연 입력의 부모 데이터로 연결하고 초기 두께·밀도·로딩을 공변량으로 둔다.",
+    "transfer_limit": "SC를 바꾸면서 로딩·두께도 달라져 순수 형상 효과와 교란된다. 2D 분할은 3D 연결성과 다르며 SI/분할 정답 검증은 미확인이다. CBD 형상 설명 단락에 동일 SC69 라벨이 상반되게 반복되는 표기 문제가 있다.",
+    "local_validation": "동일 로딩에서 조성·상류 조건을 블록화하여 gap×온도 효과를 분리한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P063-AS002",
+    "paper_id": "P063",
+    "evidence_ids": [
+      "P063-D001",
+      "P063-D002",
+      "P063-D003",
+      "P063-D004",
+      "P063-D005",
+      "P063-D006",
+      "P063-D007",
+      "P063-D008",
+      "P063-D009",
+      "P063-D010",
+      "P063-D011",
+      "P063-D012",
+      "P063-D013",
+      "P063-D014",
+      "P063-D015",
+      "P063-D016",
+      "P063-D017",
+      "P063-D018"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3"
+    ],
+    "gates": [
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "AX2에서 평균 공극률뿐 아니라 두께 방향 AM/SE/바인더 분포와 표면 치밀층을 특징으로 만든다.",
+    "transfer_limit": "SC를 바꾸면서 로딩·두께도 달라져 순수 형상 효과와 교란된다. 2D 분할은 3D 연결성과 다르며 SI/분할 정답 검증은 미확인이다. CBD 형상 설명 단락에 동일 SC69 라벨이 상반되게 반복되는 표기 문제가 있다.",
+    "local_validation": "우리 SE 복합체의 상 분할 정답과 반복 시야를 확보하고 전도·셀 성능에 연결한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AD003",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D003"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G1"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "공정 취급성 결함과 셀 성능 결함의 라벨을 분리한다.",
+    "transfer_limit": "전문가·운영 경험과 액계 전극 중심의 분류. 자체 전고체 소재의 발생률·임계치로 직접 사용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AD004",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D004"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "육안 결함 사전에 발생 위치와 형상을 분리하고 기준 사진을 연결한다.",
+    "transfer_limit": "전문가·운영 경험과 액계 전극 중심의 분류. 자체 전고체 소재의 발생률·임계치로 직접 사용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AD005",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D005"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "압연 전후 동일 MD/TD 위치를 연결해 기존 결함과 새 결함을 구분한다.",
+    "transfer_limit": "전문가·운영 경험과 액계 전극 중심의 분류. 자체 전고체 소재의 발생률·임계치로 직접 사용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AD006",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D006"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "박리 원인을 압연 gap 하나로 귀속하지 않고 상류 이력과 접착 시험을 결합한다.",
+    "transfer_limit": "전문가·운영 경험과 액계 전극 중심의 분류. 자체 전고체 소재의 발생률·임계치로 직접 사용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AD007",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D007"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "웹 장력 상태, 절단 전후, 측정 위치를 기하 결함 데이터에 기록한다.",
+    "transfer_limit": "전문가·운영 경험과 액계 전극 중심의 분류. 자체 전고체 소재의 발생률·임계치로 직접 사용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AD008",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D008"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "카메라 결함 점수만으로 숨은 기공 폐색·입자 파손·취성을 대체하지 않는다.",
+    "transfer_limit": "전문가·운영 경험과 액계 전극 중심의 분류. 자체 전고체 소재의 발생률·임계치로 직접 사용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AD009",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D009"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-3"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "공정 불량 제약과 전기화학 열화 지표를 별도로 유지한다.",
+    "transfer_limit": "전문가·운영 경험과 액계 전극 중심의 분류. 자체 전고체 소재의 발생률·임계치로 직접 사용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AD010",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D010"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G1",
+      "G7"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "후속 취급성 평가를 공정 제약 후보로 기록하되 임계값은 자체 시험으로 정한다.",
+    "transfer_limit": "전문가·운영 경험과 액계 전극 중심의 분류. 자체 전고체 소재의 발생률·임계치로 직접 사용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AD011",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D011"
+    ],
+    "ax_lanes": [
+      "AX-2",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "전고체 층간 접촉 손실·SE층 균일도·크랙을 기존 LIB 결함 체계에 추가 검증한다.",
+    "transfer_limit": "전문가·운영 경험과 액계 전극 중심의 분류. 자체 전고체 소재의 발생률·임계치로 직접 사용하지 않는다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P064-AS001",
+    "paper_id": "P064",
+    "evidence_ids": [
+      "P064-D001",
+      "P064-D002",
+      "P064-D003",
+      "P064-D004",
+      "P064-D005",
+      "P064-D006",
+      "P064-D007",
+      "P064-D008",
+      "P064-D009",
+      "P064-D010",
+      "P064-D011",
+      "P064-D012",
+      "P064-D013",
+      "P064-D014",
+      "P064-D015",
+      "P064-D016",
+      "P064-D017",
+      "P064-D018",
+      "P064-D019",
+      "P064-D020",
+      "P064-D021",
+      "P064-D022",
+      "P064-D023"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G2",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "육안 라벨·MD/TD 위치·결함 크기·후속 취급성과 셀 열화를 분리한 결함 사전을 만든다.",
+    "transfer_limit": "DMM은 특정 액계 공정에 대한 전문가 척도이며 불량률·보편 가중치가 아니다. 기존 소재 중심이므로 전고체 접촉·층 균일도·SE 크랙 분류를 추가해야 한다.",
+    "local_validation": "동일 시편을 검사자별 재판정하고 절단 전후 형상 차이 및 후속 불량과 대조한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P065-AS001",
+    "paper_id": "P065",
+    "evidence_ids": [
+      "P065-D001",
+      "P065-D002",
+      "P065-D003",
+      "P065-D004",
+      "P065-D005",
+      "P065-D006",
+      "P065-D007",
+      "P065-D008",
+      "P065-D009",
+      "P065-D010",
+      "P065-D011",
+      "P065-D012",
+      "P065-D013",
+      "P065-D014",
+      "P065-D015",
+      "P065-D016",
+      "P065-D017",
+      "P065-D018",
+      "P065-D019"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "실측·시뮬레이션·문헌 데이터를 분리 저장하고 실제 제조 조건 수와 합성 반복 수를 따로 집계한다.",
+    "transfer_limit": "무작위 합성 데이터 검증이며 독립 제조 회차·새 설비 검증이 아니다. CBD 내부 공극·입자 파괴·실제 변형 경로를 충분히 모델링하지 않는다. 40–50% 초기 공극, 93–96% AM, 20–170 MPa의 액계 NMC111 범위이다.",
+    "local_validation": "모든 합성 시료에 부모 실험/생성기 버전을 연결하고 독립 실험 배치를 최종 검증에만 사용한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P065-AS002",
+    "paper_id": "P065",
+    "evidence_ids": [
+      "P065-D001",
+      "P065-D002",
+      "P065-D003",
+      "P065-D004",
+      "P065-D005",
+      "P065-D006",
+      "P065-D007",
+      "P065-D008",
+      "P065-D009",
+      "P065-D010",
+      "P065-D011",
+      "P065-D012",
+      "P065-D013",
+      "P065-D014",
+      "P065-D015",
+      "P065-D016",
+      "P065-D017",
+      "P065-D018",
+      "P065-D019"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "설명 가능 식은 후보 모델로 사용하되 gap 설정 전 가용 입력만 넣고 불확실성·외삽 범위를 표시한다.",
+    "transfer_limit": "무작위 합성 데이터 검증이며 독립 제조 회차·새 설비 검증이 아니다. CBD 내부 공극·입자 파괴·실제 변형 경로를 충분히 모델링하지 않는다. 40–50% 초기 공극, 93–96% AM, 20–170 MPa의 액계 NMC111 범위이다.",
+    "local_validation": "단순 회귀·물리식·합성 데이터 보강 모델을 같은 외부 회차에서 비교한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P067-AS001",
+    "paper_id": "P067",
+    "evidence_ids": [
+      "P067-D001",
+      "P067-D002",
+      "P067-D003",
+      "P067-D004",
+      "P067-D005",
+      "P067-D006",
+      "P067-D007",
+      "P067-D008",
+      "P067-D009",
+      "P067-D010",
+      "P067-D011",
+      "P067-D012",
+      "P067-D013",
+      "P067-D014",
+      "P067-D015",
+      "P067-D016"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "회복 데이터에 분모·하중 해제 시점·측정 시간을 필수로 둔다.",
+    "transfer_limit": "고압밀 입자파쇄와바인더bond재형성은포함하지않고회복률은모델예측이다. 당시실측불가라는설명을현재설비센서의불가능성으로일반화하지않는다.",
+    "local_validation": "직후·지연 두께와 하중 중 갭을 측정 가능한 범위에서 구분한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P067-AS002",
+    "paper_id": "P067",
+    "evidence_ids": [
+      "P067-D001",
+      "P067-D002",
+      "P067-D003",
+      "P067-D004",
+      "P067-D005",
+      "P067-D006",
+      "P067-D007",
+      "P067-D008",
+      "P067-D009",
+      "P067-D010",
+      "P067-D011",
+      "P067-D012",
+      "P067-D013",
+      "P067-D014",
+      "P067-D015",
+      "P067-D016"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "압밀 수준 분리 검증에 제조회차·소재로트 외부 검증을 추가한다.",
+    "transfer_limit": "고압밀 입자파쇄와바인더bond재형성은포함하지않고회복률은모델예측이다. 당시실측불가라는설명을현재설비센서의불가능성으로일반화하지않는다.",
+    "local_validation": "압밀 범위 내 보정 후 새 로트에서 예측 오차와 결함 발생을 확인한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P068-AS001",
+    "paper_id": "P068",
+    "evidence_ids": [
+      "P068-D001",
+      "P068-D002",
+      "P068-D003",
+      "P068-D004",
+      "P068-D005",
+      "P068-D006",
+      "P068-D007",
+      "P068-D008",
+      "P068-D009",
+      "P068-D010",
+      "P068-D011",
+      "P068-D012",
+      "P068-D013",
+      "P068-D014",
+      "P068-D015",
+      "P068-D016",
+      "P068-D017",
+      "P068-D018"
+    ],
+    "ax_lanes": [
+      "AX-3",
+      "AX-4"
+    ],
+    "gates": [
+      "G3",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "BO 목표를 rate별 체적 성능과 누적 전달 에너지로 정의하고 유지율 단독 최적화를 피한다.",
+    "transfer_limit": "일축 준정적 MPa를 롤 선하중·gap으로 직접 전환 불가. 고정 N/P와 특정 양·음극 조합이 수명 차를 교란. tortuosity는 공극률 기반 계산으로 직접 3D 관찰이 아님.",
+    "local_validation": "동일 Ah/Wh 처리량에서 열화 비교하고 초기 절대 용량 동시 보고.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P068-AS002",
+    "paper_id": "P068",
+    "evidence_ids": [
+      "P068-D001",
+      "P068-D002",
+      "P068-D003",
+      "P068-D004",
+      "P068-D005",
+      "P068-D006",
+      "P068-D007",
+      "P068-D008",
+      "P068-D009",
+      "P068-D010",
+      "P068-D011",
+      "P068-D012",
+      "P068-D013",
+      "P068-D014",
+      "P068-D015",
+      "P068-D016",
+      "P068-D017",
+      "P068-D018"
+    ],
+    "ax_lanes": [
+      "AX-4",
+      "AX-5"
+    ],
+    "gates": [
+      "G0",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "문헌 시험 유형을 roll/uniaxial로 분리하고 변형 경로가 다른 데이터는 물리 prior 수준으로만 사용한다.",
+    "transfer_limit": "일축 준정적 MPa를 롤 선하중·gap으로 직접 전환 불가. 고정 N/P와 특정 양·음극 조합이 수명 차를 교란. tortuosity는 공극률 기반 계산으로 직접 3D 관찰이 아님.",
+    "local_validation": "자체 롤 실험으로 다른 하중 경로의 전이 오차 측정.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P070-AR017",
+    "paper_id": "P070",
+    "evidence_ids": [
+      "P070-R017"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-5"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "계면 이름별 학습 타깃으로 사용하기 전에 원저자 확인 또는 원시 적합 자료로 정리한다.",
+    "transfer_limit": "압연/미압연 두 조건 비교이다. 반복수와 압연 설정값이 충분히 보고되지 않았다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P072-AS001",
+    "paper_id": "P072",
+    "evidence_ids": [
+      "P072-D001",
+      "P072-D002",
+      "P072-D003",
+      "P072-D004",
+      "P072-D005",
+      "P072-D006",
+      "P072-D007",
+      "P072-D008",
+      "P072-D009",
+      "P072-D010",
+      "P072-D011",
+      "P072-D012",
+      "P072-D013",
+      "P072-D014",
+      "P072-D015",
+      "P072-D016",
+      "P072-D017",
+      "P072-D018",
+      "P072-D019",
+      "P072-D020",
+      "P072-D021",
+      "P072-D022"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G1",
+      "G3"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "밀도 하나로 최적화하지 말고 전자 전도·이온 수송·파단강도·탄성률을 동시 응답으로 둔다.",
+    "transfer_limit": "액계·고로딩·도전재 7%/PVDF 8% 조성으로 건식 SE 복합체에 숫자 직접 이전 불가. 25회 C/10 수명은 장기 내구성 검증이 아니다. 설정 갭·속도·하중 수치와 독립 제조 반복은 불명확.",
+    "local_validation": "우리 조성별 동일 로딩·동일 셀 조건에서 갭 수준을 비교하고 성능 상충을 재검증.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P072-AS002",
+    "paper_id": "P072",
+    "evidence_ids": [
+      "P072-D001",
+      "P072-D002",
+      "P072-D003",
+      "P072-D004",
+      "P072-D005",
+      "P072-D006",
+      "P072-D007",
+      "P072-D008",
+      "P072-D009",
+      "P072-D010",
+      "P072-D011",
+      "P072-D012",
+      "P072-D013",
+      "P072-D014",
+      "P072-D015",
+      "P072-D016",
+      "P072-D017",
+      "P072-D018",
+      "P072-D019",
+      "P072-D020",
+      "P072-D021",
+      "P072-D022"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-4"
+    ],
+    "gates": [
+      "G1",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "질량/두께 계산 공극률과 영상 공극률을 별개 필드로 저장하고 MD/TD 연신을 질량보존식에 반영한다.",
+    "transfer_limit": "액계·고로딩·도전재 7%/PVDF 8% 조성으로 건식 SE 복합체에 숫자 직접 이전 불가. 25회 C/10 수명은 장기 내구성 검증이 아니다. 설정 갭·속도·하중 수치와 독립 제조 반복은 불명확.",
+    "local_validation": "압연 전후 면적·질량·두께와 영상으로 계산 편향 평가.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P138-AD002",
+    "paper_id": "P138",
+    "evidence_ids": [
+      "P138-D002"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "셀 응답 모델에 화성 온도 이력과 운전 온도를 분리 기록하고 압연 효과와 교란되지 않게 고정한다.",
+    "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P138-AD006",
+    "paper_id": "P138",
+    "evidence_ids": [
+      "P138-D006"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "성형 압력·셀 조립 압력·운전 구속압을 각각 별도 기록한다.",
+    "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P138-AD009",
+    "paper_id": "P138",
+    "evidence_ids": [
+      "P138-D009"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "젖은 SE층 도공·건조 이력과 압밀 이력을 계보로 연결한다.",
+    "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P138-AD015",
+    "paper_id": "P138",
+    "evidence_ids": [
+      "P138-D015"
+    ],
+    "ax_lanes": [
+      "AX-1"
+    ],
+    "gates": [
+      "G0"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "제조·보관·측정 환경 및 노출 시간을 시편 ID와 연결한다.",
+    "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P138-AD017",
+    "paper_id": "P138",
+    "evidence_ids": [
+      "P138-D017"
+    ],
+    "ax_lanes": [
+      "AX-2"
+    ],
+    "gates": [
+      "G0",
+      "G2"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "이미지 라벨에 단면 가공·공기 노출·평가 SOC를 첨부하여 준비 손상과 공정 결함을 구분한다.",
+    "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P138-AD020",
+    "paper_id": "P138",
+    "evidence_ids": [
+      "P138-D020"
+    ],
+    "ax_lanes": [
+      "AX-4"
+    ],
+    "gates": [
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "물리 모형의 경향 설명과 정량 예측 가능 범위를 구분해 AX-4 모델 카드에 기록한다.",
+    "transfer_limit": "롤프레스 인자 실험이 아닌 Ag–C 무음극 전고체 셀 연구. Si-Gr+SE로 직접 전이할 수 없다.",
+    "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+    "adoption_status": "proposal_only"
+  },
+  {
+    "application_id": "P138-AS001",
+    "paper_id": "P138",
+    "evidence_ids": [
+      "P138-D001",
+      "P138-D002",
+      "P138-D003",
+      "P138-D004",
+      "P138-D005",
+      "P138-D006",
+      "P138-D007",
+      "P138-D008",
+      "P138-D009",
+      "P138-D010",
+      "P138-D011",
+      "P138-D012",
+      "P138-D013",
+      "P138-D014",
+      "P138-D015",
+      "P138-D016",
+      "P138-D017",
+      "P138-D018",
+      "P138-D019",
+      "P138-D020",
+      "P138-D021",
+      "P138-D022"
+    ],
+    "ax_lanes": [
+      "AX-1",
+      "AX-2",
+      "AX-3"
+    ],
+    "gates": [
+      "G0",
+      "G4"
+    ],
+    "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+    "proposal_ko": "화성온도·SOC·구속압·셀형식의 효과를 공정 응답과 분리하고 이미지 촬영 시점/준비 방법을 고정한다.",
+    "transfer_limit": "롤프레스 인자 연구가 아니라 셀 온도·formation 연구이다. Ag–C 무음극 결과를 Si-Gr+SE 직접 결과로 취급하지 않는다. SI 미확보로 반복수·추가 압력 시험 원자료의 전수 검증은 남아 있다.",
+    "local_validation": "동일 전극의 표준 셀 프로토콜 반복으로 셀 편차를 확인한 뒤 롤프레스 성능 상관을 평가한다.",
+    "adoption_status": "proposal_only"
+  }
+]

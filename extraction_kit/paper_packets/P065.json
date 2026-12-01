@@ -1,0 +1,2338 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P065",
+  "bibliography": {
+    "title": "Data-driven assessment of electrode calendering process by combining experimental results, in silico mesostructures generation and machine learning",
+    "doi": "10.1016/j.jpowsour.2020.229103",
+    "year": 2020,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P065-PDF",
+      "paper_id": "P065",
+      "kind": "pdf",
+      "file": "../pdfs/P065_10.1016_j.jpowsour.2020.229103.pdf",
+      "sha256": "f28665a922bdb8d71e39ae382c7c7c9957f3b0395ca27bc8eb66fc6e7b2303e6",
+      "page_count": 11,
+      "version": "사용자 제공 출판사 PDF",
+      "url": "https://doi.org/10.1016/j.jpowsour.2020.229103"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P065-M001",
+      "description": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P065-C001",
+      "material_id": "P065-M001",
+      "stage": "건조 후 치밀화",
+      "description": "원문의 실험/계산 조건",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P065-C002",
+      "material_id": "P065-M001",
+      "stage": "건조 후 치밀화",
+      "description": "모델 구조",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P065-C003",
+      "material_id": "P065-M001",
+      "stage": "건조 후 치밀화",
+      "description": "지표 정의",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P065-C004",
+      "material_id": "P065-M001",
+      "stage": "건조 후 치밀화",
+      "description": "생성 구조 계산",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P065-C005",
+      "material_id": "P065-M001",
+      "stage": "건조 후 치밀화",
+      "description": "모델 한계",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P065-C006",
+      "material_id": "P065-M001",
+      "stage": "건조 후 치밀화",
+      "description": "다목적 해석",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P065-D001",
+      "paper_id": "P065",
+      "field_id": "training_data",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "실제 기반 데이터는 압연 전극 54개·초기/압연 14조건이며 초기값은 무압연 29전극 평균에서 얻었다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "54electrodes;14conditions;29uncalendered",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 4400실제 압연 실험이 아님. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D001",
+        "field_id": "training_data",
+        "pdf_page": 3,
+        "claim_ko": "실제 기반 데이터는 압연 전극 54개·초기/압연 14조건이며 초기값은 무압연 29전극 평균에서 얻었다.",
+        "value_original": "54electrodes;14conditions;29uncalendered",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2.1",
+        "limitations": "4400실제 압연 실험이 아님.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D002",
+      "paper_id": "P065",
+      "field_id": "model_family",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "실험 공극률 다항 피팅 → 확률적 AM/CBD 구조 생성 → TauFactor 특성 계산 → SISSO식 학습의 혼합 방법이다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "Figs1–2",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C002",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D002",
+        "field_id": "model_family",
+        "pdf_page": 3,
+        "claim_ko": "실험 공극률 다항 피팅 → 확률적 AM/CBD 구조 생성 → TauFactor 특성 계산 → SISSO식 학습의 혼합 방법이다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "Figs1–2",
+        "section": "2.1",
+        "limitations": "",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "모델 구조",
+        "evidence_type": "method",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D003",
+      "paper_id": "P065",
+      "field_id": "training_data",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "조건당 10개 생성 구조를 평균해 440학습/시험점을 만들었다(구조 4400개).",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "10structures/condition;440points;4400structures",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 확률 생성 반복이지 독립 제조 반복이 아니다. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D003",
+        "field_id": "training_data",
+        "pdf_page": 3,
+        "claim_ko": "조건당 10개 생성 구조를 평균해 440학습/시험점을 만들었다(구조 4400개).",
+        "value_original": "10structures/condition;440points;4400structures",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2.1",
+        "limitations": "확률 생성 반복이지 독립 제조 반복이 아니다.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D004",
+      "paper_id": "P065",
+      "field_id": "split_validation",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "SISSO 훈련/시험은 데이터의 무작위 80/20% 분할이다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "80/20",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 회차·설비·시간 분할 외부 검증이 아님. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D004",
+        "field_id": "split_validation",
+        "pdf_page": 3,
+        "claim_ko": "SISSO 훈련/시험은 데이터의 무작위 80/20% 분할이다.",
+        "value_original": "80/20",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "%",
+        "figure_table": "",
+        "section": "2.1",
+        "limitations": "회차·설비·시간 분할 외부 검증이 아님.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D005",
+      "paper_id": "P065",
+      "field_id": "split_validation",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "추가 440점도 동일 생성기에서 만든 별도 데이터로 검증했으며 두 묶음 총 8800구조다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "440additional;8800total",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 추가 실험 440회로 해석 금지. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D005",
+        "field_id": "split_validation",
+        "pdf_page": 4,
+        "claim_ko": "추가 440점도 동일 생성기에서 만든 별도 데이터로 검증했으며 두 묶음 총 8800구조다.",
+        "value_original": "440additional;8800total",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2.1",
+        "limitations": "추가 실험 440회로 해석 금지.",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D006",
+      "paper_id": "P065",
+      "field_id": "prediction_error",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "저자는 추가 검증 정확도가 대부분 97% 초과, 집전체 AM 피복률은 약 76%라고 보고한다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": " >97%;~76%",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 정확도 지표 상세가 SI에 있어 MAE나 R2로 임의 명명하지 않는다. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D006",
+        "field_id": "prediction_error",
+        "pdf_page": 4,
+        "claim_ko": "저자는 추가 검증 정확도가 대부분 97% 초과, 집전체 AM 피복률은 약 76%라고 보고한다.",
+        "value_original": " >97%;~76%",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2.1",
+        "limitations": "정확도 지표 상세가 SI에 있어 MAE나 R2로 임의 명명하지 않는다.",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D007",
+      "paper_id": "P065",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "초기 공극률 40–50%, AM 93–96wt%, 압력 20–170MPa가 분석 범위다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "40–50%;93–96wt%;20–170MPa",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 범위 밖·SE 함유 조성 외삽 불가. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D007",
+        "field_id": "model_domain",
+        "pdf_page": 4,
+        "claim_ko": "초기 공극률 40–50%, AM 93–96wt%, 압력 20–170MPa가 분석 범위다.",
+        "value_original": "40–50%;93–96wt%;20–170MPa",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2.1",
+        "limitations": "범위 밖·SE 함유 조성 외삽 불가.",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D008",
+      "paper_id": "P065",
+      "field_id": "boundary_conditions",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "초기 상자 50×50×100μm3에서 x/y는 고정하고 공극률 피팅에 맞춰 z 두께를 바꾼 후 AM/CBD를 확률적으로 채운다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "50×50×100",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "μm3",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 실제 롤 변형 경로·입자 추적 모델은 아님. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D008",
+        "field_id": "boundary_conditions",
+        "pdf_page": 3,
+        "claim_ko": "초기 상자 50×50×100μm3에서 x/y는 고정하고 공극률 피팅에 맞춰 z 두께를 바꾼 후 AM/CBD를 확률적으로 채운다.",
+        "value_original": "50×50×100",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "μm3",
+        "figure_table": "",
+        "section": "2.1",
+        "limitations": "실제 롤 변형 경로·입자 추적 모델은 아님.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D009",
+      "paper_id": "P065",
+      "field_id": "roll_temperature",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "실험 압연은 BPN250 직경 25cm, 60°C, 0.54m/min에서 수행했다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "2.2",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "25cm;60°C;0.54m/min",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D009",
+        "field_id": "roll_temperature",
+        "pdf_page": 5,
+        "claim_ko": "실험 압연은 BPN250 직경 25cm, 60°C, 0.54m/min에서 수행했다.",
+        "value_original": "25cm;60°C;0.54m/min",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2.2",
+        "limitations": "",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D010",
+      "paper_id": "P065",
+      "field_id": "coating_drying",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "본문 코팅 속도는 0.3m/s로 인쇄돼 있고 건조는 80/95°C의 각 1m 오븐이다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "2.2",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "0.3m/s;80/95°C;1m",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 유사 ARTISTIC 논문 0.3m/min과 단위 다름; 임의 통일 금지. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D010",
+        "field_id": "coating_drying",
+        "pdf_page": 5,
+        "claim_ko": "본문 코팅 속도는 0.3m/s로 인쇄돼 있고 건조는 80/95°C의 각 1m 오븐이다.",
+        "value_original": "0.3m/s;80/95°C;1m",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2.2",
+        "limitations": "유사 ARTISTIC 논문 0.3m/min과 단위 다름; 임의 통일 금지.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D011",
+      "paper_id": "P065",
+      "field_id": "pore_size_tortuosity",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "이 논문의 τ는 tortuosity factor의 제곱근으로 정의된다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C003",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 다른 논문의 τ=factor와 수치 직접 비교 금지. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D011",
+        "field_id": "pore_size_tortuosity",
+        "pdf_page": 5,
+        "claim_ko": "이 논문의 τ는 tortuosity factor의 제곱근으로 정의된다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "3 Results",
+        "limitations": "다른 논문의 τ=factor와 수치 직접 비교 금지.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "지표 정의",
+        "evidence_type": "method",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D012",
+      "paper_id": "P065",
+      "field_id": "electronic_transport",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "τsolid는 AM/CBD를 구별하지 않는 고체 경로 연결성 지표로 압력 증가 시 감소했다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig4",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C004",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 전자 전도도 실측값과 동일하지 않다. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D012",
+        "field_id": "electronic_transport",
+        "pdf_page": 5,
+        "claim_ko": "τsolid는 AM/CBD를 구별하지 않는 고체 경로 연결성 지표로 압력 증가 시 감소했다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "Fig4",
+        "section": "3 Results",
+        "limitations": "전자 전도도 실측값과 동일하지 않다.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "생성 구조 계산",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D013",
+      "paper_id": "P065",
+      "field_id": "ionic_transport",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "σeff=σbulk ε/τ², σbulk=1.119S/m(LP30, 25°C)를 사용했다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Eq1",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "σeff=σbulk ε/τ²;1.119S/m",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 액체 전해액 기반 계산이며 SE 전도도로 대체 불가. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D013",
+        "field_id": "ionic_transport",
+        "pdf_page": 6,
+        "claim_ko": "σeff=σbulk ε/τ², σbulk=1.119S/m(LP30, 25°C)를 사용했다.",
+        "value_original": "σeff=σbulk ε/τ²;1.119S/m",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "Eq1",
+        "section": "3 Results",
+        "limitations": "액체 전해액 기반 계산이며 SE 전도도로 대체 불가.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D014",
+      "paper_id": "P065",
+      "field_id": "author_limitations",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "TauFactor 계산은 CBD 미세 공극을 포함하지 않으며 저공극에서 생성 구조 간 굴곡도 분산이 더 커졌다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig5",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C005",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 단일 평균 예측만으로 신뢰도 판단 불가. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D014",
+        "field_id": "author_limitations",
+        "pdf_page": 6,
+        "claim_ko": "TauFactor 계산은 CBD 미세 공극을 포함하지 않으며 저공극에서 생성 구조 간 굴곡도 분산이 더 커졌다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "Fig5",
+        "section": "3 Results",
+        "limitations": "단일 평균 예측만으로 신뢰도 판단 불가.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "모델 한계",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D015",
+      "paper_id": "P065",
+      "field_id": "unmapped_finding",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "압력과 CBD 증가는 집전체 CBD 피복을 높이지만 AM의 전해액 노출 면적은 줄이는 상충 관계를 보였다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Figs6–7",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C004",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. AM-SE 접촉 측정이 아니라 AM-liquid 접촉의 계산 사례. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D015",
+        "field_id": "unmapped_finding",
+        "pdf_page": 7,
+        "claim_ko": "압력과 CBD 증가는 집전체 CBD 피복을 높이지만 AM의 전해액 노출 면적은 줄이는 상충 관계를 보였다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "Figs6–7",
+        "section": "3 Results",
+        "limitations": "AM-SE 접촉 측정이 아니라 AM-liquid 접촉의 계산 사례.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "생성 구조 계산",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D016",
+      "paper_id": "P065",
+      "field_id": "optimization_definition",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "저자는 최적 레시피가 일반적으로 하나로 정해지지 않고 목표 성능에 맞춰 압력·초기 공극률·조성을 선택해야 한다고 강조했다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "Fig8",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C006",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출.  주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D016",
+        "field_id": "optimization_definition",
+        "pdf_page": 7,
+        "claim_ko": "저자는 최적 레시피가 일반적으로 하나로 정해지지 않고 목표 성능에 맞춰 압력·초기 공극률·조성을 선택해야 한다고 강조했다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "Fig8",
+        "section": "3 Results",
+        "limitations": "",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "다목적 해석",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D017",
+      "paper_id": "P065",
+      "field_id": "author_limitations",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "본 생성 모델은 입자 변형/파괴와 상류에 따른 CBD 공간 분포를 충분히 반영하지 않았고 향후 물리 모델 연결을 제안한다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "3 Results",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C005",
+      "process_stage": "건조 후 치밀화",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 실제 공정 인과 구조가 모두 학습된 것이 아님. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D017",
+        "field_id": "author_limitations",
+        "pdf_page": 8,
+        "claim_ko": "본 생성 모델은 입자 변형/파괴와 상류에 따른 CBD 공간 분포를 충분히 반영하지 않았고 향후 물리 모델 연결을 제안한다.",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "qualitative",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "3 Results",
+        "limitations": "실제 공정 인과 구조가 모두 학습된 것이 아님.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "모델 한계",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D018",
+      "paper_id": "P065",
+      "field_id": "supplement_availability",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "SI에 실험 원자료·훈련/시험/검증 xlsx와 SISSO식이 포함되고 생성기/알고리즘 Zenodo 링크를 제공한다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": "Data availability",
+        "figure_table": "AppendixA–B",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "10.5281/zenodo.3901459;10.5281/zenodo.3901441",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 이번 검토는 주논문만; SI 및 코드는 미검토. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D018",
+        "field_id": "supplement_availability",
+        "pdf_page": 9,
+        "claim_ko": "SI에 실험 원자료·훈련/시험/검증 xlsx와 SISSO식이 포함되고 생성기/알고리즘 Zenodo 링크를 제공한다.",
+        "value_original": "10.5281/zenodo.3901459;10.5281/zenodo.3901441",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "AppendixA–B",
+        "section": "Data availability",
+        "limitations": "이번 검토는 주논문만; SI 및 코드는 미검토.",
+        "visual_check": "text_only",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    },
+    {
+      "observation_id": "P065-D019",
+      "paper_id": "P065",
+      "field_id": "throughput_setup",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "구조 생성·특성 계산은 i7/32GB에서 약 7일, SISSO 훈련은 9프로세서/128GB에서 약 24시간이라고 보고했다.",
+      "source": {
+        "source_id": "P065-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "2.1",
+        "figure_table": "",
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P065-M001",
+      "condition_id": "P065-C001",
+      "process_stage": "건조 후 치밀화",
+      "value_original": "7days;24h",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 하드웨어 의존적 당시 계산 비용. 주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P065",
+        "evidence_id": "P065-D019",
+        "field_id": "throughput_setup",
+        "pdf_page": 4,
+        "claim_ko": "구조 생성·특성 계산은 i7/32GB에서 약 7일, SISSO 훈련은 9프로세서/128GB에서 약 24시간이라고 보고했다.",
+        "value_original": "7days;24h",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "",
+        "figure_table": "",
+        "section": "2.1",
+        "limitations": "하드웨어 의존적 당시 계산 비용.",
+        "visual_check": "verified",
+        "source_kind": "local_pdf",
+        "source_url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "material_system": "NMC111/CB/PVDF; 실험 보정 확률적 미세구조+SISSO",
+        "process_stage": "건조 후 치밀화",
+        "condition_description": "원문의 실험/계산 조건",
+        "evidence_type": "reported_value",
+        "review_status": "draft_partial",
+        "scope": "주본문 전체 읽음; SI 및 원자료 미검토; 162항목 완결 검토 아님"
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P065-AS001",
+      "paper_id": "P065",
+      "evidence_ids": [
+        "P065-D001",
+        "P065-D002",
+        "P065-D003",
+        "P065-D004",
+        "P065-D005",
+        "P065-D006",
+        "P065-D007",
+        "P065-D008",
+        "P065-D009",
+        "P065-D010",
+        "P065-D011",
+        "P065-D012",
+        "P065-D013",
+        "P065-D014",
+        "P065-D015",
+        "P065-D016",
+        "P065-D017",
+        "P065-D018",
+        "P065-D019"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G3",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "실측·시뮬레이션·문헌 데이터를 분리 저장하고 실제 제조 조건 수와 합성 반복 수를 따로 집계한다.",
+      "transfer_limit": "무작위 합성 데이터 검증이며 독립 제조 회차·새 설비 검증이 아니다. CBD 내부 공극·입자 파괴·실제 변형 경로를 충분히 모델링하지 않는다. 40–50% 초기 공극, 93–96% AM, 20–170 MPa의 액계 NMC111 범위이다.",
+      "local_validation": "모든 합성 시료에 부모 실험/생성기 버전을 연결하고 독립 실험 배치를 최종 검증에만 사용한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P065-AS002",
+      "paper_id": "P065",
+      "evidence_ids": [
+        "P065-D001",
+        "P065-D002",
+        "P065-D003",
+        "P065-D004",
+        "P065-D005",
+        "P065-D006",
+        "P065-D007",
+        "P065-D008",
+        "P065-D009",
+        "P065-D010",
+        "P065-D011",
+        "P065-D012",
+        "P065-D013",
+        "P065-D014",
+        "P065-D015",
+        "P065-D016",
+        "P065-D017",
+        "P065-D018",
+        "P065-D019"
+      ],
+      "ax_lanes": [
+        "AX-4"
+      ],
+      "gates": [
+        "G3",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "설명 가능 식은 후보 모델로 사용하되 gap 설정 전 가용 입력만 넣고 불확실성·외삽 범위를 표시한다.",
+      "transfer_limit": "무작위 합성 데이터 검증이며 독립 제조 회차·새 설비 검증이 아니다. CBD 내부 공극·입자 파괴·실제 변형 경로를 충분히 모델링하지 않는다. 40–50% 초기 공극, 93–96% AM, 20–170 MPa의 액계 NMC111 범위이다.",
+      "local_validation": "단순 회귀·물리식·합성 데이터 보강 모델을 같은 외부 회차에서 비교한다.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "split_validation",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    }
+  ],
+  "open_questions": [
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "PDF 1–9 주본문 전체; 10–11쪽 참고문헌; 학습/검증 절 시각 확인, SI·코드 미검토",
+      "observations_added": 19,
+      "pages_with_observations": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ]
+}

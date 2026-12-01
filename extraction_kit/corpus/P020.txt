@@ -1,0 +1,742 @@
+[PDF PAGE 1]
+Temperature evolution during heated calendering process via 
+electromagnetic induction heating of current collector for Li-ion 
+battery electrode
+Junpeng Zhang a,* , Shixuan Xu a
+, Danni Li a
+, Yingfang Miao a
+, Jingyi Li b
+, Jingna Sun b
+, 
+Qiang Wang a
+, Huagui Huang b,*
+a School of Mechanical and Electrical Engineering, Anhui Jianzhu University, Hefei 230601, China b National Engineering Research Center for Equipment and Technology of Cold Strip Rolling, Yanshan University, Qinhuangdao 066004, China
+ARTICLE INFO
+Keywords:
+Battery electrode
+Heated calendering
+Electromagnetic induction heating
+Heat transfer
+Microstructure
+ABSTRACT
+During electrode calendering, mismatched mechanical responses across scales in heterogeneous material systems 
+under nonuniform stress fields lead to coordinated macro-scale and micro-scale defect formation. Conventional 
+heated calendering heats the coating via hot rollers while the current collector (the structural backbone) remains 
+near ambient temperature. This limits the defect-suppression capability of the temperature field. This study 
+proposes electromagnetic induction heating of the current collector as the heat source to achieve integral 
+electrode heating during calendering. Synchronous thermal softening of the heterogeneous constituents should 
+better suppress defect formation. A thermal simulation model was established to clarify the induction heating 
+mechanism of the current collector and the evolution of temperature gradients within the coating. The feasibility 
+of temperature regulation in the proposed process was validated. The effects of coil geometry and current pa￾rameters on the target temperature distribution of the current collector were examined. The relationship between 
+coating structural densification and heat-transfer behavior was clarified. In-situ hot compression experiments 
+demonstrate that thermally induced softening enhances electrode compaction efficiency and electrical conduc￾tivity. The resistance of NMC cathode during hot compression process at 140 ℃ decreased from a maximum of 
+1.75 Ω to 0.14 Ω compared to 22 ℃. This work proposes a new approach to temperature control in electrode 
+heated calendering and advances the understanding of Li-ion battery electrode forming processes.
+1. Introduction
+With ongoing materials development and maturing production 
+technologies, the Li-ion battery market continues to expand rapidly [1]. 
+As a core component, the electrode strongly affects battery energy 
+density and safety. During electrode fabrication, calendering is 
+employed to densify the porous structure, which is essential for 
+improving energy density and mechanical integrity [2,3]. However, 
+amid intensifying price competition across the industrial chain, scale 
+expansion alone can no longer sustain profitability. Achieving electrode 
+manufacturing with high performance, high consistency, and low loss 
+has emerged as a viable route to cost reduction and efficiency 
+improvement beyond material optimization.
+As the final operation in electrode forming, calendering generates 
+macro-scale and micro-scale defects that directly affect ion 
+deintercalation/intercalation kinetics, interfacial parasitic reactions, 
+and mechanical integrity. These defects compromise battery endurance, 
+power density, and cycle life [4,5]. In multiphase heterogeneous elec￾trode systems, mismatched mechanical responses across scales under 
+nonuniform stress fields cause coupled microscopic and macroscopic 
+defect formation. At the microscale, variations in interparticle contact 
+fracture strength lead to extrusion-driven damage. Newly formed in￾terfaces induce parasitic reactions and disrupt ion and electron transport 
+networks [6]. Particle indentation under high pressure also causes 
+plastic damage to the current collector surface, forming microcrack 
+initiation sites. This weakens the overall tensile strength of the electrode 
+and introduces latent risks of band breakage [7]. At the macroscale, 
+stiffness gradients between the coated region and the tab region cause 
+abrupt stress and strain transitions, resulting in edge cracking and 
+geometric instabilities such as wavy buckling [8,9]. In addition, the 
+* Corresponding authors.
+E-mail addresses: zjp@ahjzu.edu.cn (J. Zhang), hhg@ysu.edu.cn (H. Huang). 
+Contents lists available at ScienceDirect
+Thermal Science and Engineering Progress
+journal homepage: www.sciencedirect.com/journal/thermal-science-and-engineering-progress
+https://doi.org/10.1016/j.tsep.2026.104662
+Received 4 November 2025; Received in revised form 26 February 2026; Accepted 22 March 2026 
+Thermal Science and Engineering Progress 73 (2026) 104662
+Available online 23 March 2026
+2451-9049/© 2026 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by￾nc-nd/4.0/).
+
+[PDF PAGE 2]
+viscoelastic behavior of the coating leads to post-calendering thickness 
+rebound, reducing thickness and porosity uniformity [10]. These 
+coupled defects degrade electrode structural integrity and electro￾chemical performance [11]. Suppressing them is therefore essential for 
+shifting calendering from empirical practice to precise process control 
+and cost-effective manufacturing.
+Heated calendering adds temperature-field regulation to improve 
+electrode compliance and the plastic deformability of its constituents 
+[12,13], providing a route for suppressing multiscale defects. Current 
+heating strategies, including thermal oil circulation or electromagnetic 
+heating of internal roller cores, have long preheating times. The evolu￾tion of electrode temperature remains insufficiently characterized, and 
+roller temperatures are usually set empirically [14]. Moreover, the 
+thermal field acts mainly on the coating, whereas the current collector 
+remains near ambient temperature. This thermal mismatch reduces the 
+ability of heated calendering to suppress defects. Because cathode and 
+anode current collectors are metallic foils, this study proposes electro￾magnetic induction self-heating of the current collector as an internal 
+heat source to realize a new heated calendering process. The main 
+advantage is integral preheating of both the current collector and 
+coating. This enables synchronous activation of current collector 
+yielding and thermoplastic flow of particles and binder. Stress concen￾trations are alleviated through temperature-induced softening of the 
+current collector, improving defect suppression during calendering. 
+Directional temperature elevation can also be applied to the tab region 
+to enhance deformation compatibility in transition zones and reduce 
+edge cracking and wavy deformation.
+Electromagnetic induction heating offers non-contact operation, 
+high efficiency, and easy control. It has been used in electrode recycling 
+and drying. Wagner et al. [15,16] achieved a coating recovery rate of 
+99.12% from aluminum foil (Al foil) at 550 ℃, with an aluminum im￾purity content of only 0.27%. Song et al. [17] developed an LFP cathode 
+recycling system, attaining recovery purities of 99.6% for the active 
+material and 99.2% for the Al foil. Horstig et al. [18] reported a 23% 
+increase in drying rate using this technique. However, existing studies 
+have not examined internal heat transfer mechanisms or temperature 
+evolution within the electrode during heating. The effects of induction 
+coil configuration and current parameters on the target temperature 
+distribution of the current collector also remain unclear.
+Clarifying the induction-heating mechanism in the current collector 
+and the evolution of gradient temperatures within the coating is there￾fore the first step in assessing the feasibility of this new process. Because 
+the current collector is only 5 ~ 20 μm thick, it is necessary to avoid 
+burn-through and excessive softening while keeping the temperature 
+below the binder failure threshold. These constraints make temperature 
+control during electrode induction heating challenging. Experiments on 
+induction-heated electrode recycling show that reaching 300 ℃ under 
+low current parameters requires about 30 s [17]. The melting point of Al 
+foil is 660 ℃. Thus, appropriate current parameters, coordinated with 
+calendering speed, can bring the electrode to the required temperature 
+while preventing burn-through. This requires determining the matching 
+conditions for uniform transverse temperature control under the 
+coupled effects of coil configuration and current parameters in electro￾magnetic induction heating of micrometer-thick foils. It also requires 
+clarifying the heat transfer pathways and temperature evolution mech￾anisms by which the current collector heats the coating.
+This study therefore evaluates the feasibility of induction-coil￾assisted heating of the current collector during calendering process. It 
+investigates the effects of coil configuration and current parameters on 
+the temperature distribution of Al foil and clarifies temperature evolu￾tion mechanisms within the coating. For the cathode electrode, an in￾duction heating simulation model of the Al foil was developed to 
+examine the influence of coil geometry and current parameters on 
+transverse temperature distribution. The model accuracy was validated 
+experimentally. A discrete element model was also constructed to 
+analyze heat transfer within the coating, focusing on the effects of 
+particle size and the choice of either the current collector or the roller as 
+the heat source. Under incremental calendering conditions, morpho￾logical evolution of the electrode and Al foil, combined with bonding￾strength measurements, was used to provide a structural basis for heat 
+transfer analysis. The effects of temperature-induced softening under in￾situ hot compression on electrode densification efficiency and electrical 
+conductivity were also evaluated.
+The novelty of this process lies in the integral preheating of both the 
+current collector and the coating via induction heating. Thermal soft￾ening of the current collector effectively mitigates stress concentration. 
+This is expected to reduce particle fracture, foil damage, and coating 
+springback. The strategy overcomes the limitation of rollers as a single 
+heat source, which cannot adequately heat the electrode during calen￾dering. It also demonstrates strong scalability and applicability for 
+future dry-process mass production of lithium-ion batteries and solid￾state batteries.
+2. Simulation setup
+2.1. Method of induction heating assistance calendering process
+Conventional heated calendering applies calendering concurrently 
+with coating heating through heated roller sleeves. Heat transfers from 
+the coating surface to the current collector, creating a nonuniform 
+through-thickness temperature distribution, while the current collector 
+remains near ambient temperature. This study proposes a new heated 
+calendering process in which electromagnetic induction self-heating of 
+the current collector acts as an internal heat source for the electrode. The 
+principle is shown in Fig. 1a. Induction heating coils are placed up￾stream of the calendering nip, and a protective atmosphere is used to 
+prevent oxidation. The current collector is inductively heated and 
+warms the coating. With appropriate coil configuration, calendering 
+speed, and current parameters, calendering is performed after the 
+coating reaches the target temperature, achieving integral heated 
+calendering of the electrode.
+As the only electrode component directly interacting with the elec￾tromagnetic field, the current collector foil heats according to the 
+mechanism illustrated in Fig. 1b. Alternating current in the induction 
+coil generates an alternating magnetic field and induces eddy currents 
+within the current collector. Joule heating from these eddy currents 
+generates heat, which then conducts to the coatings on both sides, 
+raising the electrode temperature. For the cathode, Al foil has a melting 
+point of 660 ℃, whereas the melting point of the binder polyvinylidene 
+fluoride (PVDF) in the wet process ranges from 155 ℃ to 172 ℃ [19]. 
+Therefore, the target calendering temperature was kept below the onset 
+temperature of PVDF degradation.
+2.2. Induction heating simulation setup
+A geometric model of the induction heating system was established, 
+as shown in Fig. 2. It consists of a silicon steel magnetic core, Al foil, 
+copper coil, and air domain. The continuous motion of Al foil during 
+lateral magnetic flux induction heating was modeled using the moving 
+heat source method, in which the heat source generated by the induction 
+device translates opposite to foil motion. The Al foil was discretized into 
+equal-length elements, and the heat source advanced by one element per 
+step, copied from its previous position. This requires only one eddy￾current field calculation and improves computational efficiency. 
+Because aluminum is non-ferromagnetic and the calendering tempera￾tures are relatively low, magnetic permeability and electrical conduc￾tivity were assumed temperature-independent. Detailed model 
+construction and parameters are provided in the Supplementary Mate￾rial. Results from the moving heat-source method closely match those 
+from the conventional approach.
+The magnetic core was made of silicon steel with a relative magnetic 
+permeability of 10000. The coil was fabricated from annealed pure 
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+2
+
+[PDF PAGE 3]
+copper with an electrical resistivity of 1.17 × 10− 6 Ω⋅cm and a relative 
+magnetic permeability of 1. Each coil turn was wrapped with insulating 
+material and formed into a hollow tubular structure to enable water 
+circulation inside the copper channel during heating. The Al foil had a 
+width of 900 mm, a thickness of 20 μm, and a relative magnetic 
+permeability of 1. The coil dimensions were 900 × 440 mm, and the 
+translational speed was set to 6 m/min. The distance between the coil 
+and the upper surface of Al foil was 10 mm, and the initial temperature 
+of all materials was 25 ℃. A high-frequency induction power supply 
+with a rated power of 21.5 kW and an output current range of 500 ~ 
+1500 A was employed. The temperature during induction heating was 
+monitored using an infrared thermal imager in combination with 
+surface-mounted thermocouples.
+2.3. DEM simulation setup
+Clarifying internal contact characteristics of the coating is necessary 
+for choosing an appropriate theoretical model. As shown in Fig. 3a, 
+before calendering the coating has high porosity, and particles are 
+dispersed. Active particles and conductive additives connect through a 
+binder network, with the binder adhering to particle surfaces. The 
+interparticle contact area increases with deformation and strengthens 
+interfacial bonding. After calendering, the coating becomes densified. 
+Active particles are compressed and undergo elastic–plastic deforma￾tion, as shown in Fig. 3b. The coating therefore has micrometer-scale 
+features with viscous and elastoplastic behavior. In this work, the 
+discrete element method (DEM) was employed to investigate coating 
+densification and heat transfer during heated calendering. The Edin￾burgh Elasto-Plastic Adhesive (EEPA) contact model was adopted to 
+describe interparticle interactions [20].
+During compression, particles do not deform as in real systems. 
+Instead, interparticle contact forces are calculated from particle overlap. 
+The total contact normal force of contact particle is the sum of the 
+Fig. 1. Heated calendering process through (a) induction heating of the current collector and (b) heating principle.
+Fig. 2. (a) Geometric model and (b) mesh subdivision.
+Fig. 3. Structural characteristics of the electrode (a) before and (b) after calendering, (c) DEM modeling and (d) heat transfer analysis solution configuration.
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+3
+
+[PDF PAGE 4]
+hysteretic spring force Fhys and the normal damping force Fnd: 
+Fn = (Fhys + Fnd)u (1) 
+where u is the unit normal vector in the direction of the contact particle 
+center line.
+The contact tangential force Ft is given by the sum of tangential 
+spring force Fts and tangential damping force Ftd: 
+Ft = Fts + Ftd (2) 
+The total applied torque τi is calculated as follows: 
+τi = − μr
+⃒
+⃒Fhys
+⃒
+⃒Riωi (3) 
+with μr the coefficient of rolling friction, Ri the distance of the contact 
+point from the center of mass, and ωi, the unit angular velocity vector of 
+the object at the contact point.
+The binder primarily prevents coating delamination and accounts for 
+a minor volume fraction. It was not explicitly modeled as a discrete 
+phase. However, intercomponent adhesion was incorporated. The ad￾hesive strength at particle contacts is defined by a critical threshold fmin. 
+This threshold depends on the interfacial contact area between two 
+particles. It is determined by the product of particle overlap and surface 
+energy. The surface energy γ, is a key parameter in calculating the ad￾hesive force attributed to the binder phase. Once the contact force de￾creases to fmin, debonding occurs. The adhesive branch no longer 
+governs the interfacial bonding force. After computing the contact 
+radius in the simulation, the minimum adhesive force at the contact is 
+defined as: 
+fmin = πγϕr (4) 
+where ϕ is the adhesion constant, r is the contact radius.
+Nickel-manganese-cobalt oxide (NMC) cathode electrodes are 
+considered in this study, and the active material (AM) is represented by 
+spherical particles [20–23]. For irregular graphite particles and detailed 
+treatment of the carbon-binder domain, nonspherical particle repre￾sentations are required [24]. This is important for targeted analysis of 
+component interactions and agglomeration during densification. In the 
+simulation model, particles were generated within the computational 
+domain of a dynamic particle factory, bounded by a movable top wall 
+and Al foil at the bottom. The representative unit computational domain 
+had a size of 150 × 150 × 200 μm. As shown in Fig. 3c, once the target 
+mass was reached, the top boundary was gradually lowered until the 
+coating reached the prescribed thickness, while particle relative posi￾tions were maintained. The initial target coating thickness was 75 μm, 
+and the thickness after calendering was 65 μm. To ensure realistic par￾ticle motion, circumferential periodic boundaries were released during 
+the simulation.
+For heat transfer within the coating, a temperature gradient was 
+applied across both sides according to process conditions, as shown in 
+Fig. 3d, with one-dimensional conduction transmitting heat flux. To 
+avoid PVDF thermal failure, the heat-source temperature was set to 140 
+℃. Heat flux between particle–particle and particle-geometry contacts 
+was calculated from relative temperatures and particle overlap. The heat 
+flux Qij (the unit is W) transmitted between particles i and j in contact is 
+defined as: 
+Qij = Ceff
+ij (Ti − Tj) (5) 
+where Ti and Tj are the temperatures of the two particles. And Ceff
+ij (the 
+unit is W/℃) is the effective interfacial thermal conductance between 
+two touching particles, defined as Eq. (6). This model must be used￾combined with particle body force to complete the calculation, and 
+each. Each particle temperature is calculated based on the heat flux 
+calculated incomputed from the contact model heat flux and a given 
+external heat flux. 
+Ceff
+ij = 4Cp
+i Cp
+j
+Cp
+i + Cp
+j
+[
+3FNR*
+4E*
+]1/3
+(6) 
+where Cp
+i and Cp
+j are the thermal conductivities of the two particles, FN 
+represents the normal force, and R* and E* represent the effective radius 
+and effective Young's modulus, respectively, which are defined as: 
+R* = ri × rj
+ri + rj
+(7) 
+1
+E* = (1 − v2
+i )
+ri
++ (1 − v2
+j )
+rj
+(8) 
+where r is the radius and v is the Poisson ratio of particles. For detailed 
+formulas and verification of the simulation model, please refer to the 
+Supplementary Material.
+With respect to coating architecture, tuning active particle size is an 
+effective way to optimize battery electrochemical performance [25,26]. 
+Smaller particles provide higher specific surface area and shorter solid￾state lithium-ion diffusion paths, which strengthen reaction kinetics and 
+rate capability, but they also promote SEI growth and increase irre￾versible capacity loss. Larger particles form structures with lower tor￾tuosity, which facilitates electrolyte transport and mitigates 
+concentration polarization, but they have longer solid-state diffusion 
+lengths. By rationally combining graded particle size distributions with 
+tailored coating structures, the advantages of particles of different sizes 
+can be synergistically exploited [27].
+To replicate realistic conditions, the coating was modeled using 
+spherical active particles and conductive additives. The effect of active 
+particle size on heat transfer was analyzed. The active particle size 
+distribution is shown in Fig. 4, and conductive additives were assigned a 
+uniform diameter of 3 μm. The coating density was set to 2.56 g⋅cm− 3
+, 
+with AM comprising 94 wt% of the total mass. Full details of the 
+modeling procedure and simulation parameters are provided in the 
+Fig. 4. Particle size distribution of active particles.
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+4
+
+[PDF PAGE 5]
+Supplementary Material.
+3. Electrode performance and temperature evolution
+3.1. Induction heating of Al foil
+Coil geometry affects the eddy current distribution in Al foil, and 
+optimized coil design is essential for achieving widthwise temperature 
+uniformity. In the central region, the coil is straight and parallel to the 
+foil width, whereas the edge regions require geometric optimization to 
+reduce excessive temperature gradients. Fig. 5a shows the effects of 
+three coil configurations on eddy current density and temperature dis￾tribution. The current parameters were fixed at 500 A and 1000 Hz. Edge 
+geometries were defined as straight (Type I), circular arc (Type II), and 
+120◦
+angle (Type III), with progressively smaller projected areas on the 
+foil. The results show that larger coil projections at the foil edges expand 
+the magnetic field and increase local eddy current density. For all 
+configurations, the temperature across the foil width was nonuniform 
+and generally increased from the center toward the edges, with edge 
+temperatures exceeding those at the center. The corresponding tem￾perature distributions in Fig. 5b and Fig. 5c indicate that Type III 
+configuration yields the smallest center-to-edge temperature difference.
+Under the Type III coil configuration, the effects of current param￾eters on Al foil heating were further investigated. At a fixed frequency of 
+1000 Hz, as shown in Fig. 6a and Fig. 6b, increasing current intensity 
+raised the outlet temperature across the foil width and amplified tem￾perature variation. Localized high-temperature regions appeared near 
+the center, and the edge-to-center temperature difference increased due 
+to heat accumulation caused by limited lateral heat transfer. Similarly, 
+at a fixed current of 600 A, as shown in Fig. 6c and Fig. 6d, increasing 
+frequency further elevated the overall outlet temperature and enlarged 
+edge-to-center temperature deviations.
+Fig. 5. (a) Effect of coil configuration on eddy current density and temperature distribution, (b) temperature distribution in the width direction and (c) tempera￾ture difference.
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+5
+
+[PDF PAGE 6]
+3.2. Electrode performance and temperature measurement
+Microstructural evolution of the electrode during calendering, 
+including interfacial contact among heterogeneous components and 
+porosity variation, was characterized to clarify its effect on heat transfer. 
+Comparison between simulated and experimental porosity evolution 
+was also used to validate model accuracy.
+Fig. 7a shows the microstructural evolution of the NMC cathode as 
+thickness decreases from 166 μm to 119 μm during calendering. In the 
+wet-coating process, solvent evaporation during drying produces 
+Fig. 6. Effect of current intensity on (a) temperature distribution and (b) temperature difference, effect of current frequency on (c) temperature distribution and (d) 
+temperature difference.
+Fig. 7. Evolution of (a) the electrode morphology, (b) thickness and (c) porosity under incremental calendering conditions.
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+6
+
+[PDF PAGE 7]
+substantial porosity, resulting in a rough and uneven coating surface. 
+Particles are loosely distributed, and a visible gap between the coating 
+and Al foil indicates weak interfacial adhesion. As calendering proceeds, 
+particle contacts become tighter, improving interparticle bonding, 
+interfacial strength, and packing density. A mechanically interlocked 
+interface between the coating and Al foil is formed. Excessive rolling 
+pressure, however, can drive particles embedding into the Al foil surface 
+and cause severe plastic deformation. In this study, the Al foil acts as a 
+heat source that transfers thermal energy into the coating. Therefore, 
+both coating-foil interfacial contact and particle compactness govern 
+overall heat-transfer efficiency.
+The electrodes were calendered to the minimum thickness. Under 
+incremental line loads, thickness and porosity were fitted, showing 
+excellent agreement between simulation and experiment, as shown in 
+Fig. 7b and Fig. 7c. The relationship between thickness and line load is 
+described by Eq. (9): 
+h = hmin + (h1 − hmin)exp( − qL/k) (9) 
+where h is the electrode thickness, h1 is the initial thickness, hmin is the 
+minimum thickness, qL is the line load. Similarly, the relationship be￾tween porosity and line load was described using Eq. (10): 
+ε = εmin + (ε1 − εmin)exp( − qL/k) (10) 
+where ε is the porosity, ε1 is the initial porosity, εmin is the minimum 
+porosity, and k is the fitting parameter, with a value of 788. The fitted 
+results show excellent agreement with the experimental data.
+Calendering densification enhances both internal electrode cohesion 
+and interfacial bonding strength. Peel tests were performed on single￾sided electrode coatings [7], with the tensile direction perpendicular 
+to the electrode surface. The peel strength results are shown in Fig. 8a. 
+Before calendering, the interparticle contact area is limited and binder 
+contribution is weak, resulting in a peel strength of 0.192 MPa. After 
+calendering, the peel strength increases to 1.03 MPa, indicating 
+strengthened interparticle and interlayer adhesion. Further character￾ization of the peel interface and Al foil morphology is shown in Fig. 8b. 
+Before calendering, the coating largely detaches from the Al foil, leaving 
+only sparse active particles and conductive additives on the foil surface, 
+primarily retained by binder deposition. The Al foil surface is smooth 
+and exhibits parallel strip-like rolling marks. The coating contacts the 
+foil mainly at discrete points, resulting in high interfacial thermal 
+resistance. After calendering, separation occurs within the coating, with 
+a residual layer approximately two particle diameters thick remaining 
+on the foil, indicating internal coating failure. Numerous indentations 
+also appear on the Al foil surface due to particle embedding. This in￾creases the coating-foil contact erea and reduces interfacial thermal 
+resistance.
+Surface temperatures of the Al foil and coating were measured at 600 
+A and 2000 Hz. The experimental setup is shown in Fig. 9a. Infrared 
+thermography recorded the temperature of the induction-heated foil, as 
+shown in Fig. 9b, which agrees well with simulation results under 
+identical conditions, validating the model. Temperature comparison 
+between the coating and foil surface is shown in Fig. 9c. The Al foil 
+surface temperature is higher than the coating temperature because heat 
+is lost during conduction from the foil into the coating and to the 
+environment. Edge regions exhibit slightly higher temperatures than the 
+center, consistent with the higher eddy current density predicted by 
+simulation.
+Heating of the electrode through the current collector induces 
+thermo-softening, and changes in component contact states also influ￾ence electronic conductivity. In-situ hot compression tests on the NMC 
+cathode were conducted using two heated copper indenters to charac￾terize this softening behavior, as shown in Fig. 10a. Relationships among 
+pressure, total thickness, resistance, and resistivity were obtained at 22 
+℃ (room temperature), 80 ℃, and 140 ℃. The electrode was preheated 
+for 5 min before compression to ensure uniform temperature. Under 
+applied pressure, thickness evolution shows a two-stage response, as 
+shown in Fig. 10b. The initial rapid thickness reduction arises from 
+particle rearrangement and collapse of macro- and micropores. The 
+subsequent slower, linear compression corresponds to elastic–plastic 
+deformation of the particles. Elevated temperature softens the binder 
+and increases particle plasticity, promoting pore collapse and particle 
+deformation and reducing resistance to compression. Therefore, lower 
+porosity and reduced thickness are achieved under the same pressure. 
+Temperature-induced softening is therefore a key factor in controlling 
+calendering behavior.
+The evolution of resistance and resistivity with total electrode 
+thickness at different temperatures further confirms the temperature￾induced softening effect, as shown in Fig. 10c and Fig. 10d. Elevated 
+temperature improves interparticle contact and strengthens the con￾nectivity of the conductive network within the coating. By enhancing 
+binder flow and interfacial contact, it also promotes mechanical inter￾locking between the coating and Al foil. Electron transport in the cath￾ode depends on the contact state of solid components. Electrode 
+resistance decreases in three stages as thickness is reduced, reflecting the 
+progressive optimization of electron conduction pathways. The initial 
+gradual decrease corresponds to an incompletely connected conductive 
+network. The subsequent sharp drop indicates substantial growth in 
+interparticle contact area and concurrent improvement of coating-foil 
+interface contact. At this stage, the conductive network becomes fully 
+established, and resistance crosses the percolation threshold. The final 
+plateau reflects near-optimal connectivity. At equal thickness, higher 
+temperatures yields lower resistance due to tighter particle contact. 
+Pressure and temperature together increase the real interfacial contact 
+Fig. 8. (a) Bongding strength, (b) morphology of separation surface and Al 
+foil surface.
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+7
+
+[PDF PAGE 8]
+area and reduce local accumulation of insulating binder, thereby 
+lowering interfacial contact resistance.
+3.3. Temperature evolution
+The Al foil and rollers were respectively set as stable heat sources at 
+140 ℃, while the coating was compacted via calendering to investigate 
+the relationship between temperature evolution and internal structural 
+contact. The Al foil and rollers were respectively set as stable heat 
+sources at 140 ℃, while the coating was compacted via calendering to 
+investigate the relationship between temperature evolution and internal 
+structural contact. When one side serves as the heat source, the tem￾perature of the other side is set to 27 ℃. Fig. 11a shows the temporal 
+evolution of the average coating temperature for different particle sizes 
+and calendering conditions. With Al foil as the heat source, the coating 
+first reached a maximum temperature, then gradually declined to a 
+steady state during calendering. The foil continuously supplied heat, 
+whereas the rollers removed heat from contacting particles, producting 
+thermal equilibrium. Loose particle packing before calendering resulted 
+in discontinuous heat transfer. This produced identical maximum tem￾peratures of 134 ℃ for coating with X50 = 6 μm and X50 = 12 μm, below 
+the heat source temperature. At the end of calendering, the coating 
+temperature stabilized at 82.23 ℃, indicating a drop of 51.77 ℃.
+Coating composed of larger particles exhibited slower temperature 
+rise during heating and required more time to reach peak temperature. 
+When the rollers served as the heat source, the coating reached a higher 
+final temperature of 84.5 ℃ compared with Al foil heating and showed a 
+faster heating rate. This behavior arises because, regardless of heat￾source position, coating regions near the roller surface compact first, 
+which enhances heat transfer. Fig. 11b presents the temperature distri￾bution across the coating and constituent particles, showing a uniform 
+linear gradient along the thickness direction. For coatings with smaller 
+particles, the temperature difference between particles at the same 
+height was smaller. Due to the low heating rate of large-particle coating, 
+reaching the maximum temperature takes longer. Thus, to ensure 
+Fig. 9. (a) Induction heating experimental platform, (b) temperature acquisi￾tion on Al foil, (c) surface temperatures of Al foil and coating.
+Fig. 10. (a) Schematic of the in-situ hot compression experiment, (b) evolution of electrode thickness with pressure under incremental temperatures, and evolution 
+of (c) resistance and (d) resistivity with electrode thickness under incremental temperatures.
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+8
+
+[PDF PAGE 9]
+sufficient preheating under high-speed calendering, the induction coil should therefore be positioned farther from the roller for electrode with 
+Fig. 11. (a) Evolution of average coating temperature, (b) temperature contour map at the end of calendering and particle temperature distribution.
+Fig. 12. (a) Force chain, (b) average normal force and compressive force, (c) stress tensor when X50 = 6 μm.
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+9
+
+[PDF PAGE 10]
+large-particle coating, or the initial Al foil temperature should be 
+increased.
+3.4. Structural evolution analysis
+Analysis of the deformation zone shows that microstructural evolu￾tion during calendering reflects densification of interparticle contacts 
+and improved contact with the heat source. Interparticle contact forces 
+for different average particle sizes were analyzed. For a coating with an 
+average particle diameter of 6 μm, contacts became progressively more 
+uniform and formed force chains during calendering, as shown in 
+Fig. 12a. Regions near the roller surface compacted first and exhibited 
+pronounced force chain features. These chains reflect direct interparticle 
+interactions, aligned along centroid-to-centroid directions and coinci￾dent with normal contact forces. The normal force determines the extent 
+of particle overlap and increases cohesive strength, thereby enhancing 
+heat transfer pathways. As thickness decreases in Fig. 12b, both inter￾particle normal stress and compressive stress rise. High contact forces 
+produce stress concentrations at particle tips, increasing the fracture 
+susceptibility of smaller particles. Compression also induces oriented 
+deformation at particle contacts. As shown in Fig. 12c, stress tensor 
+components indicate that, under initially high porosity, minor 
+compaction reduces interparticle spacing while maintaining nearly 
+isotropic stress. Whereas further densification increases stress along the 
+compression axis and promotes deformation mainly along that direc￾tion, resulting in anisotropic interparticle contacts.
+For coatings with an average particle diameter of 12 μm, the reduced 
+number of particles across the thickness leads to markedly lower force￾chain density, as shown in Fig. 13a. Thus, coatings with smaller particles 
+form a denser contact network. In coatings with large particles, sparser 
+contacts result in higher individual contact forces compared with coat￾ings made of smaller particles. Under identical compression, the limited 
+deformation space in large-particle coatings leads to strong interparticle 
+squeezing. The smaller number of particles along the thickness also 
+means that slight compression can transmit forces directly to the current 
+collector. As thickness decreases, interparticle normal and compressive 
+stress increase, as shown in Fig. 13b. Fig. 13c shows that stress com￾ponents along the compression axis rise substantially, but interparticle 
+contact anisotropy remains somewhat weaker than in coatings with 
+smaller particles.
+Increased interparticle contact forces enlarge contact areas and 
+extend heat conduction pathways. A larger number of contacts indicates 
+more potential thermal pathways, which can be measured through the 
+coordination number (CN). CN represents the number of neighbors in 
+contact with each particle and is defined as CN=Cp/Ctot, where Cp is the 
+total number of particle contacts. CN increases with densification, as 
+shown in Fig. 14a. Coatings with smaller particles show higher CN, 
+indicating more effective thermal pathways. Larger interparticle contact 
+areas also improve interfacial heat transfer. Fig. 14b shows the evolution 
+of overlap between active particles and between AM and carbon black 
+(CB) as thickness decreases. In coatings with larger particles, extrusion is 
+more intense, resulting in greater interparticle overlap and improved 
+heat transfer at interfaces. In coatings with smaller particles, particle 
+distribution is more uniform, and CB does not agglomerate. Therefore, 
+contact between AM and CB is more complete, favoring heat transfer 
+along the thickness direction. However, NMC active particles have low 
+intrinsic thermal conductivity and high intrinsic thermal resistance, 
+which limits the number of effective heat conduction pathways. 
+Therefore, coatings composed of larger particles exhibit lower overall 
+thermal transfer efficiency.
+Furthermore, the contact condition between the coating and the heat 
+source governs the efficiency of heat transfer into the coating and can be 
+quantified by interfacial thermal resistance. Interlayer interfaces are 
+point contacts, and the tightness of these discontinuous contacts de￾termines the magnitude of thermal resistance. Similar to rough solid 
+interfaces, nonuniformly distributed non-contact regions adds interfa￾cial thermal resistance. The interface thermal resistance Rc is the 
+reciprocal of the interfacial heat transfer coefficient hc and can also be 
+expressed as the ratio of the temperature difference ΔT to the heat flux q 
+across the entire interface, as shown in Eq. (11). 
+Rc = 1
+hc
+= ΔT
+q
+(11) 
+The evolution of thermal resistance between the coating and the heat 
+source is shown in Fig. 15a. When the current collector serves as the heat 
+source, interfacial thermal resistance evolves in two stages. As Al foil 
+heats the coating, heat transfer slows and thermal resistance increases to 
+a stable value as the interlayer temperature difference decreases. During 
+compression, the roller surface absorbs heat continuously, reducing the 
+interlayer temperature difference. At the same time, the contact area 
+between the coating and Al foil increases, enhancing heat transfer and 
+lowering thermal resistance. Coatings with larger particles show greater 
+Fig. 13. (a) Force chain, (b) average normal force and compressive force, (c) stress tensor when X50 = 12 μm.
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+10
+
+[PDF PAGE 11]
+contact area with the foil, resulting in lower interfacial resistance and 
+improved heat conduction. For the same coating structure, interfacial 
+thermal resistance is lower when the roller surface acts as the heat 
+source.
+Characterization of the coating surface and interlayer contacts is 
+shown in Fig. 15b. Before calendering, the coating surface contains 
+intact spherical particles. After calendering, protruding particle regions 
+are flattened, increasing the contact area with the roller surface. Because 
+the Young’s moduli of cathode active particles and Al foil are compa￾rable, some particles embed into the foil after calendering. In contrast, 
+the roller-coating contact area is larger, providing more efficient heat 
+transfer. Coating regions near the roller are also densified first, further 
+enhancing heat conduction and yielding a higher final temperature 
+when the roller acts as the heat source.
+4. Conclusions
+A new method is proposed to achieve heated calendering of Li-ion 
+battery electrodes via electromagnetic induction heating of the current 
+collector. This approach compensates for the limitation of rollers as a 
+single heat source, which cannot adequately heat the electrode during 
+calendering. Integral heating of the electrode exploits temperature￾induced softening to mitigate structural defects generated during 
+calendering, thereby improving electrode quality. Induction heating and 
+discrete element calendering models were established to investigate 
+coating densification and temperature evolution in this study. The main 
+conclusions are as follows:
+(1) The shape of the induction coil ends and the current parameters 
+jointly determines the temperature distribution across the width of the 
+Al foil. Increased coil edge projection area and higher current parame￾ters enlarge the lateral temperature gradient, increasing the overall 
+temperature while producing hotter foil edges relative to the center. 
+Under 500 A and 1000 Hz, the 120◦
+angle coil (Type III) provides good 
+transverse temperature uniformity, with a center-to-edge difference 
+controlled within 5 ℃.
+(2) Temperature-induced softening during heating significantly en￾hances electrode densification efficiency and electrical conductivity. At 
+equal pressure, elevated temperature lowers the coating’s resistance to 
+deformation, resulting in reduced porosity and smaller thickness. At 
+equal thickness, heating improves interparticle contacts and strengthens 
+coating-Al foil bonding. Pressure and temperature together increase the 
+real interfacial contact area and markedly reduce electrode resistance.
+(3) Coatings with larger particles show lower interfacial thermal 
+resistance with the Al foil, whereas coatings with smaller particles 
+exhibit more uniform internal temperature distribution and faster 
+heating rates. When the roller serves as the heat source, the larger roller￾coating contact area improves heat transfer, producing higher final 
+temperatures. Although large-particle coatings facilitate initial heat in￾jection due to lower interface resistance, their sparse internal contact 
+network (low CN) limits solid-phase heat conduction, slowing the 
+overall temperature rise. In contrast, small-particle coatings, despite 
+higher interfacial resistance, contain more interparticle contacts (high 
+Fig. 14. Evolution of (a) the coordination number and (b) normal overlap of particles during calendering.
+Fig. 15. (a) Interface thermal resistance between the coating and the heat source, (b) contact interface morphology.
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+11
+
+[PDF PAGE 12]
+CN) and a strengthened heat transfer network formed with CB, collec￾tively establishing efficient solid phase thermal diffusion pathways. For 
+coatings composed of large particles, the fraction of fine particles can be 
+appropriately increased to fill pores, extend heat transfer pathways, and 
+enhance thermal transport capacity. Alternatively, the temperature of 
+the current collector can be elevated to shorten the time required to 
+reach the target temperature.
+CRediT authorship contribution statement
+Junpeng Zhang: Writing – review & editing, Writing – original 
+draft, Project administration, Methodology, Investigation, Formal 
+analysis, Data curation. Shixuan Xu: Writing – review & editing. Danni 
+Li: Investigation, Data curation. Yingfang Miao: Investigation, Data 
+curation. Jingyi Li: Investigation, Formal analysis, Data curation. Jin￾gna Sun: Supervision, Project administration. Qiang Wang: Supervi￾sion. Huagui Huang: Project administration, Methodology.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgements
+Authors would like to acknowledge the Doctoral Startup Foundation 
+from Anhui Jianzhu University (2023QDZ37, 2023QDZ03). Hebei Sci￾ence and Technology Major Special Project (23281901Z). Xingtai Major 
+Science and Technology Special Project (2023ZZ017). Key Research and 
+Development Projects in Hebei Province (20314402D).
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.tsep.2026.104662.
+Data availability
+Data will be made available on request.
+References
+[1] J.M. Sieffert, S. Bazylevych, E. McCalla, Anode materials for high-power lithium￾ion batteries, Ann. Rev. Mater. Res. 55 (1) (2025) 231–253.
+[2] M. Abdollahifar, H. Cavers, S. Scheffler, A. Diener, M. Lippke, A. Kwade, Insights 
+into influencing electrode calendering on the battery performance, Adv. Energy 
+Mater. 13 (40) (2023).
+[3] X. Yang, C. Wang, M. Yuan, W. Liu, Construction and verification of simulation 
+model for multi-roll rolling of dry electrode composite powder, J. Energy Storage 
+98 (2024) 113106.
+[4] J. Chen, M. Asachi, A. Hassanpour, M. Babaie, M. Jabbari, Modelling of lithium-ion 
+battery electrode calendering: a critical review, J. Energy Storage 123 (2025) 
+116702.
+[5] A. Mayr, A. Sommer, J. Link, J. Schachtl, R. Daub, Analysis of quality-relevant 
+process-structure relationships through tracking and tracing: a comprehensive 
+study on the calendering process in lithium-ion battery production, Batteries 
+Supercaps 8 (10) (2025).
+[6] A. Luglio, K. Fink, F. Usseglio-Viretta, A. Colclasure, P. Walker, J.S. Mangum, 
+R. Brow, Maximizing calendering effects through the mechanical pulverization of 
+Co-free nickel-rich cathodes in lithium-ion cells, MRS Bull. 50 (9) (2025) 
+1013–1022.
+[7] J. Zhang, J. Sun, H. Huang, C. Ji, M. Yan, Z. Yuan, Deformation and fracture 
+mechanisms in the calendering process of lithium-ion battery electrodes, Appl. 
+Energy 373 (2024) 123900.
+[8] Z. Fu, R. Zhang, Z. Xu, L. Peng, Elimination of electrode corrugations via a two-step 
+calendering process, Int. J. Mech. Sci. 301 (2025) 110525.
+[9] Z. Fu, Z. Xu, L. Peng, M. Fu, Analysis of wrinkles and corrugations in the electrode 
+calendering process, Mater. Manuf. Process. 40 (2) (2025) 242–253.
+[10] A. Diener, S. Ivanov, W. Haselrieder, A. Kwade, Evaluation of deformation 
+behavior and fast elastic recovery of lithium-ion battery cathodes via direct roll￾gap detection during calendering, Energy Technol. 10 (4) (2022) 2101033.
+[11] T. Günther, D. Schreiner, A. Metkar, C. Meyer, A. Kwade, G. Reinhart, 
+Classification of calendering-induced electrode defects and their influence on 
+subsequent processes of lithium-ion battery production, Energy Technol. 8 (2) 
+(2020) 1900026.
+[12] C. Meyer, M. Weyhe, W. Haselrieder, A. Kwade, Heated calendering of cathodes for 
+lithium-ion batteries with varied carbon black and binder contents, Energy 
+Technol. 8 (2) (2020) 1900175.
+[13] M. Ryu, Y.K. Hong, S.Y. Lee, J.H. Park, Ultrahigh loading dry-process for solvent￾free lithium-ion battery electrode fabrication, Nat. Commun. 14 (1) (2023) 1316.
+[14] C. Guo, H. Chen, J. Sun, H. Huang, X. Fu, Z. Yang, Research on electromagnetic 
+control technology for the roll profile of wide-width electrode roll press rolls, 
+Processes 13 (5) (2025) 1448.
+[15] M. Wagner, D. Griessl, M. Hiller, A. Kwade, Induction heating as a pre-treatment 
+for the recycling of Li-ion battery cathodes - technical feasibility, J. Clean. Prod. 
+428 (2023) 139338.
+[16] M. Wagner, D. Griessl, M. Hiller, A. Kwade, Characterization of Li-ion cathode 
+materials directly recycled via induction heating from production scraps, 
+J. Electrochem. Soc. 172 (1) (2025) 010509.
+[17] X. Zhu, C. Chen, Q. Guo, M. Liu, Y. Zhang, Z. Sun, H. Song, Ultra-fast recovery of 
+cathode materials from spent LiFePO4 lithium-ion batteries by novel 
+electromagnetic separation technology, Waste Manage. 166 (2023) 70–77.
+[18] M.W. von Horstig, R. Moschner, O. Landrath, P. Michalowski, A. Kwade, 
+Development of an induction supported roll to roll process for the accelerated 
+drying of water-based anodes and n-methyl-2-pyrrolidone-based cathodes for 
+lithium-ion batteries, Energy Technol. 13 (9) (2025).
+[19] M. Wang, J. Hu, Y. Wang, Y.-T. Cheng, The influence of polyvinylidene fluoride 
+(PVDF) binder properties on LiNi0.33Co0.33Mn0.33O2 (NMC) electrodes made by 
+a dry-powder-coating process, J. Electrochem. Soc. 166 (10) (2019) A2151–A2157.
+[20] J. Zhang, H. Huang, J. Sun, Investigation on mechanical and microstructural 
+evolution of lithium-ion battery electrode during the calendering process, Powder 
+Technol. 409 (2022) 117828.
+[21] Y. Song, L. Tan, K. Gao, C. He, Y. Wu, N. Li, L. Yang, Y. Mao, W.-L. Song, H.- 
+S. Chen, Insights into cathode densification of calendering process by the 
+combination of in-situ CT and DEM, Powder Technol. 453 (2025) 120667.
+[22] R. Ge, A.M. Boyce, Y. Shui Zhang, P.R. Shearing, D.J. Cumming, R.M. Smith, 
+Discrete element method and electrochemical modelling of lithium ion cathode 
+structures characterised by X-ray computed tomography, Chem. Eng. J. 465 (2023) 
+142749.
+[23] C. Sangros ´ Gim´enez, A. Pistoor, C. Willuhn, C. Schilde, A. Kwade, Modelling the 
+electrical conductivity of lithium-ion battery electrodes via a bonded-particle 
+approach, Adv. Powder Technol. 36 (7) (2025) 104931.
+[24] M. Lippke, C. Willuhn, T. Ohnimus, T. Heckmann, P. Scharfer, W. Schabel, 
+C. Schilde, A. Kwade, Coupled numerical simulation of the drying and calendering 
+for lithium-ion battery anodes with non-spherical particles, Powder Technol. 452 
+(2025) 120566.
+[25] L. Blaubaum, ¨ F. Roder, ¨ C. Nowak, H.S. Chan, A. Kwade, U. Krewer, Impact of 
+particle size distribution on performance of lithium-ion batteries, 
+ChemElectroChem 7 (23) (2020) 4755–4766.
+[26] M. Wood, J. Li, Z. Du, C. Daniel, A.R. Dunlop, B.J. Polzin, A.N. Jansen, G. 
+K. Krumdick, D.L. Wood, Impact of secondary particle size and two-layer 
+architectures on the high-rate performance of thick electrodes in lithium-ion 
+battery pouch cells, J. Power Sources 515 (2021) 230429.
+[27] W. Chen, K. Wang, Y. Li, J. Chen, H. Wang, L. Li, H. Li, X. Ren, X. Ouyang, J. Liu, 
+F. Pan, B. Xiao, Q. Zhang, J. Hu, Minimize the electrode concentration polarization 
+for high-power lithium batteries, Adv. Funct. Mater. 34 (52) (2024).
+J. Zhang et al. Thermal Science and Engineering Progress 73 (2026) 104662
+12

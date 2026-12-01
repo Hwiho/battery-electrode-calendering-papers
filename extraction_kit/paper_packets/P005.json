@@ -1,0 +1,1755 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P005",
+  "bibliography": {
+    "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+    "doi": "10.1002/ente.202101033",
+    "year": 2022,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "pilot_partial",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P005-PDF",
+      "paper_id": "P005",
+      "kind": "pdf",
+      "file": "../pdfs/2022_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium_Ion_Battery_C_ente_202101033.pdf",
+      "sha256": "fdc991f900785ed60607ff149b474f8830430cef27882093eabc11830ca197a5",
+      "page_count": 11,
+      "version": "출판본 또는 기관 공개 원고",
+      "url": "https://d-nb.info/1251156231/34"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P005-M-PILOT",
+      "description": "NMC622(BASF)/C Energy Super C65/PVDF5130 복합양극, Al 집전체 / NMC622(BASF)/C Energy Super C65/PVDF5130 복합양극, Al 집전체; BV: 면적당 질량 약 250 g m−2 / NMC622(BASF)/C Energy Super C65/PVDF5130 복합양극, Al 집전체; MV: AM:CB:binder=94:3:3 / NMC622(BASF)/C Energy Super C65/PVDF5130 복합양극, Al 집전체; 바인더 3 wt% 이하 모델 범위",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P005-GKL400-FIXED-SPEED",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-DIRECT-GAP-SENSORS",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-GAP-DIFFERENCE",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-GKL400-GAP-CALIBRATION",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-FAST-SB-DEFINITION",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-SB-MEASUREMENT-LIMIT",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-DEFORMATION-DEFINITIONS",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-SB-LINE-LOAD",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-MV-SAME-LINE-LOAD",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-BV-BINDER-SB",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-SB-MODEL-BINDER-DOMAIN",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P005-SB-EMPIRICAL-MODEL",
+      "material_id": "P005-M-PILOT",
+      "stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P005-E01",
+      "paper_id": "P005",
+      "field_id": "line_speed",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "모든 압연 시험은 1 m min−1로 수행했고, 각 양극에 네 압축 단계를 적용하여 단계당 세 시트를 평가했다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 2,
+        "printed_page": "2101033 (2 of 11)",
+        "section": "2.2. Calendering and Analysis of the Electrode Properties",
+        "figure_table": "본문",
+        "url": "https://d-nb.info/1251156231/34#page=2",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-GKL400-FIXED-SPEED",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": 1,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "m min−1",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E02",
+      "paper_id": "P005",
+      "field_id": "actual_gap_method",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "직접갭 계측은 구동측과 작업측에서 상부·하부 롤 위치를 각각 측정하는 네 변위센서를 사용하여, 상부 베어링만 추적하는 간접 방식이 놓치는 하부 롤 이동도 반영한다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 3,
+        "printed_page": "2101033 (3 of 11)",
+        "section": "2.2.2. Machine Behavior During Calendering",
+        "figure_table": "Figure 1(PDF p4) 및 PDF p3 본문",
+        "url": "https://d-nb.info/1251156231/34#page=3",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-DIRECT-GAP-SENSORS",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": 4,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "position sensors",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E03",
+      "paper_id": "P005",
+      "field_id": "measured_gap",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "논문은 롤 이동량을 직접 측정한 갭 ΓD에서 목표갭 ΓT를 뺀 ΔΓD−T로 정의하며, 간접갭 제어가 목표 근처를 표시해도 상·하부 롤이 실제로 이동할 수 있음을 보여준다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 3,
+        "printed_page": "2101033 (3 of 11)",
+        "section": "2.2.2. Machine Behavior During Calendering",
+        "figure_table": "Equation (5); Figure 2(PDF p5)",
+        "url": "https://d-nb.info/1251156231/34#page=3",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-GAP-DIFFERENCE",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "μm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E04",
+      "paper_id": "P005",
+      "field_id": "machine_compliance",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "시험 설비에서는 선하중 증가에 따른 직접갭과 목표갭의 차이가 대체로 선형이며, 저자는 이 관계를 장비마다 달라지는 롤 이동 보정함수로 설명한다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 4,
+        "printed_page": "2101033 (4 of 11)",
+        "section": "2.2.2. Machine Behavior During Calendering",
+        "figure_table": "Figure 3(PDF p5) 및 PDF p3–4 본문",
+        "url": "https://d-nb.info/1251156231/34#page=4",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-GKL400-GAP-CALIBRATION",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "μm; N mm−1",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E05",
+      "paper_id": "P005",
+      "field_id": "springback_definition",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "본 연구의 SB는 압연 직후 측정한 전극 두께와 갭 내부 전극 두께의 차이를 갭 내부 두께로 나눈 값으로, 압축 직후의 빠른 두께 회복을 뜻한다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 4,
+        "printed_page": "2101033 (4 of 11)",
+        "section": "2.2.3. Estimating the SB Effect of the Cathodes Based on the Direct-Gap Detection",
+        "figure_table": "Equation (6)",
+        "url": "https://d-nb.info/1251156231/34#page=4",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-FAST-SB-DEFINITION",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "dimensionless [-]",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E06",
+      "paper_id": "P005",
+      "field_id": "author_limitations",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "저자는 측정갭에 포함될 수 있는 롤의 탄성 평탄화와 미검출 수평 롤 오프셋 때문에 직접갭으로 계산한 SB가 실제 전극 SB를 다소 과대평가할 수 있다고 명시한다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 6,
+        "printed_page": "2101033 (6 of 11)",
+        "section": "2.2.3. Estimating the SB Effect of the Cathodes Based on the Direct-Gap Detection",
+        "figure_table": "본문; Figure 4 및 Table 3은 이 파일럿에서 시각 미확인",
+        "url": "https://d-nb.info/1251156231/34#page=6",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-SB-MEASUREMENT-LIMIT",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "μm; dimensionless [-]",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E07",
+      "paper_id": "P005",
+      "field_id": "normalization_basis",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "탄성회복량은 압연 후 두께에서 갭 내부 두께를 뺀 값, 영구 소성변형량은 압연 전후 두께 차이로 계산하며 두 변형 비율은 최대 롤 침입깊이로 정규화한다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 7,
+        "printed_page": "2101033 (7 of 11)",
+        "section": "2.2.4. Estimating the Elastic and Plastic Deformation Behavior of the Cathodes Based on the Direct-Gap Detection",
+        "figure_table": "Equations (11)–(15), Equation (11)은 PDF p6",
+        "url": "https://d-nb.info/1251156231/34#page=7",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-DEFORMATION-DEFINITIONS",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "μm; % of maximum roll penetration",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E08",
+      "paper_id": "P005",
+      "field_id": "springback_result",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "시험한 조성·로딩 범위에서 선하중 증가에 따라 SB가 대체로 선형 증가하며, 저자는 원점을 통과하도록 제한한 선형식을 사용한다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 8,
+        "printed_page": "2101033 (8 of 11)",
+        "section": "3.2. Evaluation of the SB Effect",
+        "figure_table": "Figure 6a,b; Equation (16)",
+        "url": "https://d-nb.info/1251156231/34#page=8",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-SB-LINE-LOAD",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "N mm−1; dimensionless [-]",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E09",
+      "paper_id": "P005",
+      "field_id": "areal_loading",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "같은 선하중을 비교하면 낮은 면적당 질량의 양극에서 SB가 더 크며, 저자는 두꺼운 코팅에서 입자 재배열과 소성변형의 여지가 더 큰 것으로 해석한다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 8,
+        "printed_page": "2101033 (8 of 11)",
+        "section": "3.2. Evaluation of the SB Effect",
+        "figure_table": "Figure 6a,c",
+        "url": "https://d-nb.info/1251156231/34#page=8",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-MV-SAME-LINE-LOAD",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "g m−2; dimensionless [-]",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E10",
+      "paper_id": "P005",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "PVDF5130 함량을 늘린 경우 SB가 줄어드는 경향을 보이며 저자는 열가소성 바인더가 코팅의 소성변형을 늘리는 것으로 설명한다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 8,
+        "printed_page": "2101033 (8 of 11)",
+        "section": "3.2. Evaluation of the SB Effect",
+        "figure_table": "Figure 6b,d",
+        "url": "https://d-nb.info/1251156231/34#page=8",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-BV-BINDER-SB",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "wt%; dimensionless [-]",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E11",
+      "paper_id": "P005",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "바인더 4 wt%의 최대 선하중 조건에서는 SB가 크게 증가하여 단순 선형성이 깨졌고, 저자들은 최종 경험 SB 모델 작성에 3 wt% 이하 결과만 사용했다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 9,
+        "printed_page": "2101033 (9 of 11)",
+        "section": "3.2. Evaluation of the SB Effect",
+        "figure_table": "Figure 6b,d(PDF p8); Figure 7",
+        "url": "https://d-nb.info/1251156231/34#page=9",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-SB-MODEL-BINDER-DOMAIN",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": 3,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "wt% binder (model upper limit)",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P005-E12",
+      "paper_id": "P005",
+      "field_id": "model_equation",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "저자는 SB=qL×(kM×MC×wCB+CSB) 형태의 경험식을 제안하고 kM은 바인더 종류·도전재·활물질 입자 등 재료계에 의존한다고 설명한다.",
+      "source": {
+        "source_id": "P005-PDF",
+        "pdf_page": 10,
+        "printed_page": "2101033 (10 of 11)",
+        "section": "3.2. Evaluation of the SB Effect, continuing from PDF p9",
+        "figure_table": "Equation (18); Equation (17)과 Figure 7(PDF p9)",
+        "url": "https://d-nb.info/1251156231/34#page=10",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P005-M-PILOT",
+      "condition_id": "P005-SB-EMPIRICAL-MODEL",
+      "process_stage": "습식 제조 후 건조된 복합양극의 캘린더링",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "논문 정의의 qL, MC, wCB 사용",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P005-A01",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E01"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "이 연구의 SB 모델 적용범위에 고정 속도를 명시한다. 네 압축 단계는 조건 수준을 뜻하므로 동일 시편 네 번 통과한 다중 패스로 자동 변환하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A02",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E02"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "PLC 갭값의 실제 측정 대상을 먼저 확인한다. 네 센서 신호와 위치·영점·교정 이력을 보존하고, 상부 베어링 위치를 실제 상하 롤 간격의 정답으로 두지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A03",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E03"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "설정값·베어링 간접값·직접 롤갭·출구 두께의 센서 출처를 각각 표시한다. 갭 제어 오차와 소재 회복을 한 잔차에 섞지 말고 기계 변위와 전극 회복을 나누어 추정한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A04",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E04"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "문헌의 기울기를 자사 설비에 그대로 이식하지 않고 장비·정비 상태별 하중–갭 보정을 측정한다. 코팅 폭이 달라지면 하중 분포와 휨도 함께 검토한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A05",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E05"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G3"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "즉시 SB와 분·시간·일 단위 보관 후 두께 회복을 별도 응답으로 설계한다. 본문의 '직후'에는 정확한 지연 초수가 없으므로 임의 시간을 입력하지 않는다. 후속 두께를 분모로 한 회복률과도 구분한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A06",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E06"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "갭 기반 SB를 절대 기준 정답으로 고정하지 말고 기계변형 추정 오차를 함께 관리한다. 이 레코드는 본문 한계 진술만 추출하며 Table 3의 롤 평탄화 수치는 확정하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A07",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E07"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "갭 내부 두께 기준 SB와 최대 침입깊이 기준 탄성변형률은 분모가 달라 별도 저장한다. 원문의 δEl와 코팅 두께 표현이 혼용되는 부분은 전체 추출에서 집전체 포함 범위를 원식·도식과 다시 대조한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A08",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E08"
+      ],
+      "ax_lanes": [
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "선형성과 원점 통과는 모델 가정으로 저장하고 데이터 자체와 분리한다. 높은 바인더 함량의 최대 압축 조건에는 예외가 있으므로 무제한 외삽이나 모든 레시피 공통계수를 피한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A09",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E09"
+      ],
+      "ax_lanes": [
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "로딩을 외란·공변량으로 포함하고 동일 선하중, 동일 최종 공극률, 동일 감육률 비교를 구분한다. 로딩 증가 시 저 SB가 모든 품질·성능의 우위를 뜻하지는 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A10",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E10"
+      ],
+      "ax_lanes": [
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "바인더 종류·함량을 모델 도메인에 포함한다. PVDF 습식 양극에서 얻은 방향을 PTFE 건식 전극, 수계 바인더 또는 고체전해질 혼합물에 바로 적용하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A11",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E11"
+      ],
+      "ax_lanes": [
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "학습·검증 데이터의 포함/제외 조건과 근거를 남기고 4 wt% 최대압축점을 실패/예외 사례로 보존한다. 저자의 산업적 관련성 판단을 현재 자사 적용 범위로 자동 채택하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P005-A12",
+      "paper_id": "P005",
+      "evidence_ids": [
+        "P005-E12"
+      ],
+      "ax_lanes": [
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G4",
+        "G7"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "계수·입력 단위를 재확인하고 자사 설비·소재 데이터로 재보정한다. wCB를 0–1 질량분율로 쓰는지 wt% 수치로 쓰는지 원모델 단위와 일치시켜야 한다. 본 레코드는 식의 구조만 추출하며 계수 수치·예측정확도·장기 회복성은 확정하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_speed",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_equation",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "보충자료·모든 표/그림·조건별 수치 전체 추출 미완료",
+    "원문 수치 표기·분모·반복 단위의 최종 대조 필요"
+  ]
+}

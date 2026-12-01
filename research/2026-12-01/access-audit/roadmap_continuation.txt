@@ -1,0 +1,149 @@
+Rollpress AX 인계: 로드맵 연결 및 후속 검증 기록
+작성일: 2026-12-01
+
+실제 로컬 로드맵 및 인계 데이터 읽기·출처 대조. 논문 원문 수치 재검증, 외부 구현 실행, 실제 클라우드 접근 검증은 이 하위 작업 범위 밖.
+
+실제 읽은 원문과 인계 누락
+handoff: D:\Codex\2026-12-01\rollpress-ax-handoff-audit\work\handoff\CLOUD_HANDOFF.txt
+SHA-256: 905004bc25ca82ff971ebd4ada63a37f5290a358918a4826a91fb61cebd071f8
+gp_bo_outline: D:\Codex\2026-11-24\new-chat-2\outputs\bo-example\rollpress_gp_bo_roadmap.md
+SHA-256: 4e1ff14ec1b8174485f926e868283c974306a3fc78b266c9621b345989277d52
+integrated_v3: D:\Codex\2026-11-26\dlrj-x20\work\review_source\rollpress_AX\00_docs\roadmap\rollpress_AX_integrated_roadmap_v3.md
+SHA-256: 2628b37c3ac355ef2d681a2bb083eabdd872cdd8490f8e70bdc9db8096a74f92
+
+두 로드맵 원문은 원래 인계 ZIP manifest에서 파일명과 SHA-256 모두 찾지 못함. application의 roadmap_reference 문자열은 원문 포함과 다름.
+통합 v3는 2026-11-26 검토용 사본을 읽었으며 D:\2027\rollpress_AX의 최신 문서와 동일한지는 확인하지 않음.
+
+핵심 판정
+- 적용 제안 197개 모두 proposal_only이며 아직 자체 공정 채택 완료가 아니다.
+- 관측 상태: extracted_unreviewed 665개 / pilot_checked 52개 / needs_check 390개. 파일럿 확인은 전수 검증과 다르다.
+- GitHub 사례 22개는 기존 소스 검토. 전체 실행 미검증. 개별 실행상태 필드는 6개에만 있고 16개는 누락이다.
+- 구현 commit은 두 종류 필드를 정규화했을 때 14/22개에서 확인된다. 이 작업에서 외부 코드를 재접속·실행하지 않았다.
+- 현재 로컬 PC에서 파일을 읽은 결과이며 실제 클라우드 접근 성공을 뜻하지 않는다.
+- 현재 게이트 PASS 및 실험 데이터 현황은 확인하지 않았다.
+
+버전 차이와 연결 기준
+목적함수:
+  기존 요약: 치밀화도 최대화와 성능 제약 또는 다목적 정책 미확정
+  통합 v3: 하드 제약·최대화 목적·성능 기준·기록 지표의 4층 구조. 기준 C-rate 부피당 용량을 권장 최대화 목적, 치밀화도는 기록 지표로 둠.
+  후속 처리: 후속 연결은 구체적인 v3 요구사항을 기준으로 작성하되 실제 G1 목표·가중치 확정 기록은 별도 확인.
+진행 수준:
+  기존 요약: GP/BO/초기 실험 생성기 구현 전이라고 명시
+  통합 v3: Ax1.3.1 고정·게이트·변환 스크립트 MVP 요구사항 및 패키지 소스 확인 진술 존재
+  후속 처리: 설계와 구현·현장 검증을 분리한다. 과거 문서만으로 현재 구현 완료나 G0–G7 PASS를 추정하지 않음.
+추천 엔진:
+  기존 요약: GP+BO 일반 구조
+  통합 v3: Ax1.3.1 고정
+  후속 처리: 후속 GitHub 조사에서 BayBE가 우선 후보로 등장해도 기존 엔진을 자동 교체하지 않는다. 변경하려면 버전·동작 의존성을 별도 검증.
+
+로드맵 요구사항 → 기존 근거 → 남은 작업
+
+RP-01 / 공정 변수 / G0,G1
+로드맵 요구사항: 설정 갭을 주요 조작변수로 두고 실제 갭, DS/OS 하중, 투입 두께·로딩, 롤 온도·속도·장력·토크·노점, MD/TD 위치는 역할을 구분해 기록한다. 양극과 음극 캠페인의 판정은 분리한다.
+로드맵 위치: 1.1 대상 공정 (line 24), 2. 핵심 운영 규칙 (line 44), 4.2 AX-1 데이터 구조 (line 164), 8. 잠재적 문제점 및 리스크 메모 (line 269)
+기존 제안 ID: P002-A01, P003-A02, P005-A04
+다음 근거 검토: 하중·선하중·접촉압·유압의 정의와 분모를 원문 표/식과 대조하고 힘 제어 연구와 설정 갭 제어 연구를 별도 분류한다. 장비 강성 보정은 자체 동일 조건 반복 데이터와 연결한다.
+산출물: 역할·단위·제어모드·장비·분모·근거 ID가 붙은 공정 변수 사전 초안
+현장 확인: PLC 신호·단위·주기·설정 갭 분해능·제어가능 범위 및 원시 로그
+  P002-A01 [proposal_only]: P002-E01 p.9 [pilot_checked]
+  P003-A02 [proposal_only]: P003-E02 p.4 [pilot_checked]
+  P005-A04 [proposal_only]: P005-E04 p.4 [pilot_checked]
+
+RP-02 / 공정 변수 / G0,G1
+로드맵 요구사항: 고정 조건도 수치로 보존하고 새로운 X는 발견 시점과 실제 변경 시점을 분리해 기록한 뒤 캠페인 버전을 갱신한다. 미기록 과거 값은 보간해 채우지 않는다.
+로드맵 위치: 2. 핵심 운영 규칙 (line 44), 6. 게이트별 필수 결정 사항 (line 237)
+기존 제안 ID: P017-AS001, P017-AS003, P138-AD009
+다음 근거 검토: 직접 성형·라미네이션·후가압·셀 조립·운전 구속압을 공정 단계별로 분해하고 패스 순서·압출 이력·노출·보관 정보를 연결한다. P017의 조건군 교란과 Si-Gr+SE로의 전이 한계를 재검토한다.
+산출물: 공정 단계/패스 이력과 고정 조건·공변량 변경 기록 초안
+현장 확인: 실제 제조 순서, 양·음극 조성·lot, 후가압·조립 절차
+  P017-AS001 [proposal_only]: P017-D001 p.13 [needs_check], P017-D002 p.2 [needs_check], P017-D003 p.3 [needs_check], P017-D004 p.13 [needs_check], P017-D005 p.3 [needs_check], P017-D006 p.13 [needs_check], P017-D007 p.13 [needs_check], P017-D008 p.13 [needs_check], P017-D009 p.4 [needs_check], P017-D010 p.3 [needs_check], P017-D011 p.5 [needs_check], P017-D012 p.7 [needs_check], P017-D013 p.6 [needs_check], P017-D014 p.9 [needs_check], P017-D015 p.12 [needs_check], P017-D016 p.11 [needs_check], P017-D017 p.12 [needs_check], P017-D018 p.13 [needs_check], P017-D019 p.14 [needs_check], P017-D020 p.14 [needs_check], P017-D021 p.13 [needs_check], P017-D022 p.12 [needs_check]
+  P017-AS003 [proposal_only]: P017-D001 p.13 [needs_check], P017-D002 p.2 [needs_check], P017-D003 p.3 [needs_check], P017-D004 p.13 [needs_check], P017-D005 p.3 [needs_check], P017-D006 p.13 [needs_check], P017-D007 p.13 [needs_check], P017-D008 p.13 [needs_check], P017-D009 p.4 [needs_check], P017-D010 p.3 [needs_check], P017-D011 p.5 [needs_check], P017-D012 p.7 [needs_check], P017-D013 p.6 [needs_check], P017-D014 p.9 [needs_check], P017-D015 p.12 [needs_check], P017-D016 p.11 [needs_check], P017-D017 p.12 [needs_check], P017-D018 p.13 [needs_check], P017-D019 p.14 [needs_check], P017-D020 p.14 [needs_check], P017-D021 p.13 [needs_check], P017-D022 p.12 [needs_check]
+  P138-AD009 [proposal_only]: P138-D009 p.9 [extracted_unreviewed]
+
+RP-03 / 측정 항목 / G0,G2
+로드맵 요구사항: 압연·두께측정·조립 시각과 체류 시간을 기록하고 공정 응답 SOP를 G0 전에 동결한다. 스프링백과 동일 갭 두께 편차를 사전 진단한다.
+로드맵 위치: 2. 핵심 운영 규칙 (line 44), 4.2 AX-1 데이터 구조 (line 164), 8. 잠재적 문제점 및 리스크 메모 (line 269)
+기존 제안 ID: P001-AD003, P022-AR024, P022-AS003, P002-A05
+다음 근거 검토: 스프링백 식의 초기/최대압축/회복 두께와 분모·측정 시점을 그림/식으로 확인한다. 두께 분포의 MD/TD 표본설계를 자체 시편 설계와 구별한다.
+산출물: 두께·스프링백·연신율·두께 균일도 측정 정의표 및 측정시점 계획
+현장 확인: 두께 계측기·측정력·분해능·반복 측정·검사자·Gage R&R 및 예비 회복 시간 데이터
+  P001-AD003 [proposal_only]: P001-D003 p.3 [extracted_unreviewed]
+  P022-AR024 [proposal_only]: P022-R024 p.5 [needs_check]
+  P022-AS003 [proposal_only]: P022-D001 p.3 [needs_check], P022-D002 p.3 [needs_check], P022-D003 p.3 [needs_check], P022-D004 p.4 [needs_check], P022-D005 p.4 [needs_check], P022-D006 p.4 [needs_check], P022-D007 p.7 [needs_check], P022-D008 p.7 [needs_check], P022-D009 p.5 [needs_check], P022-D010 p.8 [needs_check], P022-D011 p.9 [needs_check], P022-D012 p.11 [needs_check], P022-D013 p.10 [needs_check], P022-D014 p.4 [needs_check], P022-D015 p.6 [needs_check]
+  P002-A05 [proposal_only]: P002-E05 p.10 [pilot_checked]
+
+RP-04 / 측정 항목 / G0,G1,G4
+로드맵 요구사항: 육안 결함을 하드 제약과 연결하고 SEM은 선별 촬영 및 보관 시편 계보로 관리한다. 셀 SOP에는 구속압·셀 형식·노점·화성·율특성·DCIR 조건을 보존하며 예측값으로 실측값을 대체하지 않는다.
+로드맵 위치: 2. 핵심 운영 규칙 (line 44), 4.3 AX-2 이미지 정량화 (line 177), 4.4 AX-3 조기 성능 예측 (line 186)
+기존 제안 ID: P017-AR059, P017-AR072, P138-AD017, P138-AS001
+다음 근거 검토: 운전 구속압과 각 계측 구속압, 이미지 시편 준비/후가압/SOC/노출 상태를 원문·SI에서 확인한다. 기준 C-rate·비용량·부피당 용량·유지율의 분모와 기준 사이클을 명시한다.
+산출물: 셀·이미지 SOP 메타데이터 및 정규화 기준표
+현장 확인: 실제 셀 raw, 구속압 설정/측정, 화성·DCIR 조건, 이미지 원본·배율·스케일바
+  P017-AR059 [proposal_only]: P017-R059 p.14 [needs_check]
+  P017-AR072 [proposal_only]: P017-R072 p.14 [needs_check]
+  P138-AD017 [proposal_only]: P138-D017 p.10 [extracted_unreviewed]
+  P138-AS001 [proposal_only]: P138-D001 p.3 [extracted_unreviewed], P138-D002 p.7 [extracted_unreviewed], P138-D003 p.7 [extracted_unreviewed], P138-D004 p.7 [extracted_unreviewed], P138-D005 p.6 [extracted_unreviewed], P138-D006 p.9 [extracted_unreviewed], P138-D007 p.9 [extracted_unreviewed], P138-D008 p.9 [extracted_unreviewed], P138-D009 p.9 [extracted_unreviewed], P138-D010 p.9 [extracted_unreviewed], P138-D011 p.9 [extracted_unreviewed], P138-D012 p.9 [extracted_unreviewed], P138-D013 p.9 [extracted_unreviewed], P138-D014 p.9 [extracted_unreviewed], P138-D015 p.9 [extracted_unreviewed], P138-D016 p.10 [extracted_unreviewed], P138-D017 p.10 [extracted_unreviewed], P138-D018 p.5 [extracted_unreviewed], P138-D019 p.8 [extracted_unreviewed], P138-D020 p.8 [extracted_unreviewed], P138-D021 p.10 [extracted_unreviewed], P138-D022 p.11 [extracted_unreviewed]
+
+RP-05 / 데이터 구조 / G0,G1
+로드맵 요구사항: 원자료 불변, 변수 행 저장, 단위·정규화·방법 버전·설정/실측/예측 분리, 부모-자식 시편 계보, MD/TD 위치, 상태 5종·결측 사유 5종·품질 플래그를 저장한다.
+로드맵 위치: 2. 핵심 운영 규칙 (line 44), 4.2 AX-1 데이터 구조 (line 164)
+기존 제안 ID: P002-A01, P017-AR055, P138-AD009, P138-AD015, P065-AS001
+다음 근거 검토: paper/source/evidence/material/condition/process_stage를 실제 campaign/batch/press segment/sample/cell/measurement 계보와 연결하는 변환표를 설계한다. 문헌 review_status와 현장 결측·실패 상태는 별도 열로 유지한다.
+산출물: 문헌 근거와 현장 데이터의 연결 스키마 및 변환 규칙
+현장 확인: 시편 ID 규칙·PLC와 절단 위치 연결·셀 채널과 시편 연결·실제 누락/실패 예제
+  P002-A01 [proposal_only]: P002-E01 p.9 [pilot_checked]
+  P017-AR055 [proposal_only]: P017-R055 p.13 [needs_check]
+  P138-AD009 [proposal_only]: P138-D009 p.9 [extracted_unreviewed]
+  P138-AD015 [proposal_only]: P138-D015 p.9 [extracted_unreviewed]
+  P065-AS001 [proposal_only]: P065-D001 p.3 [extracted_unreviewed], P065-D002 p.3 [needs_check], P065-D003 p.3 [extracted_unreviewed], P065-D004 p.3 [extracted_unreviewed], P065-D005 p.4 [extracted_unreviewed], P065-D006 p.4 [extracted_unreviewed], P065-D007 p.4 [extracted_unreviewed], P065-D008 p.3 [extracted_unreviewed], P065-D009 p.5 [extracted_unreviewed], P065-D010 p.5 [extracted_unreviewed], P065-D011 p.5 [extracted_unreviewed], P065-D012 p.5 [needs_check], P065-D013 p.6 [needs_check], P065-D014 p.6 [needs_check], P065-D015 p.7 [needs_check], P065-D016 p.7 [needs_check], P065-D017 p.8 [extracted_unreviewed], P065-D018 p.9 [needs_check], P065-D019 p.4 [extracted_unreviewed]
+
+RP-06 / 데이터 구조 / G1,G4,G5
+로드맵 요구사항: DB → 버전 스냅샷 → Ax 1.3.1 변환을 검증하고 라운드별 코드·패키지·시드·예측 근거를 저장한다. 공정 실패와 셀 조립·측정 실패는 Ax 매핑에서 구별한다.
+로드맵 위치: 2. 핵심 운영 규칙 (line 44), 4.2 AX-1 데이터 구조 (line 164)
+기존 제안 ID: P065-AS001
+다음 근거 검토: 문헌·실측·합성 데이터를 명시적으로 분리하고 상태별 변환 계약을 문서화한다. 기존 v3가 보고하는 Ax1.3.1 소스 동작을 고정 버전에서 다시 실행 검증한다.
+산출물: 상태 변환 계약·스냅샷 메타데이터·재현 기록 항목
+현장 확인: 운영용 DB 샘플과 Ax 고정 버전 환경; 현 작업에서 외부 구현 실행은 하지 않음
+  P065-AS001 [proposal_only]: P065-D001 p.3 [extracted_unreviewed], P065-D002 p.3 [needs_check], P065-D003 p.3 [extracted_unreviewed], P065-D004 p.3 [extracted_unreviewed], P065-D005 p.4 [extracted_unreviewed], P065-D006 p.4 [extracted_unreviewed], P065-D007 p.4 [extracted_unreviewed], P065-D008 p.3 [extracted_unreviewed], P065-D009 p.5 [extracted_unreviewed], P065-D010 p.5 [extracted_unreviewed], P065-D011 p.5 [extracted_unreviewed], P065-D012 p.5 [needs_check], P065-D013 p.6 [needs_check], P065-D014 p.6 [needs_check], P065-D015 p.7 [needs_check], P065-D016 p.7 [needs_check], P065-D017 p.8 [extracted_unreviewed], P065-D018 p.9 [needs_check], P065-D019 p.4 [extracted_unreviewed]
+
+RP-07 / 모델 검증 / G2,G4,G5,G7
+로드맵 요구사항: G2 독립 제조 회차 2개 이상, G4 회차 단위 교차검증과 셀 SOP 동결을 거친 뒤 BO를 시작하고 G7에서 고정 후보의 독립 제조 재현성을 판정한다. 게이트 PASS는 문헌 검토만으로 부여하지 않는다.
+로드맵 위치: 3. 게이트 흐름 및 차단(Blocking) 구조 (line 114), 4.1 GP+BO 레인 (line 153), 6. 게이트별 필수 결정 사항 (line 237)
+기존 제안 ID: P005-A11, P065-AS001, P065-AS002
+다음 근거 검토: 문헌별 실제 제조 조건·독립 batch·셀 반복·합성 구조 수를 나눠 세고 train/test 분할·가용 입력 시점·예측오차·불확실성 평가를 추출한다. 동일 제조 회차/시편 파생 데이터의 분할 누출 여부를 검토한다.
+산출물: 모델 카드와 G4/G7 검증 계획 초안
+현장 확인: 독립 제조 회차별 실측 데이터·기준 시편 반복·허용오차·최소 관심 차이·G7 합격 기준
+  P005-A11 [proposal_only]: P005-E11 p.9 [pilot_checked]
+  P065-AS001 [proposal_only]: P065-D001 p.3 [extracted_unreviewed], P065-D002 p.3 [needs_check], P065-D003 p.3 [extracted_unreviewed], P065-D004 p.3 [extracted_unreviewed], P065-D005 p.4 [extracted_unreviewed], P065-D006 p.4 [extracted_unreviewed], P065-D007 p.4 [extracted_unreviewed], P065-D008 p.3 [extracted_unreviewed], P065-D009 p.5 [extracted_unreviewed], P065-D010 p.5 [extracted_unreviewed], P065-D011 p.5 [extracted_unreviewed], P065-D012 p.5 [needs_check], P065-D013 p.6 [needs_check], P065-D014 p.6 [needs_check], P065-D015 p.7 [needs_check], P065-D016 p.7 [needs_check], P065-D017 p.8 [extracted_unreviewed], P065-D018 p.9 [needs_check], P065-D019 p.4 [extracted_unreviewed]
+  P065-AS002 [proposal_only]: P065-D001 p.3 [extracted_unreviewed], P065-D002 p.3 [needs_check], P065-D003 p.3 [extracted_unreviewed], P065-D004 p.3 [extracted_unreviewed], P065-D005 p.4 [extracted_unreviewed], P065-D006 p.4 [extracted_unreviewed], P065-D007 p.4 [extracted_unreviewed], P065-D008 p.3 [extracted_unreviewed], P065-D009 p.5 [extracted_unreviewed], P065-D010 p.5 [extracted_unreviewed], P065-D011 p.5 [extracted_unreviewed], P065-D012 p.5 [needs_check], P065-D013 p.6 [needs_check], P065-D014 p.6 [needs_check], P065-D015 p.7 [needs_check], P065-D016 p.7 [needs_check], P065-D017 p.8 [extracted_unreviewed], P065-D018 p.9 [needs_check], P065-D019 p.4 [extracted_unreviewed]
+
+RP-08 / 모델 검증 / G0,G4,G5
+로드맵 요구사항: 단순 압밀식·갭–두께/밀도·설비 강성 보정부터 비교하고 G4에서 효과를 확인한 prior만 순차 반영한다. DEM 확장은 기존 로드맵에서 보류돼 있다.
+로드맵 위치: 4.5 AX-4 하이브리드 모델 (line 195), 4.7 레인 간 게이트 의존성 (line 213)
+기존 제안 ID: P022-AS002, P061-AS001, P061-AS002, P065-AS002
+다음 근거 검토: 평판/실제 롤, 경계조건·접촉법칙·누락 파괴기구·소재계·보정 자료를 모델별로 표기한다. 정규화 곡선 적합·무작위 합성 검증과 실제 제조 배치 예측을 분리한다.
+산출물: 물리/대리모델 적용범위 표와 기준모델 대비 검증 항목
+현장 확인: 현 장비 하중–변위·TD 편차·자체 조성 압밀·회복 실측 데이터
+  P022-AS002 [proposal_only]: P022-D001 p.3 [needs_check], P022-D002 p.3 [needs_check], P022-D003 p.3 [needs_check], P022-D004 p.4 [needs_check], P022-D005 p.4 [needs_check], P022-D006 p.4 [needs_check], P022-D007 p.7 [needs_check], P022-D008 p.7 [needs_check], P022-D009 p.5 [needs_check], P022-D010 p.8 [needs_check], P022-D011 p.9 [needs_check], P022-D012 p.11 [needs_check], P022-D013 p.10 [needs_check], P022-D014 p.4 [needs_check], P022-D015 p.6 [needs_check]
+  P061-AS001 [proposal_only]: P061-D001 p.2 [extracted_unreviewed], P061-D002 p.3 [needs_check], P061-D003 p.3 [needs_check], P061-D004 p.3 [extracted_unreviewed], P061-D005 p.3 [needs_check], P061-D006 p.4 [extracted_unreviewed], P061-D007 p.4 [extracted_unreviewed], P061-D008 p.4 [extracted_unreviewed], P061-D009 p.4 [extracted_unreviewed], P061-D010 p.4 [extracted_unreviewed], P061-D011 p.8 [needs_check], P061-D012 p.7 [needs_check], P061-D013 p.7 [extracted_unreviewed], P061-D014 p.7 [extracted_unreviewed], P061-D015 p.10 [extracted_unreviewed], P061-D016 p.10 [extracted_unreviewed], P061-D017 p.10 [extracted_unreviewed], P061-D018 p.10 [extracted_unreviewed], P061-D019 p.11 [extracted_unreviewed], P061-D020 p.11 [extracted_unreviewed]
+  P061-AS002 [proposal_only]: P061-D001 p.2 [extracted_unreviewed], P061-D002 p.3 [needs_check], P061-D003 p.3 [needs_check], P061-D004 p.3 [extracted_unreviewed], P061-D005 p.3 [needs_check], P061-D006 p.4 [extracted_unreviewed], P061-D007 p.4 [extracted_unreviewed], P061-D008 p.4 [extracted_unreviewed], P061-D009 p.4 [extracted_unreviewed], P061-D010 p.4 [extracted_unreviewed], P061-D011 p.8 [needs_check], P061-D012 p.7 [needs_check], P061-D013 p.7 [extracted_unreviewed], P061-D014 p.7 [extracted_unreviewed], P061-D015 p.10 [extracted_unreviewed], P061-D016 p.10 [extracted_unreviewed], P061-D017 p.10 [extracted_unreviewed], P061-D018 p.10 [extracted_unreviewed], P061-D019 p.11 [extracted_unreviewed], P061-D020 p.11 [extracted_unreviewed]
+  P065-AS002 [proposal_only]: P065-D001 p.3 [extracted_unreviewed], P065-D002 p.3 [needs_check], P065-D003 p.3 [extracted_unreviewed], P065-D004 p.3 [extracted_unreviewed], P065-D005 p.4 [extracted_unreviewed], P065-D006 p.4 [extracted_unreviewed], P065-D007 p.4 [extracted_unreviewed], P065-D008 p.3 [extracted_unreviewed], P065-D009 p.5 [extracted_unreviewed], P065-D010 p.5 [extracted_unreviewed], P065-D011 p.5 [extracted_unreviewed], P065-D012 p.5 [needs_check], P065-D013 p.6 [needs_check], P065-D014 p.6 [needs_check], P065-D015 p.7 [needs_check], P065-D016 p.7 [needs_check], P065-D017 p.8 [extracted_unreviewed], P065-D018 p.9 [needs_check], P065-D019 p.4 [extracted_unreviewed]
+
+미확인 현장 입력
+- 통합 v3의 현재 승인 버전과 실제 G0/G1 등 게이트 PASS 기록
+- 양극/음극별 실제 조성·lot·장비 제어 범위·설정 갭 하한·분해능
+- PLC 신호·단위·주기·실제 로그 및 연속 R2R/시트 투입 방식
+- 두께·연신·결함 SOP, 스프링백 예비 진단, Gage R&R, 기준 셀 반복 변동
+- 화성·율특성·DCIR·수명 평가 리드타임과 반복 셀 수·채널 수
+- 구속압·노점·화성 온도·시험 C-rate·정규화 분모 및 기준 사이클
+- 실제 시편 계보·보관·SEM 선별·미측정 사유와 이미지 원본
+- G1 목적·성능 기준·가중치, G4 신뢰도 판정 정량 기준, G7 독립 반복 수와 합격 기준
+- 원래 v3는 제조 회차 2개 이상을 게이트 조건으로 제시한다. 이를 모델의 충분한 일반화 검증으로 자동 간주하지 않으며 실제 데이터와 오차로 판단
+- 특정 문헌 최적 숫자의 자체 장비 설정값 전환은 미수행
+
+주의
+일부 P017 기존 application transfer_limit에는 로컬 PDF 미확보 문구가 남아 있다. 이 문구는 과거 추출 시점 기록이며 현재 PDF 접근 판정은 별도 audit 결과를 따른다.
+로드맵 수치와 문헌 적용 제안은 자체 공정의 실측·게이트 판정을 대신하지 않는다. 원문이나 기존 검수 상태를 수정하지 않았으며, 이번 작업에서 논문 수치를 새로 검증했다고 주장하지 않는다.
+
+프로젝트 원본 위치 추가 확인
+D:\2027\rollpress_AX\AGENTS.md와 D:\2027\rollpress_AX\00_docs\roadmap\rollpress_AX_integrated_roadmap_v3.md를 정확한 경로로 조회했으나 존재하지 않았다. 하위 00_docs 및 roadmap의 AGENTS.md도 없었다. 넓은 D: 재귀 검색은 하지 않았다. 따라서 현 프로젝트 원본과의 SHA-256 비교는 불가하며, 통합 v3는 읽을 수 있는 2026-11-26 review_source 사본으로 표시한다.

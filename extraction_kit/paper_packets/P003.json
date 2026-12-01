@@ -1,0 +1,2022 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P003",
+  "bibliography": {
+    "title": "Analysis of Quality-Relevant Process–Structure Relationships through Tracking and Tracing: A Comprehensive Study on the Calendering Process in Lithium-Ion Battery Production",
+    "doi": "10.1002/batt.202500133",
+    "year": 2025,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "pilot_partial",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P003-PDF",
+      "paper_id": "P003",
+      "kind": "pdf",
+      "file": "../pdfs/2025_Analysis_of_Quality_Relevant_Process_Structure_Relationships_through_Tracking_and_Tra_batt_202500133.pdf",
+      "sha256": "2af62236f57b5e331d2c9118e7f88259b0a8d51d5e99efa7c4871b6556e1a02c",
+      "page_count": 13,
+      "version": "출판본 또는 기관 공개 원고",
+      "url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/69e647f4-55a1-4b33-95fb-b0732cc2319f/content"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P003-M-PILOT",
+      "description": "상용 양면 NMC622 양극; Al1100 집전체; UniverCell",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P003-MATERIAL",
+      "material_id": "P003-M-PILOT",
+      "stage": "calendering 입력 전극",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P003-ES6",
+      "material_id": "P003-M-PILOT",
+      "stage": "calendering",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P003-ALL_ES",
+      "material_id": "P003-M-PILOT",
+      "stage": "inline corrugation characterization",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P003-ES1_TO_ES7",
+      "material_id": "P003-M-PILOT",
+      "stage": "calendering / section assignment",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P003-ES1_ES6_ES7",
+      "material_id": "P003-M-PILOT",
+      "stage": "inline corrugation characterization",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P003-ES1_ES7",
+      "material_id": "P003-M-PILOT",
+      "stage": "offline porosity characterization",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P003-STUDIED_RANGE",
+      "material_id": "P003-M-PILOT",
+      "stage": "offline interface resistance characterization",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P003-ES4",
+      "material_id": "P003-M-PILOT",
+      "stage": "offline adhesion characterization",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P003-STUDY_LIMITATION",
+      "material_id": "P003-M-PILOT",
+      "stage": "offline indentation characterization / data availability",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P003-MATERIAL_TD_PROFILE",
+      "material_id": "P003-M-PILOT",
+      "stage": "upstream coating / offline thickness characterization",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P003-E01",
+      "paper_id": "P003",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "실험 전극은 양면 NMC622 양극이며 활물질 95.5 wt%, 도전재 3.0 wt%, PVDF 1.5 wt%, Al1100 집전체 두께 15 µm, 포일 폭 180 mm, 코팅 폭 150 mm, 편면 면적당 질량 18.3 mg cm⁻²로 보고되었다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 4,
+        "printed_page": "e202500133 (4 of 13)",
+        "section": "3.4 Materials, Procedure, and Analysis",
+        "figure_table": "Table 1",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-MATERIAL",
+      "process_stage": "calendering 입력 전극",
+      "value_original": null,
+      "value_number": 18.3,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mg cm⁻² (per side)",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E02",
+      "paper_id": "P003",
+      "field_id": "control_mode",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "상온, 웹 장력 15 N, 웹 속도 1 m min⁻¹에서 유압 실린더의 압연력을 조정하여 압밀 수준을 바꾸었고 롤 갭은 그 결과로 달라졌다. 목표 압연력 100 kN 단계에서는 실제 약 120 kN에 도달했으며, 저자는 압력 제어 밸브 또는 제어 장치의 오작동을 원인으로 설명했다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 4,
+        "printed_page": "e202500133 (4 of 13)",
+        "section": "3.4 Materials, Procedure, and Analysis",
+        "figure_table": "",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ES6",
+      "process_stage": "calendering",
+      "value_original": null,
+      "value_number": 120,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "kN",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E03",
+      "paper_id": "P003",
+      "field_id": "traceability_keys",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "캘린더링 전 전극 코일에 100 mm 간격으로 고유 Data Matrix Code(DMC)를 표시했으며, DMC는 새 코일에서 1로 시작하는 번호와 생산 배치 약어를 포함한다. 인라인·오프라인 측정은 이 식별자를 통해 전극 구간에 연결된다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 3,
+        "printed_page": "e202500133 (3 of 13)",
+        "section": "3.3 Traceability System and Data Strategy",
+        "figure_table": "Figure 1은 데이터 연결 개념도; 본 근거는 본문",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ALL_ES",
+      "process_stage": "사전 마킹 / calendering / offline characterization",
+      "value_original": null,
+      "value_number": 100,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E04",
+      "paper_id": "P003",
+      "field_id": "factor_levels",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "Figure 4는 목표 압연력을 기준으로 ES1=350 kN, ES2=300 kN, ES3=250 kN, ES4=200 kN, ES5=150 kN, ES6=100 kN, ES7=0 kN으로 구분한다. 도표의 실측 곡선과 범례의 목표값은 서로 다른 정보다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 7,
+        "printed_page": "e202500133 (7 of 13)",
+        "section": "4.1 Electrode Section Analysis / Figure 4",
+        "figure_table": "Figure 4",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ES1_TO_ES7",
+      "process_stage": "calendering / section assignment",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "kN (target rolling force)",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E05",
+      "paper_id": "P003",
+      "field_id": "sample_location",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "오프라인 측정은 하나의 DMC에서 폭 방향 세 위치, 즉 DMC 옆·전극 중앙·DMC 반대편으로 구분했다. 본문은 양측에서 각각 40 mm 떨어진 위치와 중앙의 DEI 프로파일 위치가 이 오프라인 채취 위치에 대응한다고 설명한다. 압밀 단계가 바뀌는 전이 구간의 DMC는 어느 ES에도 배정하지 않았다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 4,
+        "printed_page": "e202500133 (4 of 13); 위치 대응은 (5 of 13); 전이 구간 제외는 (6 of 13)",
+        "section": "3.4 Materials, Procedure, and Analysis; 4.1 Electrode Section Analysis",
+        "figure_table": "Figure 2 참조; 본 근거는 본문",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ALL_ES",
+      "process_stage": "offline sampling / section assignment",
+      "value_original": null,
+      "value_number": 3,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "sample positions",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E06",
+      "paper_id": "P003",
+      "field_id": "porosity_method",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "기공률 측정을 위해 각 ES에서 직경 10.95 mm의 시편 25개를 채취하고 아르곤 작업 가스, 압력 1310 mbar에서 피크노미터를 사용했다. 세 번의 측정에서 0.1% 수렴 기준을 충족할 때까지 측정했으며, 골격 부피와 두께·직경으로 계산한 전체 부피로 기공률을 구했다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 4,
+        "printed_page": "e202500133 (4 of 13)",
+        "section": "3.4 Materials, Procedure, and Analysis",
+        "figure_table": "",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ALL_ES",
+      "process_stage": "offline porosity characterization",
+      "value_original": null,
+      "value_number": 25,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "samples per ES",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E07",
+      "paper_id": "P003",
+      "field_id": "replicate_structure",
+      "status": "ambiguous",
+      "evidence_kind": "method",
+      "claim_ko": "인터페이스 저항은 HIOKI RM2610으로 시트를 펀칭하지 않고 직접 측정했다. 본문은 ES별 세 DMC, 각 DMC의 각 시편 위치에서 세 번의 측정을 언급하면서 최종 측정값 수를 ES당 아홉 개라고 기재한다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 5,
+        "printed_page": "e202500133 (5 of 13); 장비 설명은 (4 of 13)",
+        "section": "3.4 Materials, Procedure, and Analysis",
+        "figure_table": "",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ALL_ES",
+      "process_stage": "offline interface resistance characterization",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "measured interfacial resistance values per ES",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E08",
+      "paper_id": "P003",
+      "field_id": "adhesion_test",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "접착 강도는 z-방향 인장시험에서 접착 파괴가 일어날 때의 최대 인장응력으로 정의했다. ES당 세 DMC의 세 위치에서 시편을 채취했고, 6.25 cm² 홀더, 압축 속도 0.75 mm min⁻¹, 압축 응력 1000 kPa, 유지 30 s, 분리 속도 100 mm min⁻¹, 취득률 2000 Hz를 사용했다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 5,
+        "printed_page": "e202500133 (5 of 13)",
+        "section": "3.4 Materials, Procedure, and Analysis",
+        "figure_table": "",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ALL_ES",
+      "process_stage": "offline adhesion characterization",
+      "value_original": null,
+      "value_number": 100,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mm min⁻¹ (pull-off velocity)",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E09",
+      "paper_id": "P003",
+      "field_id": "wrinkle_corrugation",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "DEI(defect evaluation index)는 주름 신호의 최고 피크와 최저 밸리 간 높이 차의 크기로 정의된다. 레이저 삼각측량 이미지는 MD 방향 10000개 프로파일 라인과 75 µm 해상도로 750 mm 길이를 구성했고, 이미지마다 양쪽 전극 측면에서 각각 40 mm 떨어진 위치와 중앙에서 MD 방향 프로파일 세 개를 평가했다. 약 8 m인 각 ES에서 약 열 개의 이미지가 생성되었다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 5,
+        "printed_page": "e202500133 (5 of 13)",
+        "section": "3.4 Materials, Procedure, and Analysis",
+        "figure_table": "",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ALL_ES",
+      "process_stage": "inline corrugation characterization",
+      "value_original": null,
+      "value_number": 40,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mm (distance from each electrode side)",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E10",
+      "paper_id": "P003",
+      "field_id": "measured_gap",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "연구 조건에서 평균 실측 롤 갭은 ES6에서 약 120 µm, ES1에서 약 65 µm였고 압연력에 대해 대체로 선형 관계를 나타냈다. ES7에서는 열린 롤 갭이 센서의 유효 측정 범위를 벗어나 롤 갭 값을 표시하지 않았다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 6,
+        "printed_page": "e202500133 (6 of 13)",
+        "section": "4.1 Electrode Section Analysis",
+        "figure_table": "Figure 5 참조; 수치는 본문에서 추출",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ES1_ES6_ES7",
+      "process_stage": "inline roll gap characterization",
+      "value_original": null,
+      "value_number": 65,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "µm (ES1 mean gap)",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E11",
+      "paper_id": "P003",
+      "field_id": "porosity_result",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "미압연 전극의 기공률은 약 46%였으며 350 kN에서 약 25%까지 감소했다. 두께계 기반 계산값은 피크노미터 기반 값보다 대체로 높았고, 저자는 약 2%의 차이를 ±1 µm 두께 측정 공차 등을 고려할 때 유의미하지 않은 차이로 보았다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 8,
+        "printed_page": "e202500133 (8 of 13)",
+        "section": "4.2 Process-Product Interactions",
+        "figure_table": "Figure 7 참조; 수치는 본문에서 추출",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ES1_ES7",
+      "process_stage": "offline porosity characterization",
+      "value_original": null,
+      "value_number": 25,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "% porosity",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E12",
+      "paper_id": "P003",
+      "field_id": "wrinkle_corrugation",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "본문의 DEI는 ES1 약 4.8 mm, ES6 약 1.6 mm, 미압연 ES7 약 0.9 mm로 보고되었다. 저자는 ES7의 남은 신호를 열린 롤 갭으로 지지되지 않는 구간이 길어지면서 발생하는 웹 진동과 연결했다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 8,
+        "printed_page": "e202500133 (8 of 13)",
+        "section": "4.2 Process-Product Interactions",
+        "figure_table": "Figure 8 참조; 수치는 본문에서 추출",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ES1_ES6_ES7",
+      "process_stage": "inline corrugation characterization",
+      "value_original": null,
+      "value_number": 4.8,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mm (DEI)",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E13",
+      "paper_id": "P003",
+      "field_id": "interface_resistance",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "연구 범위에서 미압연 전극의 인터페이스 저항은 약 0.32 Ω cm²였고, 압연력 증가에 따라 최저 0.02 Ω cm²까지 감소했다고 본문에 보고되었다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 10,
+        "printed_page": "e202500133 (10 of 13)",
+        "section": "4.2 Process-Product Interactions",
+        "figure_table": "Figure 10 참조; 수치는 본문에서 추출",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-STUDIED_RANGE",
+      "process_stage": "offline interface resistance characterization",
+      "value_original": null,
+      "value_number": 0.02,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "Ω cm²",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E14",
+      "paper_id": "P003",
+      "field_id": "adhesion_result",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "접착 강도는 압밀에 대해 U자형 응답을 나타냈으며, 최저점은 200 kN인 ES4에 있었고 이에 해당하는 기공률은 약 30–35%로 설명되었다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 11,
+        "printed_page": "e202500133 (11 of 13)",
+        "section": "4.2 Process-Product Interactions",
+        "figure_table": "Figure 11 참조; 조건과 경향은 본문에서 추출",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-ES4",
+      "process_stage": "offline adhesion characterization",
+      "value_original": null,
+      "value_number": 200,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "kN",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E15",
+      "paper_id": "P003",
+      "field_id": "collector_indentation",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "저자는 향후 입자 압흔의 개수뿐 아니라 깊이와 직경을 분석하여 실제 입자 접촉 면적을 정량화할 필요가 있다고 제안했다. 또한 연구를 뒷받침하는 데이터는 합리적인 요청 시 교신저자에게서 제공받을 수 있다고 명시했다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 12,
+        "printed_page": "e202500133 (12 of 13)",
+        "section": "5 Conclusion and Outlook; Data Availability Statement",
+        "figure_table": "",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-STUDY_LIMITATION",
+      "process_stage": "offline indentation characterization / data availability",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P003-E16",
+      "paper_id": "P003",
+      "field_id": "areal_loading",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "상용 전극은 폭 방향 중앙에서 측면보다 면적당 질량이 일관되게 높았으며, 저자는 이것이 더 큰 중앙 두께와 표준편차에 영향을 준다고 설명했다. 관련 분포는 보충자료 Figure S1과 Figure S2로 안내된다.",
+      "source": {
+        "source_id": "P003-PDF",
+        "pdf_page": 8,
+        "printed_page": "e202500133 (8 of 13)",
+        "section": "4.2 Process-Product Interactions",
+        "figure_table": "Supporting Information Figures S1, S2 (미검토); 본문 설명만 추출",
+        "url": "https://doi.org/10.1002/batt.202500133",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P003-M-PILOT",
+      "condition_id": "P003-MATERIAL_TD_PROFILE",
+      "process_stage": "upstream coating / offline thickness characterization",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P003-A01",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E01"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "조성·로딩·집전체 사양을 공정 데이터의 고정 조건으로 보관하는 예시다. 단일 상용 재료계의 결과이므로 다른 조성·로딩·집전체에 수치를 직접 적용하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A02",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E02"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "힘을 조정하는 실험으로 분류하고 고정 갭 실험으로 해석하지 않는다. 목표값 100 kN과 실측 약 120 kN을 별도 열에 보관하며, 온도·속도·장력의 효과를 이 실험에서 검증한 것으로 간주하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A03",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E03"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "코일→DMC→전극 구간→폭 방향 위치→시험편→측정의 연결키를 설계하는 근거다. 100 mm 마킹 간격을 모든 시험의 독립 표본 간격이나 모든 센서의 공간 해상도로 치환하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A04",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E04"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "ES 식별자와 목표 압연력의 매핑에 사용한다. ES6의 실제 약 120 kN은 P003-E02를 참조하며, 0 kN ES7은 롤 갭을 열어 확보한 미압연 기준이다. 원시 DMC 전체 목록은 본 파일럿에서 전사하지 않았다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A05",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E05"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "폭 방향 위치를 TD 좌표와 위치명으로 보관하고 MD 구간과 분리한다. 본문의 인라인·오프라인 위치 대응을 저장하되, 서로 다른 길이 척도에서 얻은 인라인 이미지와 오프라인 시편을 동일한 독립 표본으로 합치지 않는다. 전이 구간 제외 규칙을 데이터 선별 이력에 남긴다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A06",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E06"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "25개는 ES당 채취 시편수로 저장한다. 이를 25회의 독립 공정 반복이나 각각 분리 측정한 기공률 25개로 간주하지 않는다. 수렴 판정에 사용하는 3회 측정과 시편수, 독립 코일 반복수를 분리한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A07",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E07"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G4",
+        "G7"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "반복수는 unresolved로 유지한다. 문장에 보고된 9/ES는 메모로 남기되, 세 DMC·세 위치·세 측정을 기계적으로 곱해 27로 확정하지 않는다. 원시 데이터 또는 저자 확인 전에는 평균·오차막대의 유효 n과 독립성을 재구성할 수 없다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A08",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E08"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "접착 강도 결과를 비교할 때 시험 정의·면적·압축 이력·속도를 함께 저장한다. 시편 채취 구조 3 DMC×3 위치를 독립 공정 9회 반복으로 해석하지 않는다. peel 시험값과 직접 합치지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A09",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E09"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "DEI를 RMS 거칠기나 평균 주름 높이로 바꾸지 않는다. 논문은 인라인 프로파일의 TD 위치와 오프라인 채취 위치가 대응한다고 설명한다. 약 열 이미지 및 이미지당 세 선은 독립 제조 반복수가 아니므로 이미지·프로파일·DMC·시편의 계층을 별도로 보관한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A10",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E10"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G3",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "힘→실측 갭 관계는 해당 장비·재료의 경험적 prior 후보로만 사용한다. ES7 값을 0 µm나 정상 측정값으로 채우지 않는다. 다른 기계 강성·베어링·재료·로딩에 같은 선형식을 적용할 근거는 없다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A11",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E11"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G3",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "350 kN에서 약 25%라는 점은 해당 전극·장비·조건의 결과다. '약 2%'는 원문 표현을 유지하며 %p로 임의 변환하거나 통계적 동등성 검정 결과로 해석하지 않는다. 폐기공에 대한 설명은 저자의 해석으로 분리해 추가 추출할 항목이다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A12",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E12"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G3",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "주름 지표를 품질 응답으로 사용할 때 장력·지지 길이·웹 진동 조건도 기록한다. ES7의 0.9 mm를 재료의 고유 주름 크기나 모든 조건에 공통인 빼기 보정값으로 정하지 않는다. 진동 원인 설명은 저자 해석이다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A13",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E13"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G3",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "접촉 상태의 전기적 응답 후보로 사용하되, 전극 전체 저항·셀 DCIR·수명으로 치환하지 않는다. 최소값의 정확한 시편 조건과 오차막대는 그림/원시 데이터의 추가 확인 대상이며, 반복수의 모호성은 P003-E07에 연결한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A14",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E14"
+      ],
+      "ax_lanes": [
+        "AX-3",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "접착 강도 최저점을 공정 최적점으로 간주하지 않는다. 비단조 응답을 허용하는 모델과 다목적 품질 평가의 근거로 활용하며, 접착 응력의 그래프 수치 및 다른 재료의 임계 압연력은 확정하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A15",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E15"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G4",
+        "G7"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "압흔 개수를 실제 접촉 면적과 동일하게 사용하지 않는다. 이번 파일럿은 전문 전체 추출 완료 상태가 아니며, 압흔 분석 원시 이미지·정량 알고리즘·보충자료 및 원시 데이터는 추가 검토 대상이다. 원시 데이터 공개 다운로드 가능 상태로 표시하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P003-A16",
+      "paper_id": "P003",
+      "evidence_ids": [
+        "P003-E16"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G4",
+        "G7"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "캘린더링 전의 TD 로딩·두께 분포를 입력 특성으로 보관하고 압연력 하나만으로 결과를 설명하지 않는다. 보충자료를 읽지 않았으므로 TD 위치별 수치·분포·통계적 유의성은 확정하지 않는다. 독립 코일 반복 여부도 원시 자료 확인 전에는 미상으로 둔다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "보충자료·모든 표/그림·조건별 수치 전체 추출 미완료",
+    "원문 수치 표기·분모·반복 단위의 최종 대조 필요"
+  ]
+}

@@ -1,0 +1,1292 @@
+[PDF PAGE 1]
+Journal of The
+Electrochemical Society 
+OPEN ACCESS
+Assessment of Power-Limiting Processes in LiFePO4-Based Composite
+Electrodes: Linking Design and Electrochemical Performance
+To cite this article: Mohamed Raghibi et al 2026 J. Electrochem. Soc. 173 160516
+View the article online for updates and enhancements.
+This content was downloaded from IP address 203.247.147.64 on 01/12/2026 at 01:11
+
+[PDF PAGE 2]
+Journal of The Electrochemical Society, 2026 173 160516
+Assessment of Power-Limiting Processes in LiFePO4-Based
+Composite Electrodes: Linking Design and Electrochemical
+Performance
+Mohamed Raghibi, Didier Devaux, Lauréline Lecarme, and Renaud Bouchetz
+University Grenoble Alpes, University Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, 38000 Grenoble, France
+Optimizing electrode design represents a key strategy for improving Li-ion batteries to meet the requirements of electric mobility.
+Here, we investigate the effects of composition, porosity, and loading on the electrochemical response of LiFePO4 (LFP)-based
+electrode using galvanostatic cycling (determination of the limiting current density, Jlim) and Impedance Spectroscopy. A complete
+characterization by electron microscopy, laser granulometry, and gas adsorption, allows microstructure characterization and defines
+both active material and composite electrodes’ surface. Subsequently, the limiting processes are identified and correlated to the
+evolution of Jlim and the effective diffusion coefficient (Deff). The impedance spectra exhibit a strong dependence with porosity
+and carbon content with a dominant contribution ascribed to the electronic contact resistance (Rc). Once Rc is minimized at an
+optimal porosity of 20%, the effect of low carbon content is partially mitigated, leading to a four- to nine-fold increase in Jlim
+across all compositions. Increasing the LFP loading (0.8–2.9 mAh·cm−2
+) results in a twofold drop in performance. Variations
+in Jlim and Deff indicate a shift from active material-driven to electrolyte-driven limitations. No charge transfer contribution is
+observed in the impedance spectra, and it is considered negligible, as confirmed by low-temperature measurements.
+© 2026 The Author(s). Published on behalf of The Electrochemical Society by IOP Publishing Limited. This is an open access
+article distributed under the terms of the Creative Commons Attribution 4.0 License (CC BY, https://creativecommons.org/
+licenses/by/4.0/), which permits unrestricted reuse of the work in any medium, provided the original work is properly cited.
+[DOI: 10.1149/1945-7111/ae9b72]
+Manuscript submitted April 24, 2026; revised manuscript received June 25, 2026. Published August 26, 2026.
+Supplementary material for this article is available online
+Li-ion batteries (LiB) have played a pivotal role in modern
+society and are vital to the global transition toward sustainable
+energy.1,2 Their maturity and established performance-high energy
+and power density, high efficiency, cycle life-have paved the way for
+their utilization across various applications from miniaturized sys￾tems to electric mobility and stationary energy storage solutions.2–4
+However, despite the progress achieved with current technology, fur￾ther efforts are needed to enhance their performance, particularly
+in terms of specific energy (target of 500 Wh·kg−1
+),1
+safety, and
+fast charging, in order to speed up the penetration of EVs into the
+transportation market, which is only expected to grow.5
+In addition to developing new active materials, optimizing the
+design parameters of already existing electrodes, such as microstruc￾ture and porosity, loading, and composition, is also a practical
+scientific and technological approach to improve the specific energy
+of LiB for a given chemistry. In this context, LiFePO4 (LFP) stands
+out as one of the leading candidates for the positive active material
+(AM), owing to its cost, cyclability, safety, and low environmental
+impact (absence of critical raw materials).4,6,7
+For instance, in the
+electric vehicle market, the share of LFP has moved from less than
+10% in 2020 to more than 40% in 2023, driven mainly by production
+in China.5
+The AMs are never used alone as electrodes; they are combined
+with a binder and conductive carbon to form a composite elec￾trode matrix. Having an AM with good electrochemical properties
+is not sufficient, one has to consider the surrounding environment
+composed of the binder and carbon, as well as the design param￾eters during the electrode formulation process and their impact on
+the delivering capacity.8 Given that the electrode design parameters
+heavily impact the battery performance, notably at high C-rates,9–13
+it is crucial to understand how they interplay and identify the under￾lying limiting processes of the battery capacity. Various limiting
+processes are involved in the functioning of LiB; some are intrinsic
+to the material’s chemistry and microstructure, such as the diffusion
+within the AM particles, the diffusion within the electrolyte in the
+separator, and the charge transfer at the interface AM/electrolyte.
+Others depend strongly on the design parameters of the composite
+zE-mail: Renaud.Bouchet@grenoble-inp.fr
+electrode, such as the diffusion within the electrode porosity and
+electronic percolation within the electrode.10,14,15
+During the formulation process, electrodes are subjected to a
+calendering step to reduce porosity and thickness. This process
+significantly influences the microstructure and effective transport
+properties within the composite electrode, ultimately affecting both
+energy and power density.13,16–18 Electrodes with high porosity
+(before calendaring), are more favorable for ionic transport through
+the pore network. However, they exhibit lower electronic percola￾tion and reduced energy density. Conversely, at low porosity (after
+calendering), electronic percolation pathways within the composite
+electrode, as well as the contact between solid particles and the cur￾rent collector is improved. Ionic transport, nevertheless, is negatively
+affected by lower porosity and higher tortuosity induced by calen￾dering.16,19–23 Therefore, there is a balance between ionic transport
+and volumetric (resp. specific) energy at which the porosity and
+battery performance are optimized. This balance depends on vari￾ous factors, including the active material’s microstructure, electrode
+composition, loading, and processing conditions (such as mixing
+and drying).13,24 Numerous works have investigated the impact of
+porosity on electrode microstructure and its electrochemical prop￾erties, aiming to determine an optimal porosity to maximize the
+battery performance.16,18,19,25–35 They consistently highlight the sub￾stantial role of porosity on battery power performance, particularly
+at high C-rates. However, reported optimum porosity values are
+widely disparate, even for the same AM. Some studies suggest
+an optimum of around 30%,18,30,32,35 while others propose values
+around 40%,29,34,36 or even as low as 10%–15%.27,37 This disparity
+largely stems from dissimilarities in electrode and active material
+morphology, particle size, and composition, which are not generally
+characterized. Furthermore, variations in the electrode formulation
+process and experimental methodologies make direct comparisons
+challenging. Thus, the optimum porosity should be carefully deter￾mined based on the active material’s properties and microstructure,
+electrode composition (carbon and binder contents), and the loading.
+Interestingly, the effect of calendering is also observed in the
+impedance spectra, with a significant contribution that appears at
+high-mid frequencies (10 kHz–500 Hz) and decreases with poros￾ity.21,22,26,30,34,38 This contribution is usually attributed to electronic
+contact resistance within the composite electrode. To identify its
+
+[PDF PAGE 3]
+Journal of The Electrochemical Society, 2026 173 160516
+origin, several studies have examined the influence of the cur￾rent collector (CC)-composite electrode interface by varying the
+external pressure applied on the electrode, and the nature of the
+current collector (Al, Ag paste, copper, carbon coating). These
+works concluded that contact resistance is predominantly associ￾ated with the CC-electrode interface.20,22,26,34,39,40 However, this
+does not rule out a contribution from interparticle contacts (AM–
+AM and AM-conductive carbon), notably before calendering, where
+all the percolation pathways within the electrode bulk may not be
+fully formed.19,20,41,42 The contact resistance can be monitored by
+varying the conductive agent content in a given electrode composi￾tion, the porosity, and also the microstructure of the AM particles
+(nano-sized vs micro-sized particles). These factors enhance the
+quality of the electronic wiring at both the CC-electrode interface
+and the electrode bulk.20,41 Another key contribution affected by
+the calendering is the charge (electrons and ions) transfer resis￾tance (Rct) at the AM/electrolyte interface. Yet, the findings in
+the literature present contradictory trends; some studies report an
+increase in Rct at low porosity (<30%) due to the blocking effect of
+PVDF/carbon hindering the charge transfer process.29,34 While oth￾ers illustrate that lower porosity leads to a decrease in Rct, thanks
+to improved contact between electrode components and the increase
+in the electrochemically active area.30,43 These contradictory 2nd
+order effects are intrinsically interwoven and depend on multiple
+parameters, including electrode composition (carbon and binder con￾tent), the microstructure of AM particles, the composite electrode’s
+microstructure (process dependent), and the loading parameters that
+are not always considered.
+Besides porosity, electrode loading is a key parameter in
+designing high-energy-density batteries. Increasing electrode loading
+(thickness), enhances the ratio of active material to inactive com￾ponents (current collector, separator, electrolyte, casing), thereby
+improving the specific and volumetric energy.9,11 However, this
+comes at a cost: electrochemical performance and power density
+tend to decrease as electrode thickness increases due to the charge
+transport limitation.44,45 As a result, optimizing electrode loading is
+crucial to achieve maximum energy density while minimizing any
+adverse impact on power performance.
+The effect of electrode loading has been widely studied in the
+literature for various AM chemistries.29,33,37,45,46 The results consis￾tently indicate that electrode loading (thickness) has no significant
+impact on the delivered capacity at low C-rates, regardless of elec￾trode chemistry or composition. However, beyond a critical C-rate
+threshold, the capacity falls rapidly, defining the maximum operating
+C-rate and the battery’s power response.25,37,45,47,48 This threshold
+depends on the AM chemistry, microstructure, loading, and elec￾trode composition. In literature, various definitions of the critical
+C-rate have been proposed. For instance, Yu et al. define it as the
+rate at which the electrode loses 50% of its capacity.47 Gallagher
+et al. propose the rate at which the capacity drops under 80%.48
+Zheng et al. consider the point of inflection in the curve discharge
+capacity vs C-rate as representative of the rate performance of the
+electrode.45 Heubner et al. introduced a semi-empirical model (expo￾nential law) to describe electrode power performance. This model
+allows the fit of the rate capability curve using a time constant (τ )
+that reflects the limiting C-rate and the time constant of the limit￾ing process.11 Taking a different approach, Devaux et al. propose a
+simple method, based on the current density instead of the C-rate,
+to graphically determine the limiting current density (Jlim) beyond
+which the capacity starts to drop.49
+To identify the limiting process of power, various approaches
+have been employed in the literature, including experimental stud￾ies,11,29,45,47 simulations based on the Newman model,25,44,48 or
+even empirical laws.11 All findings highlight Li+ depletion in the
+electrolyte phase within the electrode porosity as the main limit￾ing factor when increasing electrode loading.50 However, the extent
+of this limitation varies across studies, depending on the AM, its
+microstructure, and overall, the electrode design.
+When it comes to assessing the electrochemical properties of elec￾trodes, the C-rate is commonly employed. The latter is proportional
+to the loading of the electrode, and thus reflects its electroactive sur￾face. On the other hand, the current density reflects the geometrical
+surface of the electrode. For instance, the same C-rate for different
+loadings corresponds to different current densities. In order to prop￾erly compare the physical parameter governing the power (U*I),
+regardless of the loading, the current density should be considered
+instead of the C-rate.
+For high-energy density batteries, the AM content has to be max￾imized, yet enough carbon and binder content has to be chosen
+to maintain sufficient mechanical integrity and electronic percola￾tion within the electrode. The binder ensures mechanical integrity
+by adhering the particles (AM + carbon) to each other and to the
+CC, forming a continuous electron-conductive network. Meanwhile,
+carbon provides electronic percolation, establishing long-range path￾ways between the CC and the electrode bulk, as well as short-range
+pathways across the AM particle surface.12,51,52 A higher binder ratio
+is beneficial as it ensures the adhesion of both the AM and carbon
+particles. However, excess binder leads to an ion-blocking effect at
+the AM interface, increasing the electrode interfacial impedance.51,53
+Conversely, with lower binder content, there is not enough binder
+to sustain a continuous carbon network and mechanical integrity. As
+a result, carbon tends to aggregate, reducing percolation across the
+electrode and leading to higher contact resistance.51–53 The inter￾action between the binder, AM and carbon surfaces is influenced
+by various factors, including particle surface chemistry and spe￾cific surface area.12,41,51,54,55 This latter is a crucial parameter in
+the electrode formulation since carbon typically presents a much
+larger specific area than AM. In addition, among different AM
+chemistries, LFP powders generally exhibit a higher specific area
+than the NMC ones. Accordingly, optimizing the binder-carbon
+content with respect to AM properties is crucial to enhance the elec￾trode’s physical properties, thereby achieving high energy and power
+density.
+Several studies have explored the interplay between electrode
+design parameters and electrochemical response. However, most
+focus on only one or two parameters without sometimes considering
+their coupled effects. In the present work, we conduct an exhaustive
+study of the impact of key design parameters—material microstruc￾ture, composition, porosity, and loading—of LFP-based composite
+electrode on its power response. Electrodes with varying AM con￾tents (80, 85, and 90 weight%) and loadings (0.7–2.9 mAh·cm−2
+)
+are prepared and calendered to achieve different porosities (51%–
+22%). The electrochemical properties are highly dependent on the
+microstructure of the AM and composite electrodes. For this pur￾pose, the microstructure of olivine-type LFP powder and composite
+electrodes are fully characterized using various techniques, including
+Scanning Electron Microscopy (SEM), granulometry, and Brunauer–
+Emmett–Teller (BET) gas adsorption. The correlation between these
+techniques is discussed. We first investigate the effect of porosity on
+the electrochemical response using electrochemical parameters such
+as the contact resistance (Rc) assessed using impedance spectroscopy
+(EIS), and the limiting current density (Jlim) determined using a spe￾cific cycling protocol. An optimal porosity is then identified for
+each composition. The study demonstrates how the optimal porosity
+depends on electrode composition and to what extent the effects of
+low carbon content can be partially mitigated through porosity opti￾mization. Subsequently, for a given composition and porosity, the
+influence of electrode loading is examined. For each loading, Jlim and
+the effective diffusion coefficient (Deff) are determined and discussed
+to identify the dominant limiting processes. Correlations between
+electrode design parameters and electrochemical metrics (Deff, Jlim,
+and Rc) are systematically evaluated to elucidate the rate-limiting
+mechanisms. Finally, the electrochemical charge transfer contribu￾tion in the LFP-based electrodes is discussed through analysis of
+impedance spectra acquired at different compositions, porosities and
+temperatures.
+
+[PDF PAGE 4]
+Journal of The Electrochemical Society, 2026 173 160516
+Table I. The design parameters of the formulated LFP electrodes.
+Electrodes
+Composition (AM,
+PVDF, CB) (wt.%)
+AM loading (average)
+± standard deviation
+(mg·cm−2
+) Porosity (%) ± error %
+Nominal areal
+capacity (mAh·cm−2
+)
+± standard deviation
+Thickness (average)
+(µm) ± error
+LFP/PVDF /CB 80/10/10 4.7 ± 0.3 40/33/24 ± 3 0.8 ± 0.05 38/35/30 ± 1
+85/7.5/7.5 4.6 ± 0.3 51/43/34/21 ± 3 0.75 ± 0.05 34/31/27/25 ± 1
+8.1 ± 0.5 30/22 ± 2 1.3 ± 0.08 43/40 ± 1
+11.3 ± 0.4 22 ± 1 1.8 ± 0.06 57 ± 1
+18.2 ± 1.2 23 ± 1 2.9 ± 0.2 94 ± 1
+90/5/5 4.3 ± 0.2 42/34/22 ± 3 0.7 ± 0.03 27/23/20 ± 1
+Materials and Methods
+Microstructure characterization of LFP powder.—The carbon￾coated LFP powder, supplied by Blue Solutions, along with the
+formulated electrodes, are characterized to analyze their microstruc￾ture and morphology using three complementary techniques: electron
+microscopy, granulometry, and gas adsorption (SBET).
+A Scanning Electron Microscope (SEM FEG Ultra 55, Zeiss),
+equipped with an EDX detector, is used to image the particles’
+morphology and determine their size, as well as the surface and
+the cross-section of composite electrodes at different loadings and
+porosities. SEM images are processed employing ImageJ software
+to determine the average particle size of grains and agglomerates.
+Due to the agglomeration of small LFP grains, 500 particles from
+different images have been manually counted to obtain a satisfactory
+statistic.
+The particle size distribution is also determined using laser gran￾ulometry (Mastersizer 3000). Isopropanol is used as a solvent to
+disperse AM powder. In this technique, based on light scattering,
+only secondary particles (agglomerates) are probed.
+Gas adsorption analysis using Nitrogen (N2) is employed to
+obtain the specific surface area (SBET) of both AM particles and com￾posite electrodes (low relative pressure region P/P0 is utilized). The
+analyses are performed with a Micromeritics physisorption Analyzer
+type ASAP 2020. The samples are subjected to thermal treatment
+under vacuum to desorb water and other volatile adsorbents for 12 h
+at 120 ◦C before N2 adsorption. The equivalent particle size of the
+AM, dBET, assuming a spherical shape, is calculated using Eq. 1,
+dBET =
+6
+ρ * SBET
+[1]
+ρ is the AM density (g·cm−3
+), SBET is the specific area obtained by
+BET analysis (cm2
+·g
+−1
+)
+All the microstructural data and the comparison between the three
+techniques will be discussed and used in the interpretation of the
+different effects on transport processes.
+Electrode formulation.—In the electrode formulation process,
+LFP is used as AM, carbon black (CB) Super C65 (Timcal) is used
+as an electronic conductive additive, and polyvinylidene fluoride
+(PVDF) (Kynar HSV 900) as a binder. AM is stored in the glovebox
+under Argon (Ar) (O2, H2O = 1ppm, Jacomex). PVDF and CB are
+stored in an oven at 60 ◦C under ambient atmosphere. The first step
+consists of hand mixing and grinding of the AM and CB in a mortar
+for 30 min to ensure a uniform distribution of CB over AM particles.
+The mixture (AM + CB) is then added to an already prepared solu￾tion of 5 wt.% PVDF solubilized in N-methyl-2-pyrrolidone (NMP).
+After mixing the AM + CB in the PVDF solution, the apparent vis￾cosity is adjusted visually by adding droplets of NMP. The resulting
+slurry is then homogenized using a disperser (Ultra Turrax, IKA) at
+3500 rpm for 10 min, leading to a homogeneous mixture. The slurry
+is degassed for 15 min with a shaker (Roller 6, IKA) and cast onto
+a 20 µm thick Aluminum (Al) current collector (CC) using a doctor
+blade. The coating speed is kept constant at 0.5 m·min−1
+. At last,
+the electrode is dried at 60 ◦C for 24 h under atmospheric condi￾tions. Different electrode loadings and compositions are formulated
+(see Table 1) by varying the doctor blade height and the ratio of
+AM, CB, and PVDF. For instance, a composition of 90/5/5 stands
+for 90 wt.% AM, 5 wt.% PVDF and 5 wt.% CB. Before assembling,
+the electrodes are punched into disks of D = 12 mm, then weighted
+and calendered to reach different porosities (ε) using a rolling press
+(MTI, MSK-HRP-01) at ambient temperature. Three electrode com￾positions are chosen, namely 80, 85, and 90 wt.% AM, while the
+proportion PVDF/CB is kept constant at 1:1. To effectively control
+the electrode porosity by calendering, the thickness corresponding to
+the targeted porosity is first determined using Eq. 2. Then, the gap
+between the rolling mill cylinders is adjusted to achieve the desired
+thickness, and several passes are performed where the pressure on
+the rollers is automatically adjusted (up to 2500 N) to homogenize
+the thickness across the entire surface of the electrode and reach the
+targeted value. The thickness is measured with a micrometer after
+each pass.
+Once calendered, electrodes are dried under vacuum at 60 ◦C for
+12 h and stored in the argon glove box before assembly. The poros￾ity, ε, of the electrodes is calculated from the averaged electrode
+thickness, e, (measured at different locations on the electrode using
+a micrometer (Mitutoyo, ± 1 µm), the mass loading, m, and the den￾sity of the different electrode materials, ρi, assuming that the CC is
+incompressible. ε is determined based on the ratio of the volume of
+100% dense electrode over the geometric volume of the electrode,
+according to Eq. 2:
+ε
+(
+%
+)
+=
+
+1 −
+melectrode (
+WAM
+ρAM
++
+WC65
+ρC65
++
+WPVDF
+ρPVDF )
+S × e
+
+ × 100. [2]
+With WAM, WC65 and WPVDF the weight fraction of active material,
+carbon black, and PVDF in the electrode, respectively. ρAM ρC65
+and ρPVDF represent the density of active material (3.48 g·cm−3
+for
+LFP),56 carbon black (1.6 g·cm−3
+),57 and PVDF (1.78 g·cm−3
+),56
+respectively. S is the electrode geometric surface (cm2
+), e its
+thickness (cm), and m the electrode weight without CC (g).
+Table 1 summarizes the formulated electrodes and their different
+design parameters.
+Cell assembly.—The electrochemical cells are assembled in the
+glove box (Ar) and placed in a coin cell casing (CR 2032). They are
+composed of a superposition of a positive electrode (D = 12 mm),
+a glass fiber separator (Whatman GF/D, D = 16 mm), and Li
+metal (D = 14 mm) as a negative electrode. Similarly, symmet￾ric cells, namely, Li//Li cells are also assembled and characterized.
+Throughout this work, LP30 is employed as the liquid electrolyte
+(130 µl·cm−2
+of LP30 is added to the battery cells), which consists
+of a mixture of Ethylene carbonate (EC) and Dimethyl carbonate
+(DMC) (1:1 volume) with 1 molar LiPF6. After assembly, the cells
+
+[PDF PAGE 5]
+Journal of The Electrochemical Society, 2026 173 160516
+Figure 1. (a) Characteristic potential vs capacity curves illustrating the FPP protocol for an LFP//Li battery at 25 ◦C. For some discharge curves, the current
+density used is given. (b) Normalized capacity (Q/Q0) vs current density curve extracted from (a), representing the power signature of an LFP electrode
+(5.02 mg·cm−2
+, ε = 21%, e = 25 µm). The specific current density illustrated in (a) corresponds to the points enclosed in (b). The graphical determination of
+Jlim.is also illustrated.
+are placed in a thermostatic oven at 25 ◦C (± 0.5 ◦C, IPP30,
+Memmert) and connected to a potentiostat (VMP300 or VMP3,
+BioLogic) or a battery cycler (BCS-805, BioLogic) for electrochemi￾cal characterizations. For each measure, at least 2 cells are assembled
+to ensure the reproducibility of the result and to determine the error
+bars.
+Electrochemical characterization: cycling protocol.—Before the
+electrochemical characterizations, all the cells are subjected to five
+formation cycles at C/10 (or C/15 for loading above 10 mg·cm−2
+)
+followed by a constant voltage (CV) step for 1 h to reach a
+stable capacity (C/n represents the current to theoretically fully
+charge/discharge the battery capacity, C (Ah), in n hours).
+The conventional method to establish the power performance con￾sists of charging the battery at a low C-rate (i.e. C/10) to the charge
+cut-off voltage and discharging it until the discharge cut-off voltage
+at ever-increasing C-rates (C/8, C/6, C/4, etc). This protocol needs
+at least six days to complete. In order to study and analyze the effect
+of different design parameters on power performance efficiently, a
+specific cycling protocol initially presented by Doyle et al.58 and
+revisited more recently by Devaux et al.49 is adopted. It consists
+of fully charging the battery at a low C-rate (C/10) to the charge
+cut-off voltage (3.7 V vs Li+/Li), followed by a CV step for 1 h,
+then performing successive discharge steps starting from the highest
+current density until the discharge cut-off voltage (2.5 V vs Li+/Li)
+followed by new discharge steps at ever decreasing current densities,
+without having to charge the battery. Moreover, every discharge step
+is followed by a relaxation time of 2 min. The capacity at a given
+current density (Jn) corresponds to the cumulative of the capacity
+obtained at J=Jn plus the previous capacities obtained at J > Jn.
+This protocol takes nearly half a day (13 h), and in the following
+section, it will be referred to as FPP, which stands for « Fast Power
+Procedure.” Fig. 1a presents an example of the FPP principle for an
+LFP electrode charged at C/10 and discharged from 20 C to C/10.
+The capacity at each current density is extracted from Fig. 1a to
+establish the power curve of the battery. The capacity is normalized
+to the nominal discharge capacity, which is the capacity at the lowest
+C-rate (C/10 or C/15). For clarity, the current density is presented on
+a logarithmic scale. Figure 1b shows the power curve of the battery
+cell presented in Fig. 1a.
+The power curve can be divided into two regimes: the first one
+is where the capacity barely depends on the current density, and the
+second, where the discharge capacity is rapidly dropping with the
+current density. The current density corresponding to the transition
+between those two regimes is defined as the limiting current den￾sity, Jlim. It is determined graphically, as shown in Fig. 1b, as the
+intersection between the asymptotes from the first and the second
+regime.
+Electrochemical characterization: electrochemical impedance
+spectroscopy (EIS).—For a better understanding of the impact of
+the different design parameters of the electrode on the electrochemi￾cal properties, EIS is carried out on the battery cells. EIS is recorded
+using a potentiostat (VMP300 or VMP3, BioLogic), the frequency
+ranges from 1 MHz to 50 mHz with an amplitude of 20 mV.
+EIS is performed systematically for all the cells at the end of the
+charge (before FPP protocol), at 25 ◦C, and the discharge (after FPP
+protocol).
+The determination of the effective diffusion coefficient (Deff)
+via the sand equation.—For all Jn > Jlim (cf Fig. 1b), the discharge
+capacity is inferior to the nominal capacity due to charge transport
+limitations, leading to an effective discharge time lower than the the￾oretical one. For a better interpretation of the physical source of the
+capacity limitation, the Sand equation is established for galvanos￾tatic experiments in which a constant current is applied over time. It
+allows the determination of an effective diffusion coefficient (Deff)
+thanks to the divergence time, called Sand time (tsand), obtained for
+all current densities above Jlim. The Sand time corresponds to the
+time at which the concentration of the reacting species (Li+ in this
+case), at the cathode /electrolyte interface, drops to zero (Fig. S1a).
+In other words, the applied current is no longer sustained by the
+redox reaction, but by the transport of charges. Hence, the potential
+diverges to the cut-off value before the nominal capacity is reached.
+Figure S1a illustrates the evolution of the concentration profile of
+the reacted species over time when J > Jlim is applied.49,59,60
+The Sand equation is given by:49,59,60
+tsand = π .Deff(n * F * C(
+Li) * S
+2 × I
+)2
+[3]
+Deff is the effective diffusion coefficient (cm2
+·s
+−1
+), n is the number
+of exchanged electrons (n = 1 for LFP), F represents the Faraday
+constant (96 480 C·mol−1
+), C(Li) is the bulk concentration of Li+
+(mol.cm−3
+), and I is the applied current (mA).
+It should be noted that the Sand equation is based on 1D semi￾infinite diffusion conditions with a plane electrode. Whereas in the
+
+[PDF PAGE 6]
+Journal of The Electrochemical Society, 2026 173 160516
+Figure 2. SEM images of LFP powder at (a) 5kX. (b) 15kX.
+battery, the electrode has a 3D porous structure with a certain tortu￾osity and a concentration gradient that depends on the thickness and
+porosity. In addition, limitations can also come from the solid-state
+diffusion in the AM.48,61 For all these reasons, the use of the Sand
+equation with composite electrodes is a rough approximation, but it
+allows the determination of an effective transport parameter which
+integrates Li+ diffusion in electrolyte (in the separator and in the
+pores of the composite electrode) and in the AM particles.
+Regarding the calculation of Deff (Eq. 3), we distinguish two main
+cases, depending on whether we consider the diffusion limiting pro￾cess coming from the solid phase (AM) or the electrolyte. S would be
+the electro-active surface of the electrode. Otherwise, S corresponds
+to the geometric surface of the electrode.
+The same thing goes for the C(Li) value; it corresponds either
+to the maximum concentration of Li+ in the active material if the
+diffusion in the solid phase is assumed to be the limiting process, or
+else it corresponds to the Li+ concentration in the bulk electrolyte,
+if the diffusion in the electrolyte is the limiting process.
+We first calculate tsand by dividing the discharge capacity (Qn)
+for Jn > Jlim over the applied current, and then tsand is plotted over
+J
+−2
+n
+(see Fig. S1b):
+tsand =
+Qn
+Jn × S
+For Jn > Jlim [4]
+S is the geometric surface of the electrode (cm2
+).
+Figure S1b represents an example of the Sand time plot over J
+−2
+calculated from Fig. 1b data for an LFP//Li cell.
+Results and Discussion
+Microstructure characterization of LFP powder and the
+electrodes.—As discussed in the introduction, the microstructure of
+the active material is a crucial factor that, to some extent, defines the
+battery performance through its morphology and particle size. Before
+electrode electrochemical characterization, the powder microstruc￾ture is first investigated using SEM, Granulometry and BET. Figure 2
+shows images of LFP powder at different magnifications, 5kX and
+15kX.
+The LFP powder is composed of spheroidal particles with rela￾tively dispersed submicrometer grains varying from 80 to 600 nm
+in diameter. The primary particles are aggregated into heteroge￾neous micron-sized secondary particles. Using several SEM images,
+and thanks to Fiji Software, the average size of the primary par￾ticles is estimated at dSEM = 250 ± 80 nm. Figure S2 displays
+the size distribution in number of the primary particles analyzed
+thanks to the SEM, as well as the one determined by the mean of
+granulometry. Regarding the granulometry, LFP particles present a
+monomodal distribution with a mean particle size of dGranu = 580 nm
+(different from d50). 90% of the particles are smaller than 1 µm,
+whereas 10% are smaller than 340 nm.
+In addition to SEM and granulometry, gas adsorption analysis
+provides a measure of the specific area (SBET) of the LFP particle,
+which will be helpful for the estimation of the electroactive surface
+area for 1 cm2
+of composite electrode. A specific area of 11 m2
+·g
+−1
+is determined. Thanks to Eq. 1, and assuming a spherical shape of
+the primary particles, this value gives a dBET of 160 nm.
+The mean particle size values extracted from the three character￾ization techniques seem inconsistent (see Table II), but are in fact
+very complementary. Indeed, with granulometry (light scattering),
+we probe the size distribution of the aggregates (opaque to light),
+resulting in an average size diameter (in number) for the secondary
+particles of 580 nm, which is consistent with the sub-micrometric
+aggregates seen in SEM images, Fig. 2b. In SEM, the particles are
+directly imaged and the primary particle can be counted individually
+leading to a mean value for the primary particle of 250 nm, form￾ing aggregates of 5–10 particles. Finally, in BET analysis, the gas
+can explore the totality of the powder surface, including the porosity
+within the particles and the carbon coating at the micro and meso￾scale, not analyzed by SEM, which may explain the lower value of
+dBET compared to dSEM (160 vs 250 nm).
+The following table summarizes the LFP particle size obtained
+with different techniques:
+In addition to the LFP powder, the composite electrode
+microstructure is also characterized. Regarding BET analysis, it is
+carried out to estimate the electroactive specific area of the active
+material within the electrode composite, which will be employed in
+the determination of Deff using the Sand equation (Eq. 3). The objec￾tive is to minimize the error made when estimating the electroactive
+specific area.
+It is known that the binder has an ion-blocking effect by cover￾ing the AM surface, which impedes the Li transfer at the interface
+electrolyte/electrode.51–53 Therefore, when it comes to the compos￾ite electrode, the electroactive surface is a fraction of the total AM
+specific area. The electroactive surface for charge transfer is thus
+estimated as:
+ESA = SBET (
+AM)
+1 − β). [5]
+With ESA, the electroactive specific area (cm2
+), SBET the BET spe￾cific area (cm2
+), and β the binder covering percentage (%) assumed
+identical for CB and AM (similar carbon surface),
+β =
+Electrode SA (
+BET)
+SBET (
+AM)
++ S BET (
+C65) . [6]
+To estimate β, we first subtract the Al surface from the electrode sur￾face area obtained by BET. Afterwards, and knowing the electrode
+
+[PDF PAGE 7]
+Journal of The Electrochemical Society, 2026 173 160516
+Table II. Summary of LFP particle size obtained using different characterization techniques.
+Technique Granulometry:<d>
+SEM:<d> measured
+from 500 particles
+BET: equivalent
+<dBET>
+Diameter (nm) 580 250 160
+Table III. Binder covering percentage (β) obtained by processing
+BET data, for different LFP/PVDF/CB compositions.
+Composition 80/10/10 85/7.5/7.5 90/5/5
+B (%) 18 19 22
+Figure 3. SEM images of LFP electrodes with a loading of 4 mg·cm−2
+and a composition of 85/7.5/7.5 at 10kX (a) uncalendered electrode. (b) 35% porosity
+and (c) 22% porosity.
+composition, the corresponding specific area of AM and CB are cal￾culated separately (SBET AM: 11 m2
+·g
+−1
+, and SBET C65: 62 m2
+·g
+−1
+).
+The obtained electrode specific area is always lower than the sum of
+SAM, BET + SC65, BET, which confirms that the binder covers a part of
+the AM/CB. The value of β obtained from the different compositions
+is presented in Table III, which is around 20%.
+Effect of porosity and composition on power performance.—
+As mentioned above, porosity strongly influences the microstruc￾tural and electrochemical properties of the electrodes. Besides,
+the electrode composition (AM, CB, binder) plays a key role in
+the composite electrode’s microstructure, electronic conductivity,
+and interfacial resistance.62,63 Understanding the interplay of these
+two factors (porosity and composition) is essential for optimizing
+electrode design and enhancing both energy & power performance.
+Microstructure characterization: SEM.—To observe the poros￾ity effect by SEM, electrodes with the same loading (4 mg·cm−2
+) and
+a composition of 87/7.5/7.5 are calendered to porosities varying from
+50% (for uncalendered electrodes) down to 22%. Figure 3 provides
+the SEM images of the electrodes at various porosities.
+All the electrodes exhibit a relatively homogeneous distribution
+of carbon surrounding the active material particles, although some
+carbon aggregation is observed in the electrode at 22% porosity. The
+uncalendered electrode presents the roughest surface. In contrast,
+calendered ones show progressively smoother and more compact
+surfaces as porosity decreases. A macro-porosity of a few hundred
+nanometers is noticed, especially for the uncalendered electrode,
+probably due to the solvent evaporation during the drying process.
+During calendering, the carbon and binder are pressed out to fill
+the open pores, indicating that the pore size as well as the num￾ber of accessible paths for electrolyte is reduced (cf white circles in
+SEM images). Moreover, calendering shortens the distance between
+solid material particles, thus enhancing the electronic contact and
+percolation within the electrode. It should be noted that calendering
+here does not result in the deformation or cracking of LFP particles,
+
+[PDF PAGE 8]
+Journal of The Electrochemical Society, 2026 173 160516
+Figure 4. Impedance spectra in the discharged state for the LFP electrode (80/10/10) at different porosities presented in (a) Nyquist plots. (b) Bode plots
+(only the phase is plotted herein).
+meaning that the particle size distribution and the microstructure
+of the active material remain the same irrespective of the
+porosity.
+Electrochemical characterization: EIS.—To study the effects
+of porosity and composition, LFP electrodes with similar load￾ings (4–5 mg·cm−2
+) and three different compositions (80/10/10,
+85/7.5/7.5, 90/5/5) are calendered to reduce their porosity without
+compromising their mechanical integrity. The EIS measurements
+are carried out after 10 cycles (including formation cycles + FPP
+protocol) in potentiostatic mode and in the discharged state for all
+compositions. The spectra are recorded in the frequency range from
+1 MHz to 50 mHz with an applied amplitude of 20 mV.
+80/10/10: to minimize the artefacts due to electronic, adhesion
+and/or mechanics.—For this composition, a range of porosities is
+considered, typically varying from 41% down to 20%, by control￾ling electrode thicknesses. Figure 4 displays the EIS spectra of the
+electrodes at 24, 34 and 41% porosity, and at 25 ◦C, presented in
+Nyquist and Bode plots (only the phase is shown). The EIS has been
+measured after the formation cycles in the discharged state.
+The Nyquist spectra (Fig. 4a) reveal a large variation in
+impedance values as the porosity varies from 41% to 24%. The total
+impedance of the electrodes at 34% and 24% porosity is quite sim￾ilar, whereas the one at 41% is at least fivefold higher. For this
+porosity, we notice the appearance of a contribution at mid frequen￾cies, MF (38 Hz), that tends to decrease/minimized at low porosities
+(34%–24%), as shown in the Bode plot (arrow in Fig. 4b). The first
+contribution around 1 kHz is ascribed to the Li/electrolyte inter￾face as confirmed by Li//Li symmetric cells (see Fig. S3). Given
+that the contribution at mid-frequencies, around 38 Hz, (referred
+to as Rcontact), changes by simply calendering, its origin is most
+probably due to the bad electronic contact at the CC/electrode inter￾face and/or to the poor electronic connection of some LFP grains,
+which impacts the effective charge transfer process within the pos￾itive electrode/electrolyte interface. This is in agreement with the
+results reported by Gabescek et al.39 Landesfeind et al.22 as well as
+Shodiev et al.21 they systematically observe a drop in the impedance
+when applying different compressions for LFP-based symmetric
+cells. However, in their work, the observed semi-circle contribution
+is at the high-mid frequency region (4–1 kHz), which could be due
+to the difference in the LFP microstructure, the quality of the coating
+and also the electrode composition.
+Another observation from the impedance spectra is the absence
+of a distinct contribution related to the kinetics of the positive elec￾trode (charge transfer process), notably at a porosity of 23%–34%,
+at which the impedance response is dominated by the Li/electrolyte
+interface. This may be attributed to a very low contribution, indicat￾ing a fast charge transfer. To confirm this suggestion, EIS spectra
+are measured near the beginning of the charge and discharge for an
+LFP electrode at 33% porosity.
+Figure 5 illustrates the obtained spectra. Except for the contribu￾tion at low frequency, which corresponds to the transport within the
+AM and the electrode porosity,22,64 the MF impedance is invariant
+regardless of the SoC of the battery around 1 and 0. However, it
+is established that, according to the Butler–Volmer model, charge
+transfer kinetics strongly depend on stoichiometry, especially at low
+and high SoC,65–67 where it tends to infinity and should give a loop
+around 10–0.2 Hz.64 While herein, no contribution from the charge
+transfer is detected, suggesting that at this composition (80/10/10)
+with a high content of CB (and binder) and low porosity, this pro￾cess occurs with a low resistance (below a few ohms), making it
+not observable in the EIS spectra. In part due to the high specific
+surface of LFP, which increases the electroactive area, this small
+contribution can be buried between the Li/electrolyte interface and
+the diffusion contributions. To sum up, for the 80/10/10 composition,
+apart from the high porosity electrode (42%), at which the contact
+resistance, Rcontact, is marked at mid frequency, globally, when the
+electronic contacts are minimized by calendaring (low porosity), no
+clear signature of the LFP charge transfer reaction is detected in the
+mid to low-frequency region.
+85/7.5/7.5 & 90/5/5: increase the AM content.—Electrode opti￾mization goes through the increase of AM content, thereby decreas￾ing the CB and binder proportions. Yet, this has to be achieved
+without compromising the electrochemical properties of the elec￾trode. Given that reducing the porosity minimizes the contributions
+coming from the electronic percolation within the electrode, the car￾bon content will have an impact on the optimum porosity and the
+electronic contact resistance. To figure out, electrodes with lower
+carbon contents than the previous composition, namely, 7.5%–5%,
+are calendered to various porosities and characterized by EIS under
+the same conditions (SoC = 0), as their homologues plotted in Fig.
+4. The loading is kept at 4–5 mg·cm−2
+for easier comparison. The
+impedance signals of the two compositions at different porosities are
+given in Figs. 6 and 7 in the form of Nyquist and Bode plots (only
+the phase is shown).
+
+[PDF PAGE 9]
+Journal of The Electrochemical Society, 2026 173 160516
+Figure 5. Evolution of impedance spectra of LFP electrode (80/10/10) at
+different states of charge (SoC), near 1 and 0.
+For both compositions (Figs. 6 and 7), the impedance demon￾strates a strong dependence on the electrode porosity. As for the
+80/10/10 electrodes, at 7.5% CB (Fig. 6a), a constant decrease in
+impedance is observed until 35% porosity, after which it remains
+stable. In contrast, at 5% CB, the impedance diminishes constantly,
+even below 30%. Rcontact is identified for the two compositions as
+shoulder or peaks at about 300 Hz (low porosity) to 60 Hz (high
+porosity) in Figs. 6b and 7b, and tends to disappear below 30%
+porosity (see arrows), which further confirms our hypothesis about
+the Rcontact source. Due to low carbon content, the composition at 5%
+CB shows a higher impedance at 32% porosity than 22%, whereas at
+10%–7.5% CB, the impedance at 30%–20% are practically similar.
+The LFP powder presents a high specific area (11 m2
+·g
+−1
+), hence a
+“high” carbon content is needed to reach the percolation of all the
+particles, which is also reported by Besnard et al.20 who concluded
+that increasing the CB content in the LFP electrode enhances its
+electrical properties thanks to the percolated CB + PVDF network.
+Consequently, lower porosities are required in electrodes with low
+carbon content to eliminate the effect of bad electronic wiring and
+maximize performance.
+To sum up, all the compositions are highly sensitive to the poros￾ity. Rcontact, ascribed to the quality of electronic contact within the
+LFP electrode, is governed by both the CB content and the porosity
+of the electrode. For low-calendered electrodes (up to 40%), it seems
+that there are some poorly connected grains, spanning from the inter￾face CC/electrode to the electrode surface, responsible for the rise
+of Rcontact and impeding the charge transfer process. Once the elec￾trode is calendered, the electronic connections between grains are
+enhanced, and the contact is optimized, therefore, the contribution
+from the positive electrode is minimized. A compromise between the
+electrode composition and high electrochemical properties has to be
+found by choosing the appropriate porosity depending on the com￾position and specific surface of the AM. In the same direction, Ha
+et al.62 studied bare LFP performance at different compositions to
+find the optimum CB/PVDF content (no information about the parti￾cle size was given). The electrode’s electrical conductivity is found to
+increase with carbon content (wt.%), with an optimum composition
+around 80%–85% AM and a CB/PVDF ratio of 1.22. However, in
+their work, the electrodes were not calendered, so only the effect of
+the composition was probed. Zheng et al.63 investigated the optimum
+porosity as a function of the compositions of NMC 111 electrodes.
+As concluded herein, low porosities are required for electrodes with
+low levels of CB/PVDF to enhance the contact resistance, although
+their optimums are different, probably because of the AM specific
+surface.
+It appears that although the low porosity (30%–20%) strongly
+enhances the electronic connection between AM/C, it should increase
+the electrode tortuosity and impede the Li transport through the
+electrode porosity. Thus, after studying the effect of porosity and
+composition on the impedance response of the LFP electrode at
+equilibrium SoC = 0, we will investigate their effect on the power
+performance.
+Electrochemical characterization: power performance.—The
+same electrodes as the ones characterized by EIS are used to
+investigate their rate capability. The charge/discharge profiles at
+a low C-rate are first analyzed. Herein, we focus more on the
+85/7.5/7.5 composition since it has the most studied porosities.
+Figure 8a presents the charge/discharge curves of the electrodes at
+C/10 and 25 ◦C for different porosities from 21% to 51%.
+At low C-rate (Fig. 8a), all the electrodes deliver almost the same
+discharged capacity, 150–154 mAh·g
+−1
+, attesting that almost all the
+grains are connected to some extent, with highly porous electrodes
+(50%–40%) providing 2.5% less capacity than low porous ones. It is
+observed that the polarization increases with porosity; at 34%–21%
+porosity, the polarization is basically the same with a well-defined
+plateau at 3.4 V vs Li+/Li (during C/10 discharge), which is typical
+for an LFP electrode.68 However, from 40% porosity, the polarization
+increases and the plateau becomes sloppy, notably for the uncal￾endered electrode (51%), leading to an average discharge potential
+of 3.35 V vs Li+/Li. This is more likely due to the poorly con￾nected grains, requiring higher polarization to charge or discharge
+even at low C-rate compared to the well-connected grains, in con￾cordance with the high impedance obtained by EIS. Moreover, at
+the end of charge/discharge, the potential of the highly porous elec￾trode diverges sooner and smoothly to attain the cut-off voltage.
+This behavior is also observed in the case of non-optimized coating
+of LFP material.69,70
+The electrodes are then tested using the FPP protocol to evaluate
+their power performance, as illustrated in Fig. 8b.
+Up to ∼C/2, corresponding to current density J < 0.4 mA·cm−2
+(cf vertical dotted line in Fig. 8b), no impact of porosity is noticed;
+the discharge capacity of all the electrodes corresponds to the nom￾inal capacity. At higher C-rates (J > 0.4 mA·cm−2
+), the impact of
+porosity on power curves is huge. The capacity drop occurs at a cur￾rent density, Jlim, that is one order of magnitude higher when the
+porosity is reduced to 30%, beyond which it plateaus at 20%. This
+impact is represented by Jlim values summarized in Table IV.
+These results correlate well with the previous conclusions from
+EIS analysis. The Jlim value at 34% porosity, for instance, is
+two times lower than the one obtained by Zheng et al.45 (Jlim =
+11 mA·cm−2
+) with an LFP electrode at the same porosity and a
+slightly lower loading (3.6 mg·cm−2
+). This may be due to sev￾eral factors; the composition (81% AM, 7% CB), the loading, the
+AM microstructure (rod-like LFP particles with a high surface area,
+15 m2
+·g
+−1
+), the cycling temperature (30 ◦C in this case) and the
+used electrolyte (LP40: EC: DEC instead of EC: DMC).
+To go further and verify the significance of Jlim, we normal￾ized the power signature of each porosity by its own Jlim. Figure
+S4 shows the power signatures at different porosities, normalized
+by Jlim. All the power curves (almost) overlap into a single master
+curve, confirming that Jlim is a relevant physical parameter that con￾tains information about the capacity’s limiting processes: For J/Jlim
+≪ 1, no significant capacity losses, while for J/Jlim > 1, the capacity
+drops. The fact that the power performance is strongly improved sim￾ply by calendering the electrode suggests that more than one limiting
+
+[PDF PAGE 10]
+Journal of The Electrochemical Society, 2026 173 160516
+Figure 6. Impedance spectra of the composition 85/7.5/7.5 in the discharged state (SoC = 0), at different porosities, presented as: (a) Nyquist plot with inserted
+zoom on low porosity. (b) Bode representation.
+Figure 7. Impedance spectra of the composition 90/5/5 in the discharge state, at different porosities, presented as: (a) Nyquist plot with inserted zoom on low
+porosity spectra. (b) Bode plot.
+Figure 8. (a) Charge/discharge profiles of LFP electrodes at different porosities. (b) Power curves of LFP electrodes at different porosities.
+
+[PDF PAGE 11]
+Journal of The Electrochemical Society, 2026 173 160516
+Table IV. Limiting current density, Jlim, at different porosities.
+Porosity (%) 51 43 34 21
+Limiting current
+density Jlim
+/mA·cm−2
+0.6 1.9 5.2 5.6
+Figure 9. Jlim extracted from the power curves of each electrode as a
+function of porosity for the three studied compositions, with the error bar
+determined as the standard deviation of the repeatability cells.
+process is likely involved. For porosities between 50%–40%, the pre￾vious EIS analysis indicates that the dominant limiting process is the
+poor electronic transport and AM connection within the electrode,
+which markedly increases the impedance and polarization, thereby
+limiting the power. However, when the porosity is reduced below
+30%, where the electronic limitations are minimized, the limiting
+process changes and is instead governed by limited ionic transport.
+The same interpretation was proposed by Fongy et al.33 for LFP
+electrodes (87.5% AM). The authors suggested that porosities higher
+than 40% imply additional polarization and severe electronic limita￾tions. However, below 35%, the performance is restricted by other
+processes (i.e. ionic transport within electrode porosity). This result
+is backed by other works from van Bommel et al.26 and Oladimeji
+et al.71
+The other electrode compositions (80/10/10 and 90/5/5) are also
+characterized at different porosities in terms of rate capability, and
+Jlim extracted from each electrode are displayed in Fig. 9.
+For all compositions, Jlim is always enhanced when porosity
+is decreased, with some dissimilarities at low porosities depend￾ing on the composition. At 10%–7.5% CB, Jlim plateaued when
+the electrodes were calendered below 35% porosity. In contrast,
+at 5% CB, Jlim keeps increasing below 35%. At this porosity, the
+electrodes with 7.5% and 10% CB reveal almost the same Jlim
+(5.1 and 5.7 mA·cm−2
+), whereas for 5% CB, Jlim is much lower
+(2.4 mA·cm−2
+). At 22% porosity, all the compositions converge
+around the same Jlim (5 ± 0.5 mA·cm−2
+). These results correlate
+well with the EIS spectra and corroborate the conclusions about the
+importance of optimizing the porosity to minimize the electronic
+limitation, which impedes the rate capability, while other limit￾ing processes arise. This study is extended to loading higher than
+4 mg·cm−2
+for the 85/7.5/7.5 composition to see the effect of elec￾trode thickness (electrode loading). Thus, for the upcoming studies,
+the porosity will be maintained between 25% and 20%, which allows
+us to focus on other parameters such as the electrode thickness.
+Effect of loading on power performance.—To understand the
+electrochemical response’s evolution with the loading and underly￾ing limiting processes, LFP electrodes with the same composition
+(85/7.5/7.5) are formulated at different loadings ranging from 5
+(0.75 mAh·cm−2
+) to 19 mg·cm−2
+(2.9 mAh·cm−2
+) (cf Table I).
+Subsequently, they are calendered to achieve a similar porosity of
+around 22%.
+Microstructure characterization: SEM.—The SEM images of
+the surface and cross-section of electrodes at 8 and 11 mg·cm−2
+,
+calendered at 22% porosity, are provided in Fig. 10.
+All the electrodes appear quite compact and flat, with all macro￾porosity sealed by calendering. Some inhomogeneities in carbon
+distribution are observed for the two loadings (surface images Figs.
+10a and 10c), probably due to the high calendering force that tends
+to squeeze the carbon and binder into the pores (the same behavior
+has been observed in the SEM images above 22% porosity). The
+cross-section images demonstrate a uniform carbon and AM distri￾bution along the electrode thickness and good contact between the
+CC and the composite electrode, indicating that the electrode for￾mulation process is quite repeatable and adequate. Certain regions
+with higher porosity are observed, notably in the lower section of
+the 8 mg·cm−2
+electrode. This suggests the potential existence of a
+porosity gradient within the electrode thickness.
+Electrochemical characterization: EIS.—Figure 11 illustrates
+the impedance spectra for the studied loading carried out in the dis￾charge state (SoC = 0), at 25 ◦C, presented in Nyquist and Bode
+plots.
+The loading from 5 to 11 mg·cm−2
+shows relatively similar
+impedance spectra, with slightly higher values at 8 and 11 mg·cm−2
+.
+In contrast, for 19 mg·cm−2, a significant increase in impedance is
+noticed. The Nyquist plot (Fig. 11a) shows a similar contribution at
+high frequencies (1 kHz) for all the electrodes due to the Li inter￾face, and a second contribution around 100 Hz. This latter is not
+due to charge transfer since it is not inversely proportional to the
+loading (i.e. electroactive surface): it is barely changing for loading
+up to 11 mg·cm−2
+, while it becomes predominant for the electrode
+at 19 mg·cm−2
+(shoulder around 160 Hz in Fig. 11b). Firstly, this
+result confirms the conclusion drawn about the non-observation of
+charge transfer contribution. In addition, this suggests, in agreement
+with previous results on the porosity effect, that this contribution is
+linked to electronic limitations in the electrode, especially at high
+loading. Where porosity may be heterogeneously distributed across
+the electrode thickness with denser surfaces sandwiching a more
+porous bulk electode.29,72
+Electrochemical characterization: power performance.—The
+electrodes are also characterized in terms of electrochemical
+response, using the FPP protocol to evaluate the effect of loading.
+Figure 12 illustrates the power curves corresponding to the different
+loadings.
+For relatively low current densities, J < 1 mA·cm−2
+, all the elec￾trodes are able to deliver more than 95% of their nominal capacity
+(153 mAh·g
+−1
+). At a higher current density (>1 mA·cm−2
+), the
+dependence on loading of the power performance starts to be marked.
+As the electrode thickness increases, the drop in capacity occurs
+at a lower current density. To better represent the electrochemical
+response of the electrodes, Jlim is extracted for each electrode and
+presented, with the corresponding C-rates, in Table V.
+The determined value of Jlim reflects the power and declines
+by almost a factor of 2 when the loading increases from 5 to
+19 mg·cm−2
+, which confirms the observation in the literature about
+the drop of Jlim when the loading increases.29,33,37,45 In fact, the
+energy density increases significantly when the electrode loading is
+
+[PDF PAGE 12]
+Journal of The Electrochemical Society, 2026 173 160516
+Figure 10. SEM images of LFP electrodes with a composition of 85/7.5/7.5 and 22% porosity. (a) 8 mg·cm−2
+, surface view 5kX. (b) 8 mg·cm−2
+, cross-section
+view 2kX (45 µm). (c) 11 mg·cm−2
+, surface view 5kX. and (d) 11 mg·cm−2
+, cross-section view 2kX (60 µm).
+Figure 11. Impedance spectra of LFP electrode at different loadings, in the discharge state, calendered to the same porosity, 22%. (a) Nyquist plot with inserted
+zoom on low loading. (b) Bode plot.
+raised from 5 to 19 mg·cm−2
+(roughly a factor 4). However, from
+the power perspective-defined as U × I (with U being indepen￾dent of the loading)-thicker electrodes exhibit an earlier drop (less
+than a factor 2 in Jlim) in normalized capacity (Q/Q0) compared
+to thinner ones, which consequently leads to a decrease in power
+density.
+As indicated in the introduction, representing the performance
+based on a C-rate could be deceptive. Herein, the limiting C-rate
+varies by a factor of 7 from 7 C for the low-loaded electrode
+to 1 C, while the limiting current densities do not reflect that
+much difference, which highlights the importance of representing
+the performance in terms of current density in addition to C-rate.
+
+[PDF PAGE 13]
+Journal of The Electrochemical Society, 2026 173 160516
+Figure 12. Rate capability curves of LFP electrode at the same composition
+(85/7.5/7.5), same porosity (22%), and various loadings.
+Table V. Limiting current density, Jlim, corresponding to different
+loadings.
+Loading/mg·cm−2 5.02 8.4 10.8 19.2
+Thickness (µm) 25 43 55 98
+Limiting current density
+Jlim/mA·cm−2
+5.6 4 3.6 3
+Corresponding limiting
+C-rates/h−1
+7C 3C 2C 1C
+For J > Jlim, assuming that the capacity becomes limited by
+charge transport, the Sand equation (Eq. 3) is applied for all the cur￾rent densities beyond Jlim to extract an effective diffusion coefficient
+Deff of the limiting process. Regarding the surface area used, two
+cases are considered: i/ solid-state diffusion in the AM is limiting:
+the electroactive surface area of the AM (Eq. 5, adjusted according
+to the percentage of binder coverage, β = 19%) is used, and Deff
+is referred to as Deff (AM). ii/ diffusion in the electrolyte (separator
+plus electrode porosity) is limiting: the geometric surface area of the
+electrode is considered (fixed, 1.13 cm2
+) and Deff is referred to as
+Deff (electrolyte). Figures 13a and 13b summarize Jlim values and
+the corresponding Deff (AM), and Deff (electrolyte) as a function of
+electrode thickness. The error bars along the y-axis correspond to the
+standard deviation of the repeatability over 2–3 cells.
+In Fig. 13a, we observe that the variation of Jlim and Deff (AM)
+with the thickness exhibits a very similar pattern, with a strong linear
+decrease from 25 to 55 µm thick electrode, then the slope becomes
+smoother up to 100 µm. For instance, Deff (AM) decreases by one
+order of magnitude from 1.3 × 10−14 cm2
+·s
+−1
+at 5 mg·cm−2
+–1.7
+× 10−15 cm2
+·s
+−1
+at 19 mg·cm−2
+. The fact that Jlim drops when
+the loading (thickness) of the electrode increases is well docu￾mented and can be explained by the limitation arising from the Li+
+transport through the porous electrode network.29,37,45,47,48 On the
+contrary, this unexpected pattern for Deff (AM) suggests a transition
+between limiting processes depending on the electrode thickness.
+Interestingly, Deff (AM) determined by the Sand equation at low
+loading (5 mg·cm−2
+), i.e. where the Li+ transport in the electrolyte
+through the thin composite electrode (25 µm) is less limited, pro￾vides a good estimation of the diffusion coefficient of Li within the
+LFP particles at 25 ◦C. Indeed, from the literature, the diffusion coef￾ficient of Li+ is measured to be around 1–3 × 10−14 cm2
+·s
+−1
+by Yu
+et al.73 and Hsieh et al.74 using CV and EIS techniques, respectively.
+A thinner composite electrode would have been interesting to verify
+if Jlim and Deff continue to increase and reach a plateau when Li+
+transport in the composite is no longer limiting. The strong reduction
+and plateauing at high thickness of the electrode suggest that another
+limiting process is in operation. In fact, considering the porosity and
+the resulting tortuosity of a 3D composite electrode, the supply of
+Li+ from electrolyte (2D) toward the electrode depth, up to the CC
+side, becomes more and more limited with the increase of thickness,
+leading to a Li+ concentration gradient through the porous network
+of the composite electrode.11,25,35,36,48 On the other hand, Deff (elec￾trolyte) (Fig. 13b) increases continuously with the loading from 4.4
+× 10−7
+cm2
+·s
+−1
+to 8.2 × 10−7
+cm2
+·s
+−1
+for the thicker electrode
+(19 mg·cm−2
+), which is in the order of magnitude of the diffusion
+coefficient of Li+ in LP30 electrolyte (2 × 10−6
+cm2
+·s
+−1
+).75–77
+Finally, at J < Jlim, we still notice a slight decrease in capacity.
+At this relatively low current density, the diffusion within the active
+material particles is likely the dominant limiting process since this is
+occurring at the same proportion regardless of the thickness (Fig. 12),
+suggesting that it is AM related. The same conclusion is proposed
+by Malifarge et al.78 coupling simulation and experiment on graphite
+electrodes.
+To sum up, this systematic study of the loading effect for a given
+composition with optimized porosity (22%), which minimize the
+electronic limitations, shows a transition from thick electrode (high
+loading), where the Li+ transport within the electrode porosity seems
+to be the dominant process in power limitation (Jlim), given that Deff
+(electrolyte) gets closer to the value of the Li+ diffusion in the elec￾trolyte, to thin electrode (low loading) where the diffusion within
+the AM seems to become dominant, and then Deff (AM) tends to the
+value of the diffusion coefficient within the LFP particles.
+Effect of temperature on EIS.—Given that temperature impacts
+all transport and transfer processes involved in the operation of LiB,
+performing EIS at various temperatures is a way to follow the evo￾lution of the different contributions with temperature variations. In
+addition, it also allows the deconvolution of some thermally acti￾vated processes that may not be visible at 25 ◦C. To confirm the
+hypothesis about the rapidity/non-observation of the charge trans￾fer process, EIS is carried out at low temperatures (15, 10, and 5
+◦C), in addition to the measurement at 25 ◦C, in the charged state,
+for the electrode at 5 mg·cm−2 with the optimized porosity (21%).
+Figure 14 illustrates the impedance spectra in the form of Nyquist
+and Bode plots at different temperatures.
+The Nyquist plot demonstrates a huge impact of low tempera￾tures on impedance spectra, as it increases by threefold when the
+temperature goes from 25 ◦C to 5 ◦C. The spectra reveal two
+main contributions, the first one at high frequencies around 1 kHz
+with limited variation with temperature. Whereas the second one at
+medium frequencies 60–120 Hz, (shoulder around 100 Hz, arrow
+Fig. 14b) pilots the impedance variation from 5 to 15 ◦C, then
+tends to get minimized at 25 ◦C. In the literature, the contribution at
+medium/low frequencies is usually attributed to the charge transfer
+process.64,65,74,79 To figure out whether the contribution observed at
+low temperature is related to the charge transfer, the impedance spec￾tra are fitted using the electrical equivalent circuit in Fig. 14c and
+the Zview software. The circuit is composed of an inductance (Lc)
+and a resistance (Rc) in series for the cables and the electronic con￾tacts, followed by Relectrolyte for the electrolyte resistance, then two
+R//CPE (CPE stands for Constant Phase Element) that represent the
+contributions from the Li/electrolyte interface and the positive elec￾trode, respectively. The phase for these two contributions is equal to
+0.8. Table VI lists the obtained resistances as well as the equivalent
+interfacial capacitances, calculated from the CPEs, from 5 ◦C to 15
+◦C, of the contribution at medium frequencies.
+The resistance is reduced by roughly a factor of two from 5 ◦C
+to 10 ◦C, then stabilizes from 10 ◦C to 15 ◦C. Regarding the capac￾itance, taking the ESA as 510 cm2
+/cm2
+(calculated from the specific
+
+[PDF PAGE 14]
+Journal of The Electrochemical Society, 2026 173 160516
+Figure 13. (a) Variation of Jlim and Deff (AM) obtained using the Sand equation as a function of loading. (b) Variation of Deff (electrolyte) obtained using the
+Sand equation as a function of loading.
+Figure 14. Impedance spectra of the LFP electrode in the charged state for different temperatures. (a) Nyquist plot. (b) Bode plot and (c) the electrical
+equivalent circuit used for the fit.
+Table VI. The resistance and capacitance determined by fitting the
+contribution at medium frequencies of the impedance spectra at low
+temperatures.
+Temperature (◦C) Resistance (Ω) Capacitance (F)
+5 82 3.4 10−5
+10 47 3.4 10−5
+15 40 2.5 10−5
+area of the AM, taking into account the β value from BET analy￾sis), leads to a capacitance of 67 nF.cm−2
+. This value is three orders
+of magnitude lower than that of a double-layer interfacial capac￾itance (10–20 µF·cm−2
+),80 therefore, the contribution at medium
+frequencies in our case does not correspond to the charge trans￾fer process. It could rather be related to the carbon coating/AM, or
+AM/carbon network interfaces and CC/electrodes: electronic limi￾tation, which, at low temperature or high porosity, is hindering the
+effective charge transfer process at the interface electrode/electrolyte.
+This result further confirms the conclusion made above about the
+rapidity/low contribution of charge transfer in the EIS spectra for the
+AM used here. In the literature, several works reported the charge
+transfer contribution in the LFP electrode using EIS.26,64,65,74,79,81
+Its contribution is sometimes reported to be low, as observed by
+Schmidt et al.64 (16 Ω·cm2
+), van Bommel et al.26 (5 Ω·cm2
+), and
+Swiderska-Mocek et al.82 (8 Ω·cm2
+), which further supports our
+results. Other studies, such as those by Tang et al.65 and Heubner
+et al.81 reported higher RCT, on the order of 103
+and 102 Ω·cm2,
+respectively. The hypothesis presented here (rapidity/low contribu￾tion of charge transfer) does not question the findings of these works,
+considering that the charge transfer depends on numerous factors,
+
+[PDF PAGE 15]
+Journal of The Electrochemical Society, 2026 173 160516
+such as the quality of the carbon coating, characteristics of the AM
+and microstructure, as well as the binder/carbon network. Instead, it
+highlights the importance of screening multiple parameters (such as
+loading and composition) to comprehensively understand the various
+limiting contributions in a battery cell.
+To sum up, LFP-based electrodes with various AM content were
+formulated to elucidate the effect of composition. The impedance
+spectroscopy showed a high contribution related to the electronic
+limitation Rcontact, which is affected by the CB content and porosity.
+Optimizing the porosity (optimum around 22%) partially compen￾sates for the low carbon content and allows Jlim to increase by nearly
+ninefold when porosity is reduced from 50% to 22% (at a loading of
+4 mg·cm−2
+), for instance. Increasing the loading at a fixed compo￾sition and optimal porosity, to minimize the electronic limitations,
+lead to a power decline by almost a factor of two. The evolution of
+Jlim and Deff reflects a transition from a dominance of AM diffusion￾limited process in thin electrodes to an electrolyte diffusion-limited
+process in thicker ones. In addition, the charge transfer resistance,
+Rct, appears to be quite low/rapid, as suggested by the impedance
+spectra at various loadings and temperatures, and should not be
+confused with the Rcontact.
+Conclusions
+This work has focused on investigating the effect of design
+parameters such as porosity, composition, and loading on the elec￾trochemical properties of LFP-based electrodes, with a discussion of
+the literature findings. To do so, a specific protocol (FPP) is used
+to rapidly capture the power signature of the electrodes. Moreover,
+electrochemical approaches based on Jlim, the Sand equation (to
+determine Deff) and evaluation of the EIS are employed to determine
+the limiting factors of power performance. Regardless of the elec￾trode composition, the porosity strongly affects the power response
+of the electrode, with Jlim (power) values increasing from 0.6 to
+5.6 mA·cm−2
+at 85% AM, for instance. At high porosity (from 50%
+to 35%), the electronic wiring (Rcontact) within the electrode seems to
+be responsible for the degradation of the electrode properties. Thus,
+CB content is found to control the optimum porosity; for instance,
+5% CB electrodes need lower porosities (20%) in order to maximize
+their performance. At high loading, the diffusion of Li+ within the
+liquid phase in the electrode porosity is more likely the rate-limiting
+factor as suggested by the variation of Jlim and Deff. In addition, the
+Sand equation allows us to get a good approximation of the diffu￾sion coefficient of Li within the AM. Unlike the results reported
+in the literature, in our case, no clear contribution from the elec￾trochemical charge transfer could be observed in the EIS spectra,
+either because it is rapid or buried behind the Li/electrolyte interface
+at mid-low frequencies. These findings could help in the better opti￾mization of LFP-based electrodes for energy/power applications, and
+provide a general methodological approach to characterize composite
+electrodes’ performance irrespective of the AM.
+Acknowledgments
+The financial support of the doctoral school I-MEP2
+-UGA is
+greatly acknowledged.
+CRediT authorship contribution statement
+M R: Electrode formulation, physico-chemical and electrochem￾ical characterizations, data curing, Writing. L L: Electrode for￾mulation, Validation, Writing. D D: Conceptualization, Validation,
+Writing, R B: Conceptualization, Methodology, Validation, Writing,
+Supervision.
+ORCID
+Mohamed Raghibi  https://orcid.org/0000-0002-5651-0902
+Didier Devaux  https://orcid.org/0000-0002-1964-0556
+Lauréline Lecarme  https://orcid.org/0000-0001-9360-9197
+Renaud Bouchet  https://orcid.org/0000-0002-4040-2253
+References
+1. J. Liu et al., Nat. Energy, 4, 180 (2019).
+2. W. Liu, T. Placke and K. T. Chau, Energy Rep., 8, 4058 (2022).
+3. T. M. Gür, Energy Environ. Sci., 11, 2696 (2018).
+4. M. Bielewski et al., Clean Energy Technology Observatory, Batteries for energy
+storage in the European Union – Status report on technology development, trends,
+value chains and markets – 2022, (Publications Office of the European Union,
+Luxembourg) (2022) (available at: https://data.europa.eu/doi/10.2760/52259).
+5. International Energy Agency, Global EV Outlook 2024: Moving Towards Increased
+Affordability (2024) (available at: https://www.iea.org/reports/global-ev-outlook￾2024).
+6. Y.-M. Xin, H.-Y. Xu, J.-H. Ruan, D.-C. Li, A.-G. Wang and D.-S. Sun, Int. J.
+Electrochem. Sci., 16, 210655 (2021).
+7. J. Hu, W. Huang, L. Yang and F. Pan, Nanoscale, 12, 15036 (2020).
+8. D. Guy, B. Lestriez, R. Bouchet and D. Guyomard, J. Electrochem. Soc., 153, A679
+(2006).
+9. P. Zhu, P. R. Slater and E. Kendrick, Mater. Des., 223, 111208 (2022).
+10. Y. Chen, J. Key, K. O’regan, T. Song, Y. Han and E. Kendrick, Chem. Eng. J.,
+450, 138275 (2022).
+11. C. Heubner, J. Seeba, T. Liebmann, A. Nickol, S. Börner, M. Fritsch, K. Nikolowski,
+M. Wolter, M. Schneider and A. Michaelis, J. Power Sources, 380, 83 (2018).
+12. J. Entwistle, R. Ge, K. Pardikar, R. Smith and D. Cumming, Renew. Sustain. Energy
+Rev, 166, 112624 (2022).
+13. M. Abdollahifar, H. Cavers, S. Scheffler, A. Diener, M. Lippke and A. Kwade, Adv.
+Energy Mater., 13, 2300973 (2023).
+14. H. Gao, Q. Wu, Y. Hu, J. P. Zheng, K. Amine and Z. Chen, J. Phys. Chem. Lett,
+9, 5100 (2018).
+15. J. Kang, B.-U. Koo, S. Kang and H. Lee, Chem. Phys. Rev., 2, 041307 (2021).
+16. C. Meyer, H. Bockholt, W. Haselrieder and A. Kwade, J. Mater. Process. Technol.,
+249, 172 (2017).
+17. X. Lu et al., Joule, 4, 2746 (2020).
+18. D. Schmidt, M. Kamlah and V. Knoblauch, J. Energy Storage, 17, 213 (2018).
+19. B. G. Westphal, N. Mainusch, C. Meyer, W. Haselrieder, M. Indrikova, P. Titscher,
+H. Bockholt, W. Viöl and A. Kwade, J. Energy Storage, 11, 76 (2017).
+20. N. Besnard, A. Etiemble, T. Douillard, O. Dubrunfaut, P. Tran-van, L. Gautier,
+S. Franger, J.-C. Badot, E. Maire and B. Lestriez, Adv. Energy Mater., 7, 1602239
+(2017).
+21. A. Shodiev, M. Chouchane, M. Gaberscek, O. Arcelus, J. Xu, H. Oularbi, J. Yu,
+J. Li, M. Morcrette and A. A. Franco, Energy Storage Mater., 47, 462 (2022).
+22. J. Landesfeind, J. Hattendorff, A. Ehrl, W. A. Wall and H. A. Gasteiger,
+J. Electrochem. Soc., 163, A1373–A87 (2016).
+23. J. Xu, H. Hu, L. Zhu, X. Li, L. Xiao, J. C.-Y. Jung, R. Zhang and P.-C. Sui,
+J. Energy Storage, 77, 109939 (2024).
+24. J. Li, J. Fleetwood, W. B. Hawley and W. Kays, Chem. Rev., 122, 903 (2022).
+25. S. Yu, S. M. Kim, T. Y. Kim, J. H. Nam and W. I. Cho, Bull. Korean Chem. Soc.,
+34, 79 (2013).
+26. A. van Bommel and R. Divigalpitiya, J. Electrochem. Soc., 159, A1791–A5 (2012).
+27. H. Alolaywi, K. Uzun and Y.-T. Cheng, J. Energy Storage, 105, 114559 (2025).
+28. U. A. Stival et al., J. Energy Storage, 72, 108706 (2023).
+29. C. Heubner, A. Nickol, J. Seeba, S. Reuber, N. Junker, M. Wolter, M. Schneider
+and A. Michaelis, J. Power Sources, 419, 119 (2019).
+30. H. Kang, C. Lim, T. Li, Y. Fu, B. Yan, N. Houston, V. De Andrade, F. De Carlo
+and L. Zhu, Electrochim. Acta, 232, 431 (2017).
+31. D. Mayer, A.-K. Wurba, B. Bold, J. Bernecker, A. Smith and J. Fleischer, Processes,
+9, 2009 (2021).
+32. D. Parikh, T. Christensen and J. Li, J. Power Sources, 474, 228601 (2020).
+33. C. Fongy, A.-C. Gaillot, S. Jouanneau, D. Guyomard and B. Lestriez, J.
+Electrochem. Soc., 157, A885 (2010).
+34. H. Zheng, L. Tan, G. Liu, X. Song and V. S. Battaglia, J. Power Sources, 208, 52
+(2012).
+35. W. A. Appiah, J. Park, S. Song, S. Byun, M.-H. Ryou and Y. M. Lee, J. Power
+Sources, 319, 147 (2016).
+36. K. Kitada, H. Murayama, K. Fukuda, H. Arai, Y. Uchimoto, Z. Ogumi and
+E. Matsubara, J. Power Sources, 301, 11 (2016).
+37. D. W. Kim, W. Y. Jo, C. W. Park, S. M. Hwang, J. B. Yoo and Y.-J. Kim,
+Electrochim. Acta, 341, 135936 (2020).
+38. W. Kim, D. Jang and H.-J. Kim, J. Power Sources, 510, 230338 (2021).
+39. M. Gaberscek, J. Moskon, B. Erjavec, R. Dominko and J. Jamnik, Electrochem.
+Solid-State Lett., 11, A170 (2008).
+40. H. Nara, D. Mukoyama, R. Shimizu, T. Momma and T. Osaka, J. Power Sources,
+409, 139 (2019).
+41. A. Weichert, V. Göken, O. Fromm, T. Beuse, M. Winter and M. Börner, J. Power
+Sources, 551, 232179 (2022).
+42. F. Huttner, A. Diener, T. Heckmann, J. C. Eser, T. Abali, J. K. Mayer, P. Scharfer,
+W. Schabel and A. Kwade, J. Electrochem. Soc., 168, 90539 (2021).
+43. C. Lim, B. Yan, H. Kang, Z. Song, W. C. Lee, V. De Andrade, F. De Carlo, L. Yin,
+Y. Kim and L. Zhu, J. Power Sources, 328, 46 (2016).
+44. Z. Du, D. L. Wood, C. Daniel, S. Kalnaus and J. Li, J. Appl. Electrochem., 47, 405
+(2017).
+
+[PDF PAGE 16]
+Journal of The Electrochemical Society, 2026 173 160516
+45. H. Zheng, J. Li, X. Song, G. Liu and V. S. Battaglia, Electrochim. Acta, 71, 258
+(2012).
+46. A. M. Boyce, X. Lu, D. J. L. Brett and P. R. Shearing, J. Power Sources, 542,
+231779 (2022).
+47. D. Y. W. Yu, K. Donoue, T. Inoue, M. Fujimoto and S. Fujitani, J. Electrochem.
+Soc., 153, A835 (2006).
+48. K. G. Gallagher et al., J. Electrochem. Soc., 163, A138–A49 (2015).
+49. D. Devaux, H. Leduc, P. Dumaz, M. Lecuyer, M. Deschamps and R. Bouchet,
+Front. Energy Res., 7, 168 (2020).
+50. G. Lenne, E. Woillez and M. Chandesris, J. Electrochem. Soc., 171, 70507 (2024).
+51. G. Liu, H. Zheng, X. Song and V. S. Battaglia, J. Electrochem. Soc., 159, A214
+(2012).
+52. H. Zheng, R. Yang, G. Liu, X. Song and V. S. Battaglia, J. Phys. Chem. C, 116,
+4875 (2012).
+53. G. Liu, H. Zheng, S. Kim, Y. Deng, A. M. Minor, X. Song and V. S. Battaglia, J.
+Electrochem. Soc., 155, A887 (2008).
+54. G. Liu, H. Zheng, A. S. Simens, A. M. Minor, X. Song and V. S. Battaglia, J.
+Electrochem. Soc., 154, A1129 (2007).
+55. H. Chen, M. Ling, L. Hencz, H. Y. Ling, G. Li, Z. Lin, G. Liu and S. Zhang, Chem.
+Rev., 118, 8936 (2018).
+56. Y. Ren and N. L. B. Wu, LiFePO4 Cathode Material, Electric Vehicles—The
+Benefits and Barriers, p. 3631, InTech, Rijeka (2018).
+57. TIMCAL SUPER C65 Conductive Carbon Black Powder (2023) (avail￾able at: https://cam-energy.com/product/timcal-super-c65-conductive-carbon-black￾powder/).
+58. M. Doyle, J. Newman and J. Reimers, J. Power Sources, 52, 211 (1994).
+59. L. Stolz, G. Homann, M. Winter and J. Kasnatscheew, Mater. Today, 44, 9 (2021).
+60. L. R. Faulkner and A. J. Bard, Electrochemical Methods: Fundamentals and
+Applications, New York, 2nd ed (2001).
+61. T.-T. Nguyen, B. Delobel, A. Demortière and C. Delacourt, J. Electrochem. Soc.,
+169, 60510 (2022).
+62. S. Ha, V. K. Ramani, W. Lu and J. Prakash, Electrochim. Acta, 191, 173 (2016).
+63. H. Zheng, G. Liu, X. Song, P. Ridgway, S. Xun and V. S. Battaglia, J. Electrochem.
+Soc., 157, A1060 (2010).
+64. J. P. Schmidt, T. Chrobak, M. Ender, J. Illig, D. Klotz and E. Ivers-Tiffée, J. Power
+Sources, 196, 5342 (2011).
+65. K. Tang, X. Yu, J. Sun, H. Li and X. Huang, Electrochim. Acta, 56, 4869
+(2011).
+66. J. Moˇskon, J. Zuntar, S. Drvari ˇ č talian, R. Dominko and M. Gaberˇsček, J.
+Electrochem. Soc., 167, 140539 (2020).
+67. A. Gutierrez, D. Tewari, J. Chen, V. Srinivasan, M. Balasubramanian and J. R. Croy,
+J. Electrochem. Soc., 170, 30509 (2023).
+68. A. Yamada, S. C. Chung and K. Hinokuma, J. Electrochem. Soc., 148, A224 (2001).
+69. H. Raj and A. Sil, Ionics, 24, 2543 (2018).
+70. K. E. Thomas-Alyea, ECS Trans., 16, 155 (2008).
+71. C. F. Oladimeji, P. L. Moss and M. H. Weatherspoon, Adv. Chem., 2016, 7395060
+(2016).
+72. I. V. Thorat, T. Joshi, K. Zaghib, J. N. Harb and D. R. Wheeler, J. Electrochem.
+Soc., 158, A1185 (2011).
+73. D. Y. W. Yu, C. Fietzek, W. Weydanz, K. Donoue, T. Inoue, H. Kurokawa and
+S. Fujitani, J. Electrochem. Soc., 154, A253 (2007).
+74. C.-T. Hsieh, C.-T. Pai, Y.-F. Chen, P.-Y. Yu and R.-S. Juang, Electrochim. Acta,
+115, 96 (2014).
+75. S. J. Tambio, F. Cadiou, E. Maire, N. Besnard, M. Deschamps and B. Lestriez, J.
+Electrochem. Soc., 167, 160509 (2020).
+76. A. Tsurumaki, M. Agostini, R. Poiana, L. Lombardo, E. Lufrano, C. Simari,
+A. Matic, I. Nicotera, S. Panero and M. A. Navarra, Electrochim. Acta, 316, 1
+(2019).
+77. P. Porion, Y. R. Dougassa, C. Tessier, L. El Ouatani, J. Jacquemin and M. Anouti,
+Electrochim. Acta, 114, 95 (2013).
+78. S. Malifarge, B. Delobel and C. Delacourt, J. Electrochem. Soc., 165, A1275–A87
+(2018).
+79. N. Zhao, X. Zhi, L. Wang, Y. Liu and G. Liang, J. Alloys Compd, 645, 301 (2015).
+80. E. Barsoukov and J. R. Macdonald, Impedance Spectroscopy: Theory, Experiment,
+and Applications I, New York, Hoboken, New Jersey (2005).
+81. C. Heubner, M. Schneider and A. Michaelis, J. Power Sources, 288, 115 (2015).
+82. A. Swiderska-Mocek and A. Lewandowski, J. Solid State Electrochem., 21, 1365
+(2017).

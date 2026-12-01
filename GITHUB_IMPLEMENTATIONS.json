@@ -1,0 +1,2774 @@
+{
+  "checked_on": "2026-12-01",
+  "scope": "공개 GitHub 기능별 선행 구현; 설치/실행 미검증",
+  "records": [
+    {
+      "repo": "emdgroup/baybe",
+      "tier": "우선 검토",
+      "kind": "범용 실험 계획 라이브러리",
+      "fit": "G2·G5, AX-3·AX-4",
+      "summary_ko": "검색 공간과 목표를 정의하고 recommend → 측정 → add_measurements를 반복하는 실험 추천 엔진. 이산·연속 혼합 변수, 금지 조합, Pareto 다목적, 캠페인 저장, 진행 중 실험과 부분 결과 처리를 제공한다.",
+      "confirmed_functions": [
+        "Campaign.recommend(batch_size) / add_measurements",
+        "혼합 검색 공간·제약·ParetoObjective",
+        "TwoPhaseMetaRecommender: 초기 FPS 등 탐색 뒤 모델 기반 추천",
+        "진행 중 실험 pending_experiments와 부분 목표 결과 처리",
+        "캠페인 JSON 직렬화와 backtesting 예제"
+      ],
+      "specific_evidence": [
+        {
+          "path": "examples/Basics/campaign.py",
+          "line": null,
+          "detail_ko": "추천과 측정값 추가의 최소 예제",
+          "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Basics/campaign.py"
+        },
+        {
+          "path": "docs/concepts/async.md",
+          "line": null,
+          "detail_ko": "진행 중 실험과 부분 결과 사용 조건",
+          "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/docs/concepts/async.md"
+        },
+        {
+          "path": "examples/Multi_Target/pareto.py",
+          "line": null,
+          "detail_ko": "다목적 예제(트리에서 존재 확인)",
+          "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Multi_Target/pareto.py"
+        },
+        {
+          "path": "examples/Constraints_Continuous/linear_constraints.py",
+          "line": null,
+          "detail_ko": "연속 제약 예제(트리에서 존재 확인)",
+          "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Constraints_Continuous/linear_constraints.py"
+        },
+        {
+          "path": "tests/test_pending_experiments.py",
+          "line": null,
+          "detail_ko": "진행 중 실험 테스트 존재",
+          "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/tests/test_pending_experiments.py"
+        }
+      ],
+      "data_tests_ko": "tests/ 및 CI workflow, 예제·benchmark가 존재. 읽은 기본 예제의 측정값은 fake data이며 배터리 롤프레스 실험 데이터가 아니다. 실행·테스트는 하지 않았다.",
+      "adaptation_ko": "설정 gap·온도·속도·패스 수를 제어변수, 두께 편차·springback·셀 성능을 목적/제약으로 정의하는 소규모 추천 루프에 적합. G2의 지정 Sobol 계획은 별도 생성 후 결과를 캠페인에 추가하거나 초기 추천기를 연결한다.",
+      "limits": [
+        "롤프레스 장비·계측기 연결이나 자체 제조 배치 검증은 제공하지 않는다.",
+        "pending_experiments는 MC(q) 획득함수에서 지원하며 Random/FPS 같은 비예측 추천기는 이를 사용하지 않는다.",
+        "부분 결과는 objective와 surrogate가 지원하는 경우만 가능하다.",
+        "확인한 기능은 지정 main commit 기준이며 특정 배포판에 모두 포함된다고 단정하지 않는다."
+      ],
+      "repo_url": "https://github.com/emdgroup/baybe",
+      "checked_on": "2026-12-01",
+      "license": "Apache-2.0",
+      "archived": false,
+      "default_branch": "main",
+      "default_branch_commit": "2ea88ddc0447322b8a0219aca127666886529a4c",
+      "default_branch_commit_date": "2026-11-23T14:21:44Z",
+      "repo_pushed_at": "2026-11-30T21:08:14Z",
+      "latest_release": {
+        "tag": "0.15.2",
+        "date": "2026-11-13T10:56:07Z",
+        "url": "https://github.com/emdgroup/baybe/releases/tag/0.15.2"
+      },
+      "metadata_source": "https://api.github.com/repos/emdgroup/baybe",
+      "url": "https://github.com/emdgroup/baybe",
+      "ax_lanes": [
+        "AX-3",
+        "AX-4"
+      ],
+      "function_ko": "검색 공간과 목표를 정의하고 recommend → 측정 → add_measurements를 반복하는 실험 추천 엔진. 이산·연속 혼합 변수, 금지 조합, Pareto 다목적, 캠페인 저장, 진행 중 실험과 부분 결과 처리를 제공한다.",
+      "implemented": [
+        "Campaign.recommend(batch_size) / add_measurements",
+        "혼합 검색 공간·제약·ParetoObjective",
+        "TwoPhaseMetaRecommender: 초기 FPS 등 탐색 뒤 모델 기반 추천",
+        "진행 중 실험 pending_experiments와 부분 목표 결과 처리",
+        "캠페인 JSON 직렬화와 backtesting 예제"
+      ],
+      "limitations": [
+        "롤프레스 장비·계측기 연결이나 자체 제조 배치 검증은 제공하지 않는다.",
+        "pending_experiments는 MC(q) 획득함수에서 지원하며 Random/FPS 같은 비예측 추천기는 이를 사용하지 않는다.",
+        "부분 결과는 objective와 surrogate가 지원하는 경우만 가능하다.",
+        "확인한 기능은 지정 main commit 기준이며 특정 배포판에 모두 포함된다고 단정하지 않는다."
+      ],
+      "priority": "우선 검토",
+      "evidence_urls": [
+        "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Basics/campaign.py",
+        "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/docs/concepts/async.md",
+        "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Multi_Target/pareto.py",
+        "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Constraints_Continuous/linear_constraints.py",
+        "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/tests/test_pending_experiments.py"
+      ],
+      "pushed_at": "2026-11-30T21:08:14Z",
+      "execution_validation": "실행 검증 미수행",
+      "family": "baybe",
+      "group": "bo",
+      "preferred_use_ko": "설정 gap·온도·속도·패스 수를 제어변수, 두께 편차·springback·셀 성능을 목적/제약으로 정의하는 소규모 추천 루프에 적합. G2의 지정 Sobol 계획은 별도 생성 후 결과를 캠페인에 추가하거나 초기 추천기를 연결한다.",
+      "record_id": "R01"
+    },
+    {
+      "repo": "meta/Ax",
+      "tier": "우선 검토",
+      "kind": "범용 실험 최적화·운영 프레임워크",
+      "fit": "G2·G4·G5, AX-3·AX-4",
+      "summary_ko": "초기 탐색, 제약·다목적 BO와 trial 상태·실험 저장·비동기 실행을 함께 다루는 플랫폼. 우리 로드맵의 추천→실험→결과→다음 추천 운영에 가장 넓은 구성요소가 있다.",
+      "confirmed_functions": [
+        "Client.get_next_trials / complete_trial",
+        "SobolGenerator와 BoTorch 기반 모델",
+        "parameter 및 outcome constraints, multiple objectives, noisy observations",
+        "Orchestrator: 동시 실행 수·실패 한도·결과 polling·재개",
+        "cross_validate와 custom fold_generator"
+      ],
+      "specific_evidence": [
+        {
+          "path": "README.md",
+          "line": null,
+          "detail_ko": "Client ask/tell API와 기능 범위",
+          "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/README.md"
+        },
+        {
+          "path": "docs/orchestration.mdx",
+          "line": null,
+          "detail_ko": "외부 Runner/Metric을 연결하는 비동기 운영",
+          "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/docs/orchestration.mdx"
+        },
+        {
+          "path": "ax/adapter/cross_validation.py",
+          "line": 90,
+          "detail_ko": "기본 CV가 arm_name 기준임을 명시",
+          "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/adapter/cross_validation.py#L90"
+        },
+        {
+          "path": "ax/adapter/cross_validation.py",
+          "line": 108,
+          "detail_ko": "custom fold_generator 지원",
+          "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/adapter/cross_validation.py#L108"
+        },
+        {
+          "path": "ax/generators/random/sobol.py",
+          "line": null,
+          "detail_ko": "Sobol 구현 존재",
+          "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/generators/random/sobol.py"
+        },
+        {
+          "path": "tutorials/materials_science/materials_science.ipynb",
+          "line": null,
+          "detail_ko": "재료 분야 예제 존재(코드 실행 안 함)",
+          "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/tutorials/materials_science/materials_science.ipynb"
+        }
+      ],
+      "data_tests_ko": "여러 모듈의 tests와 build-and-test workflow 확인. README 예제는 인공 Booth 함수로 배터리 현장 검증이 아니다.",
+      "adaptation_ko": "G2 초기 Sobol과 G5 BO 추천을 하나의 trial 기록에 연결하고, G4에서는 batch_id 기반 fold_generator를 직접 제공한다. 수명시험 pending 상태와 빠른 두께·저항 측정 상태를 구분한다.",
+      "limits": [
+        "기본 arm_name 분리는 제조 배치 분리 검증과 다르다. 배치·원재료 lot·셀 계보 관리와 검증을 직접 구현해야 한다.",
+        "실제 롤프레스 조작은 사용자 Runner/Metric 구현과 공정 SOP에 달려 있다.",
+        "우리 로드맵의 AX와 제품명 Ax는 서로 다른 의미다.",
+        "head API와 배포판 사이 차이를 피하려면 버전 고정 후 소규모 재현 검증이 필요하다."
+      ],
+      "repo_url": "https://github.com/meta/Ax",
+      "checked_on": "2026-12-01",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "default_branch_commit": "a86d5b039ae3e31631815e02b0cee454e0b3dc6f",
+      "default_branch_commit_date": "2026-11-30T19:53:39Z",
+      "repo_pushed_at": "2026-11-30T19:56:05Z",
+      "latest_release": {
+        "tag": "1.3.1",
+        "date": "2026-06-09T17:00:13Z",
+        "url": "https://github.com/meta/Ax/releases/tag/1.3.1"
+      },
+      "metadata_source": "https://api.github.com/repos/meta/Ax",
+      "url": "https://github.com/meta/Ax",
+      "ax_lanes": [
+        "AX-3",
+        "AX-4"
+      ],
+      "function_ko": "초기 탐색, 제약·다목적 BO와 trial 상태·실험 저장·비동기 실행을 함께 다루는 플랫폼. 우리 로드맵의 추천→실험→결과→다음 추천 운영에 가장 넓은 구성요소가 있다.",
+      "implemented": [
+        "Client.get_next_trials / complete_trial",
+        "SobolGenerator와 BoTorch 기반 모델",
+        "parameter 및 outcome constraints, multiple objectives, noisy observations",
+        "Orchestrator: 동시 실행 수·실패 한도·결과 polling·재개",
+        "cross_validate와 custom fold_generator"
+      ],
+      "limitations": [
+        "기본 arm_name 분리는 제조 배치 분리 검증과 다르다. 배치·원재료 lot·셀 계보 관리와 검증을 직접 구현해야 한다.",
+        "실제 롤프레스 조작은 사용자 Runner/Metric 구현과 공정 SOP에 달려 있다.",
+        "우리 로드맵의 AX와 제품명 Ax는 서로 다른 의미다.",
+        "head API와 배포판 사이 차이를 피하려면 버전 고정 후 소규모 재현 검증이 필요하다."
+      ],
+      "priority": "우선 검토",
+      "evidence_urls": [
+        "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/README.md",
+        "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/docs/orchestration.mdx",
+        "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/adapter/cross_validation.py#L90",
+        "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/adapter/cross_validation.py#L108",
+        "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/generators/random/sobol.py",
+        "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/tutorials/materials_science/materials_science.ipynb"
+      ],
+      "pushed_at": "2026-11-30T19:56:05Z",
+      "execution_validation": "실행 검증 미수행",
+      "family": "Ax",
+      "group": "bo",
+      "preferred_use_ko": "G2 초기 Sobol과 G5 BO 추천을 하나의 trial 기록에 연결하고, G4에서는 batch_id 기반 fold_generator를 직접 제공한다. 수명시험 pending 상태와 빠른 두께·저항 측정 상태를 구분한다.",
+      "record_id": "R02"
+    },
+    {
+      "repo": "evenrose/LIBAD",
+      "url": "https://github.com/evenrose/LIBAD",
+      "created_at": "2026-07-20T22:13:07Z",
+      "pushed_at": "2026-08-11T13:19:01Z",
+      "last_commit_at": "2026-08-11T13:19:01Z",
+      "commit_sha": "8f98f2ebde63cd45660e58d6413f5ccd638966f4",
+      "archived": false,
+      "stars": 1,
+      "evidence_urls": [
+        "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/README.md",
+        "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/LICENSE",
+        "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/dataset.py",
+        "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/engine/evaluation.py",
+        "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/utils/io_utils.py",
+        "https://huggingface.co/datasets/Evenrose/LIBAD",
+        "https://arxiv.org/abs/2608.07958"
+      ],
+      "ax_lanes": [
+        "AX-2"
+      ],
+      "function_ko": "전극 제조 영상의 다중 센서 결함 탐지 벤치마크",
+      "priority": "높음: 영상 결함의 비교 기준",
+      "maintainer": "Wenbo Sui 외 논문 저자; evenrose 계정의 공식 구현",
+      "license": "코드 BSD-3-Clause; 별도 데이터 CC BY 4.0, Hugging Face 로그인 및 이용조건 동의 필요",
+      "implemented": [
+        "11가지 전극 결함과 VIS/저해상도 X-ray/결합 입력을 다루는 dataset.py",
+        "PatchCore/DA-Core 및 다중 센서 기준 모델, AUROC·AP·FPR95 평가와 점수 맵 저장",
+        "공식 10개 데이터 분할을 재사용하고 실험 설정·결과를 기록하는 흐름"
+      ],
+      "limitations": [
+        "2026년 공개 연구 벤치마크이며 실제 공장 배포 검증은 확인하지 못함",
+        "고해상도 X-ray는 정답 라벨 및 결함 해석용이며 공식 inline 입력이 아님",
+        "자동 분할 구현은 클래스별 무작위 샘플 분할이다. 제조 배치·롤·위치 단위의 외부 검증은 자체 설계해야 함",
+        "전고체·건식 소재와 현재 촬영 장비의 차이에 대한 재검증 필요"
+      ],
+      "maturity": "논문 공식 재현 코드; 최근 생성, 5 commits; 설치·실행 검증 안 함",
+      "application_ko": "우리 결함 분류표를 매핑한 뒤 동일 롤/배치가 학습과 시험에 겹치지 않게 검증한다. 최초에는 VIS 모델로 시작하고 X-ray는 보유 장비에 맞춰 추가한다.",
+      "group": "quality",
+      "preferred_use_ko": "",
+      "record_id": "R03"
+    },
+    {
+      "repo": "NatLabRockies/MATBOX_Microstructure_analysis_toolbox",
+      "url": "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox",
+      "created_at": "2020-07-01T15:39:33Z",
+      "pushed_at": "2026-10-01T19:38:21Z",
+      "last_commit_at": "2026-10-01T19:38:14Z",
+      "commit_sha": "a45bd9625b99d86ffd83ab9047844b41c8ef409c",
+      "archived": false,
+      "stars": 76,
+      "evidence_urls": [
+        "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/README.md",
+        "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/License.txt",
+        "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/Version_number.txt",
+        "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/src/Microstructure_characterization/Charact_Volumefractions_algorithm.m",
+        "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/src/Microstructure_characterization/Charact_Tortuosity_main.m"
+      ],
+      "ax_lanes": [
+        "AX-2",
+        "AX-4"
+      ],
+      "function_ko": "전극 미세구조 분할·기공률·연결성·굴곡도 정량화",
+      "priority": "높음: 단면/CT 정량화 구성 요소",
+      "maintainer": "Francois Usseglio-Viretta 및 원 NREL 연구진; 현재 NatLabRockies 조직",
+      "license": "License.txt의 BSD 형태 2개 조건; GitHub 자동 식별은 NOASSERTION. 동봉된 외부 코드 라이선스 별도",
+      "implemented": [
+        "MATLAB GUI 기반 3D TIFF 미세구조 생성·분할·특성화·메시 생성",
+        "Charact_Volumefractions_algorithm.m의 상별 체적분율·나노기공률 통계",
+        "Charact_Tortuosity_main.m의 방향별 유효 수송 특성과 TauFactor 연계"
+      ],
+      "limitations": [
+        "롤프레스 조건→구조의 자동 예측 모델은 아님; 측정 영상과 정답 분할·해상도 검증 필요",
+        "MATLAB 및 사용 모듈 의존성이 필요함",
+        "Version_number.txt는 2.0f Beta May 2026이며 README 일부는 2025 preview 설명으로 문서와 구현 시점이 다름"
+      ],
+      "maturity": "2020년 시작, SoftwareX 논문과 예제·문서 보유; 기능별 베타 상태 확인 필요",
+      "application_ko": "동일 배치의 압연 전후 영상에서 기공률·입자/기공 크기·연결성·방향별 수송 지표를 추출해 셀 ID에 연결한다. 두께·밀도만으로 설명되지 않는 품질을 보완한다.",
+      "group": "quality",
+      "preferred_use_ko": "",
+      "record_id": "R04"
+    },
+    {
+      "repo": "TRI-AMDD/beep",
+      "url": "https://github.com/TRI-AMDD/beep",
+      "created_at": "2020-02-13T23:09:45Z",
+      "pushed_at": "2026-02-09T05:48:39Z",
+      "last_commit_at": "2026-02-08T06:45:00Z",
+      "commit_sha": "f2b984e4bbf54554d9514c1defc81d09ac2a3dee",
+      "archived": false,
+      "stars": 163,
+      "evidence_urls": [
+        "https://github.com/TRI-AMDD/beep/blob/f2b984e4bbf54554d9514c1defc81d09ac2a3dee/README.md",
+        "https://github.com/TRI-AMDD/beep/blob/f2b984e4bbf54554d9514c1defc81d09ac2a3dee/LICENSE",
+        "https://github.com/TRI-AMDD/beep/blob/f2b984e4bbf54554d9514c1defc81d09ac2a3dee/beep/structure/base.py",
+        "https://github.com/TRI-AMDD/beep/blob/f2b984e4bbf54554d9514c1defc81d09ac2a3dee/beep/features/core.py"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3"
+      ],
+      "function_ko": "사이클러 원시 데이터 표준화·검증·수명 예측용 특징 추출",
+      "priority": "높음: 기존 배터리 데이터 처리 기반",
+      "maintainer": "Toyota Research Institute AMDD 및 d3batt 연구 공동체",
+      "license": "Apache-2.0",
+      "implemented": [
+        "Arbin·Maccor·Neware·Biologic 등 형식별 데이터 처리",
+        "BEEPDatapath의 validate/structure/JSON 보관, barcode·protocol·channel_id 메타데이터",
+        "CycleSummaryStats, HPPCResistanceVoltageFeatures, DeltaQFastCharge 등의 특징 추출"
+      ],
+      "limitations": [
+        "전극 제조 계보나 롤프레스 PLC 수집 기능은 없음",
+        "기존 수명 예측의 소재·온도·충전 조건을 우리 전고체 셀에 그대로 적용할 근거는 없음",
+        "barcode→cell_id→coupon_id→roll_id→batch_id 연결표를 별도로 만들어야 함"
+      ],
+      "maturity": "2020년 시작, 동료 심사 SoftwareX 논문·테스트·다수 사이클러 지원; 실제 파일 호환성 시험은 안 함",
+      "application_ko": "우리 사이클러 파일의 첫 표준화 후보로 삼고 용량·저항·초기 열화 특징을 뽑아 배치 단위 검증 데이터에 붙인다.",
+      "group": "quality",
+      "preferred_use_ko": "",
+      "record_id": "R05"
+    },
+    {
+      "repo": "ImperialCollegeLondon/PyProBE",
+      "url": "https://github.com/ImperialCollegeLondon/PyProBE",
+      "created_at": "2024-05-15T16:36:54Z",
+      "pushed_at": "2026-11-30T17:48:56Z",
+      "last_commit_at": "2026-11-18T10:40:51Z",
+      "commit_sha": "755bb00aa883f3b0cbaf3c225a975701fdcb08ca",
+      "archived": false,
+      "stars": 58,
+      "evidence_urls": [
+        "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/README.md",
+        "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/LICENSE",
+        "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/pyprobe/cell.py",
+        "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/pyprobe/analysis/cycling.py",
+        "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/docs/source/user_guide/writing_an_experiment_record.rst"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3"
+      ],
+      "function_ko": "셀별 실험 기록과 충방전 결과를 묶는 분석 도구",
+      "priority": "높음: 실험실용 셀 결과 관리 대안",
+      "maintainer": "Imperial College London, PyProBE 개발진",
+      "license": "BSD-3-Clause",
+      "implemented": [
+        "Cell 객체에 실험 정보와 여러 procedure를 연결하고 파일을 불러오거나 archive로 보관",
+        "사용자 정의 실험 기록 Excel을 Cell.info로 읽으며 Name이 필수 식별 열",
+        "cycling.summary의 충방전 용량·용량 누적량·첫 사이클 대비 SOH 산출, PyBaMM 결과 가져오기"
+      ],
+      "limitations": [
+        "Name 외 제조 계보 항목은 우리 쪽에서 설계해야 함",
+        "기본 SOH 기준은 첫 충전/방전이다. formation 제외 여부와 유지율 기준 사이클은 우리 SOP에 맞게 정해야 함",
+        "롤프레스 제어·영상 처리·인과 모델을 제공하는 도구는 아님"
+      ],
+      "maturity": "2024년 시작, 문서·예제·단위 테스트·활발한 유지보수; 이번 조사에서는 읽기 검토만 수행",
+      "application_ko": "cell_id와 제조 배치·전극 위치·압연 조건·셀 조립 조건을 실험 기록에 함께 넣는다. BEEP과 중복 도입하기보다 실제 장비 파일과 분석 목적에 맞춰 한쪽을 먼저 평가한다.",
+      "group": "quality",
+      "preferred_use_ko": "",
+      "record_id": "R06"
+    },
+    {
+      "repo": "BIG-MAP/FINALES2",
+      "tier": "운영 구조 참고",
+      "kind": "배터리 실험·시뮬레이션 요청 중개 서버",
+      "fit": "G5, AX-1·AX-3·AX-4",
+      "summary_ko": "실험자·장비·시뮬레이터·최적화기가 요청과 결과를 공통 서버로 주고받게 하는 배터리 연구 인프라. 실제 배터리 자율 최적화 논문에 연결된다. 최적화 알고리즘 자체는 별도 tenant가 담당한다.",
+      "confirmed_functions": [
+        "request/result/tenant 데이터 모델과 상태 로그",
+        "서버 endpoints 및 referenceTenant/referenceMethod",
+        "데이터베이스 영속화, Docker와 local 설치 구성",
+        "별도 F2Opt 최적화 tenant와 결합 가능한 구조"
+      ],
+      "specific_evidence": [
+        {
+          "path": "src/FINALES2/db/tables/requests.py",
+          "line": null,
+          "detail_ko": "요청 DB 모델 존재",
+          "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/requests.py"
+        },
+        {
+          "path": "src/FINALES2/db/tables/results.py",
+          "line": null,
+          "detail_ko": "결과 DB 모델 존재",
+          "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/results.py"
+        },
+        {
+          "path": "src/FINALES2/db/tables/status_log_requests.py",
+          "line": null,
+          "detail_ko": "요청 상태 로그 모델 존재",
+          "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/status_log_requests.py"
+        },
+        {
+          "path": "src/FINALES2/server/endpoints.py",
+          "line": null,
+          "detail_ko": "서버 API 구현 존재",
+          "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/server/endpoints.py"
+        },
+        {
+          "path": "src/FINALES2/tenants/referenceTenant.py",
+          "line": null,
+          "detail_ko": "장비/계산 연결 reference tenant 존재",
+          "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/tenants/referenceTenant.py"
+        },
+        {
+          "path": "README.md",
+          "line": null,
+          "detail_ko": "설치·영속화·서버 구성 문서 확인",
+          "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/README.md"
+        }
+      ],
+      "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202403263",
+      "data_tests_ko": "src/FINALES2/tests/engine 두 테스트 파일 및 CI workflow 존재. 논문은 데이터 공개 DOI 10.24435/materialscloud:qt-1s를 명시하나 이번 조사에서는 데이터 다운로드·실행 안 함.",
+      "adaptation_ko": "gap 조건 추천, 시편 제조, 두께 측정, EIS, 수명시험을 각각 요청/결과로 연결할 때 참고. 초기 수동 실험 단계에서는 요청·완료·실패 상태 모델만 가져와도 유용하다.",
+      "limits": [
+        "롤프레스 제어기나 완성된 현장 MES가 아니다.",
+        "서버+각 장비 tenant+schema+optimizer를 연결하는 통합 개발이 필요하다.",
+        "repo pushed_at은 2026년이지만 확인한 기본 브랜치 최신 commit은 2024년이다. 활발한 기능 개발로 과장하지 않는다."
+      ],
+      "repo_url": "https://github.com/BIG-MAP/FINALES2",
+      "checked_on": "2026-12-01",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "default_branch_commit": "a100bb63f92e4674cfd2221b8c6c142ad50cccbc",
+      "default_branch_commit_date": "2024-05-08T06:08:22Z",
+      "repo_pushed_at": "2026-03-06T23:21:04Z",
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2024-04-17T14:30:41Z",
+        "url": "https://github.com/BIG-MAP/FINALES2/releases/tag/v1.1.0"
+      },
+      "metadata_source": "https://api.github.com/repos/BIG-MAP/FINALES2",
+      "url": "https://github.com/BIG-MAP/FINALES2",
+      "ax_lanes": [
+        "AX-1",
+        "AX-3",
+        "AX-4"
+      ],
+      "function_ko": "실험자·장비·시뮬레이터·최적화기가 요청과 결과를 공통 서버로 주고받게 하는 배터리 연구 인프라. 실제 배터리 자율 최적화 논문에 연결된다. 최적화 알고리즘 자체는 별도 tenant가 담당한다.",
+      "implemented": [
+        "request/result/tenant 데이터 모델과 상태 로그",
+        "서버 endpoints 및 referenceTenant/referenceMethod",
+        "데이터베이스 영속화, Docker와 local 설치 구성",
+        "별도 F2Opt 최적화 tenant와 결합 가능한 구조"
+      ],
+      "limitations": [
+        "롤프레스 제어기나 완성된 현장 MES가 아니다.",
+        "서버+각 장비 tenant+schema+optimizer를 연결하는 통합 개발이 필요하다.",
+        "repo pushed_at은 2026년이지만 확인한 기본 브랜치 최신 commit은 2024년이다. 활발한 기능 개발로 과장하지 않는다."
+      ],
+      "priority": "운영 구조 참고",
+      "evidence_urls": [
+        "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/requests.py",
+        "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/results.py",
+        "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/status_log_requests.py",
+        "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/server/endpoints.py",
+        "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/tenants/referenceTenant.py",
+        "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/README.md"
+      ],
+      "pushed_at": "2026-03-06T23:21:04Z",
+      "execution_validation": "실행 검증 미수행",
+      "family": "FINALES2 + F2Opt",
+      "group": "bo",
+      "preferred_use_ko": "gap 조건 추천, 시편 제조, 두께 측정, EIS, 수명시험을 각각 요청/결과로 연결할 때 참고. 초기 수동 실험 단계에서는 요청·완료·실패 상태 모델만 가져와도 유용하다.",
+      "record_id": "R07"
+    },
+    {
+      "repo": "BIG-MAP/F2Opt",
+      "tier": "운영 구조 참고",
+      "kind": "FINALES2용 BO 추천 tenant",
+      "fit": "G5, AX-3·AX-4",
+      "summary_ko": "공통 중개 서버에서 결과를 읽고, 허용 조성 후보를 만들고, single-/multi-task GP와 Expected Improvement로 다음 실험 요청을 등록하는 실제 루프 코드가 있다.",
+      "confirmed_functions": [
+        "get_queue / get_results / get_limitations / optimisation_step",
+        "제한된 조성 후보 생성과 데이터 rating 필터",
+        "초기 RandomOptimizer → 데이터 축적 후 GP/EI",
+        "실험·분자동역학 양쪽 conductivity task 구성 예제",
+        "max_queue_size와 mock/shadow 옵션"
+      ],
+      "specific_evidence": [
+        {
+          "path": "src/main.py",
+          "line": 56,
+          "detail_ko": "대기 요청 조회",
+          "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/main.py#L56"
+        },
+        {
+          "path": "src/main.py",
+          "line": 100,
+          "detail_ko": "결과 조회→추천→다음 요청 루프",
+          "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/main.py#L100"
+        },
+        {
+          "path": "src/data.py",
+          "line": 291,
+          "detail_ko": "목적함수 1개 제한",
+          "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L291"
+        },
+        {
+          "path": "src/data.py",
+          "line": 346,
+          "detail_ko": "표시 R²는 학습 데이터로 계산",
+          "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L346"
+        },
+        {
+          "path": "src/data.py",
+          "line": 383,
+          "detail_ko": "multi-task에서도 학습 데이터 R²",
+          "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L383"
+        },
+        {
+          "path": "src/optimizer.py",
+          "line": null,
+          "detail_ko": "GP 및 Expected Improvement 구현",
+          "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/optimizer.py"
+        },
+        {
+          "path": "config/ocond.json",
+          "line": null,
+          "detail_ko": "two_electrode와 molecular_dynamics conductivity 설정",
+          "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/config/ocond.json"
+        }
+      ],
+      "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202403263",
+      "data_tests_ko": "tests/test_composition.py와 tests/test_data.py 존재. README 개발 환경 Python 3.10.10. 이번 조사는 읽기 검증만 진행.",
+      "adaptation_ko": "측정 종류별 대기열·완료 결과·유효성 등급을 관리하는 방식과 실험/계산 task 구분을 참고한다. 추천 엔진은 우리 목적수와 제약에 맞는 BayBE/Ax로 교체하는 선택지도 있다.",
+      "limits": [
+        "코드가 목적함수 1개만 허용한다. 롤프레스 다목적 최적화에 그대로 사용할 수 없다.",
+        "학습 데이터 R²는 배치 외 검증 성능이 아니다. G4 batch split 검증을 따로 수행해야 한다.",
+        "대기열 수 관리가 pending 후보를 획득함수에서 고려하는 비동기 BO와 같다고 단정할 수 없다.",
+        "조성·전해질 schema가 중심이며 gap·하중·패스 계보용 변환이 필요하다."
+      ],
+      "repo_url": "https://github.com/BIG-MAP/F2Opt",
+      "checked_on": "2026-12-01",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "default_branch_commit": "c449a4b2dcf6c02ac092e93737ffaaafe2472f5a",
+      "default_branch_commit_date": "2024-05-13T06:59:37Z",
+      "repo_pushed_at": "2024-05-13T07:06:32Z",
+      "latest_release": null,
+      "metadata_source": "https://api.github.com/repos/BIG-MAP/F2Opt",
+      "url": "https://github.com/BIG-MAP/F2Opt",
+      "ax_lanes": [
+        "AX-3",
+        "AX-4"
+      ],
+      "function_ko": "공통 중개 서버에서 결과를 읽고, 허용 조성 후보를 만들고, single-/multi-task GP와 Expected Improvement로 다음 실험 요청을 등록하는 실제 루프 코드가 있다.",
+      "implemented": [
+        "get_queue / get_results / get_limitations / optimisation_step",
+        "제한된 조성 후보 생성과 데이터 rating 필터",
+        "초기 RandomOptimizer → 데이터 축적 후 GP/EI",
+        "실험·분자동역학 양쪽 conductivity task 구성 예제",
+        "max_queue_size와 mock/shadow 옵션"
+      ],
+      "limitations": [
+        "코드가 목적함수 1개만 허용한다. 롤프레스 다목적 최적화에 그대로 사용할 수 없다.",
+        "학습 데이터 R²는 배치 외 검증 성능이 아니다. G4 batch split 검증을 따로 수행해야 한다.",
+        "대기열 수 관리가 pending 후보를 획득함수에서 고려하는 비동기 BO와 같다고 단정할 수 없다.",
+        "조성·전해질 schema가 중심이며 gap·하중·패스 계보용 변환이 필요하다."
+      ],
+      "priority": "운영 구조 참고",
+      "evidence_urls": [
+        "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/main.py#L56",
+        "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/main.py#L100",
+        "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L291",
+        "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L346",
+        "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L383",
+        "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/optimizer.py",
+        "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/config/ocond.json"
+      ],
+      "pushed_at": "2024-05-13T07:06:32Z",
+      "execution_validation": "실행 검증 미수행",
+      "family": "FINALES2 + F2Opt",
+      "group": "bo",
+      "preferred_use_ko": "측정 종류별 대기열·완료 결과·유효성 등급을 관리하는 방식과 실험/계산 task 구분을 참고한다. 추천 엔진은 우리 목적수와 제약에 맞는 BayBE/Ax로 교체하는 선택지도 있다.",
+      "record_id": "R08"
+    },
+    {
+      "repo": "ravinsingh166/Manufacturing-Model-Codes",
+      "url": "https://github.com/ravinsingh166/Manufacturing-Model-Codes",
+      "ax_lanes": [
+        "AX-4"
+      ],
+      "priority": "우선 검토 · 원본 대신 공개 보존본",
+      "function_ko": "슬러리 → 건조 → 압축 → 탄성 완화의 공정 이력을 미세구조로 연결하는 DEM/입자 모델",
+      "implemented": [
+        "NMC/Updated version/Calendering/in_cal.run: xy 주기경계, 이동 평판 압축, CBD 입경 감소, 하중 해제 후 완화",
+        "NMC/Updated version/Calendering/user_inputs_cal.txt: 초기 두께 대비 압축률, CBD 나노기공률 감소, 탄성 완화 선택",
+        "NMC/Updated version/Calendering/pores_cal.py: 구조 후처리",
+        "NMC/Updated version/Slurry/in_slurry.run 및 Drying_homogeneous/in_evap_hom.run: 공정 전 단계 구조 생성"
+      ],
+      "limitations": [
+        "논문이 링크한 ARTISTIC-ERC/Manufacturing-Model-Codes 원본은 2026-12-01 GitHub API 조회에서 404. 현재 접근 가능한 타 계정 보존본을 확인한 것이며 공식 최신 원본으로 표시하면 안 됨.",
+        "API fork=false이지만 README 저자와 커밋 저자가 ARTISTIC 팀이며 보존본 소유자와 다름. 원본 접근불가 사유나 복사 이력은 확정하지 않음.",
+        "확인한 압축 입력은 회전 롤·웹 장력·라인 속도·설비 compliance를 직접 해석하는 모델이 아닌 주기경계 평판 압축.",
+        "NMC+PVDF/CB 전극이다. 황화물 고체전해질과 건식 PTFE 섬유화 계의 검증 사례가 아님.",
+        "README가 논문 재현에 해당 논문의 force-field 계수 및 절차를 별도 적용하라고 명시.",
+        "설치/실행/수치 재현은 하지 않았으며 연구 스크립트 수준."
+      ],
+      "adoption_ko": "P061의 모델 구조를 읽고 자체 압축/스프링백 시험으로 접촉 파라미터를 재동정하는 AX-4 기준 모델로 활용. 실기 gap 보정과 웹 모델은 별도로 필요.",
+      "evidence_urls": [
+        "https://github.com/ravinsingh166/Manufacturing-Model-Codes/blob/master/README.md",
+        "https://github.com/ravinsingh166/Manufacturing-Model-Codes/blob/master/NMC/Updated%20version/Calendering/in_cal.run",
+        "https://github.com/ravinsingh166/Manufacturing-Model-Codes/blob/master/NMC/Updated%20version/Calendering/user_inputs_cal.txt",
+        "https://api.github.com/repos/ARTISTIC-ERC/Manufacturing-Model-Codes",
+        "https://github.com/ravinsingh166/Manufacturing-Model-Codes/commit/5af9e0345673fac557c479ee8f4a0727e442c1fa"
+      ],
+      "license": "README: CC BY-NC-SA 4.0; GitHub API: Other/NOASSERTION; 비상업 조건을 재사용 검토 시 확인",
+      "pushed_at": "2021-11-22T11:07:45Z",
+      "last_commit_at": "2021-11-22T11:07:33Z",
+      "head_sha": "5af9e0345673fac557c479ee8f4a0727e442c1fa",
+      "paper_ids": [
+        "P061"
+      ],
+      "publication": "Investigating electrode calendering and its impact on electrochemical performance by means of a new discrete element method model",
+      "original_url": "https://github.com/ARTISTIC-ERC/Manufacturing-Model-Codes",
+      "original_status": "404 on 2026-12-01",
+      "fork_metadata": false,
+      "archived": false,
+      "validation_level": "논문 연계 확인 / 핵심 코드 정적 검토 / 실행 미검증",
+      "reuse_level": "방법론과 실험 보정 구조 우선",
+      "group": "calendering",
+      "preferred_use_ko": "",
+      "record_id": "R09"
+    },
+    {
+      "repo": "MarcDuquesnoy/Battery_Combining_In_Silico",
+      "url": "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico",
+      "ax_lanes": [
+        "AX-4"
+      ],
+      "priority": "우선 검토 · 보유 논문의 원저자 코드",
+      "function_ko": "실험 회귀식으로 압연 후 기공률을 계산하고 확률적 3D 전극 구조·굴곡도·접촉 면적을 생성",
+      "implemented": [
+        "Script_Main.m: gap, AM/CBD 조성, 초기 기공률, 입도, 구조 크기, 해상도와 반복 수 설정",
+        "ML__gap.m: 조성·초기 기공률·두께·gap의 다항식으로 압연 후 기공률 계산 후 Study_Structure_2 호출",
+        "Study_Structure_2.m 및 구조 생성·이웃 계산 .m 파일: 입자 구조와 접촉/굴곡도 관련 산출",
+        "Distribution_diameter_emi_nmc111.dat: 실험 입도 분포",
+        "TauFactor 및 MATLAB Image Processing Toolbox 의존성을 README/메인 파일에 명시"
+      ],
+      "limitations": [
+        "평판/롤 DEM 대신 경험식과 확률적 미세구조 생성기이다.",
+        "코드 내부 gap라는 이름만 보고 설비 set-gap 값을 바로 대입하면 안 된다. 원논문 gap 정의·실험 압력 변환과 해당 장비 보정을 함께 확인해야 한다.",
+        "NMC/CBD 및 전해액 공극 경로를 다루며 황화물 SE 접촉/균열/계면저항은 구현 검증 대상이 아님.",
+        "합성 구조 수를 독립 제조 배치 수로 해석하면 안 됨. P065 문헌은 4,400 구조를 조건별 평균한 440 ML 표본이라는 분석 결과와 함께 사용.",
+        "현재 README DOI는 10.5281/zenodo.7103880. 논문에 적힌 3901459는 2021 커밋 README에서 직접 확인해 동일 연구 계보를 검증.",
+        "CI나 바로 실행 가능한 패키지 수준의 재현성은 확인하지 않았고 코드 실행은 하지 않음."
+      ],
+      "adoption_ko": "현장 데이터를 보강할 구조 descriptor 생성기로 검토. 자체 제조 조건으로 회귀식을 재학습하고 합성/실험 데이터의 출처와 검증 집합을 분리.",
+      "evidence_urls": [
+        "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico/blob/master/Script_Main.m",
+        "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico/blob/master/ML__gap.m",
+        "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico/blob/master/README.md",
+        "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico/blob/5ba900f544879f563e7655a7deaca631aa810e27/README.md",
+        "https://doi.org/10.1016/j.jpowsour.2020.229103"
+      ],
+      "license": "README: CC BY-NC-SA 4.0; GitHub API license:null; 명시적 비상업 라이선스 안내 존재",
+      "pushed_at": "2022-09-22T07:30:32Z",
+      "last_commit_at": "2022-09-22T07:24:09Z",
+      "head_sha": "4dd70439f41b62e4030aaf9f869c74a8fbdbdaed",
+      "paper_ids": [
+        "P065"
+      ],
+      "publication_doi": "10.1016/j.jpowsour.2020.229103",
+      "paper_code_doi": "10.5281/zenodo.3901459",
+      "current_readme_doi": "10.5281/zenodo.7103880",
+      "fork_metadata": false,
+      "archived": false,
+      "validation_level": "논문 코드 DOI와 과거 README 연결 확인 / 핵심 MATLAB 코드 정적 검토 / 실행 미검증",
+      "reuse_level": "자체 공정에 재보정한 구조 생성기",
+      "group": "calendering",
+      "preferred_use_ko": "",
+      "record_id": "R10"
+    },
+    {
+      "repo": "MarcDuquesnoy/Battery_Combining_Learning",
+      "url": "https://github.com/MarcDuquesnoy/Battery_Combining_Learning",
+      "ax_lanes": [
+        "AX-4",
+        "AX-3"
+      ],
+      "priority": "우선 검토 · 보유 논문의 원저자 코드",
+      "function_ko": "압연 조건 → 기공률의 실험 다항 회귀와, 조건 → 굴곡도·접촉·활성 표면의 SISSO 대리모델",
+      "implemented": [
+        "Experimental/Experimental_Fitting.R: 조성, calender.gap.um, 초기 기공률·두께의 다항 회귀, stepAIC, 잔차 검토",
+        "Data Driven/preprocessing.py: 합성 구조 데이터 전처리, gap에 지수 변환 적용, 80:20 무작위 분할, 출력별 train/test 저장",
+        "Data Driven/testing-model.py: SISSO 결과식 읽기, test/validation 예측 및 R² 계산",
+        "Data Driven/data/Electrode_Structures_Dataset.csv 및 Electrode_Structures_Validation.csv: 학습/검증 구조 자료",
+        "SISSO.in, SISSO.out, sisso.x: active-surface 출력 하나의 예제 포함"
+      ],
+      "limitations": [
+        "README의 Zenodo DOI3901441이 P065 코드 가용성 DOI와 직접 일치.",
+        "루트 README는 CC BY-NC-SA4.0, Data Driven 및 Experimental README는 GNU GPL3 링크를 제시하여 라이선스 안내가 일치하지 않음.",
+        "데이터 split은 배치 그룹 분할이 아닌 무작위 분할이며 합성 구조 검증을 독립 제조 검증으로 간주하면 안 됨.",
+        "placeholder 경로, missing NumPy import와 출력 열 이름 처리 등 실행 전 수정이 필요한 정적 코드 징후가 있다. 현재 버전의 그대로 실행 가능성을 검증하지 않음.",
+        "실기 롤프레스 폐루프 제어·BO campaign 운영·황화물 dry 전극 검증을 제공하지 않음."
+      ],
+      "adoption_ko": "적은 변수로 해석 가능한 baseline 모델을 만드는 데 참고. 실제 제조 배치 기준 CV와 단위/압력 변환을 추가해 AX-4 baseline으로 재구현하는 것이 적합.",
+      "evidence_urls": [
+        "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/README.MD",
+        "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/Experimental/Experimental_Fitting.R",
+        "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/Data%20Driven/preprocessing.py",
+        "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/Data%20Driven/testing-model.py",
+        "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/Data%20Driven/README.MD",
+        "https://doi.org/10.1016/j.jpowsour.2020.229103"
+      ],
+      "license": "충돌: 루트 CC BY-NC-SA 4.0 / 하위 README GPL3; API license:null. 재사용 범위 확정 필요.",
+      "pushed_at": "2021-01-11T10:53:02Z",
+      "last_commit_at": "2021-01-11T10:52:48Z",
+      "head_sha": "8dcd2a4010c42f09b182180f983c83d324997163",
+      "paper_ids": [
+        "P065"
+      ],
+      "publication_doi": "10.1016/j.jpowsour.2020.229103",
+      "paper_code_doi": "10.5281/zenodo.3901441",
+      "fork_metadata": false,
+      "archived": false,
+      "validation_level": "논문 코드 DOI 직접 일치 / 핵심 R·Python 코드 정적 검토 / 실행 미검증",
+      "reuse_level": "해석 가능한 baseline 설계 참조",
+      "group": "calendering",
+      "preferred_use_ko": "",
+      "record_id": "R11"
+    },
+    {
+      "repo": "pybamm-team/PyBaMM",
+      "url": "https://github.com/pybamm-team/PyBaMM",
+      "created_at": "2018-10-31T10:26:29Z",
+      "pushed_at": "2026-11-30T23:48:49Z",
+      "last_commit_at": "2026-11-30T22:16:40Z",
+      "commit_sha": "70e45a95a7339002a57e625bf2a9d84d131df6f3",
+      "archived": false,
+      "stars": 1748,
+      "evidence_urls": [
+        "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/README.md",
+        "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/LICENSE.txt",
+        "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/packages/pybamm/src/pybamm/models/full_battery_models/lithium_ion/dfn.py",
+        "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/packages/pybamm/src/pybamm/models/submodels/transport_efficiency/bruggeman.py",
+        "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/packages/pybamm/src/pybamm/input/parameters/lithium_ion/Chen2020.py"
+      ],
+      "ax_lanes": [
+        "AX-3",
+        "AX-4"
+      ],
+      "function_ko": "전극 특성과 셀 전압·용량을 연결하는 물리 기반 모델",
+      "priority": "중간: 측정 데이터 확보 후 물리 보조 모델",
+      "maintainer": "PyBaMM 개발 커뮤니티",
+      "license": "BSD-3-Clause",
+      "implemented": [
+        "DFN 전기화학 셀 모델과 전극·전해질 하위 모델",
+        "Chen2020 파라미터 파일의 전극 두께·기공률·Bruggeman 계수 등",
+        "Bruggeman 수송효율 모델에서 기공률과 유효 수송 특성을 연결"
+      ],
+      "limitations": [
+        "롤 gap·하중에서 미세구조로 가는 제조 모델은 직접 제공하지 않음",
+        "표준 액계 리튬이온 파라미터를 황화물 전고체의 접촉·압력 효과에 그대로 사용하면 안 됨",
+        "공정→전극 특성의 별도 보정식과 셀 시험 데이터 기반 파라미터 확인이 필요"
+      ],
+      "maturity": "2018년 시작, 문서·통합 테스트·활발한 공동 개발; 라이브러리 성숙도와 우리 소재 적용 검증은 별개",
+      "application_ko": "실측 두께·기공률·수송 지표가 있는 시편의 셀 응답을 설명하는 보조 모델로 사용한다. 전고체는 먼저 모델 적합 범위부터 검토한다.",
+      "group": "quality",
+      "preferred_use_ko": "",
+      "record_id": "R12"
+    },
+    {
+      "repo": "ShuHuang/batterydataextractor",
+      "name": "BatteryDataExtractor",
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "relevance": "배터리 문헌 직접",
+      "implementation_status": "논문 연계 연구 코드",
+      "priority": "추출 비교 기준",
+      "function_ko": "배터리 논문에서 소재–물성–값–단위–원문을 구조화하는 BERT 기반 추출기",
+      "implemented": [
+        "BertMaterialParser가 물성값과 해당 소재를 순차 질문해 추출한다.",
+        "raw_value·units·material·confidence_score·original_text 필드를 보존하는 코드가 있다.",
+        "capacity·conductivity·voltage 등 평가 데이터와 parser/reader 테스트가 포함되어 있다."
+      ],
+      "limitations": [
+        "롤프레스 162항목, 공정 단계·하중 기준·패스별 조건 연결을 그대로 제공하는 도구는 아니다.",
+        "논문이 표·그림의 정보 추출을 지원하지 않는다고 명시한다.",
+        "README는 Python 3.9.13 이하를 안내한다. 현재 프로젝트 환경에 바로 설치하기보다 별도 재현 검증이 필요하다.",
+        "수치 정규식이 부호·지수·범위를 온전히 보존하는지 검증해야 한다. 출력을 정답으로 자동 채택하지 않는다."
+      ],
+      "preferred_use_ko": "우리 근거 스키마를 유지하면서 문장 기반 후보 추출의 비교 기준으로 사용. 조건 연결·수치 불일치 판정은 별도 검수.",
+      "code_files": [
+        "batterydataextractor/parse/bert.py",
+        "tests/test_parse_bert.py"
+      ],
+      "paper_links": [
+        "https://doi.org/10.1039/d2sc04322j"
+      ],
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "license_override": "MIT",
+      "url": "https://github.com/ShuHuang/batterydataextractor",
+      "license": "MIT",
+      "default_branch": "main",
+      "created_at": "2021-12-29T16:57:04Z",
+      "pushed_at": "2023-04-05T15:25:33Z",
+      "archived": false,
+      "fork": false,
+      "tree_sha": "e6511d5ea2f5415c20bb6d796f63306822ddf6c6",
+      "verification": "README·소스·GitHub 메타데이터 정적 확인, 실행 미검증",
+      "checked_on": "2026-12-01",
+      "evidence_urls": [
+        "https://github.com/ShuHuang/batterydataextractor",
+        "https://github.com/ShuHuang/batterydataextractor/blob/main/README.md",
+        "https://github.com/ShuHuang/batterydataextractor/blob/main/batterydataextractor/parse/bert.py",
+        "https://github.com/ShuHuang/batterydataextractor/blob/main/tests/test_parse_bert.py",
+        "https://doi.org/10.1039/d2sc04322j"
+      ],
+      "group": "knowledge",
+      "record_id": "R13"
+    },
+    {
+      "repo": "Future-House/paper-qa",
+      "name": "PaperQA2",
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "relevance": "범용 재사용 부품",
+      "implementation_status": "유지보수 중 라이브러리",
+      "priority": "문헌 검색 보조",
+      "function_ko": "보유 논문을 검색하고 근거 문맥·인용과 함께 질문에 답하는 문헌 RAG",
+      "implemented": [
+        "Docs.aadd / aget_evidence / aquery로 문서 적재→근거 검색→답변 생성 경로가 구현되어 있다.",
+        "페이지 번호·표·그림을 취급하는 reader 계층과 선택형 Docling 등의 패키지가 있다.",
+        "로컬 PDF 인덱스, 메타데이터 수집, 테스트와 실행 설정을 제공한다."
+      ],
+      "limitations": [
+        "질문에 대한 검색·답변 도구로, 162항목 전체를 빠짐없이 추출했다는 검증기는 아니다.",
+        "우리 source_id·condition_id·원단위·검수 상태 보존 규칙을 별도로 연결해야 한다.",
+        "실제 품질은 문서 reader와 선택 모델·설정에 좌우된다. 이번 조사에서는 실행 평가하지 않았다."
+      ],
+      "preferred_use_ko": "검수된 근거 데이터 위에 '어떤 조건에서 온도 효과가 달라졌나?' 같은 탐색 창을 붙이는 후보.",
+      "code_files": [
+        "src/paperqa/docs.py",
+        "src/paperqa/readers.py",
+        "packages/paper-qa-docling/src/paperqa_docling/reader.py"
+      ],
+      "paper_links": [
+        "https://arxiv.org/abs/2409.13740"
+      ],
+      "gates": [
+        "G1",
+        "G5"
+      ],
+      "license_override": "Apache-2.0",
+      "url": "https://github.com/Future-House/paper-qa",
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "created_at": "2023-02-05T01:07:25Z",
+      "pushed_at": "2026-11-30T12:39:33Z",
+      "archived": false,
+      "fork": false,
+      "tree_sha": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a",
+      "verification": "README·소스·GitHub 메타데이터 정적 확인, 실행 미검증",
+      "checked_on": "2026-12-01",
+      "evidence_urls": [
+        "https://github.com/Future-House/paper-qa",
+        "https://github.com/Future-House/paper-qa/blob/main/README.md",
+        "https://github.com/Future-House/paper-qa/blob/main/src/paperqa/docs.py",
+        "https://github.com/Future-House/paper-qa/blob/main/src/paperqa/readers.py",
+        "https://github.com/Future-House/paper-qa/blob/main/packages/paper-qa-docling/src/paperqa_docling/reader.py",
+        "https://arxiv.org/abs/2409.13740"
+      ],
+      "group": "knowledge",
+      "record_id": "R14"
+    },
+    {
+      "repo": "Heet0910/LFP-DEM-Calendering",
+      "url": "https://github.com/Heet0910/LFP-DEM-Calendering",
+      "ax_lanes": [
+        "AX-4"
+      ],
+      "priority": "조건부 참고 · 학부 논문용 연구 코드",
+      "function_ko": "건식 LFP/CB/PTFE 3상 전극의 압축·결합 손상·스프링백·구조 지표 계산",
+      "implemented": [
+        "run_calendering.py: LAMMPS simulation orchestration",
+        "generate_initial_electrode.py 및 input/geometry_materials_config.py: 3상 초기 구조와 물성 설정",
+        "input/in.calendering_template.liggghts: Hertz 접촉, BPM bond 설정, 평판 settling→compression→hold→partial decompression→wall removal",
+        "postproc/analyze_porosity_pressure.py, bond_breakage_and_connectivity.py: 압력·기공률·결합/연결성 산출",
+        "bond_damage_energy_model.py: 결합 손상 계수로 기하학적 에너지밀도를 보정하는 모형"
+      ],
+      "limitations": [
+        "README 출처는 2026 B.Tech thesis. 이번 검색에서 동료심사 논문·독립 실험 검증 연결은 확인하지 못함.",
+        "LFP:CB:PTFE=94:3:3으로 황화물 SE를 포함하지 않음.",
+        "이동 평판 압축과 bond 모델이며 실제 회전 롤·장력·기계 gap 제어가 아님.",
+        "부분 감압량/결합물성/에너지 손상 계수 가정에 민감하므로 보고된 최적 압축률·VED·절감액을 자체 설비 결과로 사용하면 안 됨.",
+        "LICENSE는 MIT라는 제목과 짧은 허용 문장만 있는 229-byte 축약본이며 GitHub는 Other/NOASSERTION. 표준 MIT 전문과 동일하다고 표기하지 않음.",
+        "설치 및 실행하지 않았음."
+      ],
+      "adoption_ko": "건식 PTFE 연결망의 손상과 자유 완화 지표를 모델링하는 아이디어를 비교하는 보조 사례. P017 소재계에 맞춘 SE 접촉 및 실험 보정이 선행되어야 함.",
+      "evidence_urls": [
+        "https://github.com/Heet0910/LFP-DEM-Calendering/blob/main/README.md",
+        "https://github.com/Heet0910/LFP-DEM-Calendering/blob/main/input/in.calendering_template.liggghts",
+        "https://github.com/Heet0910/LFP-DEM-Calendering/blob/main/run_calendering.py",
+        "https://github.com/Heet0910/LFP-DEM-Calendering/blob/main/LICENSE"
+      ],
+      "license": "축약된 MIT 제목의 허용 문구만 확인; API Other/NOASSERTION",
+      "pushed_at": "2026-05-20T10:38:19Z",
+      "last_commit_at": "2026-05-20T10:38:19Z",
+      "head_sha": "336f645a5ae2d9cb27b91d7ab355ee20f9e7d780",
+      "paper_ids": [],
+      "publication": "README: H. V. Patel, DEM-BPM Simulation of LiFePO4 Battery Electrode Calendering, B.Tech Thesis, PDEU, 2026.",
+      "fork_metadata": false,
+      "archived": false,
+      "validation_level": "실제 템플릿 코드 확인 / 학위논문 출처는 README 진술 / 독립 검증 미확인",
+      "reuse_level": "보조 연구 아이디어",
+      "group": "calendering",
+      "preferred_use_ko": "",
+      "record_id": "R15"
+    },
+    {
+      "repo": "ARTISTIC-ERC/electrode-heterogeneity",
+      "url": "https://github.com/ARTISTIC-ERC/electrode-heterogeneity",
+      "ax_lanes": [
+        "AX-2",
+        "AX-4"
+      ],
+      "priority": "인접 참고",
+      "function_ko": "NMC811 코팅의 두께·로딩 불균일도를 PCA/K-means로 정의하고 제조 조건에서 불균일 확률을 GNB로 예측",
+      "implemented": [
+        "definition.R: PCA, K-means, 변동성 비교",
+        "main.py: GaussianNB, oversampling, 분류·확률 지도",
+        "Experimental-Dataset.csv"
+      ],
+      "limitations": [
+        "입력 Comma Gap은 코팅 gap이며 롤프레스 gap이 아님.",
+        "main.py가 scaler.fit을 Dataset 전체에 적용해 test 분포 정보가 들어가는 전처리 누출 가능성. 자체 적용 시 train에만 fit하고 배치별 CV로 변경.",
+        "main.py의 데이터 경로 ./data/experimental_data.csv와 저장소 실제 Experimental-Dataset.csv 경로가 다름. 스크립트 조정 필요.",
+        "폐루프 제어·황화물 건식 전극 검증 없음."
+      ],
+      "evidence_urls": [
+        "https://github.com/ARTISTIC-ERC/electrode-heterogeneity/blob/master/main.py",
+        "https://github.com/ARTISTIC-ERC/electrode-heterogeneity/blob/master/definition.R",
+        "https://github.com/ARTISTIC-ERC/electrode-heterogeneity/blob/master/README.md",
+        "https://doi.org/10.1016/j.egyai.2021.100090"
+      ],
+      "license": "README CC BY-NC-SA4.0; API license:null",
+      "pushed_at": "2023-06-27T12:12:53Z",
+      "head_sha": "6c70497a3ea42b1019fb737237219e3cd69de8e9",
+      "paper_ids": [],
+      "publication_doi": "10.1016/j.egyai.2021.100090",
+      "fork_metadata": false,
+      "archived": false,
+      "group": "calendering",
+      "preferred_use_ko": "",
+      "record_id": "R16"
+    },
+    {
+      "repo": "jpfolch/MFBoom",
+      "tier": "연구 방법 참고",
+      "kind": "배터리 응용 다중 충실도·비동기 BO 논문 재현 코드",
+      "fit": "G4·G5, AX-3·AX-4",
+      "summary_ko": "coin-cell 같은 빠른 저비용 평가와 pouch-cell 같은 느린 평가를 함께 이용하는 multi-fidelity, asynchronous batch BO 연구 코드. 기다리는 실험이 있어도 다음 후보를 선택하는 문제에 직접 연결된다.",
+      "confirmed_functions": [
+        "mfBatchEnvironment의 fidelity별 완료 시간·pending queue",
+        "MF-UCB·MF-MES·MF-TuRBO 등 비교 실험 선택 코드",
+        "익명화 battery CSV와 GP sample 기반 battery benchmark",
+        "시간·비용 비율과 low/high fidelity 상관을 바꾸는 benchmark"
+      ],
+      "specific_evidence": [
+        {
+          "path": "environment.py",
+          "line": null,
+          "detail_ko": "비동기 fidelity 환경 구현",
+          "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/environment.py"
+        },
+        {
+          "path": "experiments.py",
+          "line": null,
+          "detail_ko": "비교 알고리즘·반복 실행 설정",
+          "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/experiments.py"
+        },
+        {
+          "path": "battery_func.py",
+          "line": null,
+          "detail_ko": "실제 battery data로 GP sample benchmark 생성",
+          "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/battery_func.py"
+        },
+        {
+          "path": "functions.py",
+          "line": 395,
+          "detail_ko": "Battery benchmark 정의",
+          "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/functions.py#L395"
+        },
+        {
+          "path": "functions.py",
+          "line": 439,
+          "detail_ko": "low fidelity를 GP sample 혼합으로 구성",
+          "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/functions.py#L439"
+        },
+        {
+          "path": "data/anonymized_battery_data.csv",
+          "line": null,
+          "detail_ko": "익명화 데이터 파일 존재",
+          "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/data/anonymized_battery_data.csv"
+        }
+      ],
+      "paper_url": "https://doi.org/10.1016/j.compchemeng.2023.108194",
+      "data_tests_ko": "논문 코드와 익명화 CSV는 공개. 별도 tests/ 또는 CI를 확인하지 못했다. 주요 결과 재현·실행은 하지 않았다.",
+      "adaptation_ko": "빠른 전극 측정과 느린 셀 수명 결과를 함께 쓰는 BO를 설계할 때 방법론 참고. 다만 전극 저항과 수명은 같은 목표의 저충실도인지 별도 목적/제약인지 자체 데이터로 먼저 판단해야 한다.",
+      "limits": [
+        "공개 Battery 예제는 익명화 데이터에 맞춘 GP 표본 기반 벤치마크이며 실제 장비를 운영하는 코드가 아니다.",
+        "코드상의 평가 시간 10:1 및 비용 2:1은 벤치마크 설정이지 우리 공정 실측값이 아니다.",
+        "기본 브랜치 마지막 변경은 2023년이며 최신 의존성 호환성을 확인하지 않았다.",
+        "빠른 proxy와 최종 성능의 상관·편향을 제조 배치 밖에서 검증한 뒤 사용해야 한다."
+      ],
+      "repo_url": "https://github.com/jpfolch/MFBoom",
+      "checked_on": "2026-12-01",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "default_branch": "main",
+      "default_branch_commit": "6d32a8027a4cbcdb308c28ebcf89397f8f55b58d",
+      "default_branch_commit_date": "2023-03-07T12:23:09Z",
+      "repo_pushed_at": "2023-03-07T12:23:09Z",
+      "latest_release": null,
+      "metadata_source": "https://api.github.com/repos/jpfolch/MFBoom",
+      "url": "https://github.com/jpfolch/MFBoom",
+      "ax_lanes": [
+        "AX-3",
+        "AX-4"
+      ],
+      "function_ko": "coin-cell 같은 빠른 저비용 평가와 pouch-cell 같은 느린 평가를 함께 이용하는 multi-fidelity, asynchronous batch BO 연구 코드. 기다리는 실험이 있어도 다음 후보를 선택하는 문제에 직접 연결된다.",
+      "implemented": [
+        "mfBatchEnvironment의 fidelity별 완료 시간·pending queue",
+        "MF-UCB·MF-MES·MF-TuRBO 등 비교 실험 선택 코드",
+        "익명화 battery CSV와 GP sample 기반 battery benchmark",
+        "시간·비용 비율과 low/high fidelity 상관을 바꾸는 benchmark"
+      ],
+      "limitations": [
+        "공개 Battery 예제는 익명화 데이터에 맞춘 GP 표본 기반 벤치마크이며 실제 장비를 운영하는 코드가 아니다.",
+        "코드상의 평가 시간 10:1 및 비용 2:1은 벤치마크 설정이지 우리 공정 실측값이 아니다.",
+        "기본 브랜치 마지막 변경은 2023년이며 최신 의존성 호환성을 확인하지 않았다.",
+        "빠른 proxy와 최종 성능의 상관·편향을 제조 배치 밖에서 검증한 뒤 사용해야 한다."
+      ],
+      "priority": "연구 방법 참고",
+      "evidence_urls": [
+        "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/environment.py",
+        "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/experiments.py",
+        "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/battery_func.py",
+        "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/functions.py#L395",
+        "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/functions.py#L439",
+        "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/data/anonymized_battery_data.csv"
+      ],
+      "pushed_at": "2023-03-07T12:23:09Z",
+      "execution_validation": "실행 검증 미수행",
+      "family": "MFBoom",
+      "group": "bo",
+      "preferred_use_ko": "빠른 전극 측정과 느린 셀 수명 결과를 함께 쓰는 BO를 설계할 때 방법론 참고. 다만 전극 저항과 수명은 같은 목표의 저충실도인지 별도 목적/제약인지 자체 데이터로 먼저 판단해야 한다.",
+      "record_id": "R17"
+    },
+    {
+      "repo": "pchliu/BatteryBO",
+      "tier": "제한적 연구 참고",
+      "kind": "양극 도핑 조성 다목적 학습·후보 탐색 논문 코드",
+      "fit": "G4·G5, AX-3·AX-4",
+      "summary_ko": "원소·농도 입력을 set transformer로 표현하고 multi-task GP로 여러 전기화학 특성을 예측하는 논문 코드. 학습 데이터·체크포인트와 후보 CSV 생성 흐름은 확인되지만 핵심 EHVI 경로는 미완성이다.",
+      "confirmed_functions": [
+        "Materials Project 사전학습과 실험 데이터 fine-tuning",
+        "원소·농도 조합 열거와 예측 평균·표준편차 CSV 저장",
+        "greedy_mean 및 UCB 기반 후보 점수 함수",
+        "data/lcp_data.csv, pretrain_all.csv 및 checkpoint 파일 존재"
+      ],
+      "specific_evidence": [
+        {
+          "path": "README.md",
+          "line": null,
+          "detail_ko": "논문·학습 데이터·사용 범위",
+          "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/README.md"
+        },
+        {
+          "path": "batterybo/enumerate.py",
+          "line": 204,
+          "detail_ko": "acquisition_ehvi 함수가 stub임을 명시",
+          "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/enumerate.py#L204"
+        },
+        {
+          "path": "batterybo/enumerate.py",
+          "line": 207,
+          "detail_ko": "EHVI 경로가 torch.rand(N)를 반환",
+          "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/enumerate.py#L207"
+        },
+        {
+          "path": "configs/enumerate.yaml",
+          "line": 31,
+          "detail_ko": "기본 추천 방식은 greedy_mean",
+          "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/configs/enumerate.yaml#L31"
+        },
+        {
+          "path": "batterybo/train.py",
+          "line": null,
+          "detail_ko": "학습 파이프라인 파일 존재",
+          "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/train.py"
+        }
+      ],
+      "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202519790",
+      "data_tests_ko": "학습 CSV·체크포인트가 공개돼 있다. 별도 tests/나 CI는 확인되지 않았고 실행하지 않았다.",
+      "adaptation_ko": "예측값뿐 아니라 불확실성·추천 점수와 함께 후보 표를 내보내는 UX를 참고할 수 있다. 원소 조성 표현 모델을 롤프레스 gap·온도 변수에 그대로 이전하지 않는다.",
+      "limits": [
+        "acquisition_ehvi는 무작위 값을 반환하므로 완성된 EHVI 최적화 엔진으로 채택하면 안 된다.",
+        "연구 주제는 양극 도핑 조성이며 롤프레스 공정 제어가 아니다.",
+        "학습 모델·사전학습 표현의 전이 유효성을 우리 소재·공정에서 확인해야 한다.",
+        "현재 공개 코드의 완성도와 논문 실험 결과를 구분해 평가해야 한다."
+      ],
+      "repo_url": "https://github.com/pchliu/BatteryBO",
+      "checked_on": "2026-12-01",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "default_branch_commit": "a608df687c72e4efee7ac74a89b2a9b8a25d56e6",
+      "default_branch_commit_date": "2026-02-15T19:20:42Z",
+      "repo_pushed_at": "2026-02-15T19:20:48Z",
+      "latest_release": null,
+      "metadata_source": "https://api.github.com/repos/pchliu/BatteryBO",
+      "url": "https://github.com/pchliu/BatteryBO",
+      "ax_lanes": [
+        "AX-3",
+        "AX-4"
+      ],
+      "function_ko": "원소·농도 입력을 set transformer로 표현하고 multi-task GP로 여러 전기화학 특성을 예측하는 논문 코드. 학습 데이터·체크포인트와 후보 CSV 생성 흐름은 확인되지만 핵심 EHVI 경로는 미완성이다.",
+      "implemented": [
+        "Materials Project 사전학습과 실험 데이터 fine-tuning",
+        "원소·농도 조합 열거와 예측 평균·표준편차 CSV 저장",
+        "greedy_mean 및 UCB 기반 후보 점수 함수",
+        "data/lcp_data.csv, pretrain_all.csv 및 checkpoint 파일 존재"
+      ],
+      "limitations": [
+        "acquisition_ehvi는 무작위 값을 반환하므로 완성된 EHVI 최적화 엔진으로 채택하면 안 된다.",
+        "연구 주제는 양극 도핑 조성이며 롤프레스 공정 제어가 아니다.",
+        "학습 모델·사전학습 표현의 전이 유효성을 우리 소재·공정에서 확인해야 한다.",
+        "현재 공개 코드의 완성도와 논문 실험 결과를 구분해 평가해야 한다."
+      ],
+      "priority": "제한적 연구 참고",
+      "evidence_urls": [
+        "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/README.md",
+        "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/enumerate.py#L204",
+        "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/enumerate.py#L207",
+        "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/configs/enumerate.yaml#L31",
+        "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/train.py"
+      ],
+      "pushed_at": "2026-02-15T19:20:48Z",
+      "execution_validation": "실행 검증 미수행",
+      "family": "BatteryBO",
+      "group": "bo",
+      "preferred_use_ko": "예측값뿐 아니라 불확실성·추천 점수와 함께 후보 표를 내보내는 UX를 참고할 수 있다. 원소 조성 표현 모델을 롤프레스 gap·온도 변수에 그대로 이전하지 않는다.",
+      "record_id": "R18"
+    },
+    {
+      "repo": "alfauzan003/mini-mes",
+      "url": "https://github.com/alfauzan003/mini-mes",
+      "created_at": "2026-10-04T03:21:13Z",
+      "pushed_at": "2026-10-04T05:33:37Z",
+      "last_commit_at": "2026-10-04T04:31:44Z",
+      "commit_sha": "242f294e3a840999870780300799117e4a618cf1",
+      "archived": false,
+      "stars": 0,
+      "evidence_urls": [
+        "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/README.md",
+        "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/LICENSE",
+        "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/src/MiniMes.Api/Modules/Lots/Domain/GenealogyLink.cs",
+        "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/src/MiniMes.Api/Modules/Lots/Features/Genealogy/GenealogyQuery.cs",
+        "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/tests/MiniMes.IntegrationTests/Lots/LotEventAppendOnlyTests.cs",
+        "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/src/MiniMes.Api/Modules/Equipment/Parameters/ReadingRecorder.cs",
+        "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/src/MiniMes.Api/Modules/Equipment/Parameters/ReadingRetention.cs"
+      ],
+      "ax_lanes": [
+        "AX-1"
+      ],
+      "function_ko": "혼합→코팅→압연→슬리팅의 MES·lot 계보 예제",
+      "priority": "조건부: 화면·데이터 모델 참고",
+      "maintainer": "alfauzan003 개인 계정",
+      "license": "MIT",
+      "implemented": [
+        "부모-자식 lot GenealogyLink 및 앞/뒤 방향 재귀 SQL 조회",
+        "lot 이벤트 수정·삭제를 막는 append-only 동작을 검증하는 테스트 파일",
+        "작업지시·품질 gate·트렌드 화면과 모의 설비 데이터 수집·보존 코드"
+      ],
+      "limitations": [
+        "README가 명시한 시연용 시스템이며 8개 설비도 simulator; 실제 공장 사례가 아님",
+        "README 기본 저장 주기는 10초, 보존기간은 7일이다. 장기 AX 원본 보관·고속 신호 저장에는 수정이 필요",
+        "예시 nip pressure 300 ton은 현장 압력 단위 정의로 가져오면 안 됨",
+        "2026-10-04 생성과 활동이 집중된 신규 개인 저장소로 장기 유지·산업 검증을 확인하지 못함"
+      ],
+      "maturity": "코드와 테스트가 있는 데모; 배포된 MES/공장 검증 근거 없음",
+      "application_ko": "lot 분기·병합·재작업·규격 버전 보관 구조와 화면 흐름을 참고한다. 센서 수집기·원본 보관·단위 사전은 별도 설계한다.",
+      "group": "quality",
+      "preferred_use_ko": "",
+      "record_id": "R19"
+    },
+    {
+      "repo": "vigsam-coder/CoatingVision",
+      "url": "https://github.com/vigsam-coder/CoatingVision",
+      "created_at": "2025-04-23T00:33:45Z",
+      "pushed_at": "2026-02-24T05:17:51Z",
+      "last_commit_at": "2026-02-24T05:17:51Z",
+      "commit_sha": "19d857658207491c5711625017c0db9a14233965",
+      "archived": false,
+      "stars": 6,
+      "evidence_urls": [
+        "https://github.com/vigsam-coder/CoatingVision/blob/19d857658207491c5711625017c0db9a14233965/README.md",
+        "https://github.com/vigsam-coder/CoatingVision/blob/19d857658207491c5711625017c0db9a14233965/pyproject.toml",
+        "https://github.com/vigsam-coder/CoatingVision/blob/19d857658207491c5711625017c0db9a14233965/train.py",
+        "https://github.com/vigsam-coder/CoatingVision/blob/19d857658207491c5711625017c0db9a14233965/src/data/data_loader.py",
+        "https://doi.org/10.1038/s41597-025-06419-1"
+      ],
+      "ax_lanes": [
+        "AX-2"
+      ],
+      "function_ko": "코팅 전극 결함 마스크·라벨 검수·분할 모델 연구 코드",
+      "priority": "조건부: 라이선스와 데이터 확보 후 검토",
+      "maintainer": "Vignesh Sampath 등 Scientific Data 논문 저자 연결 계정",
+      "license": "저장소에 LICENSE 파일 및 pyproject 라이선스 선언을 확인하지 못함; 공개 접근만으로 재사용 허가를 추정하지 않음",
+      "implemented": [
+        "UNet/FPN/LinkNet/PSPNet 학습 코드와 이미지-마스크 데이터 로더",
+        "README에 annotation 유틸리티 및 Qt 라벨 검수 흐름",
+        "표면 균열·박리·핀홀 등의 결함 분할을 다루는 샘플 데이터"
+      ],
+      "limitations": [
+        "README의 2,200여 이미지 전체가 Git 저장소에 들어 있는 것은 아니며 소수 샘플만 확인",
+        "README 다운로드 명령에 쓰인 data.py가 현재 전체 파일 트리에 없음",
+        "코드와 전체 데이터 이용조건을 확인해야 실제 재사용 가능",
+        "코팅 결함이므로 압연 유발 결함·전고체 필름으로 바로 일반화할 수 없음"
+      ],
+      "maturity": "2026 Scientific Data 논문 DOI 연결 연구 코드; 배포와 데이터 안내에 빈틈이 있음",
+      "application_ko": "라벨 스키마와 마스크 검수 방식을 참고한다. 당장 기준 모델 재현에는 라이선스와 공식 데이터 접근이 더 명확한 LIBAD를 먼저 검토한다.",
+      "group": "quality",
+      "preferred_use_ko": "",
+      "record_id": "R20"
+    },
+    {
+      "repo": "EdDarnbrough/DEBEN-and-ThorCam",
+      "url": "https://github.com/EdDarnbrough/DEBEN-and-ThorCam",
+      "created_at": "2023-01-18T13:49:13Z",
+      "pushed_at": "2025-08-05T09:01:40Z",
+      "last_commit_at": "2024-02-08T14:32:00Z",
+      "commit_sha": "d412aad5fb61189438867aa5533db65c5deadb7b",
+      "archived": false,
+      "stars": 0,
+      "evidence_urls": [
+        "https://github.com/EdDarnbrough/DEBEN-and-ThorCam/blob/d412aad5fb61189438867aa5533db65c5deadb7b/README.txt",
+        "https://github.com/EdDarnbrough/DEBEN-and-ThorCam/blob/d412aad5fb61189438867aa5533db65c5deadb7b/LoadDataAndVideo.m",
+        "https://github.com/EdDarnbrough/DEBEN-and-ThorCam/blob/d412aad5fb61189438867aa5533db65c5deadb7b/OutputFigure.m"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4"
+      ],
+      "function_ko": "압축 하중 기록과 카메라 영상을 연결해 변형을 계측",
+      "priority": "조건부: 보유 논문 P030의 직접 연결 코드",
+      "maintainer": "Dr Ed Darnbrough, University of Oxford Materials Department 표기",
+      "license": "LICENSE 파일을 확인하지 못함; 코드 재사용 허가 확인 필요",
+      "implemented": [
+        "DEBEN CSV/TXT와 ThorCam AVI를 읽고 영상 프레임과 하중 기록을 시간축으로 연결",
+        "영상 기반 폭·gap을 mm로 변환하고 힘/단면적으로 응력, 초기 높이 대비 변형을 계산",
+        "가장자리 추적·픽셀 배율·배럴링 평가용 MATLAB 스크립트"
+      ],
+      "limitations": [
+        "롤프레스 전체 라인 제어가 아니라 실험실 압축 시험의 영상 계측 코드",
+        "파일 시각을 이용한 동기화이며 압연 센서의 동기 트리거 대용으로 쓰면 안 됨",
+        "원형 단면 응력 계산과 어두운 시편/밝은 배경 등 영상 가정이 코드에 있어 시편별 수정 필요",
+        "릴리스·자동 테스트·사용 허가는 확인하지 못함"
+      ],
+      "maturity": "논문 연결 소규모 연구 스크립트; 2023년 생성, 2025년 마지막 push",
+      "application_ko": "설정 변위와 실제 시편 변형을 분리해 측정하는 원리를 참고한다. 현재 영상과 하중 센서의 시간 동기 정확도를 별도로 검증한다.",
+      "group": "quality",
+      "preferred_use_ko": "",
+      "record_id": "R21"
+    },
+    {
+      "repo": "ARTISTIC-ERC/BatteriesMining",
+      "name": "BatteriesMining",
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "relevance": "배터리 문헌 직접",
+      "implementation_status": "연구 코드·과거 환경",
+      "priority": "항목 정의 참고",
+      "function_ko": "배터리 논문의 전극·셀 정보 보고 여부와 값의 정확값/범위를 점검",
+      "implemented": [
+        "Extracting_Informations.py에 조성·두께·공극률·로딩·셀 형식·전해질·전류밀도 등 12개 항목을 점검하는 코드가 있다.",
+        "두께·공극률·로딩의 exact/range 구분과 결과 XLSX 출력 기능이 있다.",
+        "PDF/XML→TXT 변환과 키워드 조합 필터를 제공한다."
+      ],
+      "limitations": [
+        "항목이 논문에 언급됐다는 판정은 조건별 수치 추출의 정확성과 다르다.",
+        "롤프레스 gap·DS/OS 하중·측정 시계·소재 계보를 연결하는 기능은 확인되지 않았다.",
+        "Python 3.7·Tika/Java 기반의 과거 환경이다.",
+        "저장소는 CC BY-NC-SA 4.0을 명시한다. 회사 코드 재사용은 이용 조건 확인 대상이다."
+      ],
+      "preferred_use_ko": "현재 162항목의 누락 점검과 '정확값/범위/미보고' 상태 체계를 비교할 선행 사례.",
+      "code_files": [
+        "BatteriesMining/Extracting_Informations.py",
+        "BatteriesMining/Converting_PDF_Or_XML_To_TXT.py",
+        "LICENCE.md"
+      ],
+      "paper_links": [],
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "license_override": "CC BY-NC-SA 4.0",
+      "url": "https://github.com/ARTISTIC-ERC/BatteriesMining",
+      "license": "CC BY-NC-SA 4.0",
+      "default_branch": "master",
+      "created_at": "2021-01-14T09:46:26Z",
+      "pushed_at": "2022-01-25T17:12:40Z",
+      "archived": false,
+      "fork": false,
+      "tree_sha": "fb11a6bd0bba94250f29813c3024f9c9ed5197a1",
+      "verification": "README·소스·GitHub 메타데이터 정적 확인, 실행 미검증",
+      "checked_on": "2026-12-01",
+      "evidence_urls": [
+        "https://github.com/ARTISTIC-ERC/BatteriesMining",
+        "https://github.com/ARTISTIC-ERC/BatteriesMining/blob/master/README.md",
+        "https://github.com/ARTISTIC-ERC/BatteriesMining/blob/master/BatteriesMining/Extracting_Informations.py",
+        "https://github.com/ARTISTIC-ERC/BatteriesMining/blob/master/BatteriesMining/Converting_PDF_Or_XML_To_TXT.py",
+        "https://github.com/ARTISTIC-ERC/BatteriesMining/blob/master/LICENCE.md"
+      ],
+      "group": "knowledge",
+      "record_id": "R22"
+    }
+  ],
+  "excluded_or_unconfirmed": [
+    {
+      "repo": "CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design",
+      "url": "https://github.com/CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design",
+      "reason_ko": "실제 code/bo_pybamm.py는 Chen2020 DFN의 두께·기공률·입자반경 대상 LHS8+BO20, EI/UCB/Random 3 seed 비교. README는 real WMG validated라지만 report/report_draft_v1.md는 제조 셀 실험검증이 범위 밖이라고 명시. 실기 calendering 검증 사례로 채택하지 않음.",
+      "evidence_urls": [
+        "https://github.com/CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design/blob/main/code/bo_pybamm.py",
+        "https://github.com/CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design/blob/main/report/report_draft_v1.md",
+        "https://github.com/CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design/blob/main/README.md"
+      ],
+      "license": "MIT code; data separate licenses",
+      "pushed_at": "2026-11-07T09:30:03Z"
+    },
+    {
+      "repo": "JosephJAlappat/DYNAWIN",
+      "url": "https://github.com/JosephJAlappat/DYNAWIN",
+      "reason_ko": "Windows용 dynamic island의 배터리 잔량·달력 기능으로 검색 오탐."
+    },
+    {
+      "repo": "Chanakyakhil/battery-electrode-manufacturing-modeling",
+      "url": "https://github.com/Chanakyakhil/battery-electrode-manufacturing-modeling",
+      "reason_ko": "README가 100,000 model-generated 시나리오 및 1,500-lot 인공 drift/SPC 자료라고 명시. 실제 제조 데이터·실증 시스템으로 채택하지 않음. 세부 코드는 이번 하위 작업에서 검토하지 않음."
+    },
+    {
+      "repo": "txmchina/cm700mm-calender-demo",
+      "url": "https://github.com/txmchina/cm700mm-calender-demo",
+      "reason_ko": "3D 설비 전시/오프라인 인터랙션과 SCADA simulation을 설명하는 최근 demo. 실기 PLC 연결과 폐루프 공정 검증은 README만으로 확인 불가. 핵심 AX-4 연구 근거에서 제외."
+    },
+    {
+      "repo": "WangGroupFDU/Bayes_optimization",
+      "url": "https://github.com/WangGroupFDU/Bayes_optimization",
+      "reason_ko": "검색 후보로 찾았으나 repository metadata에 license가 없고 이번 우선 검토 6개보다 재사용 근거가 약해 상세 추천에서 제외.",
+      "last_pushed": "2025-02-20T07:05:38Z"
+    },
+    {
+      "project": "ARTISTIC",
+      "url": "https://www.erc-artistic.eu/computational-portal",
+      "reason_ko": "공식 배터리 제조 모델·데이터 portal과 BO 논문은 확인. 이번 BO 조사 범위에서 제조 BO 전체 루프의 공식 공개 GitHub 저장소는 확인하지 못함. 논문 또는 portal 존재를 공개 코드 제공으로 간주하지 않음.",
+      "paper": "https://www.sciencedirect.com/science/article/pii/S0378775323010509"
+    }
+  ],
+  "source_batches": {
+    "calendering": {
+      "checked_on": "2026-12-01",
+      "scope": "배터리 전극 calendering/DEM/미세구조/공정 대리모델, Rollpress AX-4 직접 선행 구현",
+      "method": "GitHub connector repository metadata, recursive code tree, README and key source files, original publication code-availability cross-check; no code installed or run",
+      "repositories": [
+        {
+          "repo": "ravinsingh166/Manufacturing-Model-Codes",
+          "url": "https://github.com/ravinsingh166/Manufacturing-Model-Codes",
+          "ax_lanes": [
+            "AX-4"
+          ],
+          "priority": "우선 검토 · 원본 대신 공개 보존본",
+          "function_ko": "슬러리 → 건조 → 압축 → 탄성 완화의 공정 이력을 미세구조로 연결하는 DEM/입자 모델",
+          "implemented": [
+            "NMC/Updated version/Calendering/in_cal.run: xy 주기경계, 이동 평판 압축, CBD 입경 감소, 하중 해제 후 완화",
+            "NMC/Updated version/Calendering/user_inputs_cal.txt: 초기 두께 대비 압축률, CBD 나노기공률 감소, 탄성 완화 선택",
+            "NMC/Updated version/Calendering/pores_cal.py: 구조 후처리",
+            "NMC/Updated version/Slurry/in_slurry.run 및 Drying_homogeneous/in_evap_hom.run: 공정 전 단계 구조 생성"
+          ],
+          "limitations": [
+            "논문이 링크한 ARTISTIC-ERC/Manufacturing-Model-Codes 원본은 2026-12-01 GitHub API 조회에서 404. 현재 접근 가능한 타 계정 보존본을 확인한 것이며 공식 최신 원본으로 표시하면 안 됨.",
+            "API fork=false이지만 README 저자와 커밋 저자가 ARTISTIC 팀이며 보존본 소유자와 다름. 원본 접근불가 사유나 복사 이력은 확정하지 않음.",
+            "확인한 압축 입력은 회전 롤·웹 장력·라인 속도·설비 compliance를 직접 해석하는 모델이 아닌 주기경계 평판 압축.",
+            "NMC+PVDF/CB 전극이다. 황화물 고체전해질과 건식 PTFE 섬유화 계의 검증 사례가 아님.",
+            "README가 논문 재현에 해당 논문의 force-field 계수 및 절차를 별도 적용하라고 명시.",
+            "설치/실행/수치 재현은 하지 않았으며 연구 스크립트 수준."
+          ],
+          "adoption_ko": "P061의 모델 구조를 읽고 자체 압축/스프링백 시험으로 접촉 파라미터를 재동정하는 AX-4 기준 모델로 활용. 실기 gap 보정과 웹 모델은 별도로 필요.",
+          "evidence_urls": [
+            "https://github.com/ravinsingh166/Manufacturing-Model-Codes/blob/master/README.md",
+            "https://github.com/ravinsingh166/Manufacturing-Model-Codes/blob/master/NMC/Updated%20version/Calendering/in_cal.run",
+            "https://github.com/ravinsingh166/Manufacturing-Model-Codes/blob/master/NMC/Updated%20version/Calendering/user_inputs_cal.txt",
+            "https://api.github.com/repos/ARTISTIC-ERC/Manufacturing-Model-Codes",
+            "https://github.com/ravinsingh166/Manufacturing-Model-Codes/commit/5af9e0345673fac557c479ee8f4a0727e442c1fa"
+          ],
+          "license": "README: CC BY-NC-SA 4.0; GitHub API: Other/NOASSERTION; 비상업 조건을 재사용 검토 시 확인",
+          "pushed_at": "2021-11-22T11:07:45Z",
+          "last_commit_at": "2021-11-22T11:07:33Z",
+          "head_sha": "5af9e0345673fac557c479ee8f4a0727e442c1fa",
+          "paper_ids": [
+            "P061"
+          ],
+          "publication": "Investigating electrode calendering and its impact on electrochemical performance by means of a new discrete element method model",
+          "original_url": "https://github.com/ARTISTIC-ERC/Manufacturing-Model-Codes",
+          "original_status": "404 on 2026-12-01",
+          "fork_metadata": false,
+          "archived": false,
+          "validation_level": "논문 연계 확인 / 핵심 코드 정적 검토 / 실행 미검증",
+          "reuse_level": "방법론과 실험 보정 구조 우선"
+        },
+        {
+          "repo": "MarcDuquesnoy/Battery_Combining_In_Silico",
+          "url": "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico",
+          "ax_lanes": [
+            "AX-4"
+          ],
+          "priority": "우선 검토 · 보유 논문의 원저자 코드",
+          "function_ko": "실험 회귀식으로 압연 후 기공률을 계산하고 확률적 3D 전극 구조·굴곡도·접촉 면적을 생성",
+          "implemented": [
+            "Script_Main.m: gap, AM/CBD 조성, 초기 기공률, 입도, 구조 크기, 해상도와 반복 수 설정",
+            "ML__gap.m: 조성·초기 기공률·두께·gap의 다항식으로 압연 후 기공률 계산 후 Study_Structure_2 호출",
+            "Study_Structure_2.m 및 구조 생성·이웃 계산 .m 파일: 입자 구조와 접촉/굴곡도 관련 산출",
+            "Distribution_diameter_emi_nmc111.dat: 실험 입도 분포",
+            "TauFactor 및 MATLAB Image Processing Toolbox 의존성을 README/메인 파일에 명시"
+          ],
+          "limitations": [
+            "평판/롤 DEM 대신 경험식과 확률적 미세구조 생성기이다.",
+            "코드 내부 gap라는 이름만 보고 설비 set-gap 값을 바로 대입하면 안 된다. 원논문 gap 정의·실험 압력 변환과 해당 장비 보정을 함께 확인해야 한다.",
+            "NMC/CBD 및 전해액 공극 경로를 다루며 황화물 SE 접촉/균열/계면저항은 구현 검증 대상이 아님.",
+            "합성 구조 수를 독립 제조 배치 수로 해석하면 안 됨. P065 문헌은 4,400 구조를 조건별 평균한 440 ML 표본이라는 분석 결과와 함께 사용.",
+            "현재 README DOI는 10.5281/zenodo.7103880. 논문에 적힌 3901459는 2021 커밋 README에서 직접 확인해 동일 연구 계보를 검증.",
+            "CI나 바로 실행 가능한 패키지 수준의 재현성은 확인하지 않았고 코드 실행은 하지 않음."
+          ],
+          "adoption_ko": "현장 데이터를 보강할 구조 descriptor 생성기로 검토. 자체 제조 조건으로 회귀식을 재학습하고 합성/실험 데이터의 출처와 검증 집합을 분리.",
+          "evidence_urls": [
+            "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico/blob/master/Script_Main.m",
+            "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico/blob/master/ML__gap.m",
+            "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico/blob/master/README.md",
+            "https://github.com/MarcDuquesnoy/Battery_Combining_In_Silico/blob/5ba900f544879f563e7655a7deaca631aa810e27/README.md",
+            "https://doi.org/10.1016/j.jpowsour.2020.229103"
+          ],
+          "license": "README: CC BY-NC-SA 4.0; GitHub API license:null; 명시적 비상업 라이선스 안내 존재",
+          "pushed_at": "2022-09-22T07:30:32Z",
+          "last_commit_at": "2022-09-22T07:24:09Z",
+          "head_sha": "4dd70439f41b62e4030aaf9f869c74a8fbdbdaed",
+          "paper_ids": [
+            "P065"
+          ],
+          "publication_doi": "10.1016/j.jpowsour.2020.229103",
+          "paper_code_doi": "10.5281/zenodo.3901459",
+          "current_readme_doi": "10.5281/zenodo.7103880",
+          "fork_metadata": false,
+          "archived": false,
+          "validation_level": "논문 코드 DOI와 과거 README 연결 확인 / 핵심 MATLAB 코드 정적 검토 / 실행 미검증",
+          "reuse_level": "자체 공정에 재보정한 구조 생성기"
+        },
+        {
+          "repo": "MarcDuquesnoy/Battery_Combining_Learning",
+          "url": "https://github.com/MarcDuquesnoy/Battery_Combining_Learning",
+          "ax_lanes": [
+            "AX-4",
+            "AX-3"
+          ],
+          "priority": "우선 검토 · 보유 논문의 원저자 코드",
+          "function_ko": "압연 조건 → 기공률의 실험 다항 회귀와, 조건 → 굴곡도·접촉·활성 표면의 SISSO 대리모델",
+          "implemented": [
+            "Experimental/Experimental_Fitting.R: 조성, calender.gap.um, 초기 기공률·두께의 다항 회귀, stepAIC, 잔차 검토",
+            "Data Driven/preprocessing.py: 합성 구조 데이터 전처리, gap에 지수 변환 적용, 80:20 무작위 분할, 출력별 train/test 저장",
+            "Data Driven/testing-model.py: SISSO 결과식 읽기, test/validation 예측 및 R² 계산",
+            "Data Driven/data/Electrode_Structures_Dataset.csv 및 Electrode_Structures_Validation.csv: 학습/검증 구조 자료",
+            "SISSO.in, SISSO.out, sisso.x: active-surface 출력 하나의 예제 포함"
+          ],
+          "limitations": [
+            "README의 Zenodo DOI3901441이 P065 코드 가용성 DOI와 직접 일치.",
+            "루트 README는 CC BY-NC-SA4.0, Data Driven 및 Experimental README는 GNU GPL3 링크를 제시하여 라이선스 안내가 일치하지 않음.",
+            "데이터 split은 배치 그룹 분할이 아닌 무작위 분할이며 합성 구조 검증을 독립 제조 검증으로 간주하면 안 됨.",
+            "placeholder 경로, missing NumPy import와 출력 열 이름 처리 등 실행 전 수정이 필요한 정적 코드 징후가 있다. 현재 버전의 그대로 실행 가능성을 검증하지 않음.",
+            "실기 롤프레스 폐루프 제어·BO campaign 운영·황화물 dry 전극 검증을 제공하지 않음."
+          ],
+          "adoption_ko": "적은 변수로 해석 가능한 baseline 모델을 만드는 데 참고. 실제 제조 배치 기준 CV와 단위/압력 변환을 추가해 AX-4 baseline으로 재구현하는 것이 적합.",
+          "evidence_urls": [
+            "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/README.MD",
+            "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/Experimental/Experimental_Fitting.R",
+            "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/Data%20Driven/preprocessing.py",
+            "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/Data%20Driven/testing-model.py",
+            "https://github.com/MarcDuquesnoy/Battery_Combining_Learning/blob/master/Data%20Driven/README.MD",
+            "https://doi.org/10.1016/j.jpowsour.2020.229103"
+          ],
+          "license": "충돌: 루트 CC BY-NC-SA 4.0 / 하위 README GPL3; API license:null. 재사용 범위 확정 필요.",
+          "pushed_at": "2021-01-11T10:53:02Z",
+          "last_commit_at": "2021-01-11T10:52:48Z",
+          "head_sha": "8dcd2a4010c42f09b182180f983c83d324997163",
+          "paper_ids": [
+            "P065"
+          ],
+          "publication_doi": "10.1016/j.jpowsour.2020.229103",
+          "paper_code_doi": "10.5281/zenodo.3901441",
+          "fork_metadata": false,
+          "archived": false,
+          "validation_level": "논문 코드 DOI 직접 일치 / 핵심 R·Python 코드 정적 검토 / 실행 미검증",
+          "reuse_level": "해석 가능한 baseline 설계 참조"
+        },
+        {
+          "repo": "Heet0910/LFP-DEM-Calendering",
+          "url": "https://github.com/Heet0910/LFP-DEM-Calendering",
+          "ax_lanes": [
+            "AX-4"
+          ],
+          "priority": "조건부 참고 · 학부 논문용 연구 코드",
+          "function_ko": "건식 LFP/CB/PTFE 3상 전극의 압축·결합 손상·스프링백·구조 지표 계산",
+          "implemented": [
+            "run_calendering.py: LAMMPS simulation orchestration",
+            "generate_initial_electrode.py 및 input/geometry_materials_config.py: 3상 초기 구조와 물성 설정",
+            "input/in.calendering_template.liggghts: Hertz 접촉, BPM bond 설정, 평판 settling→compression→hold→partial decompression→wall removal",
+            "postproc/analyze_porosity_pressure.py, bond_breakage_and_connectivity.py: 압력·기공률·결합/연결성 산출",
+            "bond_damage_energy_model.py: 결합 손상 계수로 기하학적 에너지밀도를 보정하는 모형"
+          ],
+          "limitations": [
+            "README 출처는 2026 B.Tech thesis. 이번 검색에서 동료심사 논문·독립 실험 검증 연결은 확인하지 못함.",
+            "LFP:CB:PTFE=94:3:3으로 황화물 SE를 포함하지 않음.",
+            "이동 평판 압축과 bond 모델이며 실제 회전 롤·장력·기계 gap 제어가 아님.",
+            "부분 감압량/결합물성/에너지 손상 계수 가정에 민감하므로 보고된 최적 압축률·VED·절감액을 자체 설비 결과로 사용하면 안 됨.",
+            "LICENSE는 MIT라는 제목과 짧은 허용 문장만 있는 229-byte 축약본이며 GitHub는 Other/NOASSERTION. 표준 MIT 전문과 동일하다고 표기하지 않음.",
+            "설치 및 실행하지 않았음."
+          ],
+          "adoption_ko": "건식 PTFE 연결망의 손상과 자유 완화 지표를 모델링하는 아이디어를 비교하는 보조 사례. P017 소재계에 맞춘 SE 접촉 및 실험 보정이 선행되어야 함.",
+          "evidence_urls": [
+            "https://github.com/Heet0910/LFP-DEM-Calendering/blob/main/README.md",
+            "https://github.com/Heet0910/LFP-DEM-Calendering/blob/main/input/in.calendering_template.liggghts",
+            "https://github.com/Heet0910/LFP-DEM-Calendering/blob/main/run_calendering.py",
+            "https://github.com/Heet0910/LFP-DEM-Calendering/blob/main/LICENSE"
+          ],
+          "license": "축약된 MIT 제목의 허용 문구만 확인; API Other/NOASSERTION",
+          "pushed_at": "2026-05-20T10:38:19Z",
+          "last_commit_at": "2026-05-20T10:38:19Z",
+          "head_sha": "336f645a5ae2d9cb27b91d7ab355ee20f9e7d780",
+          "paper_ids": [],
+          "publication": "README: H. V. Patel, DEM-BPM Simulation of LiFePO4 Battery Electrode Calendering, B.Tech Thesis, PDEU, 2026.",
+          "fork_metadata": false,
+          "archived": false,
+          "validation_level": "실제 템플릿 코드 확인 / 학위논문 출처는 README 진술 / 독립 검증 미확인",
+          "reuse_level": "보조 연구 아이디어"
+        }
+      ],
+      "adjacent": [
+        {
+          "repo": "ARTISTIC-ERC/electrode-heterogeneity",
+          "url": "https://github.com/ARTISTIC-ERC/electrode-heterogeneity",
+          "ax_lanes": [
+            "AX-2",
+            "AX-4"
+          ],
+          "priority": "인접 참고",
+          "function_ko": "NMC811 코팅의 두께·로딩 불균일도를 PCA/K-means로 정의하고 제조 조건에서 불균일 확률을 GNB로 예측",
+          "implemented": [
+            "definition.R: PCA, K-means, 변동성 비교",
+            "main.py: GaussianNB, oversampling, 분류·확률 지도",
+            "Experimental-Dataset.csv"
+          ],
+          "limitations": [
+            "입력 Comma Gap은 코팅 gap이며 롤프레스 gap이 아님.",
+            "main.py가 scaler.fit을 Dataset 전체에 적용해 test 분포 정보가 들어가는 전처리 누출 가능성. 자체 적용 시 train에만 fit하고 배치별 CV로 변경.",
+            "main.py의 데이터 경로 ./data/experimental_data.csv와 저장소 실제 Experimental-Dataset.csv 경로가 다름. 스크립트 조정 필요.",
+            "폐루프 제어·황화물 건식 전극 검증 없음."
+          ],
+          "evidence_urls": [
+            "https://github.com/ARTISTIC-ERC/electrode-heterogeneity/blob/master/main.py",
+            "https://github.com/ARTISTIC-ERC/electrode-heterogeneity/blob/master/definition.R",
+            "https://github.com/ARTISTIC-ERC/electrode-heterogeneity/blob/master/README.md",
+            "https://doi.org/10.1016/j.egyai.2021.100090"
+          ],
+          "license": "README CC BY-NC-SA4.0; API license:null",
+          "pushed_at": "2023-06-27T12:12:53Z",
+          "head_sha": "6c70497a3ea42b1019fb737237219e3cd69de8e9",
+          "paper_ids": [],
+          "publication_doi": "10.1016/j.egyai.2021.100090",
+          "fork_metadata": false,
+          "archived": false
+        }
+      ],
+      "excluded": [
+        {
+          "repo": "CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design",
+          "url": "https://github.com/CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design",
+          "reason_ko": "실제 code/bo_pybamm.py는 Chen2020 DFN의 두께·기공률·입자반경 대상 LHS8+BO20, EI/UCB/Random 3 seed 비교. README는 real WMG validated라지만 report/report_draft_v1.md는 제조 셀 실험검증이 범위 밖이라고 명시. 실기 calendering 검증 사례로 채택하지 않음.",
+          "evidence_urls": [
+            "https://github.com/CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design/blob/main/code/bo_pybamm.py",
+            "https://github.com/CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design/blob/main/report/report_draft_v1.md",
+            "https://github.com/CountryRush/SML-DOE-Lithium-Ion-Battery-Cathode-Design/blob/main/README.md"
+          ],
+          "license": "MIT code; data separate licenses",
+          "pushed_at": "2026-11-07T09:30:03Z"
+        },
+        {
+          "repo": "JosephJAlappat/DYNAWIN",
+          "url": "https://github.com/JosephJAlappat/DYNAWIN",
+          "reason_ko": "Windows용 dynamic island의 배터리 잔량·달력 기능으로 검색 오탐."
+        },
+        {
+          "repo": "Chanakyakhil/battery-electrode-manufacturing-modeling",
+          "url": "https://github.com/Chanakyakhil/battery-electrode-manufacturing-modeling",
+          "reason_ko": "README가 100,000 model-generated 시나리오 및 1,500-lot 인공 drift/SPC 자료라고 명시. 실제 제조 데이터·실증 시스템으로 채택하지 않음. 세부 코드는 이번 하위 작업에서 검토하지 않음."
+        },
+        {
+          "repo": "txmchina/cm700mm-calender-demo",
+          "url": "https://github.com/txmchina/cm700mm-calender-demo",
+          "reason_ko": "3D 설비 전시/오프라인 인터랙션과 SCADA simulation을 설명하는 최근 demo. 실기 PLC 연결과 폐루프 공정 검증은 README만으로 확인 불가. 핵심 AX-4 연구 근거에서 제외."
+        }
+      ],
+      "main_conclusion_ko": "P061/P065의 공개 연구 구현 계보를 찾았다. 자체 황화물 dry 소재·장비 set-gap과 연결된 검증된 생산 시스템은 확인하지 못했다. 논문 재현/기준 모델과 현장용 제어 시스템을 분리해 활용해야 한다."
+    },
+    "bo": {
+      "checked_on": "2026-12-01",
+      "scope": "공개 GitHub 기반 배터리/실험 최적화와 다음 실험 추천. 저장소 문서·실제 소스·트리·API 메타데이터 읽기 확인. 설치/실행/보안감사 없음.",
+      "search_queries": [
+        "battery bayesian optimization",
+        "calendering Bayesian optimization github",
+        "ARTISTIC github optimization",
+        "battery asynchronous multi-fidelity GitHub",
+        "FINALES GitHub battery"
+      ],
+      "recommendation_ko": "처음 구현할 소규모 수동 추천 루프는 BayBE와 Ax를 비교하고 하나를 선택한다. 대기 시험이 많아지면 FINALES/F2Opt의 요청·결과 구조를 참고한다. MFBoom은 proxy-fidelity 설계 참고, BatteryBO는 미완성 EHVI 때문에 실행 엔진 후보에서 제외한다.",
+      "roadmap_mapping": [
+        {
+          "gate": "G2",
+          "action_ko": "기존 Sobol+baseline≥2 제조 배치를 먼저 확보한다. 라이브러리의 기본 초기 추천기를 썼다는 이유로 이 요구가 충족되는 것은 아니다."
+        },
+        {
+          "gate": "G4",
+          "action_ko": "material/batch/sample/cell 계보에 따라 제조 배치 단위 검증을 하고 셀 SOP를 고정한다. Ax arm_name CV·F2Opt training R²가 이를 자동 보장하지 않는다."
+        },
+        {
+          "gate": "G5",
+          "action_ko": "후보 recommendation_id와 실제 setpoint/measurement/result/status를 연결한다. pending 수명시험과 빠른 측정 결과를 구분하고, 제조 조건 변경은 campaign/version으로 기록한다."
+        }
+      ],
+      "repos": [
+        {
+          "repo": "emdgroup/baybe",
+          "tier": "우선 검토",
+          "kind": "범용 실험 계획 라이브러리",
+          "fit": "G2·G5, AX-3·AX-4",
+          "summary_ko": "검색 공간과 목표를 정의하고 recommend → 측정 → add_measurements를 반복하는 실험 추천 엔진. 이산·연속 혼합 변수, 금지 조합, Pareto 다목적, 캠페인 저장, 진행 중 실험과 부분 결과 처리를 제공한다.",
+          "confirmed_functions": [
+            "Campaign.recommend(batch_size) / add_measurements",
+            "혼합 검색 공간·제약·ParetoObjective",
+            "TwoPhaseMetaRecommender: 초기 FPS 등 탐색 뒤 모델 기반 추천",
+            "진행 중 실험 pending_experiments와 부분 목표 결과 처리",
+            "캠페인 JSON 직렬화와 backtesting 예제"
+          ],
+          "specific_evidence": [
+            {
+              "path": "examples/Basics/campaign.py",
+              "line": null,
+              "detail_ko": "추천과 측정값 추가의 최소 예제",
+              "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Basics/campaign.py"
+            },
+            {
+              "path": "docs/concepts/async.md",
+              "line": null,
+              "detail_ko": "진행 중 실험과 부분 결과 사용 조건",
+              "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/docs/concepts/async.md"
+            },
+            {
+              "path": "examples/Multi_Target/pareto.py",
+              "line": null,
+              "detail_ko": "다목적 예제(트리에서 존재 확인)",
+              "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Multi_Target/pareto.py"
+            },
+            {
+              "path": "examples/Constraints_Continuous/linear_constraints.py",
+              "line": null,
+              "detail_ko": "연속 제약 예제(트리에서 존재 확인)",
+              "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Constraints_Continuous/linear_constraints.py"
+            },
+            {
+              "path": "tests/test_pending_experiments.py",
+              "line": null,
+              "detail_ko": "진행 중 실험 테스트 존재",
+              "url": "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/tests/test_pending_experiments.py"
+            }
+          ],
+          "data_tests_ko": "tests/ 및 CI workflow, 예제·benchmark가 존재. 읽은 기본 예제의 측정값은 fake data이며 배터리 롤프레스 실험 데이터가 아니다. 실행·테스트는 하지 않았다.",
+          "adaptation_ko": "설정 gap·온도·속도·패스 수를 제어변수, 두께 편차·springback·셀 성능을 목적/제약으로 정의하는 소규모 추천 루프에 적합. G2의 지정 Sobol 계획은 별도 생성 후 결과를 캠페인에 추가하거나 초기 추천기를 연결한다.",
+          "limits": [
+            "롤프레스 장비·계측기 연결이나 자체 제조 배치 검증은 제공하지 않는다.",
+            "pending_experiments는 MC(q) 획득함수에서 지원하며 Random/FPS 같은 비예측 추천기는 이를 사용하지 않는다.",
+            "부분 결과는 objective와 surrogate가 지원하는 경우만 가능하다.",
+            "확인한 기능은 지정 main commit 기준이며 특정 배포판에 모두 포함된다고 단정하지 않는다."
+          ],
+          "repo_url": "https://github.com/emdgroup/baybe",
+          "checked_on": "2026-12-01",
+          "license": "Apache-2.0",
+          "archived": false,
+          "default_branch": "main",
+          "default_branch_commit": "2ea88ddc0447322b8a0219aca127666886529a4c",
+          "default_branch_commit_date": "2026-11-23T14:21:44Z",
+          "repo_pushed_at": "2026-11-30T21:08:14Z",
+          "latest_release": {
+            "tag": "0.15.2",
+            "date": "2026-11-13T10:56:07Z",
+            "url": "https://github.com/emdgroup/baybe/releases/tag/0.15.2"
+          },
+          "metadata_source": "https://api.github.com/repos/emdgroup/baybe",
+          "url": "https://github.com/emdgroup/baybe",
+          "ax_lanes": [
+            "AX-3",
+            "AX-4"
+          ],
+          "function_ko": "검색 공간과 목표를 정의하고 recommend → 측정 → add_measurements를 반복하는 실험 추천 엔진. 이산·연속 혼합 변수, 금지 조합, Pareto 다목적, 캠페인 저장, 진행 중 실험과 부분 결과 처리를 제공한다.",
+          "implemented": [
+            "Campaign.recommend(batch_size) / add_measurements",
+            "혼합 검색 공간·제약·ParetoObjective",
+            "TwoPhaseMetaRecommender: 초기 FPS 등 탐색 뒤 모델 기반 추천",
+            "진행 중 실험 pending_experiments와 부분 목표 결과 처리",
+            "캠페인 JSON 직렬화와 backtesting 예제"
+          ],
+          "limitations": [
+            "롤프레스 장비·계측기 연결이나 자체 제조 배치 검증은 제공하지 않는다.",
+            "pending_experiments는 MC(q) 획득함수에서 지원하며 Random/FPS 같은 비예측 추천기는 이를 사용하지 않는다.",
+            "부분 결과는 objective와 surrogate가 지원하는 경우만 가능하다.",
+            "확인한 기능은 지정 main commit 기준이며 특정 배포판에 모두 포함된다고 단정하지 않는다."
+          ],
+          "priority": "우선 검토",
+          "evidence_urls": [
+            "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Basics/campaign.py",
+            "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/docs/concepts/async.md",
+            "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Multi_Target/pareto.py",
+            "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/examples/Constraints_Continuous/linear_constraints.py",
+            "https://github.com/emdgroup/baybe/blob/2ea88ddc0447322b8a0219aca127666886529a4c/tests/test_pending_experiments.py"
+          ],
+          "pushed_at": "2026-11-30T21:08:14Z",
+          "execution_validation": "실행 검증 미수행",
+          "family": "baybe"
+        },
+        {
+          "repo": "meta/Ax",
+          "tier": "우선 검토",
+          "kind": "범용 실험 최적화·운영 프레임워크",
+          "fit": "G2·G4·G5, AX-3·AX-4",
+          "summary_ko": "초기 탐색, 제약·다목적 BO와 trial 상태·실험 저장·비동기 실행을 함께 다루는 플랫폼. 우리 로드맵의 추천→실험→결과→다음 추천 운영에 가장 넓은 구성요소가 있다.",
+          "confirmed_functions": [
+            "Client.get_next_trials / complete_trial",
+            "SobolGenerator와 BoTorch 기반 모델",
+            "parameter 및 outcome constraints, multiple objectives, noisy observations",
+            "Orchestrator: 동시 실행 수·실패 한도·결과 polling·재개",
+            "cross_validate와 custom fold_generator"
+          ],
+          "specific_evidence": [
+            {
+              "path": "README.md",
+              "line": null,
+              "detail_ko": "Client ask/tell API와 기능 범위",
+              "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/README.md"
+            },
+            {
+              "path": "docs/orchestration.mdx",
+              "line": null,
+              "detail_ko": "외부 Runner/Metric을 연결하는 비동기 운영",
+              "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/docs/orchestration.mdx"
+            },
+            {
+              "path": "ax/adapter/cross_validation.py",
+              "line": 90,
+              "detail_ko": "기본 CV가 arm_name 기준임을 명시",
+              "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/adapter/cross_validation.py#L90"
+            },
+            {
+              "path": "ax/adapter/cross_validation.py",
+              "line": 108,
+              "detail_ko": "custom fold_generator 지원",
+              "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/adapter/cross_validation.py#L108"
+            },
+            {
+              "path": "ax/generators/random/sobol.py",
+              "line": null,
+              "detail_ko": "Sobol 구현 존재",
+              "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/generators/random/sobol.py"
+            },
+            {
+              "path": "tutorials/materials_science/materials_science.ipynb",
+              "line": null,
+              "detail_ko": "재료 분야 예제 존재(코드 실행 안 함)",
+              "url": "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/tutorials/materials_science/materials_science.ipynb"
+            }
+          ],
+          "data_tests_ko": "여러 모듈의 tests와 build-and-test workflow 확인. README 예제는 인공 Booth 함수로 배터리 현장 검증이 아니다.",
+          "adaptation_ko": "G2 초기 Sobol과 G5 BO 추천을 하나의 trial 기록에 연결하고, G4에서는 batch_id 기반 fold_generator를 직접 제공한다. 수명시험 pending 상태와 빠른 두께·저항 측정 상태를 구분한다.",
+          "limits": [
+            "기본 arm_name 분리는 제조 배치 분리 검증과 다르다. 배치·원재료 lot·셀 계보 관리와 검증을 직접 구현해야 한다.",
+            "실제 롤프레스 조작은 사용자 Runner/Metric 구현과 공정 SOP에 달려 있다.",
+            "우리 로드맵의 AX와 제품명 Ax는 서로 다른 의미다.",
+            "head API와 배포판 사이 차이를 피하려면 버전 고정 후 소규모 재현 검증이 필요하다."
+          ],
+          "repo_url": "https://github.com/meta/Ax",
+          "checked_on": "2026-12-01",
+          "license": "MIT",
+          "archived": false,
+          "default_branch": "main",
+          "default_branch_commit": "a86d5b039ae3e31631815e02b0cee454e0b3dc6f",
+          "default_branch_commit_date": "2026-11-30T19:53:39Z",
+          "repo_pushed_at": "2026-11-30T19:56:05Z",
+          "latest_release": {
+            "tag": "1.3.1",
+            "date": "2026-06-09T17:00:13Z",
+            "url": "https://github.com/meta/Ax/releases/tag/1.3.1"
+          },
+          "metadata_source": "https://api.github.com/repos/meta/Ax",
+          "url": "https://github.com/meta/Ax",
+          "ax_lanes": [
+            "AX-3",
+            "AX-4"
+          ],
+          "function_ko": "초기 탐색, 제약·다목적 BO와 trial 상태·실험 저장·비동기 실행을 함께 다루는 플랫폼. 우리 로드맵의 추천→실험→결과→다음 추천 운영에 가장 넓은 구성요소가 있다.",
+          "implemented": [
+            "Client.get_next_trials / complete_trial",
+            "SobolGenerator와 BoTorch 기반 모델",
+            "parameter 및 outcome constraints, multiple objectives, noisy observations",
+            "Orchestrator: 동시 실행 수·실패 한도·결과 polling·재개",
+            "cross_validate와 custom fold_generator"
+          ],
+          "limitations": [
+            "기본 arm_name 분리는 제조 배치 분리 검증과 다르다. 배치·원재료 lot·셀 계보 관리와 검증을 직접 구현해야 한다.",
+            "실제 롤프레스 조작은 사용자 Runner/Metric 구현과 공정 SOP에 달려 있다.",
+            "우리 로드맵의 AX와 제품명 Ax는 서로 다른 의미다.",
+            "head API와 배포판 사이 차이를 피하려면 버전 고정 후 소규모 재현 검증이 필요하다."
+          ],
+          "priority": "우선 검토",
+          "evidence_urls": [
+            "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/README.md",
+            "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/docs/orchestration.mdx",
+            "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/adapter/cross_validation.py#L90",
+            "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/adapter/cross_validation.py#L108",
+            "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/ax/generators/random/sobol.py",
+            "https://github.com/meta/Ax/blob/a86d5b039ae3e31631815e02b0cee454e0b3dc6f/tutorials/materials_science/materials_science.ipynb"
+          ],
+          "pushed_at": "2026-11-30T19:56:05Z",
+          "execution_validation": "실행 검증 미수행",
+          "family": "Ax"
+        },
+        {
+          "repo": "BIG-MAP/FINALES2",
+          "tier": "운영 구조 참고",
+          "kind": "배터리 실험·시뮬레이션 요청 중개 서버",
+          "fit": "G5, AX-1·AX-3·AX-4",
+          "summary_ko": "실험자·장비·시뮬레이터·최적화기가 요청과 결과를 공통 서버로 주고받게 하는 배터리 연구 인프라. 실제 배터리 자율 최적화 논문에 연결된다. 최적화 알고리즘 자체는 별도 tenant가 담당한다.",
+          "confirmed_functions": [
+            "request/result/tenant 데이터 모델과 상태 로그",
+            "서버 endpoints 및 referenceTenant/referenceMethod",
+            "데이터베이스 영속화, Docker와 local 설치 구성",
+            "별도 F2Opt 최적화 tenant와 결합 가능한 구조"
+          ],
+          "specific_evidence": [
+            {
+              "path": "src/FINALES2/db/tables/requests.py",
+              "line": null,
+              "detail_ko": "요청 DB 모델 존재",
+              "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/requests.py"
+            },
+            {
+              "path": "src/FINALES2/db/tables/results.py",
+              "line": null,
+              "detail_ko": "결과 DB 모델 존재",
+              "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/results.py"
+            },
+            {
+              "path": "src/FINALES2/db/tables/status_log_requests.py",
+              "line": null,
+              "detail_ko": "요청 상태 로그 모델 존재",
+              "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/status_log_requests.py"
+            },
+            {
+              "path": "src/FINALES2/server/endpoints.py",
+              "line": null,
+              "detail_ko": "서버 API 구현 존재",
+              "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/server/endpoints.py"
+            },
+            {
+              "path": "src/FINALES2/tenants/referenceTenant.py",
+              "line": null,
+              "detail_ko": "장비/계산 연결 reference tenant 존재",
+              "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/tenants/referenceTenant.py"
+            },
+            {
+              "path": "README.md",
+              "line": null,
+              "detail_ko": "설치·영속화·서버 구성 문서 확인",
+              "url": "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/README.md"
+            }
+          ],
+          "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202403263",
+          "data_tests_ko": "src/FINALES2/tests/engine 두 테스트 파일 및 CI workflow 존재. 논문은 데이터 공개 DOI 10.24435/materialscloud:qt-1s를 명시하나 이번 조사에서는 데이터 다운로드·실행 안 함.",
+          "adaptation_ko": "gap 조건 추천, 시편 제조, 두께 측정, EIS, 수명시험을 각각 요청/결과로 연결할 때 참고. 초기 수동 실험 단계에서는 요청·완료·실패 상태 모델만 가져와도 유용하다.",
+          "limits": [
+            "롤프레스 제어기나 완성된 현장 MES가 아니다.",
+            "서버+각 장비 tenant+schema+optimizer를 연결하는 통합 개발이 필요하다.",
+            "repo pushed_at은 2026년이지만 확인한 기본 브랜치 최신 commit은 2024년이다. 활발한 기능 개발로 과장하지 않는다."
+          ],
+          "repo_url": "https://github.com/BIG-MAP/FINALES2",
+          "checked_on": "2026-12-01",
+          "license": "MIT",
+          "archived": false,
+          "default_branch": "main",
+          "default_branch_commit": "a100bb63f92e4674cfd2221b8c6c142ad50cccbc",
+          "default_branch_commit_date": "2024-05-08T06:08:22Z",
+          "repo_pushed_at": "2026-03-06T23:21:04Z",
+          "latest_release": {
+            "tag": "v1.1.0",
+            "date": "2024-04-17T14:30:41Z",
+            "url": "https://github.com/BIG-MAP/FINALES2/releases/tag/v1.1.0"
+          },
+          "metadata_source": "https://api.github.com/repos/BIG-MAP/FINALES2",
+          "url": "https://github.com/BIG-MAP/FINALES2",
+          "ax_lanes": [
+            "AX-1",
+            "AX-3",
+            "AX-4"
+          ],
+          "function_ko": "실험자·장비·시뮬레이터·최적화기가 요청과 결과를 공통 서버로 주고받게 하는 배터리 연구 인프라. 실제 배터리 자율 최적화 논문에 연결된다. 최적화 알고리즘 자체는 별도 tenant가 담당한다.",
+          "implemented": [
+            "request/result/tenant 데이터 모델과 상태 로그",
+            "서버 endpoints 및 referenceTenant/referenceMethod",
+            "데이터베이스 영속화, Docker와 local 설치 구성",
+            "별도 F2Opt 최적화 tenant와 결합 가능한 구조"
+          ],
+          "limitations": [
+            "롤프레스 제어기나 완성된 현장 MES가 아니다.",
+            "서버+각 장비 tenant+schema+optimizer를 연결하는 통합 개발이 필요하다.",
+            "repo pushed_at은 2026년이지만 확인한 기본 브랜치 최신 commit은 2024년이다. 활발한 기능 개발로 과장하지 않는다."
+          ],
+          "priority": "운영 구조 참고",
+          "evidence_urls": [
+            "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/requests.py",
+            "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/results.py",
+            "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/db/tables/status_log_requests.py",
+            "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/server/endpoints.py",
+            "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/src/FINALES2/tenants/referenceTenant.py",
+            "https://github.com/BIG-MAP/FINALES2/blob/a100bb63f92e4674cfd2221b8c6c142ad50cccbc/README.md"
+          ],
+          "pushed_at": "2026-03-06T23:21:04Z",
+          "execution_validation": "실행 검증 미수행",
+          "family": "FINALES2 + F2Opt"
+        },
+        {
+          "repo": "BIG-MAP/F2Opt",
+          "tier": "운영 구조 참고",
+          "kind": "FINALES2용 BO 추천 tenant",
+          "fit": "G5, AX-3·AX-4",
+          "summary_ko": "공통 중개 서버에서 결과를 읽고, 허용 조성 후보를 만들고, single-/multi-task GP와 Expected Improvement로 다음 실험 요청을 등록하는 실제 루프 코드가 있다.",
+          "confirmed_functions": [
+            "get_queue / get_results / get_limitations / optimisation_step",
+            "제한된 조성 후보 생성과 데이터 rating 필터",
+            "초기 RandomOptimizer → 데이터 축적 후 GP/EI",
+            "실험·분자동역학 양쪽 conductivity task 구성 예제",
+            "max_queue_size와 mock/shadow 옵션"
+          ],
+          "specific_evidence": [
+            {
+              "path": "src/main.py",
+              "line": 56,
+              "detail_ko": "대기 요청 조회",
+              "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/main.py#L56"
+            },
+            {
+              "path": "src/main.py",
+              "line": 100,
+              "detail_ko": "결과 조회→추천→다음 요청 루프",
+              "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/main.py#L100"
+            },
+            {
+              "path": "src/data.py",
+              "line": 291,
+              "detail_ko": "목적함수 1개 제한",
+              "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L291"
+            },
+            {
+              "path": "src/data.py",
+              "line": 346,
+              "detail_ko": "표시 R²는 학습 데이터로 계산",
+              "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L346"
+            },
+            {
+              "path": "src/data.py",
+              "line": 383,
+              "detail_ko": "multi-task에서도 학습 데이터 R²",
+              "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L383"
+            },
+            {
+              "path": "src/optimizer.py",
+              "line": null,
+              "detail_ko": "GP 및 Expected Improvement 구현",
+              "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/optimizer.py"
+            },
+            {
+              "path": "config/ocond.json",
+              "line": null,
+              "detail_ko": "two_electrode와 molecular_dynamics conductivity 설정",
+              "url": "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/config/ocond.json"
+            }
+          ],
+          "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202403263",
+          "data_tests_ko": "tests/test_composition.py와 tests/test_data.py 존재. README 개발 환경 Python 3.10.10. 이번 조사는 읽기 검증만 진행.",
+          "adaptation_ko": "측정 종류별 대기열·완료 결과·유효성 등급을 관리하는 방식과 실험/계산 task 구분을 참고한다. 추천 엔진은 우리 목적수와 제약에 맞는 BayBE/Ax로 교체하는 선택지도 있다.",
+          "limits": [
+            "코드가 목적함수 1개만 허용한다. 롤프레스 다목적 최적화에 그대로 사용할 수 없다.",
+            "학습 데이터 R²는 배치 외 검증 성능이 아니다. G4 batch split 검증을 따로 수행해야 한다.",
+            "대기열 수 관리가 pending 후보를 획득함수에서 고려하는 비동기 BO와 같다고 단정할 수 없다.",
+            "조성·전해질 schema가 중심이며 gap·하중·패스 계보용 변환이 필요하다."
+          ],
+          "repo_url": "https://github.com/BIG-MAP/F2Opt",
+          "checked_on": "2026-12-01",
+          "license": "MIT",
+          "archived": false,
+          "default_branch": "main",
+          "default_branch_commit": "c449a4b2dcf6c02ac092e93737ffaaafe2472f5a",
+          "default_branch_commit_date": "2024-05-13T06:59:37Z",
+          "repo_pushed_at": "2024-05-13T07:06:32Z",
+          "latest_release": null,
+          "metadata_source": "https://api.github.com/repos/BIG-MAP/F2Opt",
+          "url": "https://github.com/BIG-MAP/F2Opt",
+          "ax_lanes": [
+            "AX-3",
+            "AX-4"
+          ],
+          "function_ko": "공통 중개 서버에서 결과를 읽고, 허용 조성 후보를 만들고, single-/multi-task GP와 Expected Improvement로 다음 실험 요청을 등록하는 실제 루프 코드가 있다.",
+          "implemented": [
+            "get_queue / get_results / get_limitations / optimisation_step",
+            "제한된 조성 후보 생성과 데이터 rating 필터",
+            "초기 RandomOptimizer → 데이터 축적 후 GP/EI",
+            "실험·분자동역학 양쪽 conductivity task 구성 예제",
+            "max_queue_size와 mock/shadow 옵션"
+          ],
+          "limitations": [
+            "코드가 목적함수 1개만 허용한다. 롤프레스 다목적 최적화에 그대로 사용할 수 없다.",
+            "학습 데이터 R²는 배치 외 검증 성능이 아니다. G4 batch split 검증을 따로 수행해야 한다.",
+            "대기열 수 관리가 pending 후보를 획득함수에서 고려하는 비동기 BO와 같다고 단정할 수 없다.",
+            "조성·전해질 schema가 중심이며 gap·하중·패스 계보용 변환이 필요하다."
+          ],
+          "priority": "운영 구조 참고",
+          "evidence_urls": [
+            "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/main.py#L56",
+            "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/main.py#L100",
+            "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L291",
+            "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L346",
+            "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/data.py#L383",
+            "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/src/optimizer.py",
+            "https://github.com/BIG-MAP/F2Opt/blob/c449a4b2dcf6c02ac092e93737ffaaafe2472f5a/config/ocond.json"
+          ],
+          "pushed_at": "2024-05-13T07:06:32Z",
+          "execution_validation": "실행 검증 미수행",
+          "family": "FINALES2 + F2Opt"
+        },
+        {
+          "repo": "jpfolch/MFBoom",
+          "tier": "연구 방법 참고",
+          "kind": "배터리 응용 다중 충실도·비동기 BO 논문 재현 코드",
+          "fit": "G4·G5, AX-3·AX-4",
+          "summary_ko": "coin-cell 같은 빠른 저비용 평가와 pouch-cell 같은 느린 평가를 함께 이용하는 multi-fidelity, asynchronous batch BO 연구 코드. 기다리는 실험이 있어도 다음 후보를 선택하는 문제에 직접 연결된다.",
+          "confirmed_functions": [
+            "mfBatchEnvironment의 fidelity별 완료 시간·pending queue",
+            "MF-UCB·MF-MES·MF-TuRBO 등 비교 실험 선택 코드",
+            "익명화 battery CSV와 GP sample 기반 battery benchmark",
+            "시간·비용 비율과 low/high fidelity 상관을 바꾸는 benchmark"
+          ],
+          "specific_evidence": [
+            {
+              "path": "environment.py",
+              "line": null,
+              "detail_ko": "비동기 fidelity 환경 구현",
+              "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/environment.py"
+            },
+            {
+              "path": "experiments.py",
+              "line": null,
+              "detail_ko": "비교 알고리즘·반복 실행 설정",
+              "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/experiments.py"
+            },
+            {
+              "path": "battery_func.py",
+              "line": null,
+              "detail_ko": "실제 battery data로 GP sample benchmark 생성",
+              "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/battery_func.py"
+            },
+            {
+              "path": "functions.py",
+              "line": 395,
+              "detail_ko": "Battery benchmark 정의",
+              "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/functions.py#L395"
+            },
+            {
+              "path": "functions.py",
+              "line": 439,
+              "detail_ko": "low fidelity를 GP sample 혼합으로 구성",
+              "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/functions.py#L439"
+            },
+            {
+              "path": "data/anonymized_battery_data.csv",
+              "line": null,
+              "detail_ko": "익명화 데이터 파일 존재",
+              "url": "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/data/anonymized_battery_data.csv"
+            }
+          ],
+          "paper_url": "https://doi.org/10.1016/j.compchemeng.2023.108194",
+          "data_tests_ko": "논문 코드와 익명화 CSV는 공개. 별도 tests/ 또는 CI를 확인하지 못했다. 주요 결과 재현·실행은 하지 않았다.",
+          "adaptation_ko": "빠른 전극 측정과 느린 셀 수명 결과를 함께 쓰는 BO를 설계할 때 방법론 참고. 다만 전극 저항과 수명은 같은 목표의 저충실도인지 별도 목적/제약인지 자체 데이터로 먼저 판단해야 한다.",
+          "limits": [
+            "공개 Battery 예제는 익명화 데이터에 맞춘 GP 표본 기반 벤치마크이며 실제 장비를 운영하는 코드가 아니다.",
+            "코드상의 평가 시간 10:1 및 비용 2:1은 벤치마크 설정이지 우리 공정 실측값이 아니다.",
+            "기본 브랜치 마지막 변경은 2023년이며 최신 의존성 호환성을 확인하지 않았다.",
+            "빠른 proxy와 최종 성능의 상관·편향을 제조 배치 밖에서 검증한 뒤 사용해야 한다."
+          ],
+          "repo_url": "https://github.com/jpfolch/MFBoom",
+          "checked_on": "2026-12-01",
+          "license": "BSD-3-Clause",
+          "archived": false,
+          "default_branch": "main",
+          "default_branch_commit": "6d32a8027a4cbcdb308c28ebcf89397f8f55b58d",
+          "default_branch_commit_date": "2023-03-07T12:23:09Z",
+          "repo_pushed_at": "2023-03-07T12:23:09Z",
+          "latest_release": null,
+          "metadata_source": "https://api.github.com/repos/jpfolch/MFBoom",
+          "url": "https://github.com/jpfolch/MFBoom",
+          "ax_lanes": [
+            "AX-3",
+            "AX-4"
+          ],
+          "function_ko": "coin-cell 같은 빠른 저비용 평가와 pouch-cell 같은 느린 평가를 함께 이용하는 multi-fidelity, asynchronous batch BO 연구 코드. 기다리는 실험이 있어도 다음 후보를 선택하는 문제에 직접 연결된다.",
+          "implemented": [
+            "mfBatchEnvironment의 fidelity별 완료 시간·pending queue",
+            "MF-UCB·MF-MES·MF-TuRBO 등 비교 실험 선택 코드",
+            "익명화 battery CSV와 GP sample 기반 battery benchmark",
+            "시간·비용 비율과 low/high fidelity 상관을 바꾸는 benchmark"
+          ],
+          "limitations": [
+            "공개 Battery 예제는 익명화 데이터에 맞춘 GP 표본 기반 벤치마크이며 실제 장비를 운영하는 코드가 아니다.",
+            "코드상의 평가 시간 10:1 및 비용 2:1은 벤치마크 설정이지 우리 공정 실측값이 아니다.",
+            "기본 브랜치 마지막 변경은 2023년이며 최신 의존성 호환성을 확인하지 않았다.",
+            "빠른 proxy와 최종 성능의 상관·편향을 제조 배치 밖에서 검증한 뒤 사용해야 한다."
+          ],
+          "priority": "연구 방법 참고",
+          "evidence_urls": [
+            "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/environment.py",
+            "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/experiments.py",
+            "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/battery_func.py",
+            "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/functions.py#L395",
+            "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/functions.py#L439",
+            "https://github.com/jpfolch/MFBoom/blob/6d32a8027a4cbcdb308c28ebcf89397f8f55b58d/data/anonymized_battery_data.csv"
+          ],
+          "pushed_at": "2023-03-07T12:23:09Z",
+          "execution_validation": "실행 검증 미수행",
+          "family": "MFBoom"
+        },
+        {
+          "repo": "pchliu/BatteryBO",
+          "tier": "제한적 연구 참고",
+          "kind": "양극 도핑 조성 다목적 학습·후보 탐색 논문 코드",
+          "fit": "G4·G5, AX-3·AX-4",
+          "summary_ko": "원소·농도 입력을 set transformer로 표현하고 multi-task GP로 여러 전기화학 특성을 예측하는 논문 코드. 학습 데이터·체크포인트와 후보 CSV 생성 흐름은 확인되지만 핵심 EHVI 경로는 미완성이다.",
+          "confirmed_functions": [
+            "Materials Project 사전학습과 실험 데이터 fine-tuning",
+            "원소·농도 조합 열거와 예측 평균·표준편차 CSV 저장",
+            "greedy_mean 및 UCB 기반 후보 점수 함수",
+            "data/lcp_data.csv, pretrain_all.csv 및 checkpoint 파일 존재"
+          ],
+          "specific_evidence": [
+            {
+              "path": "README.md",
+              "line": null,
+              "detail_ko": "논문·학습 데이터·사용 범위",
+              "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/README.md"
+            },
+            {
+              "path": "batterybo/enumerate.py",
+              "line": 204,
+              "detail_ko": "acquisition_ehvi 함수가 stub임을 명시",
+              "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/enumerate.py#L204"
+            },
+            {
+              "path": "batterybo/enumerate.py",
+              "line": 207,
+              "detail_ko": "EHVI 경로가 torch.rand(N)를 반환",
+              "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/enumerate.py#L207"
+            },
+            {
+              "path": "configs/enumerate.yaml",
+              "line": 31,
+              "detail_ko": "기본 추천 방식은 greedy_mean",
+              "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/configs/enumerate.yaml#L31"
+            },
+            {
+              "path": "batterybo/train.py",
+              "line": null,
+              "detail_ko": "학습 파이프라인 파일 존재",
+              "url": "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/train.py"
+            }
+          ],
+          "paper_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202519790",
+          "data_tests_ko": "학습 CSV·체크포인트가 공개돼 있다. 별도 tests/나 CI는 확인되지 않았고 실행하지 않았다.",
+          "adaptation_ko": "예측값뿐 아니라 불확실성·추천 점수와 함께 후보 표를 내보내는 UX를 참고할 수 있다. 원소 조성 표현 모델을 롤프레스 gap·온도 변수에 그대로 이전하지 않는다.",
+          "limits": [
+            "acquisition_ehvi는 무작위 값을 반환하므로 완성된 EHVI 최적화 엔진으로 채택하면 안 된다.",
+            "연구 주제는 양극 도핑 조성이며 롤프레스 공정 제어가 아니다.",
+            "학습 모델·사전학습 표현의 전이 유효성을 우리 소재·공정에서 확인해야 한다.",
+            "현재 공개 코드의 완성도와 논문 실험 결과를 구분해 평가해야 한다."
+          ],
+          "repo_url": "https://github.com/pchliu/BatteryBO",
+          "checked_on": "2026-12-01",
+          "license": "MIT",
+          "archived": false,
+          "default_branch": "main",
+          "default_branch_commit": "a608df687c72e4efee7ac74a89b2a9b8a25d56e6",
+          "default_branch_commit_date": "2026-02-15T19:20:42Z",
+          "repo_pushed_at": "2026-02-15T19:20:48Z",
+          "latest_release": null,
+          "metadata_source": "https://api.github.com/repos/pchliu/BatteryBO",
+          "url": "https://github.com/pchliu/BatteryBO",
+          "ax_lanes": [
+            "AX-3",
+            "AX-4"
+          ],
+          "function_ko": "원소·농도 입력을 set transformer로 표현하고 multi-task GP로 여러 전기화학 특성을 예측하는 논문 코드. 학습 데이터·체크포인트와 후보 CSV 생성 흐름은 확인되지만 핵심 EHVI 경로는 미완성이다.",
+          "implemented": [
+            "Materials Project 사전학습과 실험 데이터 fine-tuning",
+            "원소·농도 조합 열거와 예측 평균·표준편차 CSV 저장",
+            "greedy_mean 및 UCB 기반 후보 점수 함수",
+            "data/lcp_data.csv, pretrain_all.csv 및 checkpoint 파일 존재"
+          ],
+          "limitations": [
+            "acquisition_ehvi는 무작위 값을 반환하므로 완성된 EHVI 최적화 엔진으로 채택하면 안 된다.",
+            "연구 주제는 양극 도핑 조성이며 롤프레스 공정 제어가 아니다.",
+            "학습 모델·사전학습 표현의 전이 유효성을 우리 소재·공정에서 확인해야 한다.",
+            "현재 공개 코드의 완성도와 논문 실험 결과를 구분해 평가해야 한다."
+          ],
+          "priority": "제한적 연구 참고",
+          "evidence_urls": [
+            "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/README.md",
+            "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/enumerate.py#L204",
+            "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/enumerate.py#L207",
+            "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/configs/enumerate.yaml#L31",
+            "https://github.com/pchliu/BatteryBO/blob/a608df687c72e4efee7ac74a89b2a9b8a25d56e6/batterybo/train.py"
+          ],
+          "pushed_at": "2026-02-15T19:20:48Z",
+          "execution_validation": "실행 검증 미수행",
+          "family": "BatteryBO"
+        }
+      ],
+      "not_recommended_or_not_confirmed": [
+        {
+          "repo": "WangGroupFDU/Bayes_optimization",
+          "url": "https://github.com/WangGroupFDU/Bayes_optimization",
+          "reason_ko": "검색 후보로 찾았으나 repository metadata에 license가 없고 이번 우선 검토 6개보다 재사용 근거가 약해 상세 추천에서 제외.",
+          "last_pushed": "2025-02-20T07:05:38Z"
+        },
+        {
+          "project": "ARTISTIC",
+          "url": "https://www.erc-artistic.eu/computational-portal",
+          "reason_ko": "공식 배터리 제조 모델·데이터 portal과 BO 논문은 확인. 이번 BO 조사 범위에서 제조 BO 전체 루프의 공식 공개 GitHub 저장소는 확인하지 못함. 논문 또는 portal 존재를 공개 코드 제공으로 간주하지 않음.",
+          "paper": "https://www.sciencedirect.com/science/article/pii/S0378775323010509"
+        }
+      ],
+      "cautions_ko": [
+        "범용 BO 라이브러리의 존재는 건식 NCM+SE/Si-Gr+SE/SE separator의 현장 성능 검증을 의미하지 않는다.",
+        "레포명·README만으로 판단하지 않고 실제 함수와 예제/테스트 존재를 확인했다.",
+        "licenses는 API/파일의 명칭 확인이며 법률 자문이나 사내 승인 판정은 아니다.",
+        "commit 날짜는 기본 브랜치, pushed_at은 저장소 전체 갱신 시각으로 구분했다."
+      ]
+    },
+    "quality": {
+      "checked_at": "2026-12-01",
+      "scope": "GitHub 및 공식 데이터/논문 링크의 읽기 조사. README, 실제 구현 파일, 라이선스, GitHub API 메타데이터를 확인했으며 설치·실행·성능 재현은 하지 않음. 공개 검색 결과이므로 모든 선행 구현을 망라한다는 주장은 하지 않음.",
+      "repositories": [
+        {
+          "repo": "evenrose/LIBAD",
+          "url": "https://github.com/evenrose/LIBAD",
+          "created_at": "2026-07-20T22:13:07Z",
+          "pushed_at": "2026-08-11T13:19:01Z",
+          "last_commit_at": "2026-08-11T13:19:01Z",
+          "commit_sha": "8f98f2ebde63cd45660e58d6413f5ccd638966f4",
+          "archived": false,
+          "stars": 1,
+          "evidence_urls": [
+            "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/README.md",
+            "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/LICENSE",
+            "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/dataset.py",
+            "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/engine/evaluation.py",
+            "https://github.com/evenrose/LIBAD/blob/8f98f2ebde63cd45660e58d6413f5ccd638966f4/utils/io_utils.py",
+            "https://huggingface.co/datasets/Evenrose/LIBAD",
+            "https://arxiv.org/abs/2608.07958"
+          ],
+          "ax_lanes": [
+            "AX-2"
+          ],
+          "function_ko": "전극 제조 영상의 다중 센서 결함 탐지 벤치마크",
+          "priority": "높음: 영상 결함의 비교 기준",
+          "maintainer": "Wenbo Sui 외 논문 저자; evenrose 계정의 공식 구현",
+          "license": "코드 BSD-3-Clause; 별도 데이터 CC BY 4.0, Hugging Face 로그인 및 이용조건 동의 필요",
+          "implemented": [
+            "11가지 전극 결함과 VIS/저해상도 X-ray/결합 입력을 다루는 dataset.py",
+            "PatchCore/DA-Core 및 다중 센서 기준 모델, AUROC·AP·FPR95 평가와 점수 맵 저장",
+            "공식 10개 데이터 분할을 재사용하고 실험 설정·결과를 기록하는 흐름"
+          ],
+          "limitations": [
+            "2026년 공개 연구 벤치마크이며 실제 공장 배포 검증은 확인하지 못함",
+            "고해상도 X-ray는 정답 라벨 및 결함 해석용이며 공식 inline 입력이 아님",
+            "자동 분할 구현은 클래스별 무작위 샘플 분할이다. 제조 배치·롤·위치 단위의 외부 검증은 자체 설계해야 함",
+            "전고체·건식 소재와 현재 촬영 장비의 차이에 대한 재검증 필요"
+          ],
+          "maturity": "논문 공식 재현 코드; 최근 생성, 5 commits; 설치·실행 검증 안 함",
+          "application_ko": "우리 결함 분류표를 매핑한 뒤 동일 롤/배치가 학습과 시험에 겹치지 않게 검증한다. 최초에는 VIS 모델로 시작하고 X-ray는 보유 장비에 맞춰 추가한다."
+        },
+        {
+          "repo": "NatLabRockies/MATBOX_Microstructure_analysis_toolbox",
+          "url": "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox",
+          "created_at": "2020-07-01T15:39:33Z",
+          "pushed_at": "2026-10-01T19:38:21Z",
+          "last_commit_at": "2026-10-01T19:38:14Z",
+          "commit_sha": "a45bd9625b99d86ffd83ab9047844b41c8ef409c",
+          "archived": false,
+          "stars": 76,
+          "evidence_urls": [
+            "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/README.md",
+            "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/License.txt",
+            "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/Version_number.txt",
+            "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/src/Microstructure_characterization/Charact_Volumefractions_algorithm.m",
+            "https://github.com/NatLabRockies/MATBOX_Microstructure_analysis_toolbox/blob/a45bd9625b99d86ffd83ab9047844b41c8ef409c/src/Microstructure_characterization/Charact_Tortuosity_main.m"
+          ],
+          "ax_lanes": [
+            "AX-2",
+            "AX-4"
+          ],
+          "function_ko": "전극 미세구조 분할·기공률·연결성·굴곡도 정량화",
+          "priority": "높음: 단면/CT 정량화 구성 요소",
+          "maintainer": "Francois Usseglio-Viretta 및 원 NREL 연구진; 현재 NatLabRockies 조직",
+          "license": "License.txt의 BSD 형태 2개 조건; GitHub 자동 식별은 NOASSERTION. 동봉된 외부 코드 라이선스 별도",
+          "implemented": [
+            "MATLAB GUI 기반 3D TIFF 미세구조 생성·분할·특성화·메시 생성",
+            "Charact_Volumefractions_algorithm.m의 상별 체적분율·나노기공률 통계",
+            "Charact_Tortuosity_main.m의 방향별 유효 수송 특성과 TauFactor 연계"
+          ],
+          "limitations": [
+            "롤프레스 조건→구조의 자동 예측 모델은 아님; 측정 영상과 정답 분할·해상도 검증 필요",
+            "MATLAB 및 사용 모듈 의존성이 필요함",
+            "Version_number.txt는 2.0f Beta May 2026이며 README 일부는 2025 preview 설명으로 문서와 구현 시점이 다름"
+          ],
+          "maturity": "2020년 시작, SoftwareX 논문과 예제·문서 보유; 기능별 베타 상태 확인 필요",
+          "application_ko": "동일 배치의 압연 전후 영상에서 기공률·입자/기공 크기·연결성·방향별 수송 지표를 추출해 셀 ID에 연결한다. 두께·밀도만으로 설명되지 않는 품질을 보완한다."
+        },
+        {
+          "repo": "TRI-AMDD/beep",
+          "url": "https://github.com/TRI-AMDD/beep",
+          "created_at": "2020-02-13T23:09:45Z",
+          "pushed_at": "2026-02-09T05:48:39Z",
+          "last_commit_at": "2026-02-08T06:45:00Z",
+          "commit_sha": "f2b984e4bbf54554d9514c1defc81d09ac2a3dee",
+          "archived": false,
+          "stars": 163,
+          "evidence_urls": [
+            "https://github.com/TRI-AMDD/beep/blob/f2b984e4bbf54554d9514c1defc81d09ac2a3dee/README.md",
+            "https://github.com/TRI-AMDD/beep/blob/f2b984e4bbf54554d9514c1defc81d09ac2a3dee/LICENSE",
+            "https://github.com/TRI-AMDD/beep/blob/f2b984e4bbf54554d9514c1defc81d09ac2a3dee/beep/structure/base.py",
+            "https://github.com/TRI-AMDD/beep/blob/f2b984e4bbf54554d9514c1defc81d09ac2a3dee/beep/features/core.py"
+          ],
+          "ax_lanes": [
+            "AX-1",
+            "AX-3"
+          ],
+          "function_ko": "사이클러 원시 데이터 표준화·검증·수명 예측용 특징 추출",
+          "priority": "높음: 기존 배터리 데이터 처리 기반",
+          "maintainer": "Toyota Research Institute AMDD 및 d3batt 연구 공동체",
+          "license": "Apache-2.0",
+          "implemented": [
+            "Arbin·Maccor·Neware·Biologic 등 형식별 데이터 처리",
+            "BEEPDatapath의 validate/structure/JSON 보관, barcode·protocol·channel_id 메타데이터",
+            "CycleSummaryStats, HPPCResistanceVoltageFeatures, DeltaQFastCharge 등의 특징 추출"
+          ],
+          "limitations": [
+            "전극 제조 계보나 롤프레스 PLC 수집 기능은 없음",
+            "기존 수명 예측의 소재·온도·충전 조건을 우리 전고체 셀에 그대로 적용할 근거는 없음",
+            "barcode→cell_id→coupon_id→roll_id→batch_id 연결표를 별도로 만들어야 함"
+          ],
+          "maturity": "2020년 시작, 동료 심사 SoftwareX 논문·테스트·다수 사이클러 지원; 실제 파일 호환성 시험은 안 함",
+          "application_ko": "우리 사이클러 파일의 첫 표준화 후보로 삼고 용량·저항·초기 열화 특징을 뽑아 배치 단위 검증 데이터에 붙인다."
+        },
+        {
+          "repo": "ImperialCollegeLondon/PyProBE",
+          "url": "https://github.com/ImperialCollegeLondon/PyProBE",
+          "created_at": "2024-05-15T16:36:54Z",
+          "pushed_at": "2026-11-30T17:48:56Z",
+          "last_commit_at": "2026-11-18T10:40:51Z",
+          "commit_sha": "755bb00aa883f3b0cbaf3c225a975701fdcb08ca",
+          "archived": false,
+          "stars": 58,
+          "evidence_urls": [
+            "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/README.md",
+            "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/LICENSE",
+            "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/pyprobe/cell.py",
+            "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/pyprobe/analysis/cycling.py",
+            "https://github.com/ImperialCollegeLondon/PyProBE/blob/755bb00aa883f3b0cbaf3c225a975701fdcb08ca/docs/source/user_guide/writing_an_experiment_record.rst"
+          ],
+          "ax_lanes": [
+            "AX-1",
+            "AX-3"
+          ],
+          "function_ko": "셀별 실험 기록과 충방전 결과를 묶는 분석 도구",
+          "priority": "높음: 실험실용 셀 결과 관리 대안",
+          "maintainer": "Imperial College London, PyProBE 개발진",
+          "license": "BSD-3-Clause",
+          "implemented": [
+            "Cell 객체에 실험 정보와 여러 procedure를 연결하고 파일을 불러오거나 archive로 보관",
+            "사용자 정의 실험 기록 Excel을 Cell.info로 읽으며 Name이 필수 식별 열",
+            "cycling.summary의 충방전 용량·용량 누적량·첫 사이클 대비 SOH 산출, PyBaMM 결과 가져오기"
+          ],
+          "limitations": [
+            "Name 외 제조 계보 항목은 우리 쪽에서 설계해야 함",
+            "기본 SOH 기준은 첫 충전/방전이다. formation 제외 여부와 유지율 기준 사이클은 우리 SOP에 맞게 정해야 함",
+            "롤프레스 제어·영상 처리·인과 모델을 제공하는 도구는 아님"
+          ],
+          "maturity": "2024년 시작, 문서·예제·단위 테스트·활발한 유지보수; 이번 조사에서는 읽기 검토만 수행",
+          "application_ko": "cell_id와 제조 배치·전극 위치·압연 조건·셀 조립 조건을 실험 기록에 함께 넣는다. BEEP과 중복 도입하기보다 실제 장비 파일과 분석 목적에 맞춰 한쪽을 먼저 평가한다."
+        },
+        {
+          "repo": "pybamm-team/PyBaMM",
+          "url": "https://github.com/pybamm-team/PyBaMM",
+          "created_at": "2018-10-31T10:26:29Z",
+          "pushed_at": "2026-11-30T23:48:49Z",
+          "last_commit_at": "2026-11-30T22:16:40Z",
+          "commit_sha": "70e45a95a7339002a57e625bf2a9d84d131df6f3",
+          "archived": false,
+          "stars": 1748,
+          "evidence_urls": [
+            "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/README.md",
+            "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/LICENSE.txt",
+            "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/packages/pybamm/src/pybamm/models/full_battery_models/lithium_ion/dfn.py",
+            "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/packages/pybamm/src/pybamm/models/submodels/transport_efficiency/bruggeman.py",
+            "https://github.com/pybamm-team/PyBaMM/blob/70e45a95a7339002a57e625bf2a9d84d131df6f3/packages/pybamm/src/pybamm/input/parameters/lithium_ion/Chen2020.py"
+          ],
+          "ax_lanes": [
+            "AX-3",
+            "AX-4"
+          ],
+          "function_ko": "전극 특성과 셀 전압·용량을 연결하는 물리 기반 모델",
+          "priority": "중간: 측정 데이터 확보 후 물리 보조 모델",
+          "maintainer": "PyBaMM 개발 커뮤니티",
+          "license": "BSD-3-Clause",
+          "implemented": [
+            "DFN 전기화학 셀 모델과 전극·전해질 하위 모델",
+            "Chen2020 파라미터 파일의 전극 두께·기공률·Bruggeman 계수 등",
+            "Bruggeman 수송효율 모델에서 기공률과 유효 수송 특성을 연결"
+          ],
+          "limitations": [
+            "롤 gap·하중에서 미세구조로 가는 제조 모델은 직접 제공하지 않음",
+            "표준 액계 리튬이온 파라미터를 황화물 전고체의 접촉·압력 효과에 그대로 사용하면 안 됨",
+            "공정→전극 특성의 별도 보정식과 셀 시험 데이터 기반 파라미터 확인이 필요"
+          ],
+          "maturity": "2018년 시작, 문서·통합 테스트·활발한 공동 개발; 라이브러리 성숙도와 우리 소재 적용 검증은 별개",
+          "application_ko": "실측 두께·기공률·수송 지표가 있는 시편의 셀 응답을 설명하는 보조 모델로 사용한다. 전고체는 먼저 모델 적합 범위부터 검토한다."
+        },
+        {
+          "repo": "alfauzan003/mini-mes",
+          "url": "https://github.com/alfauzan003/mini-mes",
+          "created_at": "2026-10-04T03:21:13Z",
+          "pushed_at": "2026-10-04T05:33:37Z",
+          "last_commit_at": "2026-10-04T04:31:44Z",
+          "commit_sha": "242f294e3a840999870780300799117e4a618cf1",
+          "archived": false,
+          "stars": 0,
+          "evidence_urls": [
+            "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/README.md",
+            "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/LICENSE",
+            "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/src/MiniMes.Api/Modules/Lots/Domain/GenealogyLink.cs",
+            "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/src/MiniMes.Api/Modules/Lots/Features/Genealogy/GenealogyQuery.cs",
+            "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/tests/MiniMes.IntegrationTests/Lots/LotEventAppendOnlyTests.cs",
+            "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/src/MiniMes.Api/Modules/Equipment/Parameters/ReadingRecorder.cs",
+            "https://github.com/alfauzan003/mini-mes/blob/242f294e3a840999870780300799117e4a618cf1/backend/src/MiniMes.Api/Modules/Equipment/Parameters/ReadingRetention.cs"
+          ],
+          "ax_lanes": [
+            "AX-1"
+          ],
+          "function_ko": "혼합→코팅→압연→슬리팅의 MES·lot 계보 예제",
+          "priority": "조건부: 화면·데이터 모델 참고",
+          "maintainer": "alfauzan003 개인 계정",
+          "license": "MIT",
+          "implemented": [
+            "부모-자식 lot GenealogyLink 및 앞/뒤 방향 재귀 SQL 조회",
+            "lot 이벤트 수정·삭제를 막는 append-only 동작을 검증하는 테스트 파일",
+            "작업지시·품질 gate·트렌드 화면과 모의 설비 데이터 수집·보존 코드"
+          ],
+          "limitations": [
+            "README가 명시한 시연용 시스템이며 8개 설비도 simulator; 실제 공장 사례가 아님",
+            "README 기본 저장 주기는 10초, 보존기간은 7일이다. 장기 AX 원본 보관·고속 신호 저장에는 수정이 필요",
+            "예시 nip pressure 300 ton은 현장 압력 단위 정의로 가져오면 안 됨",
+            "2026-10-04 생성과 활동이 집중된 신규 개인 저장소로 장기 유지·산업 검증을 확인하지 못함"
+          ],
+          "maturity": "코드와 테스트가 있는 데모; 배포된 MES/공장 검증 근거 없음",
+          "application_ko": "lot 분기·병합·재작업·규격 버전 보관 구조와 화면 흐름을 참고한다. 센서 수집기·원본 보관·단위 사전은 별도 설계한다."
+        },
+        {
+          "repo": "vigsam-coder/CoatingVision",
+          "url": "https://github.com/vigsam-coder/CoatingVision",
+          "created_at": "2025-04-23T00:33:45Z",
+          "pushed_at": "2026-02-24T05:17:51Z",
+          "last_commit_at": "2026-02-24T05:17:51Z",
+          "commit_sha": "19d857658207491c5711625017c0db9a14233965",
+          "archived": false,
+          "stars": 6,
+          "evidence_urls": [
+            "https://github.com/vigsam-coder/CoatingVision/blob/19d857658207491c5711625017c0db9a14233965/README.md",
+            "https://github.com/vigsam-coder/CoatingVision/blob/19d857658207491c5711625017c0db9a14233965/pyproject.toml",
+            "https://github.com/vigsam-coder/CoatingVision/blob/19d857658207491c5711625017c0db9a14233965/train.py",
+            "https://github.com/vigsam-coder/CoatingVision/blob/19d857658207491c5711625017c0db9a14233965/src/data/data_loader.py",
+            "https://doi.org/10.1038/s41597-025-06419-1"
+          ],
+          "ax_lanes": [
+            "AX-2"
+          ],
+          "function_ko": "코팅 전극 결함 마스크·라벨 검수·분할 모델 연구 코드",
+          "priority": "조건부: 라이선스와 데이터 확보 후 검토",
+          "maintainer": "Vignesh Sampath 등 Scientific Data 논문 저자 연결 계정",
+          "license": "저장소에 LICENSE 파일 및 pyproject 라이선스 선언을 확인하지 못함; 공개 접근만으로 재사용 허가를 추정하지 않음",
+          "implemented": [
+            "UNet/FPN/LinkNet/PSPNet 학습 코드와 이미지-마스크 데이터 로더",
+            "README에 annotation 유틸리티 및 Qt 라벨 검수 흐름",
+            "표면 균열·박리·핀홀 등의 결함 분할을 다루는 샘플 데이터"
+          ],
+          "limitations": [
+            "README의 2,200여 이미지 전체가 Git 저장소에 들어 있는 것은 아니며 소수 샘플만 확인",
+            "README 다운로드 명령에 쓰인 data.py가 현재 전체 파일 트리에 없음",
+            "코드와 전체 데이터 이용조건을 확인해야 실제 재사용 가능",
+            "코팅 결함이므로 압연 유발 결함·전고체 필름으로 바로 일반화할 수 없음"
+          ],
+          "maturity": "2026 Scientific Data 논문 DOI 연결 연구 코드; 배포와 데이터 안내에 빈틈이 있음",
+          "application_ko": "라벨 스키마와 마스크 검수 방식을 참고한다. 당장 기준 모델 재현에는 라이선스와 공식 데이터 접근이 더 명확한 LIBAD를 먼저 검토한다."
+        },
+        {
+          "repo": "EdDarnbrough/DEBEN-and-ThorCam",
+          "url": "https://github.com/EdDarnbrough/DEBEN-and-ThorCam",
+          "created_at": "2023-01-18T13:49:13Z",
+          "pushed_at": "2025-08-05T09:01:40Z",
+          "last_commit_at": "2024-02-08T14:32:00Z",
+          "commit_sha": "d412aad5fb61189438867aa5533db65c5deadb7b",
+          "archived": false,
+          "stars": 0,
+          "evidence_urls": [
+            "https://github.com/EdDarnbrough/DEBEN-and-ThorCam/blob/d412aad5fb61189438867aa5533db65c5deadb7b/README.txt",
+            "https://github.com/EdDarnbrough/DEBEN-and-ThorCam/blob/d412aad5fb61189438867aa5533db65c5deadb7b/LoadDataAndVideo.m",
+            "https://github.com/EdDarnbrough/DEBEN-and-ThorCam/blob/d412aad5fb61189438867aa5533db65c5deadb7b/OutputFigure.m"
+          ],
+          "ax_lanes": [
+            "AX-1",
+            "AX-2",
+            "AX-4"
+          ],
+          "function_ko": "압축 하중 기록과 카메라 영상을 연결해 변형을 계측",
+          "priority": "조건부: 보유 논문 P030의 직접 연결 코드",
+          "maintainer": "Dr Ed Darnbrough, University of Oxford Materials Department 표기",
+          "license": "LICENSE 파일을 확인하지 못함; 코드 재사용 허가 확인 필요",
+          "implemented": [
+            "DEBEN CSV/TXT와 ThorCam AVI를 읽고 영상 프레임과 하중 기록을 시간축으로 연결",
+            "영상 기반 폭·gap을 mm로 변환하고 힘/단면적으로 응력, 초기 높이 대비 변형을 계산",
+            "가장자리 추적·픽셀 배율·배럴링 평가용 MATLAB 스크립트"
+          ],
+          "limitations": [
+            "롤프레스 전체 라인 제어가 아니라 실험실 압축 시험의 영상 계측 코드",
+            "파일 시각을 이용한 동기화이며 압연 센서의 동기 트리거 대용으로 쓰면 안 됨",
+            "원형 단면 응력 계산과 어두운 시편/밝은 배경 등 영상 가정이 코드에 있어 시편별 수정 필요",
+            "릴리스·자동 테스트·사용 허가는 확인하지 못함"
+          ],
+          "maturity": "논문 연결 소규모 연구 스크립트; 2023년 생성, 2025년 마지막 push",
+          "application_ko": "설정 변위와 실제 시편 변형을 분리해 측정하는 원리를 참고한다. 현재 영상과 하중 센서의 시간 동기 정확도를 별도로 검증한다."
+        }
+      ],
+      "recommended_order": [
+        "AX-1: 먼저 우리 batch/roll/coupon/cell 계보와 단위·시각·SOP 버전을 정의; mini-mes는 구조 참고용",
+        "AX-2: LIBAD로 영상 기준 모델·평가 틀을 검토하고, 단면/CT가 있다면 MATBOX로 미세구조 지표 추가",
+        "AX-3: 실제 사이클러 파일 호환성으로 BEEP 또는 PyProBE를 고른 후 제조 계보와 연결",
+        "AX-4: 실측 미세구조·셀 데이터가 쌓인 뒤 PyBaMM의 적용 범위를 검토"
+      ],
+      "critical_gaps": [
+        "검토한 후보 중 건식 전고체 롤프레스의 설정 gap→실제 gap/하중→시편→영상→셀→다음 실험 추천까지 검증된 완성 시스템은 확인하지 못함",
+        "원본 시계열 보존, 공간 위치·패스 이력, 배치 분리 검증, 압력 단계·단위 구분은 우리 설계로 채워야 함"
+      ],
+      "source_cache": [
+        "github_quality_raw.json",
+        "github_quality_contents.json"
+      ]
+    },
+    "knowledge": {
+      "checked_on": "2026-12-01",
+      "records": [
+        {
+          "repo": "ShuHuang/batterydataextractor",
+          "name": "BatteryDataExtractor",
+          "ax_lanes": [
+            "AX-5"
+          ],
+          "relevance": "배터리 문헌 직접",
+          "implementation_status": "논문 연계 연구 코드",
+          "priority": "추출 비교 기준",
+          "function_ko": "배터리 논문에서 소재–물성–값–단위–원문을 구조화하는 BERT 기반 추출기",
+          "implemented": [
+            "BertMaterialParser가 물성값과 해당 소재를 순차 질문해 추출한다.",
+            "raw_value·units·material·confidence_score·original_text 필드를 보존하는 코드가 있다.",
+            "capacity·conductivity·voltage 등 평가 데이터와 parser/reader 테스트가 포함되어 있다."
+          ],
+          "limitations": [
+            "롤프레스 162항목, 공정 단계·하중 기준·패스별 조건 연결을 그대로 제공하는 도구는 아니다.",
+            "논문이 표·그림의 정보 추출을 지원하지 않는다고 명시한다.",
+            "README는 Python 3.9.13 이하를 안내한다. 현재 프로젝트 환경에 바로 설치하기보다 별도 재현 검증이 필요하다.",
+            "수치 정규식이 부호·지수·범위를 온전히 보존하는지 검증해야 한다. 출력을 정답으로 자동 채택하지 않는다."
+          ],
+          "preferred_use_ko": "우리 근거 스키마를 유지하면서 문장 기반 후보 추출의 비교 기준으로 사용. 조건 연결·수치 불일치 판정은 별도 검수.",
+          "code_files": [
+            "batterydataextractor/parse/bert.py",
+            "tests/test_parse_bert.py"
+          ],
+          "paper_links": [
+            "https://doi.org/10.1039/d2sc04322j"
+          ],
+          "gates": [
+            "G0",
+            "G1"
+          ],
+          "license_override": "MIT",
+          "url": "https://github.com/ShuHuang/batterydataextractor",
+          "license": "MIT",
+          "default_branch": "main",
+          "created_at": "2021-12-29T16:57:04Z",
+          "pushed_at": "2023-04-05T15:25:33Z",
+          "archived": false,
+          "fork": false,
+          "tree_sha": "e6511d5ea2f5415c20bb6d796f63306822ddf6c6",
+          "verification": "README·소스·GitHub 메타데이터 정적 확인, 실행 미검증",
+          "checked_on": "2026-12-01",
+          "evidence_urls": [
+            "https://github.com/ShuHuang/batterydataextractor",
+            "https://github.com/ShuHuang/batterydataextractor/blob/main/README.md",
+            "https://github.com/ShuHuang/batterydataextractor/blob/main/batterydataextractor/parse/bert.py",
+            "https://github.com/ShuHuang/batterydataextractor/blob/main/tests/test_parse_bert.py",
+            "https://doi.org/10.1039/d2sc04322j"
+          ]
+        },
+        {
+          "repo": "ARTISTIC-ERC/BatteriesMining",
+          "name": "BatteriesMining",
+          "ax_lanes": [
+            "AX-5"
+          ],
+          "relevance": "배터리 문헌 직접",
+          "implementation_status": "연구 코드·과거 환경",
+          "priority": "항목 정의 참고",
+          "function_ko": "배터리 논문의 전극·셀 정보 보고 여부와 값의 정확값/범위를 점검",
+          "implemented": [
+            "Extracting_Informations.py에 조성·두께·공극률·로딩·셀 형식·전해질·전류밀도 등 12개 항목을 점검하는 코드가 있다.",
+            "두께·공극률·로딩의 exact/range 구분과 결과 XLSX 출력 기능이 있다.",
+            "PDF/XML→TXT 변환과 키워드 조합 필터를 제공한다."
+          ],
+          "limitations": [
+            "항목이 논문에 언급됐다는 판정은 조건별 수치 추출의 정확성과 다르다.",
+            "롤프레스 gap·DS/OS 하중·측정 시계·소재 계보를 연결하는 기능은 확인되지 않았다.",
+            "Python 3.7·Tika/Java 기반의 과거 환경이다.",
+            "저장소는 CC BY-NC-SA 4.0을 명시한다. 회사 코드 재사용은 이용 조건 확인 대상이다."
+          ],
+          "preferred_use_ko": "현재 162항목의 누락 점검과 '정확값/범위/미보고' 상태 체계를 비교할 선행 사례.",
+          "code_files": [
+            "BatteriesMining/Extracting_Informations.py",
+            "BatteriesMining/Converting_PDF_Or_XML_To_TXT.py",
+            "LICENCE.md"
+          ],
+          "paper_links": [],
+          "gates": [
+            "G0",
+            "G1"
+          ],
+          "license_override": "CC BY-NC-SA 4.0",
+          "url": "https://github.com/ARTISTIC-ERC/BatteriesMining",
+          "license": "CC BY-NC-SA 4.0",
+          "default_branch": "master",
+          "created_at": "2021-01-14T09:46:26Z",
+          "pushed_at": "2022-01-25T17:12:40Z",
+          "archived": false,
+          "fork": false,
+          "tree_sha": "fb11a6bd0bba94250f29813c3024f9c9ed5197a1",
+          "verification": "README·소스·GitHub 메타데이터 정적 확인, 실행 미검증",
+          "checked_on": "2026-12-01",
+          "evidence_urls": [
+            "https://github.com/ARTISTIC-ERC/BatteriesMining",
+            "https://github.com/ARTISTIC-ERC/BatteriesMining/blob/master/README.md",
+            "https://github.com/ARTISTIC-ERC/BatteriesMining/blob/master/BatteriesMining/Extracting_Informations.py",
+            "https://github.com/ARTISTIC-ERC/BatteriesMining/blob/master/BatteriesMining/Converting_PDF_Or_XML_To_TXT.py",
+            "https://github.com/ARTISTIC-ERC/BatteriesMining/blob/master/LICENCE.md"
+          ]
+        },
+        {
+          "repo": "Future-House/paper-qa",
+          "name": "PaperQA2",
+          "ax_lanes": [
+            "AX-5"
+          ],
+          "relevance": "범용 재사용 부품",
+          "implementation_status": "유지보수 중 라이브러리",
+          "priority": "문헌 검색 보조",
+          "function_ko": "보유 논문을 검색하고 근거 문맥·인용과 함께 질문에 답하는 문헌 RAG",
+          "implemented": [
+            "Docs.aadd / aget_evidence / aquery로 문서 적재→근거 검색→답변 생성 경로가 구현되어 있다.",
+            "페이지 번호·표·그림을 취급하는 reader 계층과 선택형 Docling 등의 패키지가 있다.",
+            "로컬 PDF 인덱스, 메타데이터 수집, 테스트와 실행 설정을 제공한다."
+          ],
+          "limitations": [
+            "질문에 대한 검색·답변 도구로, 162항목 전체를 빠짐없이 추출했다는 검증기는 아니다.",
+            "우리 source_id·condition_id·원단위·검수 상태 보존 규칙을 별도로 연결해야 한다.",
+            "실제 품질은 문서 reader와 선택 모델·설정에 좌우된다. 이번 조사에서는 실행 평가하지 않았다."
+          ],
+          "preferred_use_ko": "검수된 근거 데이터 위에 '어떤 조건에서 온도 효과가 달라졌나?' 같은 탐색 창을 붙이는 후보.",
+          "code_files": [
+            "src/paperqa/docs.py",
+            "src/paperqa/readers.py",
+            "packages/paper-qa-docling/src/paperqa_docling/reader.py"
+          ],
+          "paper_links": [
+            "https://arxiv.org/abs/2409.13740"
+          ],
+          "gates": [
+            "G1",
+            "G5"
+          ],
+          "license_override": "Apache-2.0",
+          "url": "https://github.com/Future-House/paper-qa",
+          "license": "Apache-2.0",
+          "default_branch": "main",
+          "created_at": "2023-02-05T01:07:25Z",
+          "pushed_at": "2026-11-30T12:39:33Z",
+          "archived": false,
+          "fork": false,
+          "tree_sha": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a",
+          "verification": "README·소스·GitHub 메타데이터 정적 확인, 실행 미검증",
+          "checked_on": "2026-12-01",
+          "evidence_urls": [
+            "https://github.com/Future-House/paper-qa",
+            "https://github.com/Future-House/paper-qa/blob/main/README.md",
+            "https://github.com/Future-House/paper-qa/blob/main/src/paperqa/docs.py",
+            "https://github.com/Future-House/paper-qa/blob/main/src/paperqa/readers.py",
+            "https://github.com/Future-House/paper-qa/blob/main/packages/paper-qa-docling/src/paperqa_docling/reader.py",
+            "https://arxiv.org/abs/2409.13740"
+          ]
+        }
+      ]
+    }
+  }
+}

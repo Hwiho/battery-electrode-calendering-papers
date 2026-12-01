@@ -1,0 +1,664 @@
+[PDF PAGE 1]
+Article
+A multi-scale road map for dry electrode technology
+from microstructural control to large-scale
+manufacturing
+Graphical abstract
+Highlights
+• A scalable six-roll multi-stage calendering system has been
+developed
+• Pre-fibrillated PTFE binders create homogeneous
+microstructures
+• Dry-processed pouch cells achieve a specific capacity of
+194.3 Wh kg− 1
+• Sustainable solvent-free manufacturing delivers superior
+electrochemical performance
+Authors
+Yi Chang, Jianbiao Huang, Xinyue Yao, ...,
+Ruirui Zhao, Shanqing Zhang,
+Qifeng Zheng
+Correspondence
+zhaoruirui@m.scnu.edu.cn (R.Z.),
+s.zhang@gdut.edu.cn (S.Z.),
+qifeng.zheng@m.scnu.edu.cn (Q.Z.)
+In brief
+Chang et al. reported a six-roll multi￾stage calendering system for scalable dry
+electrode manufacturing that is capable
+of delivering batteries with higher energy
+density, superior rate capability, and
+enhanced low-temperature performance,
+outperforming conventional wet￾processed counterparts and paving the
+way for sustainable, high-performance
+energy storage.
+Chang et al., 2026, Cell Reports Physical Science 7, 103259
+May 20, 2026 © 2026 The Author(s). Published by Elsevier Inc.
+https://doi.org/10.1016/j.xcrp.2026.103259
+ll
+
+[PDF PAGE 2]
+Article
+A multi-scale road map for dry electrode 
+technology from microstructural control 
+to large-scale manufacturing
+Yi Chang,1 Jianbiao Huang,1 Xinyue Yao,1 Lixin Li,2 Guangli Huang,2 Zimu Xiong,2 Kailan Situ,2 Ruirui Zhao,2,
+*
+Shanqing Zhang,3,
+* and Qifeng Zheng2,3,4,
+* 1GAC AION New Energy Automobile Co., Ltd., Guangzhou 511434, P.R. China 2School of Chemistry, Guangzhou Key Laboratory of Materials for Energy Conversion and Storage, Engineering Research Centre of MTEES 
+(Ministry of Education), South China Normal University, Guangzhou 510006, P.R. China 3Institute for Sustainable Transformation, School of Chemical Engineering and Light Industry, Guangdong University of Technology, 
+Guangzhou 510006, China 4Lead contact
+*Correspondence: zhaoruirui@m.scnu.edu.cn (R.Z.), s.zhang@gdut.edu.cn (S.Z.), qifeng.zheng@m.scnu.edu.cn (Q.Z.)
+https://doi.org/10.1016/j.xcrp.2026.103259
+SUMMARY
+Dry electrode technology (DET) represents a ‘‘powder-to-film’’ advancement in electrode manufacturing 
+and is emerging as a highly promising strategy for next-generation battery production. Here, we report 
+a six-roll multi-stage calendering (SRMC) system for scalable dry electrode processing. Key process param￾eters, including film-forming speed ratio, roll gaps, and applied pressure, are elaborated on to illuminate 
+their critical roles in large-scale production. Furthermore, the critical role of pre-fibrillated 
+polytetrafluoroethylene (PTFE) binders in microstructural engineering of dry electrodes, which enhances 
+electrochemical properties, is highlighted. By precisely controlling core technical parameters, the system en￾ables continuous production of 600-mm-wide graphite anodes with high performance. Full pouch cells 
+(4.8 Ah) assembled with these dry-processed anodes and commercial LiFePO4 cathodes demonstrate 
+exceptional cycling stability (with 88.5% capacity retained after 1,000 cycles), superior rate capability, and 
+low-temperature performance. This work provides crucial insights into the commercial-scale development 
+of dry electrode manufacturing.
+INTRODUCTION
+Designing next-generation energy-dense batteries with 
+improved performance and reduced costs has become signifi￾cantly critical to meet growing demands in applications such 
+as electric vehicles, large-scale energy storage systems, and 
+consumer electronic products.1–3 Without modifying the funda￾mental chemistry of active materials, achieving higher energy 
+density requires innovative electrode engineering, such as pro￾ducing thick electrodes with high active mass loading or mini￾mizing the proportion of non-active materials, such as binders 
+and conductive additives.4,5 The volumetric energy density of 
+lithium-ion batteries can currently reach 550 Wh L− 1 compared 
+with 200 Wh L− 1 in the late 1990s due to the increased volumetric 
+ratio of active components from 20% to 45%.6 Moreover, simpli￾fying the manufacturing process is essential to lowering produc￾tion costs, which also holds high potential in eliminating the use 
+of toxic or hazardous solvents, thereby supporting more sustain￾able and environmentally friendly battery production.7,8
+Current commercial electrode manufacturing predominantly 
+relies on wet-processing technology, where toxic N-methyl-2- 
+pyrrolidone (NMP) is generally used as a processing solvent. 
+However, the use of hazardous NMP poses environmental 
+and safety risks, necessitating complex and costly solvent re￾covery and recycling systems.9 Meanwhile, the drying process 
+consumes substantial thermal energy, making electrode 
+manufacturing one of the most energy-intensive steps in battery 
+production.10 Furthermore, binder migration would occur during 
+solvent evaporation in the wet-processing technology, resulting 
+in inhomogeneous distribution, gradient microstructures, and 
+even isolated pores within the electrode, which adversely affect 
+mechanical integrity and electrochemical performance.11,12 In 
+light of these limitations, dry electrode technology (DET), which 
+involves mixing active materials, conductive additives, and 
+binders in a completely dry state, has emerged as a promising 
+alternative for next-generation battery manufacturing.13,14 It is 
+estimated that the DET could reduce overall production costs 
+by at least 15% due to the lack of need for drying ovens and sol￾vent management systems.15 Furthermore, the dry method 
+demonstrates strong potential to produce high-loading elec￾trodes exceeding 100 μm in thickness, which is sufficient to 
+meet the energy-dense requirements of commercial batte￾ries.16,17 Degen et al. have summarized and compared various 
+DETs in terms of technology readiness level and overall 
+Cell Reports Physical Science 7, 103259, May 20, 2026 © 2026 The Author(s). Published by Elsevier Inc. 1 
+This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/). ll
+OPEN ACCESS
+
+[PDF PAGE 3]
+cumulative rating.18 They concluded that four DETs hold high 
+promise: free-standing electrode fabrication, direct calendaring, 
+brush application, and electrostatic fluidized bed coating, in 
+which the mechanical dry powder coating using calendar rollers, 
+such as the Maxwell-type dry film process and DRYtraec, is the 
+most advanced one. In comparison, other methods, including 
+extrusion, hot pressing, and powder spraying, are far from being 
+ready for industrial-scale commercialization.19,20
+Unlike wet processing, where binder distribution is achieved 
+through solvent-mediated dispersion, dry electrode 
+manufacturing relies entirely on mechanical compaction to 
+establish structural integrity and functional properties.21,22 Pre￾vious studies suggest that applied shear forces during dry mix￾ing can promote continuous fibrillation of the binder, facilitating 
+the formation of a robust and elastic network within an LiFePO4 
+electrode.23 Moreover, the degree of nanofibration could be 
+adjusted by electrode calendering treatment, which alters the 
+microstructure configuration between binders and active mate￾rials, in turn governing the mechanical relaxation behavior and 
+electrolyte wettability of the electrode.24 Therefore, calendering 
+emerges as a critical unit operation that fundamentally 
+determines the performance and quality of dry-processed 
+electrodes.
+Building upon these considerations regarding calendering’s 
+defining role, this work introduces a six-roll multi-stage calen￾dering system (SRMC) specifically engineered for stable and 
+reliable graphite anodes using DET, aiming to provide founda￾tional guidance for the development and scaling of dry elec￾Figure 1. Schematic illustration of the pro￾posed SRMC system to fabricate dry elec￾trodes 
+(A) The overall view and (B) the front view of the 
+system. The main parameters are listed. The insert 
+in (B) shows that during the standby period, the roll 
+gaps are composed of parallel lines, while feeding 
+powders leads to deformation of bearing housing 
+clearance.
+trode manufacturing. Within this sys￾tem, core processing parameters, 
+including film-forming speed, roll gaps, 
+and applied pressure, are systemati￾cally investigated, targeting the repro￾ducible fabrication of dry electrodes ex￾hibiting the desired balance of high 
+density and robust mechanical integrity. 
+Additionally, to construct functionally 
+graded porosity for efficient ionic trans￾port, the application of pre-fibrillated 
+binder was first demonstrated. Using 
+the SRMC systems, large-format dry 
+electrodes exceeding 600 mm in width 
+could be finely produced, well meeting 
+industrial-scale production require￾ments. The electrochemical perfor￾mance of these industrially relevant 
+electrodes was evaluated using 4.8- 
+Ah-level lithium-ion pouch cells, with a capacity retention of 
+88.5% that could be maintained after 1,000 cycles, while a 
+charge/discharge rate of 1 C was used. Besides, compared 
+with the cells using conventional wet technology, the opti￾mized DET cells could exhibit better low-temperature perfor￾mance and rate capability. We believe this study could serve 
+as a valuable ‘‘road map’’ for the further development, optimi￾zation, and scaling of DET manufacturing processes, paving 
+the way for its broader applications.
+RESULTS
+Design principles of the SRMC system
+The schematic of the designed SRMC system is shown in 
+Figure 1. As the nomenclature indicates, the system com￾prises six sequentially arranged rolls, designated R1–R6, 
+respectively. Compared with traditional dual-roll systems, 
+the six-roll design enables a progressive transition from initial 
+shear to final densification via five gradually reduced roll gaps, 
+thereby effectively avoiding binder fiber fracture or electrode 
+cracking caused by single-step high-pressure compaction.25
+The critical process parameters governing the resultant dry 
+electrode properties are the inter-roll speed differentials (de￾noted v1–v6 for rolls R1–R6) together with the adjacent roll 
+gaps (designated D1–D5 between rolls R1 and R2, R2 and 
+R3, R3 and R4, R4 and R5, and R5 and R6, respectively, as 
+annotated in Figure 1). Specific design principles are applied 
+to the SRMC system to achieve precise control over the dry 
+2 Cell Reports Physical Science 7, 103259, May 20, 2026 
+Article
+ll
+OPEN ACCESS
+
+[PDF PAGE 4]
+electrode formation process, functionally segmented into two 
+distinct stages.
+Stage one: Primary shear and film-formation stage (R1- 
+R2 roll pair)
+Primary shear plays the most critical role in the whole dry elec￾trode preparation.26 Besides ensuring homogeneous dispersion 
+of active materials and conductive additive particles within the 
+dry composite, a proper mechanical environment is a determi￾nant for initiating and promoting the development of the binder 
+fibrillar network simultaneously. Thus, a controlled shear field 
+is established by imposing a speed ratio of v1/v2 > 1. At the 
+same time, the roll-gap parameter D1 could modulate the relative 
+distribution of the mixed powder between the feed zone (α) and 
+the compaction zone (β). Increasing D1 could enhance the fibra￾tion degree due to higher shear force; otherwise, reducing D1 
+leads to a more compact mixture because of closer contact be￾tween the particles, as well as sufficient friction between the rol￾ler and the powder, ensuring stable material transfer to the R2- 
+R3 roll pair.
+Stage two: Multi-stage compaction and density 
+gradation stage (R2-R6 roll pairs)
+Subsequent roll pairs implement a progressively reduced roll￾gap design because roll gaps play a more critical role in forming 
+dry electrodes in the following steps, i.e., D2 < D1, D3 < D2, 
+D4 < D3, and D5 < D4. Concurrently, tailored speed ratios (Vi
+/Vj
+) 
+at each stage could fine-tune the magnitude of applied shear 
+and tensile forces, leading to dry electrodes with enhanced per￾formance. Besides, all the rolls in the system are maintained at 
+high temperature (110◦C).
+Within the SRMC system, the powder mixture would undergo 
+a series of transformative stages. Initially, it experiences elasto￾plastic deformation, during which the polymeric binder aligns 
+and fibrillates, forming a cohesive network. Subsequently, as 
+the material passes through successive roll pairs, the active par￾ticles are driven into a state of close packing, resulting in a signif￾icant reduction in porosity. The elevated temperature of the rolls 
+facilitates viscoelastic recovery of the electrode film, preventing 
+over-densification and maintaining essential ion transport path￾ways. Through the synergistic action of the five compaction 
+zones, the microstructure and properties of the dry electrodes 
+can be precisely engineered.
+Key parameters affecting SRMC and the end dry 
+electrodes
+Film-forming speed ratio
+An appropriate shear force field is critical for constructing a 
+coherent binder network in dry electrode processing. Accord￾ing to the system design principle, the R1-R2 roll pair governs 
+the initial ‘‘powder-to-film’’ transformation; hence, the speed 
+ratio v1/v2 is defined as the film-forming speed ratio. To inves￾tigate the influence of this ratio on electrode thickness and 
+tensile strength, electrodes processed solely through the 
+R1-R2 roll pair under controlled conditions were collected 
+and analyzed. As summarized in Figure 2A and Table S1, 
+the electrode thickness decreases monotonically as the 
+speed ratio increases from 1.6 to 3.2. Attributed to the higher 
+roll adhesion forces than interparticle cohesive forces in the 
+mixture, electrode formation was hindered when a much lower 
+ratio of 1.2 was applied. In terms of mechanical strength, 
+the extension strength increases steadily with the speed ratio 
+rising from 1.6 to 2.4, indicating enhanced shear-induced 
+fibrillation between R1 and R2. However, a further increase 
+in the ratio from 2.4 to 3.2 leads to a noticeable decline in 
+strength.
+Scanning electronic microscopy (SEM) observations provide 
+structural insight into the mechanical behavior of the electrodes 
+(Figures 2B and S1). As the speed ratio increases from 1.2 to 
+2.4, the binder network becomes more continuous and well￾developed, contributing to improved electrode integrity. 
+Beyond a ratio of 2.4, however, excessive shear induces a large 
+velocity gradient, leading to over-thinning and even breakage 
+of the binder fibrils, well consistent with the tensile strength re￾sults of the electrodes. These findings confirm that an optimal 
+shear level promotes the formation of an effective fibrous 
+binder network, whereas over-shearing causes structural 
+degradation, as schematically illustrated in Figure 2B. It is 
+worth noting that the electrodes discussed above were pro￾cessed using only the R1-R2 roll pair. When electrodes are pre￾pared with the full SRMC system, the optimal v1/v2 ratio should 
+be reduced, while still remaining within the range of 1.6 and 2.4.
+Applied pressure to the SRMC
+In addition to the inter-roll speed ratio, the applied pressure in 
+the calendering system also plays a critical role in determining 
+the compaction behavior and final microstructure of the dry 
+electrodes. To systematically evaluate its influence, the applied 
+pressure was varied from 6 to 14 T while keeping the other pro￾cessing parameters constant, as listed in Table S2. The result￾ing electrodes were characterized, and their key properties are 
+summarized in Figure 2C. As the pressure increased from 6 to 
+10 T, a pronounced decrease in electrode thickness was 
+observed, indicating a significant reduction in porosity and 
+densification of the material. Beyond 10 T, however, further in￾creases in pressure had minimal effect on thickness, suggest￾ing that the electrode approached its maximum compactness 
+under the given conditions. The applied pressure to the 
+SRMC primarily influences the operational gap deviation, 
+defined as the difference between the preset roll gap under 
+standby conditions and the actual gap during operation (de￾noted as Δh1 in Figure 1). Higher pressure reduces this devia￾tion, improving electrode uniformity and structural homogene￾ity. In terms of calendering density, a maximum value of 1.17 g 
+cm− 3 was achieved at 10 T, with a slight decrease to 1.15 g 
+cm− 3 at higher pressures, possibly attributed to the fracture 
+of binder fibrils and/or elastic recovery of the electrode matrix 
+under excessive pressure, while the underlying mechanism 
+for such a decrease would be found during the following inves￾tigations. It is worth mentioning that the electrodes produced 
+after using SRMC would undergo a subsequent calendering 
+process to further increase the tap density to approximately 
+1.5 g cm− 3
+, a level comparable to that achieved by conven￾tional wet processing.27 Other operational parameters in the 
+SRMC system also influence electrode characteristics, such 
+as the initial speed of the R1 roll, which governs the powder￾mixture feeding rate into the system. Increasing R1 speed re￾sulted in electrodes with greater thickness and higher areal 
+electrode density, as summarized in Figure S2. Additionally, 
+Cell Reports Physical Science 7, 103259, May 20, 2026 3 
+Article
+ll
+OPEN ACCESS
+
+[PDF PAGE 5]
+in practical applications, the speed ratios between subsequent 
+roll pairs, as well as the distances between them, should also be 
+tuned to achieve optimal performance.
+The effects of fibrillation degree in binders
+Unlike slurry-based methods, where binders disperse in liquid car￾riers, dry processes rely critically on the binder’s ability to undergo 
+fibrillation, a physical transformation under shear and pressure dur￾ing calendering.8 This fibrillation process generates an interpene￾trating network of polymeric fibrils that entrap active material and 
+conductive additive particles, forming a cohesive, freestanding 
+electrode structure. Previous studies suggest that a highly fibrous 
+microenvironment is needed to improve the electrochemome￾chanical properties of the dry electrodes.28 However, the weak in￾teractions between chains activate the uncontrollable strain ac￾commodation capability of polytetrafluoroethylene (PTFE), 
+introducing significant microstructural unpredictability during dry 
+electrode calendering when using SRMC.
+To reduce such unpredictability, we introduced a strategic 
+pre-fibrillation treatment of PTFE prior to electrode compound￾ing, aiming to consume a portion of PTFE’s inherent deformation 
+potential, reducing its propensity for uncontrolled rearrangement 
+under subsequent calendering stresses. To investigate the 
+impact of pre-fibrillation, two types of PTFE binders were em￾ployed: the pristine binder (designated B01) and a pre-treated 
+one (B02). The pre-treatment of B02 involved a specific 
+compressive deformation step: ball milling the PTFE of B01 for 
+5 min, designed to partially consume its fibrillation potential prior 
+to electrode manufacturing. Shown in Figure 3A are the X-ray 
+diffraction (XRD) results of the two PTFE binders, while both of 
+them could be indexed to the hexagonal symmetry of phase 
+IV, which is stable at room temperature (RT) and pressure.29
+Figure 2. Correlation of key parameters to the electrode performance 
+(A) The effect of the film-forming speed ratio (v1/v2) on the thickness and tensile strength of the electrodes. Data are represented as the mean ± SEM. 
+(B) SEM images under different ratios. The scale bars represent 2 μm. 
+(C) Summary of electrode parameter changes, including thickness, areal density, and tap density, with the applied pressure to the SRMC system. Data are 
+represented as the mean ± SEM.
+4 Cell Reports Physical Science 7, 103259, May 20, 2026 
+Article
+ll
+OPEN ACCESS
+
+[PDF PAGE 6]
+The PTFE crystal domain in phase IV could rotate and deform in 
+response to external force; thus, it is suitable for making dry elec￾trodes.30 The sharp reflection peaks for B01 evidence its high 
+crystallinity, while the crystallinity is decreased in B02. In detail, 
+the diffraction peaks of the (100) and (110) planes show the same 
+weakened trend in B02, while the (107) and (108) planes exhibit 
+significant shrinkage. The intensity of (107) and (108) peaks 
+was considered an indicator for evaluating the fibrillation degree 
+of PTFE,31 confirming that the pre-fibrillation treatment partially 
+consumes the crystalline ‘‘deformation capability’’ of the PTFE. 
+Morphology observations of the PTFE (Figures 3B and 3C) 
+corroborate the XRD findings. While nearly no fibrils are 
+observed in B01, abundant fibrils are present in B02, confirming 
+the effectiveness of the compressive pre-treatment.
+When integrated into dry electrodes fabricated through the 
+SRMC system, the two binders yield distinct microstructures. 
+SEM and cross-sectional SEM images (Figures 3D–3G) reveal 
+that electrodes with B02 possess a much more compact struc￾ture than those with B01, even though both maintain a compara￾ble thickness of approximately 50 μm. To further probe the inter￾nal architecture of the electrodes, nanoscale computed 
+tomography (nano-CT) coupled with 3D image analysis was em￾ployed. It is worth mentioning that although nano-CT can visu￾alize the porous network, it cannot fully distinguish the carbon￾binder phase from the pores due to the technique’s inherent 
+dependence on the atomic number and density of the mate￾rials.32,33 Representative 2D slice views of the two electrodes 
+are provided in Figures S3 and S4, while the full 3D reconstruc￾Figure 3. Characterizations of the dry elec￾trodes 
+(A) XRD patterns of the PTFE materials. 
+(B and C) SEM images of B01 and B02. The scale 
+bars represent 1 μm. 
+(D–G) SEM images collected on dry electrodes 
+using B01 and B02 (D and E) and the cross￾sectional images (F and G). The scale bars 
+represent 20 μm. 
+(H and I) Simulated porosity based on nano-CT 
+images of the electrodes using B01 and B02 
+binders. The gray color represents the graphite, 
+and the blue and green colors represent the 
+porosity in the electrodes, respectively. 
+(J) Scheme illustrating the relationship between 
+PTFE materials with varied deformation capability 
+and the microenvironments of the electrodes.
+tions derived from over 2,000 CT scans 
+are available as Videos S1 and S2. The 
+reconstructed 3D models in Figures 3H 
+and 3I visualize the pore networks, with 
+porosity regions highlighted in different 
+colors. Quantitative analysis indicates 
+that the overall porosity values are 
+similar: 22.16% for B01 and 22.76% for 
+B02. However, the spatial distribution of 
+pores differs significantly. In the B01- 
+based electrode, active material particles 
+tend to form aggregates, resulting in a 
+more heterogeneous pore structure. In contrast, the B02-based 
+electrode displays a considerably more uniform porosity distri￾bution, reflecting the role of pre-fibrillation in promoting a homo￾geneous microstructure during dry electrode formation. A sche￾matic illustration summarizing the structural role of the two 
+binders is presented in Figure 3J. Compared with high-deformed 
+PTFE, the pre-fibrillated one promotes a more homogeneous 
+distribution of active material and pores during calendering 
+due to its partially consumed deformation potential. Such 
+improved microstructural uniformity contributes to enhanced 
+ionic and electronic transport pathways and is therefore ex￾pected to significantly facilitate the electrochemical perfor￾mance of the resulting dry-processed electrodes.34,35
+Superior electrochemical performance
+Based on the optimized parameters described above, the SRMC 
+system demonstrates robust capability to continuously produce 
+dry-processed graphite anodes with a uniform width of 600 mm, 
+as shown in Figure 4A, fulfilling the requirements for industrial￾scale mass production. The electrochemical properties of the 
+dry electrodes were systematically evaluated using both coin 
+cells and pouch cells. Cyclic voltammetry (CV) profiles of the 
+dry electrodes incorporating B01 and B02 binders are shown 
+in Figure 4B, while the used coin cells were assembled using 
+dry electrodes without carbon black to specifically isolate the ef￾fect of binder type on the electrochemical reversibility of the 
+graphite redox couple. Unlike cathodes, the graphite anode ma￾terials would undergo a substantial volume change of 13.2% 
+Cell Reports Physical Science 7, 103259, May 20, 2026 5 
+Article
+ll
+OPEN ACCESS
+
+[PDF PAGE 7]
+upon lithiation/delithiation, leading to mechanical degradation 
+and unstable solid electrolyte interphase (SEI) formation.36,37
+This challenge is particularly critical in solvent-free dry process￾ing, where interfacial engineering must be achieved solely 
+through solid-state contact and mechanical cohesion. Because 
+no additional conductive agents were used in the electrodes, the 
+complete redox process could be observed in the 3rd CV cycle. 
+Thus, the peak potential separation (ΔE) in the 3rd CV curve was 
+used to evaluate the electrochemical reversibility. Compared 
+with 0.19 V for ΔEB01, the electrode using the B02 binder ex￾hibited a lower ΔEB02 of 0.17 V, indicating improved reaction ki￾netics attributable to the more homogeneous microstructure 
+enabled by the pre-fibrillated binder.
+This advantage is further highlighted in long-term cycling tests 
+of pouch cells, which comprise a dry graphite anode and 
+LiFePO4 cathode. The cell with the B02 binder maintained a ca￾pacity retention of 88.5% after 1,000 cycles, much higher than 
+that reported in the dry electrodes previously,30 whereas the 
+B01-based cells exhibit rapid capacity decay within the first 
+300 cycles. The digital photos of the anode disassembled under 
+a charged state revealed a homogeneous lithiation state in the 
+B02 electrode, while the B01 electrode showed visible cracks 
+Figure 4. Electrochemical performance of pouch cells 
+(A) Digital photo of the produced dry electrodes. 
+(B) 3rd CV testing results of the cells made using different binders. 
+(C) Electrochemical performance of the pouch cells using graphite dry electrodes with different binders. The charge/discharge rate was set at 1 C. The digital 
+photos of the disassembled electrodes are shown as inset images. 
+(D) Cycling performance of a battery comprising a graphite dry anode and a commercial LFP cathode. 
+(E) Comparison of the electrochemical performance of the pouch cells with 4.8 Ah capacity operated under different temperatures. RT discharge means the cells 
+were charged at changing temperatures and discharged at room temperature, while RT charge means the cells were charged at room temperature and dis￾charged under different temperatures. 
+(F) Rate capabilities of the pouch cells with 4.8 Ah capacity using dry electrodes and wet electrodes, respectively, where 1 C equals a current of 4.8 A.
+6 Cell Reports Physical Science 7, 103259, May 20, 2026 
+Article
+ll
+OPEN ACCESS
+
+[PDF PAGE 8]
+and active material exfoliation, emphasizing the crucial role of 
+uniform microstructural distribution in cycling stability.
+A higher-capacity 12 Ah pouch cell, with a total weight of 206.5 
+g, including 37.4 g of electrolyte, was fabricated with dry elec￾trodes incorporating the B02 binder to further validate their prac￾tical applicability. As shown in Figure 4D, the cell retains 80.1% 
+of its initial capacity after 818 cycles and thus satisfies the dura￾bility requirements for commercial use. Notably, the cell 
+achieves an energy density of 194.3 Wh kg− 1
+, which is calcu￾lated considering the mass of all the components in the pouch 
+cells, exceeding that of conventional LiFePO4-graphite cells pro￾duced via wet processing, which typically range between 160 
+and 180 Wh kg− 1
+.
+38,39 In addition to improved energy density, 
+the dry-processed electrodes also exhibit superior low-temper￾ature performance, as summarized in Figure 4E, under both RT 
+discharge and RT charge modes. In the low-temperature tests, 
+RT discharge refers to cells charged at varied temperatures 
+and discharged at RT, while RT charge indicates the opposite 
+protocol. Furthermore, the dry-electrode-based cells demon￾strate enhanced rate capability compared to their wet-pro￾cessed counterparts (Figure 4F).
+DISCUSSION
+In this study, an SRMC system is rationally designed for scalable 
+dry electrode production. The optimized SRMC process enables 
+precise control over electrode microstructure, allowing the 
+continuous fabrication of uniform 600-mm-wide electrodes 
+that meet industrial requirements. Complementing this advance￾ment, a strategic pre-fibrillation treatment of PTFE binder is 
+developed to endow homogeneous spatial distribution of elec￾trode components. The synergy between the SRMC system 
+and pre-fibrillated binder bestows electrodes with significantly 
+improved structural homogeneity, thereby enhancing the elec￾trochemical properties. The assembled 4.8 Ah pouch cell could 
+maintain a capacity retention of 88.5% after 1,000 cycles. 
+Furthermore, the fabricated 12 Ah full cell achieves an excep￾tional energy density of 194.3 Wh kg− 1 and superior low-temper￾ature performance, collectively surpassing the benchmarks set 
+by conventional wet-processing technology. This work therefore 
+establishes a comprehensive pathway for commercial dry elec￾trode manufacturing, offering a compelling alternative that simul￾taneously enhances performance, simplifies production, and 
+eliminates solvent-related environmental concerns.
+METHODS
+Preparation of the dry electrode and cell assembly
+Commercial graphite (BTR, China) and PTFE (Dongyue Polymer 
+Material, China) were used to make the dry electrode. The dry 
+electrode preparation began with pre-dispersing a specified 
+amount of graphite and carbon black for 20 min using a wrapping 
+machine (SSBF-30, Shangshui, China). PTFE was then added to 
+the mixture and further blended for 30 min. Throughout this pro￾cess, the temperature was maintained below 12◦C using cooling 
+water.
+The resulting mixture was subsequently processed in a high￾speed blender (TH-50, Shenzhen Tsingyan Electronic Technol￾ogy, China) at a linear speed of 40 m s− 1 for 10 min at 70◦C. 
+The final dry electrodes were fabricated using a custom-de￾signed SRMC system, which was produced with the help of 
+Shenzhen Tsingyan Electronic Technology. Key parameters in 
+the SRMC, including the film-forming speed ratio, the applied 
+pressure, and the initial speed of the R1 roll, were studied in 
+detail.
+Two types of dry electrodes were produced to accommodate 
+different testing requirements: one with a composition of 97:1:2 
+(graphite:carbon black:PTFE by weight), which is used for pouch 
+cells, and another without carbon black, comprising graphite 
+and PTFE only in ratios of 98:2, used for assembling coin cells 
+for CV testing. The cathode used in assembling full cells was pre￾pared via conventional wet processing, with a composition of 
+LiFePO4:carbon black:PVDF = 97.25:1.05:1.6.
+Electrochemical measurements
+The electrochemical performance of the electrodes was evalu￾ated using both coin-type and pouch cell configurations. Coin 
+cells, assembled using dry graphite electrodes without carbon 
+black, were employed for CV tests and initial capacity efficiency 
+measurements. Pouch cells were used to assess cycling stabil￾ity, rate capability, and temperature-dependent performance. 
+These full cells consisted of dry graphite anodes (with carbon 
+black) paired with wet-processed LiFePO4 cathodes.
+CV measurements were conducted on a DH7000 electro￾chemical workstation within a voltage window of 0.01–1.5 V at 
+a scan rate of 0.1 mV s− 1
+. The long-term cycling performance 
+and temperature-dependent behavior of the pouch cells were 
+evaluated using Neware battery testing systems.
+Materials characterizations
+The areal density of the electrodes was determined by weighting 
+samples with precisely controlled areas of 8 cm2
+. The mechani￾cal strength of the dry-processed electrodes was evaluated us￾ing a tensile testing machine (BF-BG-1KNS, GDBell, China). The 
+specimens were prepared in a rectangular geometry with dimen￾sions of 200 (length) × 25 (width) mm, and the thickness of the 
+specimens was approximately 100 μm. Uniaxial tensile tests 
+were conducted at a constant speed of 20 mm min− 1 until failure. 
+The morphology of binders and electrodes was characterized by 
+SEM (HITACH SU8600, Japan) operated at 5 kV. XRD patterns 
+were acquired on a BRUKER D8 Advance diffractometer using 
+Cu Kα radiation over a range of 10◦–80◦ with a scanning rate of 
+5◦ min− 1
+. Nano-CT was performed using a ZEISS Xradia 620 
+Versa system at 140 kV in bin1 mode with a 3 s exposure time. 
+The porosity of the electrodes was reconstructed using Drag￾onfly software.
+RESOURCE AVAILABILITY
+Lead contact
+Requests for further information, resources, and reagents should be directed 
+to and will be fulfilled by the lead contact, Qifeng Zheng (qifeng.zheng@m. 
+scnu.edu.cn).
+Materials availability
+This study did not generate new materials.
+Cell Reports Physical Science 7, 103259, May 20, 2026 7 
+Article
+ll
+OPEN ACCESS
+
+[PDF PAGE 9]
+Data and code availability
+• All data related to the findings of this article are included in the main text 
+or supplemental information.
+• This paper does not report original code.
+• Any additional information required to reanalyze the data reported in this 
+paper is available from the lead contact upon request.
+ACKNOWLEDGMENTS
+This work was supported by the Key Area Research and Development Pro￾gram of Guangdong Province under grant no. 2024B1111080003. We also 
+acknowledge the financial support from the National Natural Science Founda￾tion of China (no. 22105079), the Natural Science Foundation of Guangdong 
+Province (no. 2023B1515130004), and the Guangdong Provincial International 
+Joint Research Center for Energy Storage Materials (no. 2023A0505090009).
+AUTHOR CONTRIBUTIONS
+R.Z., S.Z., and Q.Z. conceived the idea and directed the project. Y.C., J.H., 
+and X.Y. executed the experiments, conducted the electrochemical experi￾ments, and analyzed the data. L.L., G.H., Z.X., and K.S. participated in the 
+analysis and discussion of the experimental results. Y.C. and R.Z. co-wrote 
+the draft manuscript. Q.Z. and S.Z. edited and polished the paper. All authors 
+contributed to the discussion and interpretation of the results.
+DECLARATION OF INTERESTS
+The authors declare no competing interests.
+SUPPLEMENTAL INFORMATION
+Supplemental information can be found online at https://doi.org/10.1016/j. 
+xcrp.2026.103259.
+Received: January 5, 2026
+Revised: February 24, 2026
+Accepted: March 23, 2026
+Published: April 21, 2026
+REFERENCES
+1. Wang, Z.Y., Zhao, C.Z., Sun, S., Liu, Y.K., Wang, Z.X., Li, S., Zhang, R., 
+Yuan, H., and Huang, J.Q. (2023). Achieving high-energy and high-safety 
+lithium metal batteries with high-voltage-stable solid electrolytes. Matter 
+6, 1096–1124. https://doi.org/10.1016/j.matt.2023.02.012.
+2. Jiang, T., Shen, D., Zhang, Z., Liu, H., Zhao, G., Wang, Y., Tan, S., Luo, R., 
+and Chen, W. (2025). Battery technologies for grid-scale energy storage. 
+Nat. Rev. Clean Technol. 1, 474–492. https://doi.org/10.1038/s44359- 
+025-00067-9.
+3. Dong, W., and Huang, F. (2024). Understanding the influence of crystal 
+packing density on electrochemical energy storage materials. eScience 
+4, 100158. https://doi.org/10.1016/j.esci.2023.100158.
+4. Kim, J.H., Kim, N.Y., Ju, Z., Hong, Y.K., Kang, K.D., Pang, J.H., Lee, S.J., 
+Chae, S.S., Park, M.S., Kim, J.Y., et al. (2025). Upscaling high-areal-ca￾pacity battery electrodes. Nat. Energy 10, 295–307. https://doi.org/10. 
+1038/s41560-025-01720-0.
+5. Du, M., Hao, Z.L., Liu, Y., Ma, M.Y., Yang, J.L., Huang, Z.X., Gu, Z.Y., 
+Zhang, K.Y., Guo, J.Z., and Wu, X.L. (2025). Architecture engineering for 
+thick electrodes in high-energy batteries: challenges and strategies. 
+ACS Appl. Mater. Interfaces 17, 19230–19246. https://doi.org/10.1021/ 
+acsami.5c00264.
+6. Lu, C., Wu, W., Wang, L., Tian, R., and Du, F. (2024). Thick electrode for 
+energy storage systems: A facile strategy towards high energy density Li 
+ion batteries. Next Mater. 4, 100170. https://doi.org/10.1016/j.nxmate. 
+2024.100170.
+7. Lauro, S.N., Burrow, J.N., and Mullins, C.B. (2023). Restructuring the 
+lithium-ion battery: A perspective on electrode architectures. eScience 
+3, 100152. https://doi.org/10.1016/j.esci.2023.100152.
+8. Tao, R., Gu, Y., Du, Z., Lyu, X., and Li, J. (2025). Advanced electrode pro￾cessing for lithium-ion battery manufacturing. Nat. Rev. Clean Technol. 1, 
+116–131. https://doi.org/10.1038/s44359-024-00018-w.
+9. Li, N., Han, X., Lv, H., Jin, Y., and Yu, J. (2025). Biodegradation of 
+N-methyl-2-pyrrolidone (NMP) in wastewater: A review of current knowl￾edge and future perspectives. J. Clean. Prod. 486, 144452. https://doi. 
+org/10.1016/j.jclepro.2024.144452.
+10. Degen, F., Winter, M., Bendig, D., and Tu¨ bke, J. (2023). Energy consump￾tion of current and future production of lithium-ion and post lithium-ion 
+battery cells. Nat. Energy 8, 1284–1295. https://doi.org/10.1038/s41560- 
+023-01355-z.
+11. Zhou, H., Liu, M., Gao, H., Hou, D., Yu, C., Liu, C., Zhang, D., Wu, J.c., 
+Yang, J., and Chen, D. (2020). Dense integration of solvent-free electrodes 
+for Li-ion supercabattery with boosted low temperature performance. 
+J. Power Sources 473, 228553. https://doi.org/10.1016/j.jpowsour.2020. 
+228553.
+12. Jaiser, S., Mu¨ ller, M., Baunach, M., Bauer, W., Scharfer, P., and Schabel, 
+W. (2016). Investigation of film solidification and binder migration during 
+drying of Li-Ion battery anodes. J. Power Sources 318, 210–219. https:// 
+doi.org/10.1016/j.jpowsour.2016.04.018.
+13. Ryu, M., Hong, Y.K., Lee, S.Y., and Park, J.H. (2023). Ultrahigh loading 
+dry-process for solvent-free lithium-ion battery electrode fabrication. 
+Nat. Commun. 14, 1316. https://doi.org/10.1038/s41467-023-37009-7.
+14. Zhang, Y., Lu, S., Wang, Z., Volkov, V., Lou, F., and Yu, Z. (2023). Recent 
+technology development in solvent-free electrode fabrication for lithium￾ion batteries. Renew. Sustain. Energy Rev. 183, 113515. https://doi.org/ 
+10.1016/j.rser.2023.113515.
+15. Lu, Y., Zhao, C.Z., Yuan, H., Hu, J.K., Huang, J.Q., and Zhang, Q. (2022). 
+Dry electrode technology, the rising star in solid-state battery industrializa￾tion. Matter 5, 876–898. https://doi.org/10.1016/j.matt.2022.01.011.
+16. Liu, J., Ludwig, B., Liu, Y., Zheng, Z., Wang, F., Tang, M., Wang, J., Wang, 
+J., Pan, H., Wang, Y., and Wang, Y. (2017). Scalable dry printing 
+manufacturing to enable long-life and high energy lithium-ion batteries. 
+Adv. Mater. Technol. 2, 1700106. https://doi.org/10.1002/admt. 
+201700106.
+17. Kim, B., Kim, D.K., Yu, J., and Yoo, Y. (2025). Conductive agent-controlled 
+tortuosity in solvent-free thick-film electrodes for high-energy lithium-ion 
+batteries. Energy Environ. Mater. 8, e70019. https://doi.org/10.1002/ 
+eem2.70019.
+18. Degen, F., and Kra¨tzig, O. (2024). Future in battery production: An exten￾sive benchmarking of novel production technologies as guidence for deci￾sion making in engineering. IEEE Trans. Eng. Manag. 71, 1038–1056. 
+https://doi.org/10.1109/tem.2022.3144882.
+19. Schumm, B., Dupuy, A., Lux, M., Girsule, C., Do¨ rfler, S., Schmidt, F., Fie￾dler, M., Rosner, M., Hippauf, F., and Kaskel, S. (2025). Dry battery elec￾trode technology: from early concepts to industrial applications. Adv. En￾ergy Mater. 15, 2406011. https://doi.org/10.1002/aenm.202406011.
+20. Yu, J., Kim, B., and Yoo, Y. (2025). Dry electrode processing for lithium-ion 
+battery cathodes and anodes: materials, fabrication strategies, and future 
+outlook. Adv. Mater. Technol. 10, e01420. https://doi.org/10.1002/admt. 
+202501420.
+21. Choi, H., Moon, D., Sheem, J., Koo, J., Hong, S., Oh, S., and Kim, Y. 
+(2025). Dry battery electrode production enabled by a scalable, contin￾uous powder mixing. J. Energy Storage 124, 116850. https://doi.org/10. 
+1016/j.est.2025.116850.
+22. Choi, H., Moon, D., Sheem, J., Koo, J.K., Hong, S., Oh, S.M., and Kim, Y.J. 
+(2023). A solvent-free process enabled by polytetrafluoroethlyene/carbon 
+black composites for fabricating electrodes for lithium-ion batteries with a 
+high volumetric energy. J. Electrochem. Soc. 170, 090511. https://doi.org/ 
+10.1149/1945-7111/acf525.
+8 Cell Reports Physical Science 7, 103259, May 20, 2026 
+Article
+ll
+OPEN ACCESS
+
+[PDF PAGE 10]
+23. Park, J., Gim, C., Hwang, C., Park, J., Jung, Y., and Hwang, J. (2025). 
+High-energy LiFePO4 battery with methodically controlled dry electrode 
+processing. Mater. Sci. Eng. R 166, 101048. https://doi.org/10.1016/j. 
+mser.2025.101048.
+24. Ma, C., Cai, W., Zhu, Z., Ji, Z., Yang, J., Li, H., Wen, G., Zhao, Z., Fu, X., 
+Yang, W., and Wang, Y. (2025). How binder nanofibration affects the 
+active-material microenvironment in battery electrodes? Adv. Funct. 
+Mater. 35, 2412193. https://doi.org/10.1002/adfm.202412193.
+25. Jaisr, S., Muller, M., Baunach, M., Bauer, W., Scharfer, P., and Schabel, W. 
+(2016). Investigation of film solidification and binder migration during dry￾ing of Li-ion battery anodes. J. Power Sources 318, 210–219. https://doi. 
+org/10.1016/j.jpowsour.2016.04.018.
+26. Mun, J., Song, T., Park, M.S., and Kim, J.H. (2025). Paving the way for 
+next-generation all-solid-state batteries: Dry electrode technology. Adv. 
+Mater. 37, 2506123. https://doi.org/10.1002/adma.202506123.
+27. Meyer, C., Bockholt, H., Haselrieder, W., and Kwade, A. (2017). Character￾ization of the calendering process for compaction of electrodes for lithium￾ion batteries. J. Mater. Process. Technol. 249, 172–178. https://doi.org/ 
+10.1016/j.jmatprotec.2017.05.031.
+28. Luo, C., Pei, J., Zhuo, W., Niu, Y., and Li, G. (2021). Phase transition 
+behavior and deformation mechanism of polytetrafluoroethylene under 
+stretching. RSC Adv. 11, 39813–39820. https://doi.org/10.1039/ 
+D1RA06333B.
+29. Brown, E.N., Dattelbaum, D.M., Brown, D.W., Rae, P.J., and Clausen, B. 
+(2007). A new strain path to inducing phase transitions in semi-crystalline 
+polymers. Polymer 48, 2531–2536. https://doi.org/10.1016/j.polymer. 
+2007.03.031.
+30. Lim, J., Kang, K., Choi, S., Song, M., Yang, W., Nam, G., Kwon, M., Hong, 
+R., Kang, D., Kim, H., and Lee, Y.M. (2025). In-situ crosslinkable graphite 
+for mechanically robust dry-processed lithium-ion battery electrodes. 
+Carbon Neutralization 4, e70050. https://doi.org/10.1002/cnl2.70050.
+31. Sato, K., Tominaga, Y., Imai, Y., Yoshiyama, T., and Aburatani, Y. (2022). 
+Deformation capability of poly(tetrafluoroethylene) materials: estimation 
+with X-ray diffraction measurements. Polym. Test. 113, 107690. https:// 
+doi.org/10.1016/j.polymertesting.2022.107690.
+32. Daemi, S.R., Tan, C., Volkenandt, T., Cooper, S.J., Palacios-Padros, A., 
+Cookson, J., Brett, D.J.L., and Shearing, P.R. (2018). Visualizing the car￾bon binder phase of battery electrodes in three dimensions. ACS Appl. En￾ergy Mater. 1, 3702–3710. https://doi.org/10.1021/acsaem.8b00501.
+33. Lu, X., Bertei, A., Finegan, D.P., Tan, C., Daemi, S.R., Weaving, J.S., O’Re￾gan, K.B., Heenan, T.M.M., Hinds, G., Kendrick, E., et al. (2020). 3D micro￾structure design of lithium-ion battery electrodes assisted by X-ray nano￾computed tomography and modelling. Nat. Commun. 11, 2079. https:// 
+doi.org/10.1038/s41467-020-15811-x.
+34. Ai, H., Cai, A., Holoubek, J., Zhang, W., Greenburg, L.C., Lee, J., Holmes, 
+S., Suzuki, Y., Kuwajima, H., Matsumoto, R., et al. (2025). Homogeneous 
+3D porous conductive electrodes for high-energy battery fast charging. 
+ACS Energy Lett. 10, 4203–4211. https://doi.org/10.1021/acsenergylett. 
+5c01406.
+35. Du, Z., Zha, Q., Zhang, Z., Chen, Q., Yang, H., Lu, Z., Zhai, T., and Li, H. 
+(2025). An efficient thick electrode design with artificial porous structure 
+and gradient particle arrangement for lithium-ion batteries. Energy Envi￾ron. Mater. 8, e12867. https://doi.org/10.1002/eem2.12867.
+36. Luo, J., Lee, G.H., Kang, S., Zhang, J., Chen, C.L., Chang, C.K., Li, Z.Y., 
+Zeng, R., Li, H., Li, J., et al. (2025). Mitigating chemo-mechanical hetero￾geneity of Ni-rich layered cathodes through the regulated medium-range 
+order by doping. Energy Environ. Sci. 18, 4753–4763. https://doi.org/10. 
+1039/D5EE01180A.
+37. Schweidler, S., Biasi, L., Schiele, A., Hartmann, P., Brezesinski, T., and Ja￾nek, J. (2018). Volume changes of graphite anodes revisited: A combined 
+operando X-ray diffraction and in-situ pressure analysis study. J. Phys. 
+Chem. C 122, 8829–8835. https://doi.org/10.1021/acs.jpcc.8b01873.
+38. He, R., Zhong, W., Wu, Y., Liu, W., Cai, C., Cheng, S., Huang, L., and Xie, 
+J. (2025). Two-layer graphite anode for energy and power densified 
+LiFePO4 battery. Adv. Mater. 37, 2501185. https://doi.org/10.1002/ 
+adma.202501185.
+39. Kim, W., Hwang, C., Kim, Y.M., Yu, J.S., Kim, Y.J., Kim, K.J., and Kim, H.s. 
+(2024). Modulation of lithium iron phosphate electrode architecture by 
+magnetic ordering for lithium-ion batteries. J. Mater. Chem. A Mater. 12, 
+14786–14791. https://doi.org/10.1039/D4TA02647K.
+Cell Reports Physical Science 7, 103259, May 20, 2026 9 
+Article
+ll
+OPEN ACCESS

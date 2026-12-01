@@ -1,0 +1,2379 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P053",
+  "bibliography": {
+    "title": "The Impact of Calendering Process Variables on the Impedance and Capacity Fade of Lithium-Ion Cells: An Explainable Machine Learning Approach",
+    "doi": "10.1002/ente.202200893",
+    "year": 2022,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P053-PDF",
+      "paper_id": "P053",
+      "kind": "pdf",
+      "file": "../pdfs/2022_The_Impact_of_Calendering_Process_Variables_on_the_Impedance_and_Capacity_Fade_of_Lit_ente_202200893.pdf",
+      "sha256": "ffd4d7b161c7c3688585f3be3d70f9843d588180d854cdea880f66abe6cab708",
+      "page_count": 16,
+      "version": "출판본 또는 기관 공개 원고",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/170813/1/WRAP-impact-calendering-process-variables-impedance-capacity-fade-lithium%E2%80%90ion-cells-2022.pdf"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P053-M001",
+      "description": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P053-C001",
+      "material_id": "P053-M001",
+      "stage": "건조 코팅의 압연",
+      "description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P053-C002",
+      "material_id": "P053-M001",
+      "stage": "건조 코팅의 압연",
+      "description": "LCW: 저로딩 조건; 3온도 × 3목표공극률",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P053-C003",
+      "material_id": "P053-M001",
+      "stage": "건조 코팅의 압연",
+      "description": "HCW: 고로딩 조건; 3온도 × 3목표공극률",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P053-R001",
+      "paper_id": "P053",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "양극의 NMC622/C65/PVDF 구성비는 96/2/2로 제시된다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "96% NMC 622, 2% C65 carbon black, 2% 5130 PVDF",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "composition_fractions",
+        "claim_ko": "양극의 NMC622/C65/PVDF 구성비는 96/2/2로 제시된다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "96% NMC 622, 2% C65 carbon black, 2% 5130 PVDF",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "categorical",
+        "unit_original": "%",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R002",
+      "paper_id": "P053",
+      "field_id": "roll_geometry",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "롤 직경은 203 mm이다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "203",
+      "value_number": 203,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "roll_geometry",
+        "claim_ko": "롤 직경은 203 mm이다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "203",
+        "value_number": 203,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "mm",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R003",
+      "paper_id": "P053",
+      "field_id": "line_speed",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "압연 선속도는 0.8 m/min으로 고정했다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "0.8",
+      "value_number": 0.8,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "m/min",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "line_speed",
+        "claim_ko": "압연 선속도는 0.8 m/min으로 고정했다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "0.8",
+        "value_number": 0.8,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "m/min",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R004",
+      "paper_id": "P053",
+      "field_id": "hydraulic_pressure",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "장비 유압 설정값은 모든 조건에서 4000 psi였다. 롤 접촉압 또는 선하중 값으로 해석하지 않는다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "4000",
+      "value_number": 4000,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "psi",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "hydraulic_pressure",
+        "claim_ko": "장비 유압 설정값은 모든 조건에서 4000 psi였다. 롤 접촉압 또는 선하중 값으로 해석하지 않는다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "4000",
+        "value_number": 4000,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "psi",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "ax_proposal": "AX-1에서 유압·롤힘·선하중·접촉압을 다른 필드로 분리하고 환산계수 출처를 저장한다."
+      }
+    },
+    {
+      "observation_id": "P053-R005",
+      "paper_id": "P053",
+      "field_id": "control_mode",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "목표 공극률을 위한 압축은 작업자가 롤갭을 설정하는 방식으로 제어했다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "control_mode",
+        "claim_ko": "목표 공극률을 위한 압축은 작업자가 롤갭을 설정하는 방식으로 제어했다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "categorical",
+        "unit_original": null,
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "ax_proposal": "설정 gap과 압연 후 공극률을 조작값과 응답값으로 구분한다."
+      }
+    },
+    {
+      "observation_id": "P053-R006",
+      "paper_id": "P053",
+      "field_id": "unmapped_finding",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "전극을 두 스테인리스 shim 사이에 두었고 shim 총두께는 500 µm였다. Shim은 롤 온도로 예열해 즉시 사용했다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "500",
+      "value_number": 500,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "µm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "unmapped_finding",
+        "claim_ko": "전극을 두 스테인리스 shim 사이에 두었고 shim 총두께는 500 µm였다. Shim은 롤 온도로 예열해 즉시 사용했다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "500",
+        "value_number": 500,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "µm",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "ax_proposal": "보조판 두께·예열·층구성을 기록하여 설정 gap을 전극 최종두께로 오해하지 않도록 한다."
+      }
+    },
+    {
+      "observation_id": "P053-R007",
+      "paper_id": "P053",
+      "field_id": "pass_sequence",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "균일화를 위해 네 방향으로 통과시켰고 목표두께 ±1 µm 여부를 확인하며 그 과정을 필요시 최대 세 번 반복했다. 총패스 수를 임의로 계산하지 않는다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "four different orientations; process repeated maximum thrice; ±1 µm",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "pass_sequence",
+        "claim_ko": "균일화를 위해 네 방향으로 통과시켰고 목표두께 ±1 µm 여부를 확인하며 그 과정을 필요시 최대 세 번 반복했다. 총패스 수를 임의로 계산하지 않는다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "four different orientations; process repeated maximum thrice; ±1 µm",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "categorical",
+        "unit_original": null,
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "ax_proposal": "각 패스의 방향·반복 결정·목표두께 판정 이력을 분리해 기록한다."
+      }
+    },
+    {
+      "observation_id": "P053-R008",
+      "paper_id": "P053",
+      "field_id": "experiment_design",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "코팅 로딩 2수준, 롤온도 3수준, 목표 공극률 3수준의 18조건 실험이다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "18 experiments; 2 × 3 × 3",
+      "value_number": 18,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "conditions",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "experiment_design",
+        "claim_ko": "코팅 로딩 2수준, 롤온도 3수준, 목표 공극률 3수준의 18조건 실험이다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "18 experiments; 2 × 3 × 3",
+        "value_number": 18,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "conditions",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "ax_proposal": "G2 초기 DOE 예시로 삼되 로딩·온도·목표공극률과 실제 조작 gap의 역할을 구별한다."
+      }
+    },
+    {
+      "observation_id": "P053-R009",
+      "paper_id": "P053",
+      "field_id": "roll_temperature",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "실험의 롤온도 설정 수준은 85, 120, 145 °C이다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "85; 120; 145",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "°C",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "roll_temperature",
+        "claim_ko": "실험의 롤온도 설정 수준은 85, 120, 145 °C이다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "85; 120; 145",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "categorical",
+        "unit_original": "°C",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R010",
+      "paper_id": "P053",
+      "field_id": "factor_levels",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "목표 공극률 수준은 39.4, 33.8, 28.2%이다. 실측 공극률 결과와 구분한다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "39.4; 33.8; 28.2",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "factor_levels",
+        "claim_ko": "목표 공극률 수준은 39.4, 33.8, 28.2%이다. 실측 공극률 결과와 구분한다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "39.4; 33.8; 28.2",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "categorical",
+        "unit_original": "%",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R011",
+      "paper_id": "P053",
+      "field_id": "areal_loading",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "LCW 코팅 로딩은 122.48 g/m²이다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C002",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "122.48",
+      "value_number": 122.48,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "g/m²",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "areal_loading",
+        "claim_ko": "LCW 코팅 로딩은 122.48 g/m²이다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "LCW: 저로딩 조건; 3온도 × 3목표공극률",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "122.48",
+        "value_number": 122.48,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "g/m²",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R012",
+      "paper_id": "P053",
+      "field_id": "areal_loading",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "HCW 코팅 로딩은 182.73 g/m²이다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C003",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "182.73",
+      "value_number": 182.73,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "g/m²",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "areal_loading",
+        "claim_ko": "HCW 코팅 로딩은 182.73 g/m²이다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "HCW: 고로딩 조건; 3온도 × 3목표공극률",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "182.73",
+        "value_number": 182.73,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "g/m²",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R013",
+      "paper_id": "P053",
+      "field_id": "replicate_structure",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "각 압연 조건에서 반쪽 코인셀 3개를 제작했다. 이 수를 독립 제조 배치 3회로 해석하지 않는다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "3",
+      "value_number": 3,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "cells per condition",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": 3,
+      "n_kind": "cell",
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "replicate_structure",
+        "claim_ko": "각 압연 조건에서 반쪽 코인셀 3개를 제작했다. 이 수를 독립 제조 배치 3회로 해석하지 않는다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "3",
+        "value_number": 3,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "cells per condition",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "n_value": 3,
+        "n_kind": "cell",
+        "ax_proposal": "셀 반복과 제조 반복의 수를 별도로 저장하고 모델 검증을 제조 조건·배치 단위로 설계한다."
+      }
+    },
+    {
+      "observation_id": "P053-R014",
+      "paper_id": "P053",
+      "field_id": "thickness_method",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "셀용 전극 두께는 정밀도 1 µm의 마이크로미터로 측정했다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "1",
+      "value_number": 1,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "µm precision",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "thickness_method",
+        "claim_ko": "셀용 전극 두께는 정밀도 1 µm의 마이크로미터로 측정했다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "1",
+        "value_number": 1,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "µm precision",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R015",
+      "paper_id": "P053",
+      "field_id": "measurement_uncertainty",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "디스크 코팅 질량을 측정한 저울의 오차 범위는 최대 ±1 mg로 제시된다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "up to ±1 mg",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mg",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": "instrument",
+      "uncertainty_value": 1,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "measurement_uncertainty",
+        "claim_ko": "디스크 코팅 질량을 측정한 저울의 오차 범위는 최대 ±1 mg로 제시된다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "up to ±1 mg",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "categorical",
+        "unit_original": "mg",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "uncertainty_type": "instrument",
+        "uncertainty_value": 1
+      }
+    },
+    {
+      "observation_id": "P053-R016",
+      "paper_id": "P053",
+      "field_id": "true_density",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "공극률 계산에 사용한 이론 밀도는 4.458 g/cm³이다. 압연 후 실측 벌크 밀도와 구별한다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "4.458",
+      "value_number": 4.458,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "g/cm³",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "true_density",
+        "claim_ko": "공극률 계산에 사용한 이론 밀도는 4.458 g/cm³이다. 압연 후 실측 벌크 밀도와 구별한다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "4.458",
+        "value_number": 4.458,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "g/cm³",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R017",
+      "paper_id": "P053",
+      "field_id": "cell_architecture",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "2032 반쪽 코인셀용 양극 디스크의 직경은 14.8 mm이고 상대전극은 리튬 금속이다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Experimental Section / Table 1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "verified"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": "14.8",
+      "value_number": 14.8,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "exact",
+      "comparison_operator": "=",
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "cell_architecture",
+        "claim_ko": "2032 반쪽 코인셀용 양극 디스크의 직경은 14.8 mm이고 상대전극은 리튬 금속이다.",
+        "pdf_page": 4,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": "14.8",
+        "value_number": 14.8,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "exact",
+        "unit_original": "mm",
+        "figure_table": "Experimental Section / Table 1",
+        "visual_check": "verified",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R018",
+      "paper_id": "P053",
+      "field_id": "inputs_available_when",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "모델 입력에는 coating weight, porosity, density, thickness와 roll temperature, roll gap이 함께 포함된다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Figure 5 / Table 2",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "pending"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "inputs_available_when",
+        "claim_ko": "모델 입력에는 coating weight, porosity, density, thickness와 roll temperature, roll gap이 함께 포함된다.",
+        "pdf_page": 6,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "categorical",
+        "unit_original": null,
+        "figure_table": "Figure 5 / Table 2",
+        "visual_check": "pending",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "ax_proposal": "AX-3 평가후 성능예측 모델과 설정값 추천 모델을 구분한다. 압연 후에만 얻는 두께·공극률·밀도를 추천 시점 입력으로 그대로 넣지 않는다."
+      }
+    },
+    {
+      "observation_id": "P053-R019",
+      "paper_id": "P053",
+      "field_id": "split_validation",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "본문은 K-fold 교차검증 절차와 데이터를 섞은 50회 모델 반복을 설명한다. 50회는 새로운 제조 실험 횟수가 아니다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Figure 6 / Section 4.1",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "pending"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "split_validation",
+        "claim_ko": "본문은 K-fold 교차검증 절차와 데이터를 섞은 50회 모델 반복을 설명한다. 50회는 새로운 제조 실험 횟수가 아니다.",
+        "pdf_page": 7,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "categorical",
+        "unit_original": null,
+        "figure_table": "Figure 6 / Section 4.1",
+        "visual_check": "pending",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "ax_proposal": "회차·조건을 묶어 분리하는 검증과 독립 제조 배치 외부검증을 별도로 추가한다."
+      }
+    },
+    {
+      "observation_id": "P053-R020",
+      "paper_id": "P053",
+      "field_id": "interaction_effect",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "저자는 사용한 여섯 변수가 서로 독립적이지 않음을 명시하고, 일정 로딩에서 gap·두께·공극률·밀도 변화의 연관성을 설명한다.",
+      "source": {
+        "source_id": "P053-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": null,
+        "figure_table": "Section 4 / discussion of Figure 11",
+        "url": "https://doi.org/10.1002/ente.202200893",
+        "extraction_method": "ocr",
+        "visual_check": "pending"
+      },
+      "material_id": "P053-M001",
+      "condition_id": "P053-C001",
+      "process_stage": "건조 코팅의 압연",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "부분 추출 초안. P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "paper_id": "P053",
+        "field_id": "interaction_effect",
+        "claim_ko": "저자는 사용한 여섯 변수가 서로 독립적이지 않음을 명시하고, 일정 로딩에서 gap·두께·공극률·밀도 변화의 연관성을 설명한다.",
+        "pdf_page": 10,
+        "source_url": "https://doi.org/10.1002/ente.202200893",
+        "source_kind": "local_pdf",
+        "condition_description": "NMC622/PVDF 액계 양극의 sheet calendering; 두 스테인리스 shim 총500 µm 사용",
+        "material_system": "NMC622/C65/PVDF=96/2/2; 액계 Li 반쪽전지",
+        "process_stage": "건조 코팅의 압연",
+        "value_original": null,
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "categorical",
+        "unit_original": null,
+        "figure_table": "Section 4 / discussion of Figure 11",
+        "visual_check": "pending",
+        "extraction_method": "ocr",
+        "limitations": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+        "ax_proposal": "SHAP 중요도를 독립 인과효과로 해석하지 않고, 물리적 관계와 통제 실험으로 확인한다."
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P053-AR004",
+      "paper_id": "P053",
+      "evidence_ids": [
+        "P053-R004"
+      ],
+      "ax_lanes": [
+        "AX-1"
+      ],
+      "gates": [],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "AX-1에서 유압·롤힘·선하중·접촉압을 다른 필드로 분리하고 환산계수 출처를 저장한다.",
+      "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P053-AR005",
+      "paper_id": "P053",
+      "evidence_ids": [
+        "P053-R005"
+      ],
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "gates": [],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "설정 gap과 압연 후 공극률을 조작값과 응답값으로 구분한다.",
+      "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P053-AR006",
+      "paper_id": "P053",
+      "evidence_ids": [
+        "P053-R006"
+      ],
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "gates": [],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "보조판 두께·예열·층구성을 기록하여 설정 gap을 전극 최종두께로 오해하지 않도록 한다.",
+      "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P053-AR007",
+      "paper_id": "P053",
+      "evidence_ids": [
+        "P053-R007"
+      ],
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "gates": [],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "각 패스의 방향·반복 결정·목표두께 판정 이력을 분리해 기록한다.",
+      "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P053-AR008",
+      "paper_id": "P053",
+      "evidence_ids": [
+        "P053-R008"
+      ],
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "gates": [
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "G2 초기 DOE 예시로 삼되 로딩·온도·목표공극률과 실제 조작 gap의 역할을 구별한다.",
+      "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P053-AR013",
+      "paper_id": "P053",
+      "evidence_ids": [
+        "P053-R013"
+      ],
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "gates": [],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "셀 반복과 제조 반복의 수를 별도로 저장하고 모델 검증을 제조 조건·배치 단위로 설계한다.",
+      "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P053-AR018",
+      "paper_id": "P053",
+      "evidence_ids": [
+        "P053-R018"
+      ],
+      "ax_lanes": [
+        "AX-3"
+      ],
+      "gates": [],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "AX-3 평가후 성능예측 모델과 설정값 추천 모델을 구분한다. 압연 후에만 얻는 두께·공극률·밀도를 추천 시점 입력으로 그대로 넣지 않는다.",
+      "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P053-AR019",
+      "paper_id": "P053",
+      "evidence_ids": [
+        "P053-R019"
+      ],
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "gates": [],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "회차·조건을 묶어 분리하는 검증과 독립 제조 배치 외부검증을 별도로 추가한다.",
+      "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P053-AR020",
+      "paper_id": "P053",
+      "evidence_ids": [
+        "P053-R020"
+      ],
+      "ax_lanes": [
+        "AX-5"
+      ],
+      "gates": [],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "SHAP 중요도를 독립 인과효과로 해석하지 않고, 물리적 관계와 통제 실험으로 확인한다.",
+      "transfer_limit": "P053 전체 추출 완료가 아닌 선택 근거 검토. Shim을 사용한 sheet 반복압연 조건을 연속웹·황화물 공정에 직접 적용하지 않는다.",
+      "local_validation": "자체 소재·설비에서 실험 조건과 판정 기준을 정해 검증한 뒤 채택한다.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "control_mode",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "line_speed",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "model_family",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    }
+  ],
+  "open_questions": [
+    "추가 추출 초안의 조건 매칭·수치·원단위와 표/그림/SI를 재검토한다."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "scope": "부분 추출 초안; 본문·표·그림·SI 전수 및 162항목 전체 검토 미완료",
+      "observations_added": 20,
+      "pages_with_observations": [
+        4,
+        6,
+        7,
+        10
+      ]
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+[PDF PAGE 1]
+Contents lists available at ScienceDirect
+Journal of Materials Processing Tech.
+journal homepage: www.elsevier.com/locate/jmatprotec
+Characterization of the calendering process for compaction of electrodes for
+lithium-ion batteries
+Chris Meyera,b,⁎
+, Henrike Bockholta,b
+, Wolfgang Haselriedera,b
+, Arno Kwadea,b
+a Institute of Particle Technology, Technische Universität Braunschweig, Volkmaroder Straße 5, 38104 Braunschweig, Germany
+b Battery LabFactory Braunschweig, Technische Universität Braunschweig, Langer Kamp 8, 38106 Braunschweig, Germany
+ARTICLE INFO
+Keywords:
+Calendering
+Compaction model
+Lithium-ion battery electrodes
+Porosity
+Pore structure-property relation
+Line load
+ABSTRACT
+Calendering is the common compaction process for lithium-ion battery electrodes and has a substantial impact
+on the pore structure and therefore the electrochemical performance of Lithium-ion battery cells. For a targeted
+determination of the performance-optimized pore structure, it is of decisive importance to be able to compre￾hensively control the compaction process. Thus, during continuous calendering of graphite anodes and lithium
+nickel cobalt manganese oxide (NCM) cathodes the applied line load is tracked and varied at different speeds to
+compact the electrode to several coating densities. The generated pore structures are measured via mercury
+intrusion, resulting in quite similar porosities, while the densities of graphite and NCM diverge greatly. The
+porosities, measured via mercury intrusion, are compared to geometrical determined data, identifying com￾paction resistant closed pores in the NCM. On the basis of the measured porosity reduction the compaction
+behavior of the line load was found to be describable by an exponential model equation. The model parameters
+quantify the different compaction resistances of the cathodes and anodes in converging to a maximal density,
+respectively minimal porosity. This substantial difference could be traced to the closer packing of the spherical
+and harder NCM particles. The calendering speed showed only an insignificant impact up to speeds of 5 m/min.
+1. Introduction
+Possibly, the most important characteristic of an energy storage
+system is its energy density. The volumetric energy density is crucial,
+especially for portable systems or electromobility purposes with a
+limited space. In the process chain of lithium-ion battery electrode
+manufacturing, the coating porosity, and with that the energy content
+per volume is most decisively determined by the compaction step. In
+research, mainly uniaxial hydraulic presses are used, whereas roll
+presses or calenders of technical scale are rarely utilized. Nevertheless,
+the compaction between two rolls working in opposite directions as
+depicted in Fig. 1 is the established continuous method for industrial
+purposes. The electrode, a current collector foil (copper for anodes or
+aluminum for cathodes) coated with the particulate coating on both
+sides, gets pulled into the gap. For process control either the gap size is
+set significantly smaller than the electrode thickness or the rolling force
+is adjusted ensuring the desired compaction of the electrodes coating.
+Leaving the gap the coating undergoes an elastic relaxation. Details
+regarding the used machine und its specific mechanical realization of
+the principle are explained in Chapter 2.2.
+Until today less attention is paid to the necessary applied
+mechanical forces respectively line loads, whereas electrochemical
+properties of differently compacted electrodes are often attributed. The
+huge influence on the electrochemical performance, compared to other
+process steps, is due to drastic changes in the pore structure of the
+particulate coating of the electrodes.
+The changes achieved by calendaring are very different for anodes
+and cathodes, mainly because of the diverging material properties.
+Shim and Striebel (2003) demonstrated, that moderate compaction can
+decrease the irreversible capacity loss and the ohmic contact resistance
+and as Striebel et al. (2004) augmented also the electrochemical im￾pedance. On the other hand Wilka (2013) showed, that the calendering
+of the anode leads to an increasing diffusive resistance due to the
+porosity loss. Regarding mechanical properties, Haselrieder et al.
+(2013) demonstrated, that a moderate compaction of anodes decreases
+the plasticity of the coating and enables better reversible intercalation
+processes enabling a higher cycling stability. However, Wang et al.
+(2004) warned of too high loads causing particle fracture. Concerning
+the compaction process itself, Manev et al. (1995) already pointed out,
+that longer hold times during uniaxial compaction lead to a significant
+smaller porosity indicating that the velocity of the compaction process
+in hydraulic pressing matters a lot. Using uniaxial hot pressing for
+http://dx.doi.org/10.1016/j.jmatprotec.2017.05.031
+Received 8 November 2016; Received in revised form 12 April 2017; Accepted 25 May 2017
+⁎ Corresponding author at: Institute of Particle Technology, Technische Universität Braunschweig, Volkmaroder Straße 5, 38104 Braunschweig, Germany.
+E-mail address: cmeyer@tu-braunschweig.de (C. Meyer).
+Journal of Materials Processing Tech. 249 (2017) 172–178
+Available online 26 May 2017
+0924-0136/ © 2017 Elsevier B.V. All rights reserved.
+MARK
+
+[PDF PAGE 2]
+densification of electrodes, Antartis et al. (2015) investigated the in￾fluence of the applied pressure but did not correlated it with the density
+or porosity of the anodes via an model equation. They found a narrow
+optimum in electrochemical and mechanical characteristics at 45%
+porosity.
+As the specific electric conductivity of cathode active materials is
+much lower, its embedment in the electrode’s carbon black matrix is
+much more important than for anode materials. Ott et al. (2013)
+transferred a fast and flexible resistor-network model for the micro￾structural influence on the effective conductivity of lithium-ion battery
+electrodes, which was developed by Völker and McMeeking (2012) for
+the in solid oxide fuel cell electrodes. They show a positive influence of
+solid volume fraction and size ratio of ionic conductive and electronic
+conductive particles and especially for lithium-ion battery electrodes of
+the volume expansion of the active particles during lithium-ion inter￾calation and uniaxial compaction on the effective conductivity. The
+embedment of particles in the conductive network is also highly af￾fected by the formulation as addressed by Liu et al. (2012), influences
+the initial coating structure before compaction and therefore also the
+compaction behavior of the coating. Subsequently, the compaction
+modifies and enhances this embedment, which results usually in a much
+higher conductivity of the coating. Thus, simultaneous increases in
+diffusive resistance are less restricting, which is found for LCO by
+Gnanaraj et al. (2001) and for LFP by Bommel and Divigalpitiya (2012).
+In addition, for NCM a desirable increase of the adhesion strength is
+reported by Marks et al. (2011), whereas Li et al. (2012) pointed out,
+that the tortuosity inside the particulate coating increases, and, thus,
+wetting problems are to be expected. Another major negative effect is
+the reduction of the available capacity at high C-rates due to low ionic
+conductivity and is reported by Lu et al. (2011) for LFP at 10C, by Chu
+et al. (2012) for LCO-electrodes at 3C and by Rauscher (2014) for LMS/
+NCA hybrid electrodes of high mass loadings at 7.5C. Schilcher et al.
+(2016) additionally demonstrated the high importance of the optimal
+density for mechanically sensible materials like LMO regarding particle
+fracture, which leads to an aging acceleration of the manufactured cells.
+However, there is always a rather narrow range in density, respec￾tively porosity, which results in optimal physical and mechanical
+characteristics and enhanced electrochemical performance of elec￾trodes for lithium-ion batteries. Thus, the demand of knowledge-based
+electrode densification in relevant compaction machines, i.e., ca￾lenders, is very high and it is decisive to be able to predict the needed
+compaction load to achieve the desired pore structure. The present
+contribution aims to derive a predictive equation for the determination
+of the applied line load for a demanded density increase and porosity
+decrease of lithium-ion battery electrodes by calendering.
+2. Material and methods
+2.1. Electrode composition
+The compositions and measured characteristics of the electrodes
+used in this study are displayed in Table 1. Current collectors were
+coated on both sides. Please note, that due to the formulation changes
+no direct comparison between anodes and cathodes is possible. How￾ever, the aim is to show the applicability of the new model to two very
+different electrodes.
+2.2. Calendering
+The electrodes were compacted by a pilot scale two roll compactor
+in a pilot scale continuous process (Saueressig GmbH Co KG, Germany).
+The two identical rolls measure 450 mm in diameter and 470 mm in
+width. The maximal applyable line load is 1500 N/mm. The appro￾priated electrodes have coating widths of 200 mm and were calendered
+at ambient temperature and with two different roller speeds. The dif￾ferent line loads were applied by varying the gap size between the rolls.
+The calender operates with two pairs of cylinders: the main cylin￾ders (M) and the roll bending cylinders (RB). The latter one ensures
+minimization of the crowning effect. Both pairs build a force balance,
+when the gap is set. As the RB-cylinders press the rolls towards each
+other, the main cylinders press them apart. An electrode passing the gap
+causes a load relief on the M-cylinders. This difference is regarded as
+the rolling force applied FN on the electrode.
+Considering the rolling force FN over the time of one electrode
+passage through the gap, it could be identified, that the force rises
+abruptly to a plateau with fluctuations and decreases as the electrodes
+leaves the gap (see Fig. 2). To avoid consideration of outliers, a BoxPlot
+method referring to Tukey (1977) is used. The mean value for the
+rolling force is determined out of the Box data including the whiskers.
+Fig. 1. Sketch of the calendering process including the product properties initial coating
+density ρC,0 and processed coating density ρC as well as the process parameters rolling
+force FN and circumferential speed vcal. The latter one represents also the calendering
+velocity.
+Table 1
+Characteristics of the provided NCM cathodes and graphite anodes (* material specifi￾cations by datasheet of provider).
+NCM cathode graphite anode
+active material
+- particle shape spheresa flakesa
+- particle size x50,3 = 12 μma xavg = 20,9 μma
+mass fractions in the coating [wt%]
+- active material 86 85
+- conductive carbon 4 5
+- graphite additives 4 0
+- binder 6 10
+volume fractions in the uncalendered coating [vol%]
+- active material 31a 32a
+- conductive carbon 4a 3a
+- graphite additives 3a 0a
+- binder 6a 5a
+- porosity 57a 61a
+measured electrode data:
+current collector material Al Cu
+current collector thickness [μm] 20.0 ± 0.6 17.3 ± 0.7
+mass loading [g/m2
+] (sums of both coated
+sides)
+451.0 ± 14.0 196.8 ± 3.2
+coating thickness [μm] (sums of both coated
+sides)
+267.1 ± 3.5 247.2 ± 4.0
+geometrical porosity [%] (uncalendered)b 57.0 ± 1.2 60.8 ± 0.5
+a The numbers do not add up to 100 due to rounding errors.
+b Definition in Chapter 2.3.
+C. Meyer et al. Journal of Materials Processing Tech. 249 (2017) 172–178
+173
+
+[PDF PAGE 3]
+All measurements were done twice. The applied line load qL is calcu￾lated from the rolling force FN and the coating width wC of the elec￾trode: qL =FN/wC.
+2.3. Electrode characterization
+The thicknesses of the electrodes hE and current collector foils hC
+were measured by a tactile dial gauge (ID-C, Mitutoyo, Japan) with a
+resolution of 1 μm, the mass loadings mE and mS by weighing. Basis for
+the determined values are measurement patterns with single measure￾ments covering a representative coating area of 600 cm2 to control the
+homogenous coating and compaction. Assuming the incompressibility
+of the current collector, the coating density ρC, can be calculated by Eq.
+(1) for all calendered electrodes. The assumption is not fully justified as
+it is known that single particles penetrate the current collector to a
+depth of 1 or 2 micrometers due to very high compaction, shown by
+Tran et al. (2012). Nevertheless, the resulting error in measuring the
+thickness of a compound (hE > 125 μm at its highest compaction rate)
+is smaller than the possible deviations in thickness measurement.
+= −
+−
+mm
+hh ρ EC
+EC c (1)
+mE: mass loading of the electrode, mC: mass loading of the current
+collector, hE: thickness of the electrode, hC: thickness of the current
+collector
+The physical coating porosity εC,ph was calculated from the coating
+density ρC and the mean physical density of the components ρph, i.e. the
+material mixture, measured by gas pycnometry:
+=− ρ
+ρ
+ε1 C
+ph
+C,ph
+(2)
+The pore structure of the electrodes is determined by mercury in￾trusion (Hg porosimetry) using a PoreMaster 60 (Quantachrome
+Instruments, USA) and following the method of Froboese et al. (ac￾cepted). After evacuating the porous electrode inside the measuring
+cell, the non-wetting mercury (angle of contact θHg = 140°, surface
+tension σHg = 0.48 N/m, following the convention of Zheng et al.
+(2010)) is pressed into the pores. As the system pressure gets increased,
+the diameter of the pores, which are filled by mercury, decreases fol￾lowing Equation of Washburn (1921). The applied pressure range for
+the gathered results is 1.45–206.3 MPa. All porosity measurements
+were carried out two times to increase measurement accuracy.
+The results from mercury porosimetry measurements were used to
+determine the porosity of the coating in a second way. The hereby
+calculated coating porosity εC,Hg is derived from the volumes of the
+intruded mercury VHg,i, the electrode sample VSa, and the substrate
+VSub, as shown in Eq. (3).
+= − ε V
+VV C,Hg
+Hg,i
+Sa Sub (3)
+3. Results and discussion
+3.1. Characterization of the calendering compaction process
+3.1.1. Density-based considerations
+The compaction through calendering increases the coating density
+of the electrodes. The measured densities of the coating were plotted
+against the applied line load in Fig. 3. Results for graphite anodes and
+NCM cathodes are depicted. It was indented to reduce the coating
+thickness of both, the anode and the cathode, by the same value of
+about 40%, resulting in 40.0 ± 0.5% for the anodes and an achieve￾able maximum of 38.9 ± 0.2% for the cathodes, what is equivalent to
+density increases by 75.4 ± 1.5% and 72.2 ± 0.1%, respectively, as
+displayed in Fig. 3.
+Attention should be paid to the different density scales: the NCM
+cathodes have a much higher initial density due to the higher physical
+density of the NCM particles (4.65 g/cm3
+) compared to the graphite
+particles (2.26 g/cm3
+).
+In both cases there is only a very small, statistically not significant
+influence of the two different circumferential speeds, whereas smaller
+Fig. 2. Determination of the mean rolling force FN by the Boxplot method. Example:
+graphite anode calendered to ρC = 1.28 g/cm3 at vcal = 5 m/min.
+Fig. 3. Increase of the coating density of NCM cathodes (left) and graphite anodes (right) by calendering at different velocities and line loads. For the velocity comparison, the density
+increases are displayed.
+C. Meyer et al. Journal of Materials Processing Tech. 249 (2017) 172–178
+174
+
+[PDF PAGE 4]
+circumferential speeds tend to result in slightly higher densities.
+Therefore, some of the following investigations were carried out only at
+one velocity (5 m/min). The relation between the applied line load qL
+and the measured density ρc can be described by an exponential ap￾proximation with the following parameters: initial coating density ρc,0,
+and as fitting parameters the maximal coating density ρc,max and γC,
+which is named compaction resistance in the following (see Eq. (4)).
+=− − ⎜ ⎟ ⎛
+⎝
+− ⎞
+⎠
+q
+γ
+ρ ρ (ρ ρ )exp L
+C
+c c,max c,max c,0 (4)
+The exponential relation reminds of the compaction equation of
+Heckel (1961), which is used as the basis in several models describing
+the compressibility of powders, especially in the pharmaceutical ap￾plication, discussed in detail by Li et al. (2012). The Heckel equation
+assumes a similarity to a first-order chemical reaction, substituting the
+time by the pressure and the concentration by the porosity/density. The
+resemblance to Eq. (4) shows, that this assumption is also accurate for
+the compaction of electrode coatings.
+Table 2 shows the parameter values of the approximations for an￾odes and cathodes. ρC,0 describes the starting point of the compaction
+and ρC,max the end point, according to the proposed approximation. The
+mean physical density of the material mixture at a theoretical porosity
+of 0% is 2.2 g/cm3 for the anode and 4.3 g/cm3 for the cathode, based
+on material density determination by gas pycnometry. Thus, the com￾paction windows of the anode and cathode have very different scales.
+For the cathode Eq. (4) predicts a maximal density of about 3.2 g/cm3
+,
+while for the anode the model yields an extrapolated maximal density
+of above 1.7 g/cm3
+. The latter one is significantly higher than the ex￾perimentally achieved density with line loads up to 200 N/mm. γC
+describes the shape of the curve: the lower the parameter γC, the earlier
+the coating density ρC converges to the maximum. Thus, the parameter
+γC can be considered as the compaction resistance of the electrode
+coating. The values for γC of the different electrode compactions are
+presented in Fig. 4. The standard errors result from the error propa￾gation of the approximation. The error weighting method is
+instrumental, which means that the data is weighted by a reciprocal of
+the belonging standard errors. Again, there is only a statistically not
+significant dependence on the calendering circumferential speed: the
+compaction resistance is slightly higher for 5 than for 2 m/min. How￾ever, the dependency on the material is distinct. The parameter γC for
+the NCM cathodes is almost twice as high as for the graphite anodes,
+i.e., the cathodes appear more resistive to compaction. Thus, for the
+cathodes it is necessary to apply a higher line load for a comparable
+compaction than for the anodes. The main solid amount of an electrode
+is the active material, here: NCM or graphite. It seems reasonable to
+suppose that their properties have a major influence on the compaction
+behavior of the electrode. The NCM particles are much harder than the
+graphite particles, and, hence higher forces have to be exerted to ef￾fectuate deformation in means of particle–particle rearrangements as￾sociated with particle friction, what is assumed but not clearly reduced
+to be the main reason for the differences.
+Further major impact result from the different bulk material prop￾erties, affected by the composition (additive type and ammount) in the
+coating, as well as particle’s morphology and size distribution of active
+materials. As these parameters differ quite significantly for the ex￾emplary used electrodes, the resulting initial pore structure and its in￾fluence on the compaction behavior, will be discussed in the following.
+3.1.2. Determination of the pore structure
+For a better comparability of electrodes with very different den￾sities, it is of high interest to investigate the porosity. To compare the
+compactibility at different circumferential speeds in the previous
+chapter, the anode coating was compacted at both velocities to the
+same density range. In comparison of the porosities of both compacted
+anodes and cathodes, is to notice, that the achieved minimum of the
+anode porosity was significantly higher and the anode density is sig￾nificantly lower than the extrapolated maximal density. This potential
+for higher compaction was used to compact the anode at 5 m/min ad￾ditionally to the practically achieveable density maximum of about
+1.77 g/cm3
+, which corrensponds the extrapolated maximal density
+(Table 2) within the limits of accuracy of the measurements.
+Two methods to determine the porosity of the electrode coatings
+were used and compared. As shown by the mercury porosimetry mea￾surements in Fig. 5, the pores of the coating appear between 8 nm and
+10 μm. Thus, this range was used for the porosity calculations. The
+porosimetry gains further information about the pore structure. The
+cathode (top left in Fig. 5) features a bimodal pore diameter distribu￾tion with one peak at about 0.1 μm, which can be attributed to the
+pores between the carbon conductive particles, and another peak at
+about 1 μm, which are attributed by Bockholt et al. (2016) to the pores
+among the NCM particles. The smaller and more spherical NCM parti￾cles generate a closer packing in comparison to the larger graphite
+flakes of the anode (down left in Fig. 5). Consequently, the peak, which
+represents the voids between graphite particles, is identified at sig￾nificantly higher pore sizes and dominates the carbon black peak sig￾nificantly before compacting. Separating both regions at dP = 0.7 μm
+for the graphite anode, the pore volume between 0.7 and 10 μm, re￾presenting the pores among the active material particles, is 1.95 times
+the pore volume between 8 nm and 0.7 μm, which is ascribed to the
+carbon black porosity. In comparison the factor is only 1.11 for the
+cathodes, which is a much more equalized ratio. Although the anode
+Table 2
+Approximation parameters for the different circumferential speed and electrodes.
+NCM cathode graphite anode
+circumferential speed vcal [m/min] 2 5 2 5
+initial coating density ρC,0 [g/cm3
+] 1.84 ± 0.02 1.83 ± 0.08 0.87 ± 0.09 0.86 ± 0.08
+maximal coating density ρC,max [g/cm3
+] 3.21 ± 0.02 3.16 ± 0.08 1.71 ± 0.1 1.74 ± 0.09
+compaction resistance γC [N/mm] 292 ± 9 309 ± 45 126 ± 26 144 ± 24
+Fig. 4. The compaction resistance γC of different electrodes at different circumferential
+speeds.
+C. Meyer et al. Journal of Materials Processing Tech. 249 (2017) 172–178
+175
+
+[PDF PAGE 5]
+contains more carbon black per coating volume (6.25 g/cm3 vs. 2.22 g/
+cm3
+), the cathode includes also graphite additives (x50 =3 μm), which
+cause further pores in the carbon black peak, shift it slightly to higher
+pore diameters and raise the level of pores between the both peaks.
+The compacting results show a general shift to lower pore sizes and
+specific pore volumina for cathodes and anodes, whereas the larger
+peak of the anode is dramatically faster decreased by compaction than
+the carbon black peak. One reason is the larger pore volume fraction
+between the graphite particles (Vdp > 0.7 μm/VP,C = 40.3%, vs. 25.8 %
+for the NCM particles) is much easier compactable and is one further
+factor for the significantly lower compaction resistance. The closer
+packing of the NCM spheres possibly leads to a higher interparticle
+friction resistance against the compaction, which is another reason for
+the higher compaction resistance, besides the earlier mentioned higher
+hardness of the NCM versus graphite.
+Decreasing the circumferential speed to 2 m/min results in case of
+the anode in no significant deviation from 5 m/min (down right in
+Fig. 5). For the cathode there are slight deviations detectable (top right
+in Fig. 5), but they should not be overvalued as no global tendency to a
+more or less porous structure could be identified.
+The coating porosity, determined by both methods, is plotted
+against the coating density in Fig. 6. According to Eq. (2), εC,ph de￾creases exactly linearly with ρC as both are calculated with the same
+input data of ρC and hC. However, the same linear trend is also ob￾servable for εC,Hg versus ρC. Especially the εC,Hg values for the anodes
+accord very well with the εC,ph curve. For the cathodes a significant
+constant offset between the results of both methods can be seen: εC,Hg is
+approximately 8% lower than εC,ph as the slope is almost the same.
+Probably this offset arises from closed pores like inner voids of the NCM
+particles, which cannot be detected by the Hg porosimetry. Such voids
+are visible in SEM images of cross sections of NCM particles but not in
+graphite (Fig. 7). The voids are not compacted through the calendering
+process.
+3.1.3. Porosity-based considerations
+The coating porosity determined by both methods is plotted against
+the line load in Fig. 8. Considering the porosity instead of the coating
+Fig. 5. Pore size distribution of NCM cathodes, uncalendered (1.83 g/cm3
+) ones and calendered to different coating densities (up left) and for different circumferential speeds (up right).
+Graphite anodes, uncalendered (0.86 g/cm3
+) and calendered to different coating densities (down left) and for different circumferential speeds (down right). The anodes were compacted
+at 5m/min to lower porosities for comparison with the cathode.
+Fig. 6. Coating porosity calculated from the density or Hg porosimetry of graphite anodes
+and NCM cathodes, uncalendered and calendered to different coating densities at 5 m/
+min circumferential speed.
+C. Meyer et al. Journal of Materials Processing Tech. 249 (2017) 172–178
+176
+
+[PDF PAGE 6]
+density the differences in calendering behavior become even more
+obvious and comparable. The porosities of the anode and cathode de￾crease exponentially with the applied line load, converging towards
+porosity minima. The data are fitted analogous to Eq. (4).
+The approximation equations are depicted in Fig. 8 as well. The
+extrapolated porosity minimum of the anode based on the physical
+density is about 18% and based on the measurements by Hg porosity is
+about 20%. These results equal the extrapolated density maximum of
+1.74 g/cm3 for anodes, compacted only to lower densities (compare
+Table 2), which corrensponds to 19% porosity, based on the physical
+density.
+The resulting compaction resistances γC are supplementary com￾pared in Fig. 9. As expected, both cathode-related γC values (por￾osimetry determined and physical density determined) are the same.
+Using the porosities from mercury intrusion measurement, a quite si￾milar γC, in spite of the deviating porosity scale, is obtained. The higher
+deviation of the cathode compared to the anode is explainable, since
+less data points are used. Using a higher amount of data points, in a
+Fig. 7. SEM images of cross sections of NCM cathodes (up) and graphite anodes (down), uncompacted (left) and highly compacted (right). Innerparticle voids are visible in the NCM
+particles. The thickness of the uncompacted electrodes (left) is too high to depict in total at the chosen resolution.
+Fig. 8. Decrease of the coating porosity of graphite anodes and NCM cathodes by ca￾lendering at 5 m/min circumferential speed and varied line loads. The anodes were
+compacted stronger than in Table 2 and Fig. 4 for comparison of the anodes and cathodes
+in the whole porosity ranges, which explains different values.
+Fig. 9. The compaction resistance γC at vcal = 5 m/min for different electrodes regarding
+different porosity determination methods. The anodes were compacted stronger than in
+Table 2 and Fig. 4 for comparison of the anodes and cathodes in the whole porosity
+ranges, which explains different values.
+C. Meyer et al. Journal of Materials Processing Tech. 249 (2017) 172–178
+177
+
+[PDF PAGE 7]
+wide range, the results show almost no deviation (see Fig. 9, anode).
+However, by investigating the porosity changes with increasing line
+load, the high difference in the compaction behavior between both
+electrodes becomes even more clearly. The NCM cathode has a larger
+resistance against its compaction, quantifiable by γC, manifesting in a
+more gradual convergence to its maximal density, respectively minimal
+porosity.
+4. Conclusions
+The examination of the relation between the applied line load and
+the achieved coating density and porosity revealed an exponential
+correlation. A mathematical description was presented (model Eq. (4)),
+which besides the starting and end point of compaction contains one
+parameter, qualifying the converging course to a density maximum or
+porosity minimum, called compaction resistance γC. This characteristic
+parameter represents the compaction resistance of the electrode
+coating, which is identified to be highly dependent on the used mate￾rials and formulations and the pore structures developed in the coating,
+but less dependent on the roller speed. In future work, the effect of
+different materials, formulations (e.g. binder and additive content),
+mass loads and operating parameters (like roll temperature) on the
+compaction resistance will be determined. Above this, to find an al￾ternative way of determinating the end point of compaction (maximal
+density or minimal porosity) instead of extrapolation of this equation,
+would be a complementary approach. Furthermore, it may be illumi￾nating to examine the calendering effect on the mechanical properties
+of electrodes to learn more about the deforming impact of the com￾paction process itself.
+Acknowledgements
+The results were generated in the project S-ProTrak
+(Förderkennzeichen: 01MX13003B) funded by the Federal Ministry of
+Economic Affairs and Energy. The authors express their gratitude for
+the financial support by the Ministry and for the project management
+by the DLR Project Management Agency. Furthermore, the authors
+would like to thank the project partners for the good cooperation,
+especially the Fraunhofer Institute for Silicon Technology for providing
+the electrodes.
+References
+Antartis, D., Dillon, S., Chasiotis, I., 2015. Effect of porosity on electrochemical and
+mechanical properties of composite Li-ion anodes. J. Compos. Mater. 49 (15),
+1849–1862.
+Bockholt, H., Haselrieder, W., Kwade, A., 2016. Intensive powder mixing for dry dis￾persing of carbon black and its relevance for lithium-ion battery cathodes. Powder
+Technol. 297, 266–274.
+Bommel, A. v., Divigalpitiya, R., 2012. Effect of calendering LiFePO4 electrodes. J.
+Electrochem. Soc. 159 (11), A1791–A1795.
+Chu, C.-M., Liu, C.-Y., Wang, Y.-Y., Wan, C.-C., Yang, C.-R., 2012. On the evaluation of the
+factors influencing the rate capability of a LiCoO2|Li battery. J. Taiwan Inst. Chem.
+Eng. 43 (2), 201–206.
+Froboese, L., and Titscher, P., Westphal, B., Haselrieder, W., Kwade, A., Mercury intrusion
+for ion- and conversion-based battery electrodes – structure and diffusion coefficient
+determination. Mater. Charact. (accepted).
+Gnanaraj, J.S., Cohen, Y.S., Levi, M.D., Aurbach, D., 2001. The effect of pressure on the
+electroanalytical response of graphite anodes and LiCoO2 cathodes for Li-ion bat￾teries. J. Electroanal. Chem. 516, 89–102.
+Haselrieder, W., Ivanov, S., Christen, D.K., Bockholt, H., Kwade, A., 2013. Impact of the
+calendering process on the interfacial structure and the elated electrochemical per￾formance of secondary lithium-ion batteries. ECS Trans. 50 (26), 59–70.
+Heckel, R.W., 1961. Density-pressure relationships in powder compaction. Transa. Metall.
+Soc. AIME 221, 671–675.
+Li, X.-H., Zhao, L.-J., Li, M.-D., Feng, Y., Xu, D.-S., Ruan, K.-F., 2012. Applications and
+characteristics of mathematical models to study compression process of pharma￾ceutical powder. Chin. J. New Drugs 21 (12), 1362–1366.
+Liu, G., Zheng, H., Song, X., Battaglia, V.S., 2012. Particles and polymer binder interac￾tion: a controlling factor in lithium-ion electrode performance. J. Electrochem. Soc.
+159 (3), A214–A221.
+Lu, W., Jansen, A., Dees, D., Henriksen, G., 2011. Olivine electrode engineering impact on
+the electrochemical performance of lithium-ion batteries. J. Mater. Res. 25 (8),
+1656–1660.
+Manev, V., Naidenov, I., Puresheva, B., Pistoia, G., 1995. Effect of electrode porosity on
+the performance of natural Brazilian graphite electrodes. J. Power Sources 57 (1–2),
+133–136.
+Marks, T., Trussler, S., Smith, A.J., Xiong, D., Dahn, J.R., 2011. A guide to Li-ion coin-cell
+electrode making for academic researchers. J. Electrochem. Soc. 158 (1), A51–A57.
+Ott, J., Völker, B., Gan, Y., McMeeking, R.M., Kamlah, M., 2013. A micromechanical
+model for effective conductivity in granular electrode structures. Acta Mech. Sin. 29
+(5), 682–698.
+Rauscher, S., 2014. Einfluss von Material- und Beschichtungsparametern auf die
+Elektrodenmorphologie und die Leistungsparameter von Lithiumionen-Zellen.
+Universität Ulm. Dissertation.
+Schilcher, C., Meyer, C., Kwade, A., 2016. Structural and electrochemical properties of
+calendered LMO cathodes. Energy Technol. 4, 1–8.
+Shim, J., Striebel, K.A., 2003. Effect of electrode density on cycle performance and ir￾reversible capacity loss for natural graphite anode in lithium-ion batteries. J. Power
+Sources 119–121, 934–937.
+Striebel, K.A., Sierra, A., Shim, J., Wang, C.-W., Sastry, A.M., 2004. The effect of com￾pression on natural graphite anode performance and matrix conductivity. J. Power
+Sources 134, 241–251.
+Tran, H.Y., Greco, G., Täubert, C., Wohlfahrt-Mehrens, M., Haselrieder, W., Kwade, A.,
+2012. Influence of electrode preparation on the electrochemical performance of LiNi
+0.8Co 0: 15Al 0.05O 2 composite electrodes for lithium-ion batteries. J. Power
+Sources 210, 276–285.
+Tukey, J.W., 1977. Exploratory Data Analysis. Addison-Wesley, Reading, PA.
+Völker, B., McMeeking, R.M., 2012. Impact of particle size ratio and volume fraction on
+effective material parameters and performance in solid oxide fuel cell electrodes. J.
+Power Sources 215, 199–215.
+Wang, C.-W., Yi, Y.-B., Sastry, A.M., Shim, J., Striebel, K.A., 2004. Particle compression
+and conductivity in Li-ion anodes with graphite additives. J. Electrochem. Soc. 151
+(9), A1489–A1498.
+Washburn, E.W., 1921. Note on a method of determining the distribution of pore sizes in a
+porous material. Proc. Natl. Acad. Sci. 7, 115.
+Wilka, M.D., 2013. Untersuchungen von Polarisationseffekten an Lithium-Ionen-Batterien
+– und deren Einfluss auf Sicherheit, Alterung sowie weiterer anwendungsrelevanter
+Eigenschaften. Doktorarbeit. Universität Ulm.
+Zheng, H., Liu, G., Song, X., Ridgway, P., Xun, S., Battaglia, V.S., 2010. Cathode per￾formance as a function of inactive material and void fractions. J. Electrochem. Soc.
+157 (10), A1060–A1066.
+C. Meyer et al. Journal of Materials Processing Tech. 249 (2017) 172–178
+178

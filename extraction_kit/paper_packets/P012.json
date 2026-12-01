@@ -1,0 +1,2150 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P012",
+  "bibliography": {
+    "title": "Heated Calendering of Cathodes for Lithium-Ion Batteries with Varied Carbon Black and Binder Contents",
+    "doi": "10.1002/ente.201900175",
+    "year": 2020,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "in_progress",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P012-PDF",
+      "paper_id": "P012",
+      "kind": "pdf",
+      "file": "../pdfs/P012_10.1002_ente.201900175.pdf",
+      "sha256": "f7852e675a8b40abb5bda4b7f41852d86e877ba27a435ee832a3ae9156eb4f28",
+      "page_count": 12,
+      "version": "사용자 제공 출판사 PDF",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ente.201900175"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P012-M001",
+      "description": "NCM111·carbon black·PVDF 습식 양극",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P012-C001",
+      "material_id": "P012-M001",
+      "stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P012-D001",
+      "paper_id": "P012",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "NCM/CB/PVDF를 90:5:5,92:4:4,94:3:3 wt%로 비교했다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "90:5:5;92:4:4;94:3:3",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "wt%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D001",
+        "paper_id": "P012",
+        "field_id": "composition_fractions",
+        "claim_ko": "NCM/CB/PVDF를 90:5:5,92:4:4,94:3:3 wt%로 비교했다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "90:5:5;92:4:4;94:3:3",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "wt%",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D002",
+      "paper_id": "P012",
+      "field_id": "roll_temperature",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "실험 매트릭스는 25,45,60,75,90°C의 롤 온도를 사용한다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Tables 3–5",
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "pending"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "25,45,60,75,90",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "degC",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D002",
+        "paper_id": "P012",
+        "field_id": "roll_temperature",
+        "claim_ko": "실험 매트릭스는 25,45,60,75,90°C의 롤 온도를 사용한다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "25,45,60,75,90",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "degC",
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Tables 3–5",
+        "visual_check": "pending",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D003",
+      "paper_id": "P012",
+      "field_id": "roll_geometry",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "롤 직경 430 mm, 폭 465 mm이며 상하 롤을 별도 열회로로 제어했다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "430 mm diameter;465 mm width;separate heat cycles",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D003",
+        "paper_id": "P012",
+        "field_id": "roll_geometry",
+        "claim_ko": "롤 직경 430 mm, 폭 465 mm이며 상하 롤을 별도 열회로로 제어했다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "430 mm diameter;465 mm width;separate heat cycles",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D004",
+      "paper_id": "P012",
+      "field_id": "load_width_basis",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "코팅 폭은 150 mm이고 집전체는 20 μm 알루미늄이다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "150 mm coating;20 μm Al",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D004",
+        "paper_id": "P012",
+        "field_id": "load_width_basis",
+        "claim_ko": "코팅 폭은 150 mm이고 집전체는 20 μm 알루미늄이다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "150 mm coating;20 μm Al",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D005",
+      "paper_id": "P012",
+      "field_id": "control_mode",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "서로 다른 갭을 설정해 선하중을 변화시키며 각 상태에서 약 300 mm 시트 2장을 압연했다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "gap-controlled variation;2 sheets",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D005",
+        "paper_id": "P012",
+        "field_id": "control_mode",
+        "claim_ko": "서로 다른 갭을 설정해 선하중을 변화시키며 각 상태에서 약 300 mm 시트 2장을 압연했다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "gap-controlled variation;2 sheets",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D006",
+      "paper_id": "P012",
+      "field_id": "coating_drying",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "건조 3구간 온도는 80/100/120°C이고 고로딩에서는 건조 선속도를 2에서 1 m/min으로 줄였다. 이 값은 압연 속도가 아니다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "drying 80/100/120°C;coating speed 2 or 1 m/min",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D006",
+        "paper_id": "P012",
+        "field_id": "coating_drying",
+        "claim_ko": "건조 3구간 온도는 80/100/120°C이고 고로딩에서는 건조 선속도를 2에서 1 m/min으로 줄였다. 이 값은 압연 속도가 아니다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "drying 80/100/120°C;coating speed 2 or 1 m/min",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D007",
+      "paper_id": "P012",
+      "field_id": "adhesion_test",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "12 mm 원형 pull-off 시편을 601 kPa에서 30초 압착 후 100 mm/min으로 분리했다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "12 mm;601 kPa;30 s;100 mm/min",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D007",
+        "paper_id": "P012",
+        "field_id": "adhesion_test",
+        "claim_ko": "12 mm 원형 pull-off 시편을 601 kPa에서 30초 압착 후 100 mm/min으로 분리했다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "12 mm;601 kPa;30 s;100 mm/min",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D008",
+      "paper_id": "P012",
+      "field_id": "thickness_method",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "공극률은 로딩·코팅두께·혼합물 진밀도로 계산하고 두께는 24점 패턴으로 측정했다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "ε=1−MC/(hCρPM);24 measurements",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D008",
+        "paper_id": "P012",
+        "field_id": "thickness_method",
+        "claim_ko": "공극률은 로딩·코팅두께·혼합물 진밀도로 계산하고 두께는 24점 패턴으로 측정했다.",
+        "pdf_page": 11,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "ε=1−MC/(hCρPM);24 measurements",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D009",
+      "paper_id": "P012",
+      "field_id": "model_parameters",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "온도가 높을수록 압밀인자 p와 압밀저항 γC가 선형 감소했다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "p and γC decrease with roll temperature",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D009",
+        "paper_id": "P012",
+        "field_id": "model_parameters",
+        "claim_ko": "온도가 높을수록 압밀인자 p와 압밀저항 γC가 선형 감소했다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "p and γC decrease with roll temperature",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D010",
+      "paper_id": "P012",
+      "field_id": "interaction_effect",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "첨가제 함량이 높을수록 온도에 따른 압밀저항 저하가 더 커 상온의 압밀저항 순서가 바뀔 가능성을 보였다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "temperature response depends on CB/binder fraction",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D010",
+        "paper_id": "P012",
+        "field_id": "interaction_effect",
+        "claim_ko": "첨가제 함량이 높을수록 온도에 따른 압밀저항 저하가 더 커 상온의 압밀저항 순서가 바뀔 가능성을 보였다.",
+        "pdf_page": 7,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "temperature response depends on CB/binder fraction",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D011",
+      "paper_id": "P012",
+      "field_id": "adhesion_result",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "접착력은 공극률 약 30~35%, 선하중 약 150~250 N/mm 부근에서 최소가 되는 비단조 경향이었다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "30–35% porosity;150–250 N/mm",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D011",
+        "paper_id": "P012",
+        "field_id": "adhesion_result",
+        "claim_ko": "접착력은 공극률 약 30~35%, 선하중 약 150~250 N/mm 부근에서 최소가 되는 비단조 경향이었다.",
+        "pdf_page": 8,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "30–35% porosity;150–250 N/mm",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D012",
+      "paper_id": "P012",
+      "field_id": "collector_indentation",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "고압밀에서 접착력이 다시 증가하는 이유를 입자의 알루미늄 압입과 기계적 맞물림으로 설명했다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "mechanical interlocking at stronger compaction",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D012",
+        "paper_id": "P012",
+        "field_id": "collector_indentation",
+        "claim_ko": "고압밀에서 접착력이 다시 증가하는 이유를 입자의 알루미늄 압입과 기계적 맞물림으로 설명했다.",
+        "pdf_page": 8,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "mechanical interlocking at stronger compaction",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "author_interpretation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D013",
+      "paper_id": "P012",
+      "field_id": "adhesion_result",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "94:3:3 계열의 상대 접착력 저하는 25°C에서 약 35%,90°C에서 약 27%였다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Figure 12",
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "~35% at25°C;~27% at90°C",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D013",
+        "paper_id": "P012",
+        "field_id": "adhesion_result",
+        "claim_ko": "94:3:3 계열의 상대 접착력 저하는 25°C에서 약 35%,90°C에서 약 27%였다.",
+        "pdf_page": 9,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "~35% at25°C;~27% at90°C",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": "Figure 12",
+        "visual_check": "verified",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D014",
+      "paper_id": "P012",
+      "field_id": "failure_missing",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "첨가제가 많은 90:5:5와92:4:4는 약 2.5 MPa 이상에서 접착테이프가 먼저 파괴되어 전체 정량 비교가 불가능했다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "adhesive tape failure above ~2.5 MPa",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "MPa",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D014",
+        "paper_id": "P012",
+        "field_id": "failure_missing",
+        "claim_ko": "첨가제가 많은 90:5:5와92:4:4는 약 2.5 MPa 이상에서 접착테이프가 먼저 파괴되어 전체 정량 비교가 불가능했다.",
+        "pdf_page": 9,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "adhesive tape failure above ~2.5 MPa",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": "MPa",
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "method",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D015",
+      "paper_id": "P012",
+      "field_id": "confounding",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "고로딩 전극은 건조 속도와 바인더 분포도 달라 접착력의 로딩 효과에 상류공정 교란이 있다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "drying velocity changed for high loading",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D015",
+        "paper_id": "P012",
+        "field_id": "confounding",
+        "claim_ko": "고로딩 전극은 건조 속도와 바인더 분포도 달라 접착력의 로딩 효과에 상류공정 교란이 있다.",
+        "pdf_page": 8,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "drying velocity changed for high loading",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    },
+    {
+      "observation_id": "P012-D016",
+      "paper_id": "P012",
+      "field_id": "unresolved_question",
+      "status": "ambiguous",
+      "evidence_kind": "method",
+      "claim_ko": "접착력 변화의 본문에 900 MPa/500 MPa가 적혀 있으나 같은 페이지 그림은 약 0~3 MPa 범위여서 단위 오류 의심값으로 보류한다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 9,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "900 MPa;500 MPa in prose versus MPa-scale Figure12",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "needs_check",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. 원문 인쇄에서도 확인한 단위 불일치. 0.9/0.5 MPa로 임의 정정하지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D016",
+        "paper_id": "P012",
+        "field_id": "unresolved_question",
+        "claim_ko": "접착력 변화의 본문에 900 MPa/500 MPa가 적혀 있으나 같은 페이지 그림은 약 0~3 MPa 범위여서 단위 오류 의심값으로 보류한다.",
+        "pdf_page": 9,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "900 MPa;500 MPa in prose versus MPa-scale Figure12",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "verified",
+        "limitations": "원문 인쇄에서도 확인한 단위 불일치. 0.9/0.5 MPa로 임의 정정하지 않는다.",
+        "evidence_type": "method",
+        "review_status": "needs_check",
+        "status": "ambiguous",
+        "ambiguity_reason": "접착력 변화의 본문에 900 MPa/500 MPa가 적혀 있으나 같은 페이지 그림은 약 0~3 MPa 범위여서 단위 오류 의심값으로 보류한다."
+      }
+    },
+    {
+      "observation_id": "P012-D017",
+      "paper_id": "P012",
+      "field_id": "model_domain",
+      "status": "reported",
+      "evidence_kind": "reported_relation",
+      "claim_ko": "저자는 속도·롤직경·바인더/탄소 비율 및 비열가소성 바인더로의 확장이 추가 연구라고 명시한다.",
+      "source": {
+        "source_id": "P012-PDF",
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "url": "https://doi.org/10.1002/ente.201900175",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P012-M001",
+      "condition_id": "P012-C001",
+      "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+      "value_original": "speed,roll diameter,binder/CB ratio,nonthermoplastic binder unresolved",
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": null,
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "extracted_unreviewed",
+      "review_note": "2026-12-01 사용자 제공 원문 핵심 추출. PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "extraction_scope": "partial_source_extraction",
+      "value_kind": "categorical",
+      "comparison_operator": null,
+      "approximate": false,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null,
+      "raw_extraction": {
+        "evidence_id": "P012-D017",
+        "paper_id": "P012",
+        "field_id": "model_domain",
+        "claim_ko": "저자는 속도·롤직경·바인더/탄소 비율 및 비열가소성 바인더로의 확장이 추가 연구라고 명시한다.",
+        "pdf_page": 10,
+        "printed_page": null,
+        "source_url": "https://doi.org/10.1002/ente.201900175",
+        "source_kind": "local_pdf",
+        "condition_description": "90:5:5 / 92:4:4 / 94:3:3 wt%, 로딩 약 78~284 g/m², 롤 25~90°C",
+        "material_system": "NCM111·carbon black·PVDF 습식 양극",
+        "process_stage": "건조된 습식 전극의 치밀화 또는 해당 공정 모델",
+        "value_original": "speed,roll diameter,binder/CB ratio,nonthermoplastic binder unresolved",
+        "value_number": null,
+        "value_lower": null,
+        "value_upper": null,
+        "value_kind": "reported_text",
+        "unit_original": null,
+        "section": "본문 방법·결과·결론",
+        "figure_table": null,
+        "visual_check": "text_only",
+        "limitations": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+        "evidence_type": "reported_relation",
+        "review_status": "draft_partial_extraction"
+      }
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P012-AS001",
+      "paper_id": "P012",
+      "evidence_ids": [
+        "P012-D001",
+        "P012-D002",
+        "P012-D003",
+        "P012-D004",
+        "P012-D005",
+        "P012-D006",
+        "P012-D007",
+        "P012-D008",
+        "P012-D009",
+        "P012-D010",
+        "P012-D011",
+        "P012-D012",
+        "P012-D013",
+        "P012-D014",
+        "P012-D015",
+        "P012-D016",
+        "P012-D017"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4"
+      ],
+      "gates": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "갭×온도 실험에 접착력·파괴위치를 필수 응답으로 추가한다.",
+      "transfer_limit": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "local_validation": "같은 로트로 온도 블록과 갭 레벨을 교차하고 접착테이프 파괴를 별도 라벨링",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P012-AS002",
+      "paper_id": "P012",
+      "evidence_ids": [
+        "P012-D001",
+        "P012-D002",
+        "P012-D003",
+        "P012-D004",
+        "P012-D005",
+        "P012-D006",
+        "P012-D007",
+        "P012-D008",
+        "P012-D009",
+        "P012-D010",
+        "P012-D011",
+        "P012-D012",
+        "P012-D013",
+        "P012-D014",
+        "P012-D015",
+        "P012-D016",
+        "P012-D017"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "건조 이력과 바인더 종류를 모델 적용범위에 포함한다.",
+      "transfer_limit": "PVDF 습식 전극의 결과이며 PTFE 섬유화·황화물 SE 복합체에 수치 직접 전이 불가. 탄소와 바인더를 동시에 바꾸므로 각각의 단독 효과가 분리되지 않는다.",
+      "local_validation": "습식 SE막과 건식 전극 모델을 분리해 검증",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "control_mode",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "density_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "model_family",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "confounding",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "partial",
+      "note": "추가 추출 근거가 있으나 분야 전체 완료는 아님."
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "본문 핵심 추출 완료. SI·모든 표/그림 수치·162항목 전수 검증은 별도 검토 필요."
+  ],
+  "review_history": [
+    {
+      "date": "2026-12-01",
+      "batch": "user-downloads-2026-12-01",
+      "scope": "본문 방법·결과·결론 중심; 전 페이지 텍스트 추출, 개별 그림 수치화 및 보충자료 미완료",
+      "observations_added": 17,
+      "pages_with_observations": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

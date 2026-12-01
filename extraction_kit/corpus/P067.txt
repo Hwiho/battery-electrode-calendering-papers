@@ -1,0 +1,846 @@
+[PDF PAGE 1]
+Numerical simulation of the behavior of lithium-ion battery electrodes
+during the calendaring process via the discrete element method
+Clara Sangrós Giménez a,b,
+⁎, Benedikt Finke a
+, Carsten Schilde a
+, Linus Froböse a,b
+, Arno Kwade a,b
+a Institute of Particle Technology, Technische Universität Braunschweig, Volkmaroder Straße 5, 38104 Braunschweig, Germany
+b Battery LabFactory Braunschweig, Technische Universität Braunschweig, Langer Kamp 8, 38106 Braunschweig, Germany
+article info abstract
+Article history:
+Received 10 October 2018
+Received in revised form 13 January 2019
+Accepted 12 March 2019
+Available online 16 March 2019
+Calendering is a key process step in the production chain of lithium ion battery electrodes since it strongly affects
+the microstructure and micromechanics of the electrodes and hence, the performance and life of the battery. A
+comprehensive understanding is therefore necessary to find optimal levels of calendering which can help to en￾hance conductive and mechanical properties. Within this context, this study proposes a novel discrete element
+method (DEM) approach which can capture the mechanical properties of single Li [Ni1/3 Mn1/3 Co1/3]O2 (NMC)
+particles with an appropriate elasto-plastic contact model, as well as the mechanical behavior of the additive￾binder matrix via an additional bond model [1]. With the support of real produced cathodes, the simulations
+were able to reproduce the calendering process while providing detailed information about the changes in elec￾trode structural and mechanical parameters. In particular, the investigated features comprise the electrode po￾rosity and thickness along with the specific free surface area, the contact area between NMC particles and
+current collector, the coordination number of NMC particles, the number of broken bonds and the directionality
+of the contacts together with the generated stress within the electrode. Moreover, the simulations are able to cap￾ture the viscoelastic response of the electrode, showing that the relative elastic recovery can be almost up to 17%,
+an important piece of information that cannot be obtained experimentally to date. Having established the funda￾mentals and simulation feedback, an upcoming publication is meant to complete this research by providing a nu￾merical overview of the relations between the electrode structure and its properties affected by the calendering
+process and during the first electrochemical cycles.
+© 2019 Elsevier B.V. All rights reserved.
+Keywords:
+Discrete element method
+Lithium-ion battery electrodes
+Calendering
+Strucutral and mechanical characterization
+Simulations
+1. Introduction
+Lithium ion batteries have long been considered as an electrochem￾ical power source for a wide range of applications due to their long life
+cycles and high-rate capabilities. Regarding the production process,
+the calendering step has been proved to play a fundamental role since
+it induces important changes in the microstructure of the electrode
+and hence, influences the performance and life of the battery [2–4]. Cal￾endering consists of compacting the electrodes and is performed after
+electrode coating and drying. As electrodes are compressed, the number
+of particle-to-particle and particle-to-current collector contacts in￾creases, mainly leading to an improvement in electrical and thermal
+conductivity [5]. Furthermore, this production process also contributes
+to a reduction in electrode thickness at the same active material loading,
+which translates into an increase of volumetric energy density. Never￾theless, the decrease in electrode porosity lowers the inner specific
+area of the electrode and enlarges the electrode tortuosity [6].
+Additionally, high compression loads can cause high mechanical levels
+of stress on active material particles, which is ultimately unfavorable
+to cell performance and cell life [7]. Therefore, it is crucial for electrode
+production to find optimal levels of calendering in order to compensate
+conductive and mechanical properties.
+To date, several studies have been dedicated to this production step.
+Zheng et al. [3] investigated the calendering effects on the physical and
+electrochemical properties of Li[Ni1/3 Mn1/3 Co1/3]O2 (NMC) cathodes,
+showing that calendering implies an increase in the first coulombic effi￾ciency but a decrease in specific capacity. Meyer et al. [8] confirmed an
+exponential relation between the applied line load and the achieved
+coating density and porosity for both positive and negative electrodes.
+Moreover, they were able to identify that the compaction resistance of
+the electrode coating mainly depends on the chosen material and for￾mulation rather than on the roller speed. However, in order to establish
+all specific correlations, a large number of experiments would need to
+be performed, which would comprise an intensive cost- and time￾procedure. Taking this into consideration, numerical approaches have
+recently been acclaimed since they constitute a useful tool not only to
+provide additional information, but also to substitute future experimen￾tal work. In fact, several studies have already been performed with the
+Powder Technology 349 (2019) 1–11
+⁎ Corresponding author at: Institute of Particle Technology, Technische Universität
+Braunschweig, Volkmaroder Straße 5, 38104 Braunschweig, Germany
+E-mail address: c.sangros@tu-braunschweig.de (C. Sangrós Giménez).
+https://doi.org/10.1016/j.powtec.2019.03.020
+0032-5910/© 2019 Elsevier B.V. All rights reserved.
+Contents lists available at ScienceDirect
+Powder Technology
+journal homepage: www.elsevier.com/locate/powtec
+
+[PDF PAGE 2]
+aim of modelling and numerically simulating lithium-ion electrodes
+during calendering. By proposing a Finite Element Method (FEM) ap￾proach, Wang et al. [9] implemented a model and analyzed the effects
+of friction and deformability of graphite particles on the compressibility
+of lithium-ion anodes. Kespe et al. [10] developed a spatially three￾dimensional model of a lithium-ion battery half-cell on the microscale
+and used it to simulate spherical active material particles under com￾pression. Also in this line of work, Ott et al. [7] investigated the influence
+of calendering on the percolation threshold and the effective conductiv￾ity. They proposed a discrete element modelling strategy to densify the
+microstructure using the Hertz contact model and applied a resistor￾network model to subsequently determine the effective conductivity.
+A pseudo 2-dimensional (P2D) model was introduced by Lenze et al.
+[11] to study the calendering impacts on battery cell performance by
+combining experimental methods with physico-chemical simulation.
+Even though these previous works have helped to give insight into the
+calendering process, there are still certain structural and mechanical as￾pects that remain unknown or not covered by simulations. For instance,
+it would be of great interest to be able to estimate the elastic recovery of
+the electrode coating after it passes through the calendering rolls be￾cause it would help to predict the calendering degree needed for specific
+final structural characteristics. To date, this feature cannot be assessed
+experimentally due to the extremely small distance between the rolls
+and the remarkably high resolution required to measure the actual po￾sition of the rolls.
+Within this framework, the goal of this study is to propose a simula￾tion method to analyze the calendering process directly from a micro￾scale level. The macroscale response of the electrode is derived by
+capturing the behavior of single active material particles and their inter￾actions within the additive-binder matrix. In order to achieve this goal,
+the discrete element method (DEM) is taken as a well-founded tool to
+simulate such particulate composites - a method which has already
+been proved to be advantageous in previous studies [1,7,12,13]. The
+presented simulations are combined with experiments to calibrate
+and validate the proposed method. Firstly, the mechanical behavior of
+single NMC active material particles is investigated via nanoindentation.
+By using this experimental data, an appropriate contact model is de￾fined and implemented together with a bond model [1] for the simula￾tions on the electrode level. Moreover, continuously coated NMC
+cathodes are produced and subjected to four different calendering de￾grees using a continuous calender. By means of these real calendering
+experiments, the simulations are calibrated and validated, which brings
+the possibility to characterize additional features and get deeper knowl￾edge into the calendering process. In fact, this line of work is followed in
+an upcoming publication. Having defined the fundamentals and the
+possible outcomes of a simulation, this second publication focuses on
+the definition of the so-called key values. The key values comprise sev￾eral structural and mechanical features at particle level and are related
+to important electrode-scale properties such as the electrical or ionic
+conductivity, which at the same time dominate overall cell properties.
+The ultimate goal is therefore to establish a relation between the struc￾tural, the mechanical and the transport properties in view of better un￾derstanding the overall electrode response during the calendering
+process.
+2. Material and experimental methods
+For the validation of the simulations, a NMC-based cathode was pro￾duced and subjected to different calendering line loads. Conductive
+graphite and carbon black were used as conducting additives and
+polyvinylidene fluoride (PVDF) as binder. The NMC powder (90%-wt.)
+was dry mixed in a planetary mixer (PMH-10, Netzsch Cop.) with the
+conductive graphite (2%-wt.), carbon black (4%-wt.) and PVDF (4%-
+wt.) powder for 5 min. N-methyl-2-pyrrolidone (NMP) was used as sol￾vent and added for the subsequent wet mixing process. The suspension,
+with a solids content of 45%-wt., was dispersed for 60 min and degassed
+under vacuum for another 30 min using a planetary mixer. The follow￾ing coating on the aluminum substrate and subsequent drying process
+was performed using a continuous indirect comma-bar coating device
+and convection dryer (LabCo, Kroenert Corp). The electrode was coated
+double-sided to take advantage of the symmetry of the system in the
+simulation. The selected temperatures of the three-stage drying profile
+were 80 °C, 100 °C and 120 °C. Within this procedure, the coating and
+drying speed were kept constant at 2 m min−1 as reported in [14].
+The final mass loading of the coating layer was 16.88 ±
+0.12 mg cm−2
+. For the calendering step, a pilot scale two roll compactor
+GKL 400 (Saueressig GmbH Co. KG) was used with rolls of 430 mm in
+diameter and 465 mm in width. Additional details regarding the equip￾ment and the analysis of the calendering force can be found in [8]. For
+this study, four different line loads were applied by varying the gap
+size between the rolls. The velocity of the rolls was kept constant at
+2 m min−1
+. The electrode thickness was measured before and directly
+after the calendering step by using a digital gauge (ID-C, Mitutoyo).
+Likewise, the porosity of the non-calendered and calendered samples
+was calculated from the mass loading, the measured thickness and the
+mean physical density of the components, as it is explained in [6]. The
+properties are gathered in Table 1 for the non-calendered and the
+resulting four calendered cathodes. The thickness includes both sides
+of the electrode coating and the current collector. The thickness of the
+aluminum substrate was approximately 23.5 μm.
+The importance of reproducing the real mechanical behavior of a
+NMC particle is highlighted in Section 6 in terms of choosing the appro￾priate contact model for the DEM simulation. Bearing this in mind,
+nanoindentation experiments were performed on single active material
+particles (TriboIndenter TI 900 from Hysitron, Inc. Minneapolis). The
+compressions were carried out with a constant loading and unloading
+rate of 30 nm s−1
+. A total of 40 particles were analyzed and a force￾displacement curve (F-d) was obtained during each measurement. Ad￾ditionally, the particle size distribution of NMC was analyzed by means
+of laser diffraction (Helos Sympatec, Germany). Scanning electron mi￾croscopy pictures (LEO Gemini 1550 Carl Zeiss, Germany) were per￾formed to support decisions regarding the simulation fundamentals.
+3. Results on the microscale level: single NMC particles
+As cited, this study proposes a simulation method to analyze the cal￾endering process directly from a microscale level. For this reason, the in￾teraction between NMC particles needs to be well understood in the
+first place in order to derive the macroscale response of the electrode.
+The Hertz contact model [15] is the most common model for DEM sim￾ulations because it considers a relatively low number of input parame￾ters, does not need an outstanding calculation time and delivers valid
+results for non-linear elastic materials. Nevertheless, it was determined
+via nanoindentation experiments and supported with scanning elec￾trode microscopy pictures, that Li[Ni1/3 Mn1/3 Co1/3]O2 (NMC) active
+material particles are elasto-plastic in nature. They behave elastically
+(Fig. 1c) under very low levels of compaction (up to a displacement
+approximately 0.10% of their radius) and the force-displacement curve
+(F-d) can be well fitted by using the theory of Hertz. In the case of higher
+Table 1
+Relevant structural and process parameters of the produced non-calendered and calen￾dered electrodes.
+Parameter Symbol Non-calendered C1 C2 C3 C4
+Thickness [μm] h 180 151.2 142.2 129.2 118.6
+Porosity [−] ɛ 0.522 0.416 0.372 0.295 0.217
+Coating density
+[g cm−3
+]
+ρ 2.13 2.61 2.8 3.15 3.49
+Normal calendering
+stress [MPa]
+PCal – 19.82 42.71 79.13 159.37
+Gap between rolls
+[μm]
+hRolls – 130 108 80 20
+2 C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11
+
+[PDF PAGE 3]
+compaction forces beyond the yield point (Fig. 1b), there is a plastic
+contribution that cannot be disregarded as the experimental F-d curve
+deviates increasingly from the theoretical Hertz curve (Fig. 1a). There￾fore, the contact model of Hertz overestimates their mechanical behav￾ior. As a result, the strategy adopted in this work was to include the
+effect of plasticity based on the theory of elasto-plastic particle contacts
+from Thornton and Ning [16]. This approach firstly calculates the elastic
+contact deformation according to Hertz [15] and considers an elasto￾plastic deformation when the yield point is reached. The unloading is
+performed subsequently according to Hertz theory.
+The described behavior can be transferred for the case of particle￾particle contact, considering two particles of radii ri, elastic moduli Ei
+and Poisson ratios νi (i = 1,2). At the beginning of the contact, the elas￾tic force is calculated as [15]:
+Fel ¼ 4
+3 E ffiffiffiffiffiffiffiffiffiffi
+R
+δ3 p
+ð1Þ
+where δ is the overlap, E ∗ is the effective elastic modulus obtained from
+Ei and νi, and R ∗ is the effective radius defined from ri, as explained in
+[1]. The contact becomes plastic if the contact radius a exceeds the con￾tact radius at which the yield point occurs, ay. The contact radius can be
+obtained from the acting force as:
+a ¼ 3FelR
+4E
+1=3
+ð2Þ
+The value of ay is determined by the critical yield pressure py, which
+represents the maximum contact pressure for the onset plastic defor￾mation. py can be related to the critical yield normal force Fy and the crit￾ical yield normal contact displacement δythrough [17]:
+Fy ¼ 1
+6
+R
+E
+2
+πpy
+3
+ð3Þ
+δy ¼ 1
+4
+R
+E ðÞ2 πpy
+2
+ð4Þ
+Once the yield point is reached, the plastic deformation is initiated
+and the contact pressure distribution changes from the elastic
+elliptical shape to a uniform pressure distribution as the force in￾creases. In the elasto-plastic zone, the force-displacement relationship
+is expressed as [18]:
+Fel−pl ¼ Fy þ πpyR δ−δy
+ ð5Þ
+which indicates a linear relationship between the contact normal force
+and the contact displacement. The calculation of the unloading force
+depends on the history of the contact. If the yield point is not reached,
+the Hertz model is followed strictly. On the other hand, if the critical
+yield pressure is exceeded, the unloading force is calculated according
+to the plastic effective radius Rp
+∗
+, which is determined using the effec￾tive Hertzian force and the plastic force at the point of unloading as
+shown in [18]. The contact force-displacement relation can be there￾fore expressed in the form of
+Funloading ¼ 4
+3 E ffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffi
+R
+pðÞ δ−δR
+q
+ð6Þ
+where δR represents the residual plastic displacement, as introduced
+in [18].
+A total of 40 particles with different diameters were experimentally
+analyzed via nanoindentation and the yield point was determined for all
+of them in order to assess the influence of particle size. Fig. 2 shows the
+critical normal displacement (δy) that defines the offset of plastic defor￾mation for the analyzed particles. It can be seen that δy is indeed depen￾dent on the particle size, being a linear approximation reasonably valid
+with a coefficient of determination equal to 0.89. The established corre￾lation is of great importance since NMC particles used for the production
+of the cathode do not have the same size. In fact, the laser diffraction
+measurements revealed a mean particle size of 9.35 μm and a x10,3
+and a x90,3 of 4.96 and 16.59 μm, correspondingly (Table 2). The polydis￾persity of the system was also considered in the simulations, as it is de￾tailed in Section 4. The slope of this correlation, named yield ratio (YR),
+was regarded in the simulation as the input parameter for the outset of
+the elasto-plastic model. Remaining input characteristics of NMC parti￾cles are listed in Table 2.
+Fig. 1. (a) Exemplary force displacement curve (F-d) of a NMC particle during a nanoindentation experiment; (b) SEM image of a NMC particle subjected to a low compression force under
+the yield point; (c) SEM image of a NMC particle subjected to a high compression force beyond the yield point.
+C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11 3
+
+[PDF PAGE 4]
+4. Simulation set-up of the calendering process of NMC-based
+electrodes
+Physical and geometrical characteristics of the real calendering pro￾cess were investigated previous to defining the simulation set-up. In
+order to clarify the statements, Fig. 3a illustrates a schematic of the cal￾endering process. It must be underlined that this picture is meant to
+complement the text and the size relation does not correspond to the
+reality as it will be explained in brief. When discussing the electrode
+thickness, it is always referred to the thickness of one side of the coating.
+The first aspect examined was the angle of contact point between the
+roll and the electrode, θ, when they first become in touch (position A
+in Fig. 3a). For the geometrical calculation of θ, it was considered that
+the electrode thickness in between the rolls (hB in Fig. 3a) is the same
+as the final thickness (hc in Fig. 3a) even though the electrode exhibits
+a viscoelastic behavior in reality, i.e., hC is greater than hB [22,23]. This
+assumption had to be made because this difference in thickness cannot
+be experimentally measured as a rule. Nevertheless, this deviation
+would differ the calculations scantily and thus, this premise was consid￾ered to be reasonable. Considering s = hA − hB, θ can be estimated as:
+θ ¼ cos−1 RRoll−s
+RRoll  ð7Þ
+Depending on the calendering degree, the value of s ranged from
+14.4 μm for electrode C1 and 30.7 μm for electrode C4. θ was in all
+cases lower than 1°, being 0.66° for electrode C1 and 0.96° for electrode
+C4. This calculation proves that the contact between the electrode and
+the roll surface takes place mainly in normal direction as a consequence
+of the clear contrast between the radius of the roll (215 mm) and the
+electrode thickness. Taking this into account, it was decided to simulate
+a horizontal plate located above the particles, as presented in Fig. 3b.
+The second aspect to be considered is the velocity of the calendering
+process. As it has already been mentioned in Section 5, the velocity of
+the rolls was set constant and equal to 2 m min−1
+. If the absolute veloc￾ity is decomposed in its directional components, it can be stated that the
+relative velocity in X direction between the electrode and the roll is
+practically zero. According to Fig. 3a, the velocity in Z direction can be
+calculated geometrically as a function of θ, being greater in position A
+and becoming zero in position B:
+vz;A ¼ s
+k
+vRoll ð8Þ
+vz;B ¼ 0 ð9Þ
+The calculated vz,A was very low in all cases; 0.011 m min−1 for elec￾trode C1 and 0.017 m min−1 for electrode C4. Consequently, the dy￾namic regime was ensured even if the velocity of the whole process
+was left constant and equaled to vz,A (variations in kinetic energy by
+simulating a velocity profile or a constant vz,A proved to be insignifi￾cant). Considering this outcome and in order to speed up the simula￾tions, the plate moved downwards in the direction of the electrode
+with a velocity equivalent to the calender roll vz,A. From position B to
+C, the velocity moving upwards had the same value but in opposite
+direction.
+The electrode initial structure was generated using the open source
+DEM simulation software LIGGGHTS [24]. Based on the laser diffraction
+measurements, five representative particle sizes were chosen for the
+simulation, namely 5, 7.5, 10.5, 15 and 18 μm. The number of particles
+of each size was calculated regarding the density distribution results
+and the electrode initial composition, porosity and thickness. The prop￾erties of the particles corresponded to those of NMC (Table 2). Due to
+computational limitations, it would be too costly to simulate a complete
+electrode on the microscale. As a part of a preliminary sensitivity study,
+it became discernible that a representative volume element (RVE) of
+150 × 150 × hA μm3 was sufficient to assure valid and representative re￾sults while maintaining reasonable computational time. The boundaries
+of the RVE in x and y direction were held periodic. Regarding the z di￾mension, the length corresponded to the thickness of the non￾calendered electrode (see Fig. 3b – Position A). A plate with aluminum
+properties was placed on the bottom in order to represent the current
+collector. On the top, as already explained and shown in Fig. 3a
+Fig. 2. Determination of the yield ratio (YR) on the basis of the correlation between the
+critical normal displacement and the particle size.
+Table 2
+Input parameters for the characterization of NMC particles.
+Parameter Value Source
+Young's modulus [GPa] 142 [19,20]
+Poisson ratio [−] 0.25 [21]
+Coefficient of restitution [−] 0.25 [21]
+Density [g cm−3
+] 4.75 [21]
+Particle size [μm] Measured
+x10,3 4.96
+x50,3 9.35
+x90,3 16.59
+Yield ratio [−] 8.59·10−3 Measured
+Fig. 3. a) Outline of the calendering process. The symmetry of the system is taken into
+consideration and only one side of the electrode is displayed. Likewise, half of the roll is
+presented. The electrode thickness is magnified to better discern the geometrical
+parameters; b) Simulation set-up and outline of positions A,B and C.
+4 C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11
+
+[PDF PAGE 5]
+horizontal plate was located with steel properties in order to describe
+the roll surface. The simulation started by randomly inserting a total of
+2237 spherical NMC particles with the constraint that they were not
+in contact. The binder-additive matrix, composed of small additive par￾ticles (carbon black and graphite) embedded in PVDF acting as the
+binder (see Section 5), was represented in the simulation by computing
+bonds between the NMC particles. A full explanation of how the bond
+model is applied can be found in a previous work [1]. In short, this
+study showed that the mechanical performance of the electrode
+strongly depends on the properties of the binder-additive matrix and
+those can be captured by the proposed bond model. The model is
+based on a transfer of normal and tangential forces with an additional
+torque transfer through bonds. The increments of normal bond force
+dFb,n and tangential bond force dFb,t are calculated every time step dt,
+along with the bond torques in normal and tangential direction, dMb,n
+and dMb,t [1]:
+dFb;n ¼ −vn  Sn  A  dt ð10Þ
+dFb;t ¼ −vt  St  A  dt ð11Þ
+dMb;n ¼ −ωn  Sn 
+J
+2  dt ð12Þ
+dMb;t ¼ −ωt  St  J  dt ð13Þ
+where A is the cross sectional area of the bond, J is the polar moment of
+inertia, vn and vt represent the normal and tangential linear velocities,
+and ωn and ωt correspond to the normal and tangential angular veloci￾ties. Sn and St are the normal and tangential area-related stiffness of the
+solid bond, which represent its resistance to deformation. Besides,
+bonds can break along the simulation if the ultimate tensile strength
+in normal or tangential direction is reached. Consequently, both the
+stiffness and the ultimate tensile strength are key for the bond model
+and must be accordingly defined. Since these values cannot be obtained
+directly via experiments, the following simulations aimed to calibrate
+the bond stiffness and the critical stress to define bond breakage. After
+the particles were inserted and the bonds were created, the top plate
+was set in motion and thus, the contacts between particles began to
+arise. The mechanical stress acting on the plate due to the direct contact
+with the particulate arrangement was calculated every time step. Once
+the mechanical stress reached the value obtained during the calender￾ing process (Pcal in Table 1), the plate stopped compressing the elec￾trode and began its displacement upwards. No effect of gravity was
+considered due to the fact that the particles lay in the micrometer
+range. The time step was 10−10 s, which corresponded approximately
+to 20% of the Raleigh time step [24]. Throughout the simulation process,
+several parameters were calculated (porosity, forces on the particles,
+number of bonds, particle positions, etc.). They provided the necessary
+information for the proper post-processing analysis. These outcomes
+will be discussed in the next section.
+5. Results and discussion
+5.1. Calibration and validation of the model: simulation of the calendered
+electrodes
+Four separate simulations were performed corresponding to the
+produced calendered electrodes: C1, C2, C3 and C4. Fig. 4 sums up sche￾matically the notion of the presented work. Besides, SEM images of the
+produced electrode and the final calendered structures (C1 to C4) are
+displayed along with the analogous numerically generated structures.
+Fig. 5 shows the evolution of electrode porosity along the increase in
+mechanical stress on the plate. Each simulation was carried out five
+times with different initial particle arrangements for statistical reasons.
+For the sake of clarity, the standard deviation is not shown on the graph
+and only the mean values are displayed. However, the standard devia￾tion was very low in all cases, ranging between 2 and 4.8%. As it has
+been mentioned, the experimental data were used to firstly calibrate
+the simulation in terms of bond stiffness and ultimate bond strength
+and secondly to validate the results. In particular, electrodes C1 and C4
+were considered for the calibration, whereas C2 and C3 were regarded
+for the validation of the simulation procedure. Ultimately, the condi￾tions that had to be fulfilled for structures C1 and C4 to guarantee a
+valid description of the binder-additive matrix were the following:
+- Position B was defined by reaching the experimental normal calen￾dering stress Pcal (see Fig. 3).
+- The electrode porosity in this position could not be measured
+experimentally but it had to be lower than the final measured
+value; i.e. εB b εC.
+- Likewise, the thickness in B plus half the thickness of the current col￾lector had to be greater than half of the gap between the calendering
+rolls (see Table 1), i.e. hB þ hAlu
+2 N hRolls
+2 . (It has to be noted that the rea￾son to take the half is because the produced electrodes were double￾sided coated and in the simulation only one side is considered).
+- After the compaction process, the thickness (hC) and porosity (εC)
+were determined and compared to the experimental values. The dif￾ference had to be as minimal as possible, being the requisite to
+achieve a deviation below 15%.
+These conditions were accomplished for an area-related bond
+stiffness of 6·1012 Nm−3 and a critical stress to define the bond break￾age of 2·1013 Nm−2
+. Both magnitudes were kept the same in normal
+Fig. 4. Schematic of the simulation procedure. Cross-section SEM images of the final calendered electrodes and their analogous numerically generated structures (C1 to C4). The colors of
+the simulated assemblies are accounted for the particle radii ranging from red (coarser particles) to blue (smaller particles). Bonds between particles are not displayed.
+C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11 5
+
+[PDF PAGE 6]
+and tangential direction to reduce the complexity of the calibration
+procedure. Once these values were calibrated for electrodes C1 and
+C4, simulations of electrodes C2 and C3 were carried out with the
+same area-related bond stiffness and ultimate bond strength. The condi￾tions mentioned above could also be fulfilled for these structures, which
+proved the validation of the model. Taking for instance electrode C2, the
+porosity starts at 0.522 (the porosity of the non-calendered electrode)
+and decreases till the mechanical stress on the plate, Pcal, equals
+42.71 MPa (see Table 1). The porosity at this point is 0.193. Afterwards,
+there is an elastic recovery of the electrode while the pressure is
+removed (see Fig. 5). The final electrode porosity is 0.368, close to the
+experimental value: 0.372. Overall, it can be seen that the rate of
+decrease in porosity at the early stages of the compaction process is
+faster than under high levels of compression, due to the growing contri￾bution of particle contacts within the assembly.
+Fig. 6 presents the values of εC obtained for each simulated electrode
+as well as εC,exp, the experimental porosity measured after the calender￾ing process. The deviation between εC and εC,exp is negligible for elec￾trodes C1 and C2 and quite small for electrode C3, concluding that the
+method can correctly represent the electrode mechanical behavior
+under the respective levels of calendering stress. However, the devia￾tion between experimental and computed values is a bit higher for
+electrode C4. Precisely, εC reached in the simulation was 0.247 whereas
+the experimental porosity was 0.217, which means the plasticity of this
+structure could not be fully captured by the simulations. It is believed
+that under such levels of stress, the mechanics of the electrode becomes
+more complex and, as a consequence, the simulation method falls short.
+In particular, the growth of cracks and even fracture of particles might
+need to be considered in order to refine the method and be able to accu￾rately simulate high-load levels of calendering. Besides, it may be also
+possible that the PVDF binder reforms under high loads leading to a de￾crease in the elastic recovery and thus, lower values of porosity. So far,
+this aspect was not considered in the simulation. Nevertheless, it must
+be recalled that in reality such high coating densities are rarely targeted,
+especially in terms of high power density, due to the consequent hin￾drance of Li-ion transfer that would arise in the electrode [5]. The
+method thereby proves to be in good agreement with experimental
+data within a relevant range for electrode production. Additionally,
+Fig. 6 presents the values of εC obtained for each simulated electrode
+when performing the simulations with the Hertz contact model. It can
+be seen that the porosity is over-estimated and it is not possible to
+reach the final structural properties.
+In order to compare both contact models, Fig. 7 displays the corre￾sponding porosity curves for all simulated structures. It can be discerned
+that with the Hertz contact model, the corresponding levels of mechan￾ical stress are reached more rapidly. In fact, εB is greater than the ob￾tained experimental εC for electrodes C2, C3 and C4, which is
+physically incorrect. Therefore, the implementation of the elasto￾plastic contact model is adequate and necessary for the analysis of
+NMC-based electrodes via DEM.
+Fig. 8 depicts the specific elastic recovery, calculated as a function of
+the initial non-calendered thickness:
+ER ¼ hC−hB
+hA
+ð14Þ
+where hC is the final thickness, hB is the in-between the roll thickness
+and hAcorresponds to the initial thickness. Overall, it can be seen that
+the elasticity decreases with increasing Pcal, an outcome that has also
+been reported on NMC electrodes by Zheng et al. [3]. Yet, electrode C1
+presents a lower recovery than C2. The reason may be that in this struc￾ture, the external load might not be high enough to reach an elastic re￾gime and a series of rearrangement mechanisms take place, such as
+rotation or percolation of smaller particles. Besides, the plastic
+Fig. 5. Evolution of porosity along the simulation for the calendered electrodes.
+Fig. 6. Final electrode porosity obtained experimentally after the calendering process
+(εC,Exp), via simulations with the elasto-plastic contact model combined with the bond
+model (εC,EP) and via the Hertz contact model combined with the bond model (εC,Hertz).
+Fig. 7. Contact model comparison. Colored lines represent the proposed elasto-plastic
+contact model with bonds and black dotted lines correspond to the porosity course
+using the Hertz contact model with bonds. Same input parameters were used in both
+cases.
+6 C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11
+
+[PDF PAGE 7]
+deformation of the binder plays also a role when the overlap between
+particles in contact is not prominent. In electrode C2, the load level be￾comes sufficient to reach all particles and the elastic deformation dom￾inates the densification process.
+5.2. Structural and mechanical characterization via DEM
+One of the main advantages of simulations is that they can provide
+practical feedback about a system and possibly predict its real behavior.
+This contributes to a reduction in the number of experiments, which
+leads to a decrease in raw materials, resources and time. Another key
+benefit of simulations is that they can provide deeper knowledge
+about a system at different levels of abstraction. By understanding the
+microlevel, it is easier to counteract the complexity of the macrolevel.
+In this section, this aspect is taken into consideration and several struc￾tural and mechanical features at particle level are shown in view of bet￾ter understanding the overall electrode response during the calendering
+process.
+5.2.1. Specific free surface area
+During the operation of a lithium-ion battery, charge transfer
+reactions take place at the surface between active material parti￾cles and electrolyte. As already reported [7,25], a large free surface
+area (FSA) allows to maintain a small local overpotential at higher
+charging and discharging rates, which reduces activation losses.
+As a consequence, an increase in FSA leads to an increment in
+charge transfer at the expense of a decrease in electrical transfer
+associated with a reduction of contact area. In order to investigate
+the evolution of this important property along the calendering
+process, the specific free surface area of every particle, FSAp, was
+computed as:
+FSAp ¼ 4πr2
+p−Pnc
+1 Ac;i
+4
+3 πr3
+p
+ð15Þ
+Where rp corresponds to the radius of the particle and Pnc
+1 Ac;i is the
+sum of all areas related to every contact the particle is involved in. Cor￾respondingly, the total specific FSA was determined for each simulation
+as the sum of the FSAp of all particles. Fig. 9 shows the relative change in
+FSA; i.e. the difference between the initial and the final FSA related to
+the initial FSA of the non-calendered electrode:
+ΔFSA ½ ¼ % FSAA−FSAx
+FSAA
+100; x ¼ B or C ð16Þ
+As expected, the reduction in FSA increases with higher levels of cal￾endering (Fig. 9). Regarding the tendency of a single electrode, the final
+FSA in position C is greater than the FSA in position B due to the elastic
+recovery of the structure.
+5.2.2. Coordination number and number of bonds
+Even though a large specific active area is targeted in light of a higher
+electrochemically active area for lithium intercalation, it must not be
+forgotten that there are in fact two important conduction phenomena
+during the operation of a battery. The electrical conductivity plays a
+key role in cell performance as well and is directly related to the connec￾tivity within the electrode. In this context, the coordination number
+(CN) and the number of bonds per particle were tracked along the sim￾ulations. It must also be underlined that this second parameter is ex￾tremely significant for the electrode assembly. As already cited, the
+mechanical integrity of the composite is directly linked to the
+Fig. 8. Specific elastic recovery, ER, for each numerically calendered structure. Fig. 9. Change in the specific free surface area (FSA) for the calendered electrodes at
+position B (calendering stress is reached) and C (final structure) related to the initial FSA.
+Fig. 10. Coordination number for the calendered electrodes at position B (calendering
+stress is reached) and C (final structure) and resulting number of broken bonds per
+particle.
+C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11 7
+
+[PDF PAGE 8]
+mechanical performance of the binder [26]. In the presented simulation
+method, this is interpreted in terms of number of bonds and bond stiff￾ness. The electrodes in this research had the same formulation since the
+only difference among them was the calendering degree they were sub￾jected to. Therefore, the bond stiffness was the same for all simulations
+and the parameter under study was the number of broken bonds. Fig. 10
+depicts the CN, which was calculated dividing the total number of par￾ticle contacts, nc, by the number of particles, np:
+CN ¼ nc
+np
+ð17Þ
+At the beginning of the simulation (position A), the particles were
+not in direct contact (CN = 0). As the plate begins moving downwards
+with the consequent decrease in porosity, contacts between particles
+start to arise. Hence, electrode C4 presents a higher CN than C1 (CNC4
+= 2.19; CNC1 = 1.55). During the displacement of the plate from posi￾tion B to C, it can be seen that in all cases the CN increases slightly
+owing to inertial forces and the elastic contribution of the particles
+and the bonds. Moreover, the average number of broken bonds per par￾ticle is also presented in Fig. 10, which was determined by the total
+number of broken bonds at the end of the simulation (position C), nBB,
+divided by the number of particles:
+nBB;p ¼ nBB
+np
+ð18Þ
+At the beginning (position A), the average number of bonds per par￾ticle was 3.44, the maximum value along the simulation since bonds
+were assumed to break but not reform. As shown in Fig. 10, bonds
+break during the calendering process: the higher the applied calender￾ing stress, the greater the number of broken bonds in position C. This
+takes places as a consequence of reaching the critical normal or tangen￾tial strength.
+5.2.3. Contact area between NMC particles and the current collector
+Another key aspect influencing the overall performance of a cell is
+the contact between the particles and the current collector. In this re￾gard, a higher interface between the current collector and the particles
+results in a better electrical contact and thus, a lower electrical resis￾tance [27]. Furthermore, electrodes have to withstand mechanical
+stresses during further production steps such as cutting, winding and
+electrolyte wetting as well as during cell operation [5]. Taking this into
+account, a proper contact must be ensured to avoid local delamination
+of the coating and consequent stress inhomogeneities, which would di￾rectly affect the battery life [28–30]. The calendering step promotes this
+feature because the particles are forced into the current collector which
+is consequently deformed. As a result, the interface between both com￾ponents increases since the NMC particles can be pushed into the alumi￾num substrate even under moderate levels of calendering. Fig. 11
+exhibits the ratio of the current collector's surface area in contact with
+NMC particles, ACC,p, calculated as:
+ACC;p ¼
+PACC;p
+ACC
+ð19Þ
+where∑ACC,p is the sum of all contact areas between NMC particles and
+the current collector surface and ACC is the total surface area of the cur￾rent collector: 22500 μm2
+, as depicted in Fig. 3b. A large portion of alu￾minum substrate is covered by particles in electrodes C3 and C4, around
+62% and 65% respectively. Approximately 56% and 61% of the current
+collector was in contact with NMC for electrodes C1 and C2, accordingly.
+Therefore, it can be verified via simulations that the calendering step is
+favorable in this matter. Additionally, the elastic recovery of the coating
+has an effect on this feature and a reduction can be seen when positions
+B and C are compared for all assemblies.
+5.2.4. Fabric tensors and stress within the electrode
+Several scalar parameters such as the porosity or the particle size
+distribution are fundamental in characterizing the electrode structure.
+Nevertheless, scalar quantities are often insufficient since they do not
+provide information about their directionality. For instance, it has al￾ready been demonstrated that anisotropic structures may show high
+values of through-plane tortuosity, perpendicular to the current collec￾tor, which can negatively impact the battery performance [31]. Billaud
+et al. described a method in which graphite particles, functionalized
+with Fe3O4 particles, were aligned using an external magnetic field per￾pendicular to the current collector. Compared to a reference electrode
+with the same scalar porosity, the anisotropic electrode showed a
+three-fold improvement of its specific capacity when cycled at 1C [32].
+It is therefore evident that vectorial quantities are required to fully char￾acterize any directionally-dependent arrangement of the microstruc￾ture. In fact, the transport phenomena within the electrode are
+strongly influenced not only by the connectivity of the particles and
+the interstitial space but also by the directionality of these contacts.
+Taking this into consideration, the fabric tensors of the produced
+electrodes were determined to uncover whether the microstructures
+exhibited an isotropic distribution or some degree of directional
+Fig. 11. Ratio of current collector surface in contact with NMC particles at position B
+(calendering stress is reached) and C (final structure).
+Fig. 12. Deviatoric diagonal components for the calendered electrodes at position C (final
+structure).
+8 C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11
+
+[PDF PAGE 9]
+preference. Fabric tensor analysis is a numerical approximation devel￾oped by Satake [33] and Kanatani [34], which is widely used in the
+field of granular matter to represent contact distribution data [35–38].
+The normalized distribution of contacts within the particulate assembly
+was described by a symmetric second-order fabric tensor F, which in
+index notation is given by:
+Fij ¼ 1
+N
+XN
+α¼1
+nα
+i nα
+j ð20Þ
+N represents the total number of unit contact normals n in the RVE
+and ni
+α and nj
+α
+are the projections of the αth unit vector n with respect
+to the xi Cartesian coordinate. Considering all particles were spherical
+in the simulation, the contact normals were defined as the vector be￾tween centers of connected particles. Detailed information about this
+calculation can be found in [33]. Subsequently, the second-order fabric
+tensor was decomposed into its isotropic and deviatoric parts, cFij and
+Fij′, respectively:
+Fij ¼ cFij þ F0
+ij ¼ 1
+3 δij þ F0
+ij ð21Þ
+Where δij is the Kroenecker delta [33]. Whereas the isotropic part
+presents no directional preference of contacts, the deviatoric part can
+be used to quantify microstructural changes. If Fij′ contains only zeros,
+no directional preference can be identified in the distribution of contact
+normals. Thus, the distribution is considered statistically uniform or iso￾tropic. In the case that one principal value of Fij′ is distinct while the
+other two are repeated, the distribution is transversely isotropic. Lastly,
+if the three principal values of Fij′ are different, the distribution is found
+to be orthotropically symmetric [33].
+Fij′ of the final electrode structures (position C) were analyzed and
+the results are presented in Fig. 12. The Fzz′ corresponds to the
+deviatoric diagonal in the normal direction of compaction whereas
+Fxx′ and Fyy′ represent the directions perpendicular to the compressing
+plate (see Fig. 3). No major differences can be discerned between
+the perpendicular diagonal magnitudes, which translates into homo￾geneity in the directionality of the particle contacts throughout the
+x-y plane. This makes sense if the periodic boundary conditions of
+the RVE are recalled. Fzz′ on the other hand presents a progressive re￾duction if all four electrodes are compared. For electrode C1, its
+value is clearly higher than Fxx′ and Fyy′ , hence, normal directionality
+is preferred. This is because at early stages of calendering, the move￾ment of the plate entirely dominates the contacts within the particu￾late assembly. For electrode C2, the difference between Fzz′ and the
+perpendicular diagonals clearly diminishes and the three components
+are approximately zero. There is a slight anisotropy pointing in the
+normal direction as the preferable one but it can be said that this elec￾trode almost presents a state of isotropy. Further compaction (elec￾trodes C3 and C4) implies higher levels of particle constraint and
+therefore, the contacts in perpendicular direction become more nu￾merous than the ones in normal direction. As a result, Fzz′ shifts to￾wards negative values while Fxx′ and Fyy′ increase moderately leading
+to an inhomogeneous fabric. This fact is fundamental because as
+cited, the induced anisotropy affects the anisotropy of the transport
+properties [39].
+As already stated by Mukhopadhyay et.al [26], stress development in
+electrode materials is one of the primary causes for capacity fade and
+eventual failure of Li-ion batteries. Apart from the stresses due to inter￾nal chemical processes occurring during electrochemical cycling, the ex￾ternal mechanical loads acting along the production steps must also be
+accounted for. This fact being remarked, calendering must be decidedly
+acknowledged. In this study, the stress evolution was implemented in
+terms of microscopic forces acting on individual particles. Firstly, the
+viral stresses acting on single NMC particles were calculated according
+to [33] with the extension that the contribution of bond forces was like￾wise considered. The result was a symmetric per-particle tensor, σij,
+whose components were given by:
+σij ¼ 1
+2
+XNp
+1
+r1i F1j þ r2i F2j
+ þ
+1
+2
+XNb
+1
+r1i F1j þ r2i F2j
+ ð22Þ
+where Np and Nb correspond to the number of contacts and bonds, re￾spectively; i and j take values of x,y and z to evaluate all components
+of the tensor; r1 and r2 are the positions of the two particles in the
+pairwise or bond interaction; and F1 and F2 are the forces acting on
+them due to the corresponding interaction. As it is implied in
+Eq. (22), the tensor has units of stress multiplied by volume. Thus,
+the diagonals of each per-particle stress tensor were summed and
+the total macroscopic stress was averaged over the total volume of
+the simulated RVE. Fig. 13 shows the diagonals as well as the total
+stress within the electrode when Pcal is reached (position B). It was
+decided to analyze this position because it is the critical point in
+terms of mechanical constraint. As predicted, the higher the calender￾ing degree, the greater the stress generated within the electrode. It is
+remarkable that C1 developed a σzz which was twice as high as the di￾agonals in x and y direction. The difference between the normal and
+the perpendicular stress diagonals clearly diminishes, being σzz/σxx ap￾proximately 1.4 for C2, 1.17 for C3 and 1.08 for C4. This tendency is by
+all means related to the directionality of the contacts since the stress
+tensor is indeed derived from the fabric tensor. However, it would
+be reasonable to state that the directionality of the bonds is not favor￾able in normal direction on account of the fact that the whole real
+thickness of the electrode is simulated and the boundary conditions
+in x and y directions are also applied to the bonds. The bond interac￾tions are also involved in the calculation of the macroscopic stress and
+therefore, the same tendency observed in Fig. 12 is not fully captured.
+Future research may use this information to assess the critical stress
+for particle breakage and establish a relation between the calendering
+degree and the rise of particle deterioration.
+6. Conclusion
+This work developed a DEM simulation model to describe the behav￾ior of lithium-ion electrodes during the calendering production step
+from the micro- to the macroscale. In fact, NMC active material particles
+were experimentally characterized in order to establish a proper DEM
+contact model. The obtained nanoindentation curves deviated increas￾ingly from the theoretical Hertz curve with incrementing the
+Fig. 13. Diagonal components and total magnitude of the mechanical stress within the
+electrode at position B (calendering stress is reached) for the calendered electrodes.
+C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11 9
+
+[PDF PAGE 10]
+compression force. This aspect made it clear that under high levels of
+compression, this contact model would overestimate the real behavior
+of NMC particles. Therefore, an elasto-plastic model based on the work
+of Thornton and Ning [16] was adopted and the yield ratio of a host of
+40 particles was determined and used as the outset of the model. More￾over, the contact model was combined with a bond model [1] to repre￾sent the additive-binder matrix, which plays a fundamental role in the
+macromechanical properties of the electrode. Input parameters were
+gathered from in-house experiments to rely on the accuracy of the sim￾ulations. For the purpose of calibrating the model, one NMC-based cath￾ode was produced and subjected to two different calendering levels (C1
+with coating density of 2.61 g cm−3 and C4 with a coating density of
+3.49 g cm−3
+, see Table 1). By presetting several conditions, the numer￾ical simulations were calibrated for a bond stiffness of 6·1012 Nm−3 and
+a ultimate bond strength of 2·1013 Nm−2
+. Secondly, the simulation pro￾cedure was validated for two other electrodes (C2 with coating density
+of 2.80 g cm−3 and C3 with a coating density of 3.15 g cm−3
+, see
+Table 1). In light of the results, it could be demonstrated that the
+model is adequate to describe the macroscopic behavior of the electrode
+along the calendering step. Particularly interesting from the simulation
+method is the possibility to reproduce the elastic recovery of the elec￾trode after releasing the calendering stress. This feature cannot be ob￾tained experimentally and is fundamental to better control the
+calendering process. It was shown that the elastic recovery of the elec￾trodes, which was proved to depend on the calendering degree, ranged
+from 10.25% up to almost 17%.
+Furthermore, the numerical investigations contributed to get
+deeper knowledge about the calendering process. In the scope of
+this contribution, several structural and mechanical features
+were examined in view of better understanding the overall re￾sponse of a NMC-based electrode during calendering. This detailed
+research quantitatively studied the evolution of the change in spe￾cific free surface area and number of bonds as well as the incre￾ment in coordination number and contact area between active
+material and current collector with increasing calendering load.
+Likewise, it was proved that the contacts in normal direction dom￾inated the structure of electrode C1 whereas electrode C2 pre￾sented an almost state of isotropy. Further compaction led to an
+inhomogeneous fabric (electrodes C3 and C4). The most critical
+position, when the calendering load is reached, was analyzed in
+terms of mechanical stress generated within the structure. An in￾crease of this feature could also be quantified for the correspond￾ing structures. This work constitutes a first part of what is aim to
+be a numerical overview of the interactions between the electrode
+structure and its properties during the calendering process. The
+second part, presented in a following publication, focuses on de￾fining these relations by taking advantage of the simulations.
+These properties are evaluated along the first electrochemical cy￾cles, which also contributes to point to more suitable electrode
+structures. Furthermore, there are also potentially new features
+that may be implemented in the near future such as the possibility
+to regard particle breakage or the feasibility to reform binder
+bonds - an interesting aspect to be investigated both experimen￾tally and numerically. On the whole, this simulation method offers
+the possibility to gain insight into the overall electrode behavior
+during the calendering process in view of predicting key cell prop￾erties and designing improved materials.
+Acknowledgements
+The authors gratefully acknowledge the financial support by the
+Federal Ministry for Economic Affairs and Energy (BMWi) within
+the research project “DaLion - Datamining in der Produktion von
+Lithium-Ionen Batteriezellen”. Furthermore, we would like to
+express our sincere thanks to Christoph Peppersack, Stoyan Ivanov
+and Stephanie Michel for their valuable assistance.
+References
+[1] C. Sangrós Giménez, B. Finke, C. Nowak, C. Schilde, A. Kwade, Structural and me￾chanical characterization of lithium-ion battery electrodes via DEM simulations,
+Adv. Powder Technol. 29 (2018) 2312–2321.
+[2] W. Haselrieder, S. Ivanov, D.K. Christen, H. Bockholt, A. Kwade, Impact of the calen￾dering process on the interfacial structure and the related electrochemical perfor￾mance of secondary Lithium-ion batteries, ECS Trans. 50 (2013) 59–70.
+[3] H. Zheng, L. Tan, G. Liu, X. Song, V.S. Battaglia, Calendering effects on the physical
+and electrochemical properties of Li[Ni1/3Mn1/3Co1/3]O2 cathode, J. Power
+Sources 208 (2012) 52–57.
+[4] D. Antartis, S. Dillon, I. Chasiotis, Effect of porosity on electrochemical and
+mechanical properties of composite Li-ion anodes, J. Compos. Mater. 49 (2015)
+1849–1862.
+[5] A. Kwade, W. Haselrieder, R. Leithoff, A. Modlinger, F. Dietrich, K. Droeder, Current
+status and challenges for automotive battery production technologies, Nat. Energy
+3 (2018) 290–300.
+[6] L. Froboese, P. Titscher, B. Westphal, W. Haselrieder, A. Kwade, Mercury intrusion for
+ion- and conversion-based battery electrodes – structure and diffusion coefficient
+determination, Mater. Charact. 133 (2017) 102–111.
+[7] J. Ott, B. Völker, Y. Gan, R.M. McMeeking, M. Kamlah, A micromechanical model for
+effective conductivity in granular electrode structures, Acta Mech. Sinica 29 (2013)
+682–698.
+[8] C. Meyer, H. Bockholt, W. Haselrieder, A. Kwade, Characterization of the calendering
+process for compaction of electrodes for lithium-ion batteries, J. Mater. Process.
+Technol. 249 (2017) 172–178.
+[9] C.-W. Wang, Y.-B. Yi, A.M. Sastry, J. Shim, K.A. Striebel, Particle compression and con￾ductivity in Li-ion anodes with graphite additives, J. Electrochem. Soc. 151 (2004)
+A1489.
+[10] M. Kespe, H. Nirschl, Numerical simulation of lithium-ion battery performance con￾sidering electrode microstructure, Int. J. Energy Res. 39 (2015) 2062–2074.
+[11] G. Lenze, F. Röder, H. Bockholt, W. Haselrieder, A. Kwade, U. Krewer, Simulation￾supported analysis of calendering impacts on the performance of lithium-ion-batte￾ries, J. Electrochem. Soc. 164 (2017) A1223–A1233.
+[12] C. Sangrós, C. Schilde, A. Kwade, Effect of microstructure on thermal conduction
+within lithium-ion battery electrodes using discrete element method simulations,
+Energy Technol. 4 (2016) 1611–1619.
+[13] X. Liu, C.L. Martin, G. Delette, J. Laurencin, D. Bouvard, T. Delahaye, Microstructure of
+porous composite electrodes generated by the discrete element method, J. Power
+Sources 196 (2011) 2046–2054.
+[14] H. Bockholt, M. Indrikova, A. Netz, F. Golks, A. Kwade, The interaction of consecu￾tive process steps in the manufacturing of lithium-ion battery electrodes with re￾gard to structural and electrochemical properties, J. Power Sources 325 (2016)
+140–151.
+[15] Heinrich Hertz, Ueber die Berührung fester elastischer Körper, Journal für die reine
+und angewandte Mathematik (Crelle's J.) 1882 (1882).
+[16] C. Thornton, Z. Ning, A theoretical model for the stick/bounce behaviour of adhesive,
+elastic-plastic spheres, Powder Technol. 99 (1998) 154–162.
+[17] K.L. Johnson, Contact Mechanics, 9th ed. Cambridge Univ. Press, Cambridge, 2003.
+[18] C. Thornton, Coefficient of restitution for collinear collisions of elastic-perfectly plas￾tic spheres, J. Appl. Mech. 64 (1997) 383.
+[19] L.S.d. Vasconcelos, R. Xu, J. Li, K. Zhao, Grid indentation analysis of mechanical prop￾erties of composite electrodes in Li-ion batteries, Extreme Mech. Lett. 9 (2016)
+495–502.
+[20] R. Xu, H. Sun, L.S.d. Vasconcelos, K. Zhao, Mechanical and structural degradation of
+LiNix Mny coz O2 cathode in Li-ion batteries: an experimental study, J. Electrochem.
+Soc. 164 (2017) (A3333-nnnn3341).
+[21] A.J. Stershic, S. Simunovic, J. Nanda, Modeling the evolution of lithium-ion particle
+contact distributions using a fabric tensor approach, J. Power Sources 297 (2015)
+540–550.
+[22] J.M. Foster, X. Huang, M. Jiang, S.J. Chapman, B. Protas, G. Richardson, Causes of
+binder damage in porous battery electrodes and strategies to prevent it, J. Power
+Sources 350 (2017) 140–151.
+[23] W. Wu, X. Xiao, M. Wang, X. Huang, A microstructural resolved model for the stress
+analysis of Lithium-ion batteries, J. Electrochem. Soc. 161 (2014) A803–A813.
+[24] C. Kloss, A. Aigner, S. Amberger, C. Goniva, LIGGGHTS User Manual, 2013.
+[25] J. Illig, M. Ender, T. Chrobak, J.P. Schmidt, D. Klotz, E. Ivers-Tiffee, Separation of
+charge transfer and contact resistance in LiFePO4-cathodes by impedance modeling,
+J. Electrochem. Soc. 159 (2012) A952–A960.
+[26] A. Mukhopadhyay, B.W. Sheldon, Deformation and stress in electrode materials for
+Li-ion batteries, Prog. Mater. Sci. 63 (2014) 58–116.
+[27] B.G. Westphal, N. Mainusch, C. Meyer, W. Haselrieder, M. Indrikova, P. Titscher, H.
+Bockholt, W. Viöl, A. Kwade, Influence of high intensive dry mixing and calendering
+on relative electrode resistivity determined via an advanced two point approach, J.
+Energy Storage 11 (2017) 76–85.
+[28] W. Haselrieder, B. Westphal, H. Bockholt, A. Diener, S. Höft, A. Kwade, Measuring the
+coating adhesion strength of electrodes for lithium-ion batteries, Int. J. Adhes.
+Adhes. 60 (2015) 1–8.
+[29] J.-B. Kim, B.-S. Jun, S.-M. Lee, Improvement of capacity and cyclability of Fe/Si mul￾tilayer thin film anodes for lithium rechargeable batteries, Electrochim. Acta 50
+(2005) 3390–3394.
+[30] H. Zheng, L. Zhang, G. Liu, X. Song, V.S. Battaglia, Correlationship between electrode
+mechanics and long-term cycling performance for graphite anode in lithium ion
+cells, J. Power Sources 217 (2012) 530–537.
+[31] M. Ebner, D.-W. Chung, R.E. García, V. Wood, Tortuosity anisotropy in Lithium-ion
+battery electrodes, Adv. Energy Mater. 4 (2014) 1301278.
+10 C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11
+
+[PDF PAGE 11]
+[32] J. Billaud, F. Bouville, T. Magrini, C. Villevieille, A.R. Studart, Magnetically aligned
+graphite electrodes for high-rate performance Li-ion batteries, Nat. Energy 1
+(2016), 16097.
+[33] M. Satake, Fabric Tensor in Granular Materials, Deformation and Failure of Granular
+Materials, 1982 63–68.
+[34] K. Ken-Ichi, Distribution of directional data and fabric tensors, Int. J. Eng. Sci. 22
+(1984) 149–164.
+[35] J. Fortin, O. Millet, G. de Saxcé, Mean stress in a granular medium in dynamics, Mech.
+Res. Commun. 29 (2002) 235–240.
+[36] I. Goldhirsch, Stress, stress asymmetry and couple stress: from discrete particles to
+continuous fields, Granul. Matter 12 (2010) 239–252.
+[37] F. Radjai, J.-Y. Delenne, E. Azéma, S. Roux, Fabric evolution and accessible geometri￾cal states in granular materials, Granul. Matter 14 (2012) 259–264.
+[38] X. Li, H.-S. Yu, On the stress–force–fabric relationship for granular materials, Int. J.
+Solids Struct. 50 (2013) 1285–1302.
+[39] G.K. Batchelor, Transport properties of two-phase materials with random structure,
+Annu. Rev. Fluid Mech. 6 (1974) 227–255.
+C. Sangrós Giménez et al. / Powder Technology 349 (2019) 1–11 11

@@ -1,0 +1,707 @@
+[PDF PAGE 1]
+Research Article
+Analyses of the Calendaring Process for Performance
+Optimization of Li-Ion Battery Cathode
+Charles F. Oladimeji, Pedro L. Moss, and Mark H. Weatherspoon
+Department of Electrical and Computer Engineering, Florida A&M University and Florida State University,
+Tallahassee, FL 32310, USA
+Correspondence should be addressed to Pedro L. Moss; plm1735@my.fsu.edu
+Received 3 April 2016; Revised 23 July 2016; Accepted 25 July 2016
+Academic Editor: Zetian Tao
+Copyright © 2016 Charles F. Oladimeji et al. This is an open access article distributed under the Creative Commons Attribution
+License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly
+cited.
+Olivine structure LiFePO4 (LFP) was synthesized via solid state processes, using Li2CO3, NH4H2PO4, and FeC2O4⋅H2O and
+C12H22O11 as precursor materials.The effects of calendaring are analyzed in terms of electrochemical performance, cycle life, surface
+morphology, and ac impedance analysis.The resulting LFP electrode was divided into calendared and uncalendared samples. Under
+electrochemical impedance testing, the calendared and uncalendared electrodes exhibited a charge transfer resistance of 157.8 Ω and
+182.4 Ω, respectively. The calendared electrode also exhibited a higher discharge capacity of about 130 mAh/g at 0.1𝐶 compared to
+a discharge capacity of 120 mAh/g at 0.1𝐶 for the uncalendared electrode.
+1. Introduction
+Lithium-ion batteries have an unmatchable combination of
+high-power and high-energy density and are expected to play
+a prominent role as larger-scale energy storage for renewable
+energy sources (e.g., wind, solar, and geothermal), aerospace
+application, grid-electric storage, and the main energy supply
+for hybrid/electric vehicles. The main advantage of lithium￾ion batteries includes its high gravimetric and volumetric
+energy density compared to conventional rechargeable bat￾teries. Compared to alternative battery technologies, Li-ion
+batteries provide the best energy-to-weight ratios, exhibit no
+memory affects, and have a low self-discharge rate when
+not in use. Since the introduction of lithium iron phosphate
+as cathode material for lithium-ion batteries, lots of effort
+has gone into improving the electrochemical performance
+of this material. Over the years many techniques such as
+carbothermal reduction [1], doping [2], particle size reduc￾tion [3, 4], and mechanochemical activation [5] have been
+developed to enhance the electrochemical performance of
+this cathode material. Synthesis methods such as polyol [6],
+spray pyrolysis [7], solvothermal [8], and sol gel [9] have
+also been successfully used to synthesize electrodes with
+very good performance at high rates due to high process
+and parameter control. The problem with these synthesis
+methods is scalability, since the lab scale production obtained
+using these techniques is not viable for commercial scale pro￾duction. Solid state synthesis, a common synthesis method
+for preparing ceramics adopted to make battery materials,
+involves heating the precursor at temperatures high enough
+for reactions to occur. The advantage of this method is its
+simplicity and ease of scalability for commercial production
+[10].
+Electron transport in lithium-ion battery structure is a
+key factor in the overall battery performance; therefore the
+calendaring of the electrodes has become an important step
+in the battery fabrication process and is carried out after
+the coating and drying stage of fabrication, Figure 1. In
+this process the electrodes are compacted to improve the
+volumetric energy density and rate performance of the elec￾trodes. Besides reduction of volumetric density, calendaring
+alters other physical properties of the electrode including
+the electrode porosity [11], the lithium diffusion length [12],
+and interparticle contact [13]. Several works have studied
+the effects of electrode thickness and density for unpressed
+and pressed electrodes, on high-cycling and high-rate per￾formance [14–17]. These results indicate that the pressing of
+the electrodes increases the capacity retention at high rate,
+Hindawi Publishing Corporation
+Advances in Chemistry
+Volume 2016, Article ID 7395060, 7 pages
+http://dx.doi.org/10.1155/2016/7395060
+
+[PDF PAGE 2]
+2 Advances in Chemistry
+(i) Precursor mix
+(ii) Overnight drying
+(iii) Decomposition
+(iv) Ball milling
+(v) Calcination
+LifePO4
+synthesis
+Electrode
+preparation
+(i) Slurry mix
+(ii) AL collector coating
+(iii) Drying
+(iv) Vacuum drying
+(v) Calendering
+Battery usage
+(i) Charge
+(ii) Discharge
+(iii) Storage
+Figure 1: Solid state calcination process.
+reduces the contact resistance, and results in a significant
+improvement to the cycling performance when compared to
+the unpressed electrodes.
+In this paper we analyze the role of compression of
+the positive electrode and its effects on performance and
+which interphase, electrode/electrolyte interface, and elec￾trode/current collector interface contributes to enhancing
+electrode performance. Cyclic voltammetry, surface mor￾phology, capacity fade, electrochemical impedance behavior,
+and rate capability are analyzed for both calendared and
+uncalendared electrodes.
+2. Experimental
+Stoichiometric amounts of precursor materials (lithium
+carbonate (Li2CO3), iron oxalate hydrate (FeC2O4⋅2H2O),
+ammonium phosphate monobasic (NH4H2PO4), and
+sucrose (C12H22O11)) were mixed together with acetone in
+a ball mill at 350 RPM for 5 hours to form a homogenous
+slurry. The slurry was dried at 60∘
+C, and after drying it was
+decomposed at 350∘
+C for 10 hours in an argon/hydrogen
+environment to decompose the carbonate, oxalate, and
+ammonium. The decomposed precursor was then ball milled
+at 500 RPM for 5 hours and then calcined at 650∘
+C in a tube
+furnace for 12 hours.
+After synthesis of C-LiFePO4, LFP Powder, carbon black,
+and PVDF binder were mixed at 85 : 7 : 8 percentage mass
+ratio overnight using a magnetic stirrer.The slurry was coated
+on an aluminum foil (20 𝜇m thickness) using the doctor
+blade method and then dried under vacuum overnight.
+The electrode sheet was cut in half and labelled Sample
+A and Sample B. Sample A was pressed to a density of
+2.63 g cm−3 and Sample B was unpressed and had a density
+of 0.916 g cm−3. The density of the electrode is defined by
+volumetric mass density of the electrode material (mixture
+of active material, binder, and conductive agent). Taking
+the thickness 𝛿𝐸 and the mass loading 𝑚𝐿 of the composite
+electrode, the coating layer density was calculated from the
+equation given below:
+𝜌=
+𝑚𝐿
+𝛿𝐸
+(g/cm
+3
+). (1)
+The various electrodes were then punch and assembled
+to make half cells with LiFePO4/C, electrolyte from BASF
+containing 1 M LiFP6 EC : EMC 1 : 2 + 2% VC and lithium
+metal as positive electrode.
+SEM was done using the JEOL JSM-7410F machine. Since
+the electrode was already carbon-coated there was no need
+for further sputter coating to improve the conductivity of the
+material. Cyclic voltammetry was measured between 2.5 V
+and 4.2 V using the Solartron Mobrey SI 1280B electrochem￾ical measurement unit. The MTIXL Galvanostat was used to
+charge and discharge the battery using the constant current
+constant voltage (CC-CV) routine between 3 V and 3.65 V.
+EIS measurements were taken using the Gamry Instrument
+Reference 3000 at room temperature.
+3. Results and Discussion
+3.1. Surface Morphology. The calendared electrode when
+viewed with the bare eye looked shiny compared to the uncal￾endared electrode that appeared matte black. SEM images
+were taken for both the uncalendared and the calendared
+electrode and are shown in Figure 2. SEM micrographs of
+magnification at ×1000, ×5000, and ×10000 are presented,
+and the images of these electrodes show very porous struc￾tures. However, the SEM images of the calendared electrode
+show a reduction in porosity after electrode densification.
+3.2. Cyclic Voltammetry (CV). CV in Figure 3 shows similar
+anodic and cathodic peaks for both batteries, and the simi￾larity of CV for both electrodes indicates the behavior of the
+electrode is similar which is expected since the fabrication
+processes were exactly the same for both electrodes until the
+calendaring process. Multiple cycles were run, and all cycles
+exhibited similar behavior and good reversibility as shown
+in Figure 3. CV measurements were taken at a scan rate of
+
+[PDF PAGE 3]
+Advances in Chemistry 3
+(a)
+(b)
+Figure 2: SEM images of (a) uncalendared electrode and (b) calendared electrode.
+CV calendared and uncalendared electrode
+0.008
+0.006
+0.004
+0.002
+0
+−0.002
+−0.004
+−0.006
+−0.008
+Current (A)
+2.5 3 3.5 4 4.5
+Voltage (V)
+Uncalendared
+Calendared
+Figure 3: Cyclic voltammetry (CV) for both calendared and
+uncalendared electrodes.
+1 mV/s; hence the wide voltage difference between the peaks
+as higher scan rates have been shown to affect the voltage
+difference and reversibility check.
+3.3. Rate Test. The importance of calendaring on the perfor￾mance of the battery is apparent in the rate test as shown in
+Figures 4 and 5. The batteries were cycled at different 𝐶-rates,
+and the uncalendared electrode has a capacity of 120, 100, 86,
+55, and 10 mAh/g at 𝐶/10, 𝐶/5, 1𝐶,3𝐶, and 5𝐶, respectively,
+3.60
+3.50
+3.40
+3.30
+3.20
+3.10
+3.00
+Voltage (V)
+0 20 40 60 80 100 120 140
+Uncalendared electrode
+Capacity (mAh/g)
+5C 3C 1C C/5 C/10
+Figure 4: Discharge capacity of uncalendared electrode for various
+C-rates.
+3.60
+3.50
+3.40
+3.30
+3.20
+3.10
+3.00
+Voltage (V)
+0 20 40 60 80 100 120 140
+Calendared electrode
+Capacity (mAh/g)
+5C 3C 1C C/5 C/10
+Figure 5: Discharge capacity of calendared electrode for various C￾rates.
+
+[PDF PAGE 4]
+4 Advances in Chemistry
+0
+20
+40
+60
+80
+100
+120
+140
+0.5 0.8 1.0 1.3 1.5 1.8 2.0 2.3 2.5 2.8 3.0
+Specific capacity (mAh/g)
+Density (g/cm3
+)
+5C
+3C
+1C
+C/5
+C/10
+Figure 6: Discharge capacity for various electrode densities and C￾rates.
+0.0
+20.0
+40.0
+60.0
+80.0
+100.0
+0 20 40 60 80 100
+Capacity (mAh/g)
+Cycle number
+Capacity fade
+Calendared electrode
+Uncalendared electrode
+Figure 7: Capacity fade of calendared and uncalendared electrodes
+at 1C for 100 cycles.
+while the calendared electrode has a capacity of 131, 109, 98,
+67, and 23 mAh/g at 𝐶/10, 𝐶/5, 1𝐶,3𝐶, and 5𝐶, respectively.
+At 𝐶/10 and 5𝐶, the capacity is increased by about 9.17% and
+130%, respectively, by the calendaring process which implies
+that the importance of calendaring is prominent at higher
+charging and discharge rates [18].
+Figure 6 shows the specific capacity at various 𝐶-rates
+and electrode densities. The results show improved kinetic
+and rate capability for electrodes with higher densities (i.e.,
+calendared electrodes), and they are consistent with results
+that have been reported by previous research groups which
+have shown a reduced internal impedance of the electrode
+after densification. An investigation of internal electrode
+impedance was also performed using AC impedance (EIS),
+and the results are presented and discussed later in this work.
+3.4. Capacity Fade. The graph of capacity against cycle num￾ber in Figure 7 shows the trend of capacity fade with time.
+The uncalendared and calendared electrode batteries were
+charged and discharged at 1𝐶 for 100 cycles. The discharge
+capacity reduced significantly with similar slope for both
+calendared and uncalendared electrodes. The calendared and
+uncalendared electrode had a capacity of 95 mAh/g and
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+500
+0 50 100 150 200 250 300 350 400 450 500
+LFP electrode
+Uncalendared (fitted)
+Calendared (fitted)
+Uncalendared (measured)
+Calendared (measured)
+0.08 Hz
+4 Hz
+0.01 Hz
+100 kHz
+−ZImag (Ω)
+Zreal (Ω)
+Figure 8: Measured EIS data with fitted results for uncalendared
+and calendared electrodes.
+85 mAh/g, respectively, after the first cycle, and a capacity
+of 86 mAh/g and 71 mAh/g after the 100th cycle. Observing
+the capacity fade with cycle number, there is significant
+advantage shown by the calendared electrode over the uncal￾endared electrode.
+3.5. Electrochemical Impedance Spectroscopy (EIS). To inves￾tigate the dependency of charge transfer kinetics on cal￾endaring, EIS was collected on freshly made electrodes at
+room temperature by applying AC potential of 10 mV for
+both calendared and uncalendared cells. Figure 8 shows
+the EIS measurements from 100 KHz to 0.01 Hz for both
+the calendared and uncalendared electrodes. The impedance
+spectra at 100 kHz composed of a high frequency intercept
+on the real axis represents the total ohmic resistance of 6.6 Ω
+which includes the contact resistance, electrolyte resistance,
+and lead contacts. The depressed semicircles in the mid￾frequency range of 100 KHz to 0.08 Hz characterize the
+charge transfer kinetics at the interfaces.
+The low frequency range below 0.08 Hz of the impedance
+spectra can be assigned to the solid state Warburg diffu￾sion of lithium ions into the porous electrode [19]. This
+model, and its representation, has been well established and
+used by many researchers to describe the migration and
+diffusion of lithium ions in electrochemical cells [20–23].
+Additionally, the depress semicircles in the high to mid￾frequency range (100 KHz to 4 Hz) are indicative of the
+activation resistance at the electrode/electrolyte interface and
+the resistance at the electrode/collector resistance [16, 17,
+24]. The calendared electrode clearly exhibited lower charge
+transfer resistance compared to the uncalendared electrode.
+Also, the depressed semicircle in the middle-low frequency
+range (4 Hz to 0.08 Hz) is diminished in the calendared
+
+[PDF PAGE 5]
+Advances in Chemistry 5
+Rs W
+CPEC/E interface CPEE/E interface
+RC/E interface RE/E interface
+Figure 9: Equivalent circuit model for both electrodes.
+electrode EIS spectrum as a result of calendaring. These
+changes imply that the interfacial kinetics of the electrodes
+are affected by calendaring. In the literature, the semicircle
+in the high frequency region initially was associated with the
+electrolyte/electrode interphase [25]. However, Gaberscek
+et al. in their work proved, contrary to initial suggestions,
+that the high frequency semicircle is dominated by current
+collector/electrode kinetics while the middle-low frequency
+semicircle represents the electrode/electrolyte interface [24].
+The results of this work follow the latter case.
+3.6. Equivalent Circuit Modeling. To further interpret results
+observed from the EIS response, ZView software was used to
+create an equivalent circuit model for the electrode as shown
+in Figure 8, and the model was fitted to the actual EIS profile
+as shown in Figure 9.The equivalent circuit is used to evaluate
+the impedance parameters of the electrode. R𝑠 represents the
+total ohmic resistance which includes the contact resistance,
+electrolyte resistance, and other electrical contacts. Constant
+phase elements (CPEs) are used to denote distributed capac￾itive behavior in electrodes made of fine nonhomogenous
+particles, influence of electrolyte and SEI interface, double
+layer capacitance, and other capacitive behavior that cannot
+be accurately represented using a capacitor. 𝑅C/E interface and
+𝑅E/E interface signify the respective interface reaction resis￾tance. A CPE is connected in parallel with a resistor to
+represent the charge transfer kinetics in the high–medium
+frequency range and the depressed semicircle in the medium
+to low frequency range. The Warburg impedance represents
+lithium diffusion in the electrode [19, 26].
+The results generated from modeling are shown in Table 1.
+All elements were fitted with a high degree of accuracy with
+error not greater than 8%. CPE-𝑇 and CPE-𝑃 are parameters
+that make up the impedance of constant phase elements
+expressed as
+𝑍= 1
+𝑇 (𝑗𝜔)𝑃 (Ω). (2)
+W-𝑅, W-𝑇, W-𝑃 are parameters that make up the impedance
+of the finite length Warburg elements expressed as
+𝑍=
+𝑅× coth ((𝑗 × 𝑇 × 𝜔)𝑃
+)
+(𝑗 × 𝑇 × 𝜔)𝑃 (Ω). (3)
+The parameter 𝜔 is the angular frequency of the AC signal
+and 𝑗= √(−1).
+Observing the values in Table 1 for the various compo￾nents of the equivalent circuit, the solution resistance R𝑠 is
+approximately equal for both electrodes indicating similar
+Table 1: Equivalent circuit values of impedance fittings for the
+electrodes.
+Circuit element Calendared Uncalendared
+𝑅𝑠 (Ω) 6.632 6.6
+W-𝑅 (Ω) 758.9 839.6
+W-𝑇 (rad S−1) 114.3 105.1
+W-𝑃 (unitless) 0.80523 0.70224
+CPEE/E interface-𝑇 (F S𝑃−1 cm−2) 0.016147 0.015222
+CPEE/E interface-𝑃 (unitless) 0.72089 0.75702
+𝑅E/E interface (Ω) 153.3 176.2
+CPEC/E interface-𝑇 (F S𝑃−1 cm−2) 2.4452E − 5 2.4573E − 5
+CPEC/E interface-𝑃 (unitless) 0.76262 0.74231
+𝑅C/E interface(Ω) 157.8 182.4
+electrolyte and electrical resistance of about 6.6 Ω. This
+implies that both electrodes have exactly the same solution
+resistance. The values of Warburg impedance parameters
+vary for both electrodes as expected, since the thickness of
+the calendared electrode is reduced and has an effect on
+Warburg impedance [12, 26]. The resistances of the interfacial
+layer is reduced from 176.2 Ω to 153.3 Ω for 𝑅C/E interface and
+from 182.4 Ω to 157.8 Ω for 𝑅E/E interface, with the calendared
+electrode having the smaller impedance for both layers. The
+reduction of 𝑅E/E interface is a result of increased interparticle
+contact between the LFP particles and carbon particles
+while 𝑅C/E interface is reduced due to better particle/current
+collector contact in the electrode [27]. CPEE/E interface and
+CPEC/E interface values for both electrodes are approximately
+equal indicating that the capacitive behavior of the interface
+is not greatly affected by calendaring which implies little or no
+change to the effective surface area as a result of calendaring.
+Values of CPE-𝑃 range from 1 to −1, with 1 indicative of
+a capacitor, 0 a resistor, and −1 and inductor. With CPE-𝑃
+values around 0.7, the interface exhibits distributive capacitive
+behavior for both electrodes.
+3.7. Analyzing the Electrode/Collector Interface. The activa￾tion resistance at the electrode/electrolyte interface is gov￾erned by the Butler-Volmer equation [28, 29] as
+𝐼 = 𝐴𝑖𝑜 {exp [
+(1−𝛼) 𝑛𝐹
+𝑅𝑇 (𝐸 − 𝐸eq)]
+− exp [−(𝛼) 𝑛𝐹
+𝑅𝑇 (𝐸 − 𝐸eq)]} (mA),
+(4)
+where 𝐴 is the electrode active surface area, 𝑖𝑜 is the exchange
+current, 𝛼 is the charge transfer coefficient, 𝑛 is the number of
+electrons involved in the reaction, 𝐹 is Faraday’s constant, 𝑅 is
+
+[PDF PAGE 6]
+6 Advances in Chemistry
+the universal gas constant, 𝑇 is temperature, 𝐸 is the electrode
+potential, and 𝐸eq is equilibrium potential.
+A pure LiFePO4 electrode is a semiconductor with a
+band gap of 0.3 eV. The electrode/collector interface between
+the LiFePO4/carbon/binder bulk and the metal aluminum
+collector should obey laws of an ohmic contact [30]. Doped or
+carbon coated LiFePO4 in contact with aluminum, according
+to theories of semiconductor materials, exhibits ohmic con￾tact resistance described as
+𝑅contact = 𝑑𝑉contact
+𝑑𝐼 = 𝜌𝑐
+𝐴 (Ω), (5)
+where 𝜌𝑐 is the specific contact resistivity and 𝐴 is the contact
+area. Since a very small voltage is required to drive current
+through the contact area, the specific contact resistivity can
+be defined as
+limV→0 (𝑑𝑉contact
+𝑑𝐽 ) (Ω cm2
+), (6)
+where 𝐽 is the current density and can be defined as
+𝐽=
+𝑉metal −𝑉semiconductor
+𝜌𝑐
+(mA cm−2). (7)
+In a simplified form, resistance can be said to obey Ohm’s law
+and is defined as
+𝑅=𝜌 𝑙
+𝐴 (Ω), (8)
+where the resistance is inversely proportional to the contact
+area. Therefore as the surface area increases, the resistance
+decreases.
+The equations in this section clearly show that there is
+a direct relationship between the contact resistance, cur￾rent density, and contact area. It is also shown that for a
+doped/carbon coated semiconductor, the contact resistance is
+dependent on contact area. Therefore the reduction in resis￾tance exhibited at the electrode/current collector interface is
+a result of increased contact area. An increase in contact area
+therefore results in a decrease in resistance as shown by Wang
+et al. in their work comparing performance of a LiFePO4
+battery coated on a 3D porous current collector and on an
+aluminum foil current collector [18].
+Since the ohmic contact resistance, Warburg impedance,
+and activation resistance are in series, using the law of
+current resistances in series as shown in Figure 10, current
+through the electrode/electrolyte interface and current at the
+electrode/current collector interface are equal. This implies
+that
+𝐼ohmic contact =𝐼Butler-Volmer (mA). (9)
+A decrease in resistance due to calendaring should result
+in decreases in activation and ohmic polarization. This can
+be observed in the charge/discharge profile and is more
+prominent at higher discharge rates as shown in Figure 11.
+Since the charge/discharge current is the same and the
+resistance is different, the effect of the change in resistance
+is in the voltage or over potential.
+Current collector
+Electrode bulk
+Electrolyte
+Zw RC/E
+RC/E
+RE/E
+RE/E
+Figure 10: Block diagram showing the various impedances of
+the electrode. Ohmic contact resistance, Warburg impedance, and
+activation resistance are in series.
+3.00
+3.10
+3.20
+3.30
+3.40
+0 20 40 60 80
+Voltage (V)
+Capacity (mAh/g)
+As-Is electrode
+Calendared electrode
+Discharge profile at 3C
+Figure 11: Discharge capacity of uncalendared and calendared
+electrodes at 3𝐶.
+4. Conclusion
+Using solid state processes, Li2CO3, NH4H2PO4, and
+FeC2O4⋅H2O and C12H22O11 precursor materials were used
+to synthesis olivine structure LiFePO4. Calendared and
+uncalendared electrodes were characterized and analyzed to
+study the effect of calendaring on the performance of the
+battery and the role of calendaring in optimizing LFP battery.
+SEM, EIS, CV, rate test, and capacity fade test were performed
+on both the calendared and uncalendared electrode and
+the results were compared. The higher density (calendared)
+electrode clearly exhibited better electrochemical perfor￾mances such as lower impedance and higher capacity of
+about 130 mAh/g at 0.1𝐶 compared to a discharge capacity
+of 120 mAh/g at 0.1𝐶 for the uncalendared electrode. It
+was concluded using parameters obtained from equivalent
+circuit modeling that the added performance is due to
+the increased ohmic contact area at the electrode/current
+collector interface.
+Competing Interests
+The authors declare that they have no competing interests.
+References
+[1] J. Barker, M. Y. Saidi, and J. L. Swoyer, “Lithium iron(II)
+phospho-olivines prepared by a novel carbothermal reduction
+
+[PDF PAGE 7]
+Advances in Chemistry 7
+method,” Electrochemical and Solid-State Letters, vol. 6, no. 3,
+pp. A53–A55, 2003.
+[2] J. Hu, J. Xie, X. Zhao et al., “Doping effects on electronic
+conductivity and electrochemical performance of LiFePO4,”
+Journal of Materials Science & Technology, vol. 25, no. 3, pp. 405–
+409, 2009.
+[3] S. Ferrari, R. L. Lavall, D. Capsoni et al., “Influence of particle
+size and crystal orientation on the electrochemical behavior of
+carbon-coated LiFePO4,” The Journal of Physical Chemistry C,
+vol. 114, no. 29, pp. 12598–12603, 2010.
+[4] M. Gaberscek, R. Dominko, and J. Jamnik, “Is small particle
+size more important than carbon coating? An example study
+on LiFePO4 cathodes,” Electrochemistry Communications, vol.
+9, no. 12, pp. 2778–2783, 2007.
+[5] D. Zhang, R. Cai, Y. Zhou, Z. Shao, X.-Z. Liao, and Z.-F.
+Ma, “Effect of milling method and time on the properties
+and electrochemical performance of LiFePO4/C composites
+prepared by ball milling and thermal treatment,” Electrochimica
+Acta, vol. 55, no. 8, pp. 2653–2661, 2010.
+[6] S. Moon, P. Muralidharan, and D. K. Kim, “Carbon coating by
+high-energy milling and electrochemical properties of LiMnPO
+4 obtained in polyol process,”Ceramics International, vol. 38, no.
+1, pp. S471–S475, 2012.
+[7] Z. Bakenov and I. Taniguchi, “Physical and electrochemical
+properties of LiMnPO4/C composite cathode prepared with
+different conductive carbons,” Journal of Power Sources, vol. 195,
+no. 21, pp. 7445–7451, 2010.
+[8] F. Wang, J. Yang, P. Gao, Y. Nuli, and J. Wang, “Morphology
+regulation and carbon coating of LiMnPO4 cathode material
+for enhanced electrochemical performance,” Journal of Power
+Sources, vol. 196, no. 23, pp. 10258–10262, 2011.
+[9] S.-K. Zhong, Y. Wang, J.-Q. Liu, and J. Wang, “Synthesis of
+LiMnPO4/C composite material for lithium ion batteries by sol￾gel method,” Transactions of Nonferrous Metals Society of China,
+vol. 22, no. 10, pp. 2535–2540, 2012.
+[10] G. Cheng, P. Zuo, L. Wang et al., “High-performance carbon￾coated LiMnPO4 nanocomposites by facile two-step solid￾state synthesis for lithium-ion battery,” Journal of Solid State
+Electrochemistry, vol. 19, no. 1, pp. 281–288, 2015.
+[11] H. Zheng, G. Liu, X. Song, and V. Battaglia,
+“Li[Ni1/3Mn1/3Co1/3]O2-based electrodes for PHEV
+applications: an optimization,” ECS Transactions, vol. 11,
+no. 32, pp. 1–9, 2008.
+[12] H. Zheng, J. Li, X. Song, G. Liu, and V. S. Battaglia, “A
+comprehensive understanding of electrode thickness effects on
+the electrochemical performances of Li-ion battery cathodes,”
+Electrochimica Acta, vol. 71, pp. 258–265, 2012.
+[13] I. V. Thorat, T. Joshi, K. Zaghib, J. N. Harb, and D. R. Wheeler,
+“Understanding rate-limiting mechanisms in LiFePO4 cathodes
+for Li-ion batteries,” Journal of the Electrochemical Society, vol.
+158, no. 11, pp. A1185–A1193, 2011.
+[14] J. Shim and K. A. Striebel, “Effect of electrode density on cycle
+performance and irreversible capacity loss for natural graphite
+anode in lithium-ion batteries,” Journal of Power Sources, vol.
+119-121, pp. 934–937, 2003.
+[15] A. Van Bommel and R. Divigalpitiya, “Effect of calendering
+LiFePO4 electrodes,” Journal of the Electrochemical Society, vol.
+159, no. 11, pp. A1791–A1795, 2012.
+[16] J. Illig, T. Chrobak, D. Klotz, and E. Ivers-Tiffee, “Evaluation of ´
+the rate determining processes for LiFePO4 as cathode material
+in lithium-ion-batteries,” ECS Transactions, vol. 33, no. 29, pp.
+3–15, 2011.
+[17] J. Illig, M. Ender, T. Chrobak, J. P. Schmidt, D. Klotz, and E.
+Ivers-Tiffee, “Separation of charge transfer and contact resis- ´
+tance in LiFePO4-cathodes by impedance modeling,” Journal of
+the Electrochemical Society, vol. 159, no. 7, pp. A952–A960, 2012.
+[18] Q. Wang, D. Wang, and B. Wang, “Preparation and electro￾chemical performance of LiFePO4-based electrode using three￾dimensional porous current collector,” International Journal of
+Electrochemical Science, vol. 7, pp. 8753–8760, 2012.
+[19] X.-Z. Liao, Z.-F. Ma, Y.-S. He, X.-M. Zhang, L. Wang, and
+Y. Jiang, “Electrochemical behavior of LiFePO4/C cathode
+material for rechargeable lithium batteries,” Journal of the
+Electrochemical Society, vol. 152, no. 10, pp. A1969–A1973, 2005.
+[20] C. Wang and J. Hong, “Ionic/electronic conducting character￾istics of LiFePO4 cathode materials,” Electrochemical and Solid￾State Letters, vol. 10, no. 3, pp. A65–A69, 2007.
+[21] W. Lu, A. Jansen, D. Dees, and G. Henriksen, “Olivine electrode
+engineering impact on the electrochemical performance of
+lithium-ion batteries,” Journal of Materials Research, vol. 25, no.
+8, pp. 1656–1660, 2010.
+[22] Y.-R. Zhu, Y. Xie, R.-S. Zhu et al., “Kinetic study on LiFePO4-
+positive electrode material of lithium-ion battery,” Ionics, vol. 17,
+no. 5, pp. 437–441, 2011.
+[23] F. Gao and Z. Tang, “Kinetic behavior of LiFePO4/C cathode
+material for lithium-ion batteries,” Electrochimica Acta, vol. 53,
+no. 15, pp. 5071–5075, 2008.
+[24] M. Gaberscek, J. Moskon, B. Erjavec, R. Dominko, and J.
+Jamnik, “The importance of interphase contacts in Li ion
+electrodes: the meaning of the high-frequency impedance arc,”
+Electrochemical and Solid-State Letters, vol. 11, no. 10, pp. A170–
+A174, 2008.
+[25] F. Orsini, M. Dolle, and J.-M. Tarascon, “Impedance study of the ´
+Li∘
+/electrolyte interface upon cycling,” Solid State Ionics, vol. 135,
+no. 1-4, pp. 213–221, 2000.
+[26] M. Greenleaf, Physical Based Modeling and Simulation of
+LiFePO4 Secondary Batteries, 2010.
+[27] H. Zheng, L. Tan, G. Liu, X. Song, and V. S. Battaglia, “Calen￾dering effects on the physical and electrochemical properties of
+Li[Ni1/3Mn1/3Co1/3]O2 cathode,” Journal of Power Sources, vol.
+208, pp. 52–57, 2012.
+[28] A. V. Virkar, J. Chen, C. W. Tanner, and J.-W. Kim, “Role
+of electrode microstructure on activation and concentration
+polarizations in solid oxide fuel cells,” Solid State Ionics, vol. 131,
+no. 1-2, pp. 189–198, 2000.
+[29] R. F. Mann, J. C. Amphlett, B. A. Peppley, and C. P. Thurgood,
+“Application of Butler-Volmer equations in the modelling of
+activation polarization for PEM fuel cells,” Journal of Power
+Sources, vol. 161, no. 2, pp. 775–781, 2006.
+[30] Q. C. Zhuang, S. G. Sun, S. D. Xu, X. Y. Qiu, and Y. H.
+Qiang, “Diagnosis of electrochemical impedance spectroscopy
+in lithium-ion batteries,” in Lithium Ion Batteries—New Devel￾opments, INTECH, Rijeka, Croatia, 2012.
+
+[PDF PAGE 8]
+Submit your manuscripts at
+http://www.hindawi.com
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Inorganic Chemistry
+International Journal of
+Hindawi Publishing Corporation 
+http://www.hindawi.com Volume 2014
+International Journal of Photoenergy
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Carbohydrate 
+Chemistry
+International Journal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Journal of
+Chemistry
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Advances in
+Physical Chemistry
+Hindawi Publishing Corporation
+http://www.hindawi.com
+Analytical Methods 
+in Chemistry
+Journal of
+Volume 2014
+Bioinorganic Chemistry 
+and Applications
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Spectroscopy
+International Journal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+The Scientific
+World Journal
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Medicinal Chemistry
+International Journal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Chromatography
+Research International Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Applied Chemistry
+Journal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Theoretical Chemistry
+Journal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Journal of
+Spectroscopy
+Analytical Chemistry
+International Journal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Journal of
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Quantum Chemistry
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Organic Chemistry
+International
+Electrochemistry
+International Journal of
+Hindawi Publishing Corporation 
+http://www.hindawi.com Volume 2014
+Hindawi Publishing Corporation
+http://www.hindawi.com Volume 2014
+Catalysts
+Journal of

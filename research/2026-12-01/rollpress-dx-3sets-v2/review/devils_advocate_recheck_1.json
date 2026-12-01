@@ -1,0 +1,94 @@
+{
+  "review_version": "recheck_1_of_112_field_revision",
+  "scope": "사용자 최신 확인: 서로 다른 롤 세트 3개를 차례로 통과하는 구조. 롤 원통 총 3개 또는 같은 장비 3회 반복이라는 이전 해석은 폐기.",
+  "reviewed_input": "D:/Codex/2026-12-01/rollpress-dx-cardnews-v2/work/record_plan_v2_revised.json",
+  "reviewed_card_input": "D:/Codex/2026-12-01/rollpress-dx-cardnews-v2/work/card_copy_draft.json",
+  "status": "additional_document_edits_required",
+  "issues": [
+    {
+      "issue_id": "DA01",
+      "severity": "P1",
+      "status": "partially_resolved",
+      "assessment": "구간 번호·길이/폭 위치·기준표시·절단 위치·좌표 연결 방법 추가. 다만 새 위치 항목의 scope가 1→2,2→3으로 제한되어 전체 경로·최종 절단을 포함하도록 수정 필요."
+    },
+    {
+      "issue_id": "DA02",
+      "severity": "P1",
+      "status": "resolved_in_design",
+      "assessment": "각 세트 직전 실측/추정 두께 분리, 앞 단계 뒤 값의 자동 대입 금지, 미확보/조건 불일치 시 계산 제한. 중간 계측을 위한 정지 운전 구분도 유지."
+    },
+    {
+      "issue_id": "DA03",
+      "severity": "P1",
+      "status": "partially_resolved",
+      "assessment": "rpm과 m/min 설정/신호 분리, 토크와 전류 분리 완료. gap_actual에 직접간격/롤변위/환산간격의 의미 분리 강화 필요."
+    },
+    {
+      "issue_id": "DA04",
+      "severity": "P1",
+      "status": "resolved_in_design",
+      "assessment": "각 세트 실제 폭과 층 구성이 추가되고 line_load가 해당 세트 힘/폭을 요구. 단계별 질량·층 기준 규칙 추가."
+    },
+    {
+      "issue_id": "DA05",
+      "severity": "P1",
+      "status": "partially_resolved",
+      "assessment": "힘/유압/셀 조건부, 수분·잔류용매 대표검사 반영. incoming_thickness의 막/시트 조건과 수집방법 일부 불일치가 남음."
+    },
+    {
+      "issue_id": "DA06",
+      "severity": "P1",
+      "status": "resolved_in_design",
+      "assessment": "센서 없으면 실측 미측정, 별도 추정법이 있을 때만 추정값/검증상태/불확실도를 별도 기록."
+    },
+    {
+      "issue_id": "DA07",
+      "severity": "P1",
+      "status": "open",
+      "assessment": "recipe/작업기준 버전·계획대비 수정사유·설정 유효구간을 명시적으로 추가해야 함."
+    },
+    {
+      "issue_id": "DA08",
+      "severity": "P2",
+      "status": "open",
+      "assessment": "중간 응답을 전체 효과 분석에서 무조건 보정하지 않는 규칙을 복원해야 함."
+    },
+    {
+      "issue_id": "DA09",
+      "severity": "P2",
+      "status": "open",
+      "assessment": "카드11 같은 원재료 표현을 같은 제조 묶음·원래 시트/롤로 명확화. 단계순서와 장비 정체성의 완전분리 한계도 문서화 필요."
+    },
+    {
+      "issue_id": "DA10",
+      "severity": "P2",
+      "status": "open",
+      "assessment": "선별 시각·규칙 버전·당시 사용 값·정기/무작위 확인군 여부를 구체화해야 함."
+    },
+    {
+      "issue_id": "DA11",
+      "severity": "P2",
+      "status": "open",
+      "assessment": "각 세트 진입·이탈의 scope가 여전히 1→2,2→3. 1차 진입·3차 이탈과 후속 측정/보관/조립 시각을 포함해야 함."
+    },
+    {
+      "issue_id": "DA12",
+      "severity": "P2",
+      "status": "open",
+      "assessment": "복수물리량 slash 단위와 sample_archive의 고비용측정 수집방법을 정리해야 함."
+    },
+    {
+      "issue_id": "DA13",
+      "severity": "P1",
+      "status": "pending_evidence_review",
+      "assessment": "카드 출처는 아직 논문 대조 중, 카드10 source도 초안. 74편 검토팀 완료 후 정확한 주장/판독범위/한계를 대조해야 함."
+    },
+    {
+      "issue_id": "DA14",
+      "severity": "P2",
+      "status": "partially_resolved",
+      "assessment": "세트 구조와 미확인 설비 조건은 적절히 구분. 문헌별 소재·공정 전이 한계는 전체 검토 완료 후 확인 필요."
+    }
+  ],
+  "note": "문서 설계의 수정 여부이며 실제 계측·운영·모델 성능 검증의 완료 판정이 아님. 초기 검토 파일은 보존."
+}

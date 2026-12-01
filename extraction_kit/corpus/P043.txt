@@ -1,0 +1,891 @@
+[PDF PAGE 1]
+Mechanics of Advanced Materials and Structures
+ISSN: 1537-6494 (Print) 1537-6532 (Online) Journal homepage: www.tandfonline.com/journals/umcm20
+Modeling the effect of calendering pressure
+on the microstructure and properties of Li-ion
+battery electrodes
+Junye Pan & Yudong Zou
+To cite this article: Junye Pan & Yudong Zou (2025) Modeling the effect of calendering pressure
+on the microstructure and properties of Li-ion battery electrodes, Mechanics of Advanced
+Materials and Structures, 32:4, 489-500, DOI: 10.1080/15376494.2024.2350678
+To link to this article: https://doi.org/10.1080/15376494.2024.2350678
+© 2024 The Author(s). Published with
+license by Taylor & Francis Group, LLC
+Published online: 11 May 2024.
+Submit your article to this journal 
+Article views: 4603
+View related articles
+View Crossmark data
+Citing articles: 5 View citing articles
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=umcm20
+
+[PDF PAGE 2]
+ORIGINAL ARTICLE
+Modeling the effect of calendering pressure on the microstructure and 
+properties of Li-ion battery electrodes
+Junye Pan and Yudong Zou 
+School of Materials Science and Engineering, UNSW, Sydney, 2052, Australia 
+ABSTRACT 
+The microstructure changes of lithium-ion batteries significantly influence the performance, with 
+calendaring being a crucial manufacturing step linked to the final microstructure. However, the 
+current adjustments of compression parameters are empirical. This work aims to explain the 
+impacts of calendaring force on the microstructure and electrical characteristics by a comprehen￾sive model combining Discrete Element Method (DEM) and Finite Element Analysis (FEA), giving a 
+validated model. A worthy correspondence between simulation and experimental findings was 
+achieved. This work offers a validated combined model, intertwining the microstructure and elec￾trochemical performance, furnishing a numerical simulation foundation for optimizing calendaring 
+parameters for the electrode.
+ARTICLE HISTORY 
+Received 19 April 2024 
+Accepted 29 April 2024 
+KEYWORDS 
+Calendering; lithium-ion 
+battery; electrochemical 
+analysis; simulations; 
+discrete element method 
+1. Introduction
+Calendaring, which is a process of compressing electrode 
+material to enhance its density and electrical connectivity, plays 
+a critical role in the manufacture and performance optimiza￾tion of lithium-ion batteries [1]. Lithium-ion batteries have 
+become a dominant energy storage technology due to the high 
+energy density, high power density, long cycle life, and low 
+self-discharge rate, especially in electric vehicles, portable devi￾ces, and renewable energy systems fields [2,3]. The global focus 
+on renewable energy and environmental protection has signifi￾cantly boosted the development of the electric vehicle market, 
+subsequently increasing the demand for improved battery per￾formance [4,5]. As universally recognized, the macro-properties 
+of materials are inherently influenced by the composition and 
+microstructure [6]. Figure 1 shows that the performance caliber 
+of lithium-ion batteries is intricately intertwined with their 
+constituent components, encompassing electrode materials, 
+electrolytes, and separators.
+Variations in the microstructure will lead to great effects 
+on the transport characteristics and electrochemical behavior 
+of electrodes [7,8]. Among the various steps of manufactur￾ing, the calendering process is crucial in controlling the elec￾trode’s microstructure [9]. Early works have proved that the 
+calendering process exerts diverse effects on battery per￾formance [10]. However, too much calendaring pressure can 
+potentially cause diffusion-induced stress (DIS) within bat￾teries [11]. To achieve peak performance, an optimal poros￾ity and corresponding calendering conditions must be 
+found, although this optimization has traditionally been 
+empirical [12].
+Using the Discrete Element Method (DEM), we simulate 
+and analyze the motions and forces of electrode particles, 
+focusing on particle contacts, stress, and porosity [13]. This 
+method is applied to study structural changes in electrodes 
+during calendaring [14]. Concurrently, Finite Element 
+Analysis (FEA) examines electrochemical performance 
+changes during calendaring, using a one-dimensional model 
+based on a pseudo-2-dimensional (P2D) battery model [15]. 
+This combined approach will offer an in-depth understand￾ing of how microstructural alterations induced by the calen￾daring impact electrochemical performance, encompassing 
+rate capability and cycle stability.
+In this study, DEM and FEA analyses indicate that calendar￾ing significantly decreases electrode porosity and modifies its 
+internal structure, subsequently affecting electrochemical proper￾ties such as capacity, rate capability, and cycle stability. 
+Specifically, an increase in calendaring pressure was observed to 
+lead to a more tortuous electrode structure and alterations in 
+lithium-ion migration pathways. While these changes had min￾imal effects on electronic conductivity, they exerted notable 
+influences on charge-discharge characteristics and rate perform￾ance. These findings, which align with experimental observa￾tions, underscore the crucial role of optimizing calendaring 
+conditions to strike a balance between the structural integrity 
+and electrochemical properties of lithium-ion battery electrodes.
+2. Materials and methods
+Figure 2 illustrates the research workflow and corresponding 
+methodologies employed in this work.
+CONTACT Yudong Zou yudong.zou@unsw.edu.au School of Materials Science and Engineering, UNSW, Sydney, 2052, Australia. 
+� 2024 The Author(s). Published with license by Taylor & Francis Group, LLC 
+This is an Open Access article distributed under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives License (http://creativecommons.org/licenses/by-nc-nd/4. 
+0/), which permits non-commercial re-use, distribution, and reproduction in any medium, provided the original work is properly cited, and is not altered, transformed, or built upon in 
+any way. The terms on which this article has been published allow the posting of the Accepted Manuscript in a repository by the author(s) or with their consent.
+MECHANICS OF ADVANCED MATERIALS AND STRUCTURES 
+2025, VOL. 32, NO. 4, 489–500 
+https://doi.org/10.1080/15376494.2024.2350678
+
+[PDF PAGE 3]
+This study initiates with the establishment of an electrode 
+sample model, justifying the selection of the Edinburgh 
+Elasto-Plastic Adhesion (EEPA) and Bonding models. 
+Subsequently, detailed parameters and steps pertaining to 
+the DEM model setup are elaborated. Furthermore, method￾ologies employed for analyzing porosity and tortuosity of 
+the microstructure using Python are described. Within the 
+FEA segment, specific parameters, and simulation steps cru￾cial for simulating electrochemical characteristics are 
+documented.
+2.1. Sample and DEM
+In DEM, the translational and rotational movements of a 
+singular particle within the structure can be accurately char￾acterized as follows:
+mk dvk
+dt ¼ Fk
+b þ Fk
+p (1) 
+Ik dwk
+dt ¼ Mk
+b þ Mk
+P (2) 
+Ik and mk refer to the moment of inertia and mass of the 
+kth particle, respectively. The variables vk and xk represent 
+the particle’s translational and angular velocities. The bond 
+torque and bond force, symbolized as Mk
+b and Fk
+b, are used 
+to describe the interactions in the CBD phase. The contact 
+force with neighboring particles is denoted as Fk
+p, and Mk
+P 
+signifies the contact torque resulting from the tangential 
+rolling friction and contact force among adjacent particles. 
+To simplify the following sections, the superscript k specify￾ing an individual particle is omitted.
+2.1.1. Base contact model
+This study employs a simulation methodology to investigate 
+deeply into the calendering process. The EEPA model serves 
+to explain the interactions among AM particles [16]. The 
+contact normal force is expressed as the cumulative effect of 
+the hysteretic spring force and the damping force:
+Fn, p ¼ fhys þ fnd  �
+n (3) 
+where n represents the unit normal vector extending from 
+the contact point directly to the center of the particle. The 
+Figure 1. Schematic diagram of lithium-ion battery.
+Figure 2. Flow chart of analyzing the impact of calendaring force on the NMC111 electrode.
+490 J. PAN AND Y. ZOU
+
+[PDF PAGE 4]
+relationship between the force and displacement characteris￾tics of fhys can be formulated by:
+fhys ¼
+f0 þ k1dn if k2 dn − dn
+p
+� �
+� k1dn
+f0 þ k2 dn − dn
+p
+� �
+if k1dn > k2 dn − dn
+p
+� �
+> −kadhdn
+f0 − kadhdn if kadhdn � k2 dn − dn
+p
+� �
+8
+>>>><
+>>>>:
+(4) 
+where f0 is constant adhesion force, an attractive force that 
+is always present between particles during their contact and 
+separation dn represents the total amount of normal overlap, 
+and dn
+p is the total overlap resulting from plastic deform￾ation. k1 is the loading stiffness, k2 is the unloading stiff￾ness, and kadh is the adhesive stiffness, n is the non-linear 
+index parameter. The schematic representations of particle 
+contact along with the normal force-overlap curve pertinent 
+to this model are illustrated in Figure 3.
+The loading stiffness k1 is calculated by:
+k1 ¼ 4
+3
+ffiffiffiffiffi
+R� p E� (5) 
+where E� and R� refer to the equivalent Young’s modulus 
+and radius. E� is a representative ’averaged’ or ’composite’ 
+value of the Young’s moduli of two different materials in 
+contact. It essentially represents the overall stiffness of the 
+contact interface between the two particles. In particle inter￾actions, the contact region is not a point but an area. This 
+area can be approximated as a circle with a radius referred 
+to as the contact radius. When particles of varying shapes or 
+sizes come into contact, the Equivalent Contact Radius pro￾vides a suitable descriptor of this contact radius [15].
+The contact plasticity ratio, kp is calculated as:
+kp ¼ 1 − k1
+k2
+� �
+(6) 
+The damping force fnd can be calculated by:
+fnd ¼ −bnvn (7) 
+fnd is the resistive force arising from the relative motion 
+between particles, serving to dissipate the associated energy 
+and reduce relative movement. It is directly proportional to 
+the relative velocity (vn) and modulated by the damping 
+coefficient (bn). In simulations, the damping force facilitates 
+realistic particle interactions by preventing excessive motion 
+or vibration, where bn is the normal damping coefficient:
+bn ¼
+ffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffi 4m�k1
+1 þ p
+ln e
+ �2
+s
+(8) 
+where the coefficient of restitution is denoted by e.
+The contact tangential force Ft, p is determined as the 
+aggregate of tangential spring force, f ts and tangential damp￾ing force, f td:
+Ft, p ¼ f ts þ f td ð Þ (9) 
+The tangential spring force is formulated as follows:
+f ts ¼ f tsðn−1Þ þ Df ts  � (10) 
+where the force of the previous time step is represented by 
+f tsðn−1Þ, while the incremental tangential force Df ts is deter￾mined using the following calculation:
+Df ts ¼ −ktvtDt (11) 
+where the tangential stiffness, designated as kt, represents 
+the resistance to deformation in the tangential direction. 
+The velocity in this tangential direction is designated as vt, 
+while Dt refers to the duration of each time step. The tan￾gential stiffness can be determined through the application 
+of the subsequent equation:
+kt ¼ ftm
+k1 if n ¼ 1
+8G� ffiffiffiffiffiffiffiffiffi
+R�dn
+p if n > 1
+�
+(12) 
+where the tangential damping force, denoted as f td, is calcu￾lated using the tangential stiffness multiplier ftm and the 
+equivalent shear modulus G�.
+f td ¼ −btvt (13) 
+The tangential damping coefficient bt is determined 
+through the following calculation:
+bt ¼
+ffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffi 4m�kt
+1 þ p
+ln e
+ �2
+s
+(14) 
+The critical tangential force value, designated as fct, is 
+established to be equivalent to:
+fct � l fhys þ kadhdn − f0
+�
+� �
+� (15) 
+where l is the friction parameter.
+2.1.2. The binder phase interactions
+The Bonding model serves to explain the mechanical 
+responses exhibited by the inter-particle binder phase [18]. 
+This model establishes bonds among AM particles, aiming 
+to capture the mechanical behavior of the CBD within elec￾trode structures. These bonds are assumed to arise when the 
+center-to-center distance between two neighboring particles, 
+designated as PA and PB, satisfies a specific condition [19]:
+jj PA − PB jj� fb � ðRA þ RBÞ (16) Figure 3. Normal contact force-displacement function for the EEPA contact 
+model [17].
+MECHANICS OF ADVANCED MATERIALS AND STRUCTURES 491
+
+[PDF PAGE 5]
+where the bond radius is determined by considering the par￾ticle radius, RA and RB:
+Rb ¼ kb � min ðRA, RBÞ (17) 
+Two multipliers were established as fb¼1.67, kb¼0.5 
+[19]. To ensure the aggregation of all particles without any 
+unbound ones, these parameters were specifically selected. 
+Before compression, inter-particle bonds were formed 
+among the particles, indicating that these multipliers were 
+exclusively used for creating the initial bonded assembly and 
+were inactive during the compression process. During com￾pression, the inter-particle bonds exhibited deformation or 
+breakage, closely aligning with the actual mechanical proper￾ties of the CBD phase [3,4].
+The normal force Fn, b can be represented as the cumula￾tive bond force from the preceding time step Fnðn−1Þ, b
+Fn, b ¼ Fnðn−1Þ, b þ −kn, bvn, bDt  � (18) 
+where kn, b denotes the normal stiffness of the bond, and 
+vn, b signifies the velocity in the normal direction.
+The tangential spring force, designated as Ft, b, is calcu￾lated as follows:
+Ft, b ¼ Ftðn−1Þ, b þ −kt, bvt, bDt  � (19) 
+where the bond tangential force at the preceding time step 
+is denoted as Ftðn−1Þ, b, while kt, b represents the tangential 
+stiffness of the bond, and vt, b corresponds to the tangential 
+velocity.
+The bond tangential moments Mt, b and bond normal 
+moments Mn, b can be formulated by considering the incre￾mental values obtained from the preceding time step, 
+expressed as follows:
+Mt, b ¼ Mtðn−1Þ, b þ DMt, b
+ � (20) 
+DMt, b ¼ −kt, bAbxt, bDtIb (21) 
+Mn, b ¼ Mnðn−1Þ, b þ DMn, b
+ � (22) 
+DMn, b ¼ −kn, bAbxn, bDtJb (23) 
+where the cross-sectional area of the bond is denoted as Ab, 
+while Ib represents the moment of inertia and Jb stands for 
+the polar moment of inertia of the bond. The relative angu￾lar velocities in the tangential and normal directions are 
+indicated by xt, b and xn, b, respectively.
+The bond strength is determined utilizing the beam the￾ory, formulated as follows:
+−Fn, b
+Ab
+þ jMt, bjRb
+Ib
+< rn (24) 
+jFt, bj
+Ab
+þ jMn, bjRb
+Jb
+< rt (25) 
+where the tensile strength of the bond is represented by rn, 
+while rt denotes its shear strength.
+2.1.3. Structure generation and simulation setup
+In this investigation, Altair EDEM 2021 software was 
+employed to conduct the DEM simulation. Due to the 
+significant sphericity exhibited by the NMC particles, they 
+were effectively modeled as spherical entities. The 
+subdomain dimensions were precisely set to 150 lm �
+150 lm � 75 lm. The system setup comprises a steel top plate 
+simulating the calendering roller, alongside an aluminum bot￾tom plate replicating the function of the current collector. 
+Periodic boundary conditions were imposed on the lateral 
+sides of the simulation environment, ensuring a seamless and 
+representative spatial framework. A comprehensive listing of 
+the specific DEM model parameters can be found in Table 1.
+2.2. Microstructure analysis
+Before and after the calendering process, the microstructure 
+of the electrode was analyzed through the calculation of por￾osity and tortuosity. These changes in properties have the 
+potential to significantly influence the battery’s performance 
+during the calendering stage.
+2.2.1. Porosity analysis
+In DEM simulations, the use of a soft particle model unavoid￾ably leads to deformations and overlaps among AM particles 
+during the calendering process [22]. This complexity prevents 
+the direct application of analytical methods for accurate por￾osity determination. To address this, a slicing technique was 
+adopted in this study. The accuracy of this analysis method is 
+constrained by the resolution of the images.
+2.2.2. Tortuosity analysis
+Tortuosity in the electrolyte phase signifies the lithium-ion 
+transport potential, which is crucial for the charge-discharge 
+rate of the battery electrode. An image processing approach 
+was employed to quantify tortuosity, showcasing the impact 
+of the calendering process on the battery microstructure. 
+Table 1. DEM Simulation parameters used.
+Description (Unit) Parameter Value Source
+Particle Young’s modulus (GPa) EPar 144 [5,6]
+Particle density (kg/m3
+) qPar 4750
+Particle Poisson’s ratio (–) tPar 0.2
+Particle-particle static friction (–) lp,s 0.25
+Particle-particle rolling friction (–) lp,r 0.01
+Coefficient of restitution (–) e 0.2
+Plate Young’s modulus (Steel) (GPa) ESt 208 [20]
+Plate density (Steel) (kg/m3
+) qSt 7900
+Plate Poission’s ratio (Steel) (–) tSt 0.3
+Plate Young’s modulus (Aluminum) (GPa) EAl 68.9
+Plate density (Aluminum) (kg/m3
+) qAl 2700
+Plate Poission’s ratio (Aluminum) (–) tAl 0.3
+Speed of calendering (m/s) 0.01
+Bond stiffness (N/m3
+) kn,b 1.50e þ 14
+Bond strength (Pa) rn 3.00e þ 08
+Cross-section (lm) 150 � 150
+Plasticity ratio kp 0.5 [21]
+Surface energy (J/m2
+) Dc 5
+Pull-off force (N) f0 0
+Tensile exponent 2.5
+Tangential stiffness multiplier ftm 0.4
+492 J. PAN AND Y. ZOU
+
+[PDF PAGE 6]
+This metric was implemented from an open-source 
+MATLAB code [23], simplified in Python.
+2.3. Electrochemical characterization and FEA
+2.3.1. Finite element implementation
+The microscopic information of the electrodes at four differ￾ent porosities was directly extracted from the ‘Result Data’ 
+feature in EDEM 2021, and subsequently integrated into 
+COMSOL Multiphysics 6.1 for one-dimensional model 
+development based on a P2D physio chemical battery model 
+framework. To compare with experimental results, battery 
+components not generated in DEM, including CBD, anode, 
+and electrolyte were modeled based on experimental condi￾tions studying the effects of calendaring [24]. In COMSOL, 
+grid division and generation were carried out directly. 
+Discretized transport and electrode kinetic equations were 
+addressed using an implicit solver, leveraging the backward 
+differentiation formula for temporal integration. The solving 
+process also employed the same formula for time stepping, 
+with an initial size set at 0.001s.
+2.3.2. Electrochemical characterization
+In this work, we simulated the construction of lithium-ion 
+batteries, utilizing the mean particle diameter and porosity of 
+the NMC111 cathode sourced from EDEM. The remaining 
+simulation parameters are detailed in Table 2. In this model 
+construct, lithium foil was designated as the counter elec￾trode, Celgard 2400 served as the separator, and a 1 mol/dm3 
+solution of LiPF6 in EC þ DEC (1:1) was employed as the 
+electrolyte. The true cross-sectional area of the half-cell was 
+referenced from previous experimental works, set as a circle 
+with a diameter of 12.7 mm [27]. All experimental protocols 
+were conducted at a consistent temperature of 303.15K. 
+Initially, under the stipulated voltage constraints of 4.5 V for 
+charging and 3.0 V for discharging, the first charge-discharge 
+cycle across varying cathode porosities was meticulously 
+examined at a charge and discharge rate of 0.1C. This was 
+followed by an extensive assessment involving 25 cycles at C/ 
+10 charge and discharge rates for cathodes of differentiated 
+porosities. After the formation cycles, the rate performances 
+for cathodes of distinct porosities were evaluated, with the 
+discharge capacity, as derived from the final formation cycle, 
+proving instrumental in determining the C-rate for each 
+respective cell. The rate performance assessments encom￾passed exhaustive discharges at rates of C/10, C/5, C/2, 1, 2, 
+5, and 10C down to a terminal voltage of 3.0 V, each invari￾ably succeeded by a C/10 charge up to 4.5 V [28].
+In summary, this chapter thoroughly elaborates on all the 
+simulation and modeling steps involved in this study. Initially, 
+it introduces the establishment steps of the DEM model, 
+including the rationale behind the selection of the EEPA and 
+Bonding contact models, along with the detailed parameters 
+and steps for setting up the DEM model. Concurrently, it also 
+discusses the characterization methods for microstructural 
+aspects such as porosity and tortuosity. Following this, the 
+FEA section covers the specific parameters and characteriza￾tion steps for simulating electrochemical properties.
+3. Results and discussion
+In this section, a comprehensive validation of the integrated 
+model combining DEM and FEA electrochemical evaluations 
+is conducted. The validation focuses on three primary dimen￾sions: macro-mechanical properties during calendaring, micro￾structural details, and electrochemical characteristics. Initially, a 
+comparison is made between the simulated and experimental 
+displacement and pressure curves, followed by an assessment 
+of porosity distribution and pathway tortuosity. To compare 
+with experimental data from other studies, the dynamic calen￾daring process is simplified to represent electrodes at four dis￾tinct calendaring levels. These levels are characterized by four 
+porosities: 0.6, 0.58, 0.55, and 0.37. The rationale for selecting 
+these values stems from the chosen comparative experimental 
+data results [19]. After the inclusion of the CBD phase, an in￾depth analysis is facilitated through electrochemical modeling 
+to decipher the changes in battery behaviors. The aim is to 
+thoroughly validate this integrated model, establishing a con￾nection between calendaring dynamics, nuances of microstruc￾ture, and its electrochemical properties.
+3.1. DEM model
+The results of the establishment of the DEM model are pre￾sented first. Initially, the particles in the uncalendered struc￾ture of NMC111 were studied, with their particle size 
+distribution illustrated in Figure 4.
+To simulate the mechanical response of the CBD phase 
+within the electrode structures, inter-particle bonds were 
+formed among the AM particles, as shown in Figure 5b. The 
+conditions for bond formation and the thickness of the 
+bond torque are specified in Equations (16) and (17). To 
+produce a representative simulation of AM contacts, AM 
+particles were first generated within an extended subdomain 
+using the ’Particle Factory’ function of EDEM under 0 grav￾ity conditions. This ensured no contacts or relative move￾ment in the initial state. Subsequently, bonding between 
+particles was established based on the given strength and 
+contact radius. This approach allows for a more accurate 
+representation of AM contacts, preventing localized 
+Table 2. Electrochemical simulation parameters used.
+Description (Unit) Parameter Value Source
+Positive electrode thickness (lm) dPos 160 [25]
+Separator thickness (lm) dSep 24
+Volume fraction of active material eam 0.57
+Volume fraction of inert material eim 0.12
+Porosity of separator ive electrode esep 0.5
+Maximum solid phase concentration (mol/m3
+) cp,max 48897
+Initial solid phase concentration (mol/m3
+) cs0 26480 [26]
+Initial electrolyte concentration (mol/m3
+) ce0 1000
+Radius of the particle (lm) R0 5.36
+Transfer coefficient for anodic current aa 0.5
+Transfer coefficient for cathodic current ac 0.5
+Gas constant (J/(mol.K)) 8.314
+Liþ effective diffusion coefficient of NMC (m2
+/s) Dnmc 1.5e-13
+Geometrical factor in solid phase c 5
+Liþ diffusion coefficient in electrolyte (m2
+/s) De 1.5e-13
+Liþ transference number tþ 0.38
+MECHANICS OF ADVANCED MATERIALS AND STRUCTURES 493
+
+[PDF PAGE 7]
+concentrations of AM particles. The calendaring process was 
+simulated by lowering the top plate at a constant velocity of 
+0.01 m/s by �75lm, leading to the gradual compression of 
+the electrode structure, as depicted in Figure 5c. Once calen￾dared to the target height (� 35 lm), the entire calendaring 
+process simulation concluded, as shown in Figure 5d. The 
+time step was set to 10−11 s.
+3.2. Microstructure analysis
+3.2.1. Displacement and pressure analysis
+The displacement and pressure during the compaction 
+process is further analyzed through DEM. As shown in 
+Figure 6, a discrepancy emerged from the 26um to 38um 
+phase, which can be attributed to the mechanical response 
+of the whole electrode pressure change gradually shifting 
+from being dominated by Bonding fractures to being domi￾nated by interparticle friction. In the experiment, the particle 
+size distribution is more uneven, and the difference in diam￾eter size is larger, which will cause variations in the inter￾particle forces [29].
+3.2.2. Porosity analysis
+Figure 7 illustrates the images obtained from the slicing pro￾cedure, which are subsequently converted into binary 
+images.
+In this investigation, the resolution of the cross-section is 
+maintained at a pixel length of 0.5 lm to ensure the reliabil￾ity of the results [19]. The overlapping regions are intuitively 
+displayed in the cross-sectional images. In the following ana￾lysis, the porosity of pore and binder phases, denoted as e, 
+is represented as:
+e ¼ 1 − uPar (26) 
+where uPar is defined as the volume fraction of AM 
+particles.
+The porosity variations observed in the DEM simulations 
+align closely with the corresponding experimental results, as 
+exposed in Figure 8, exhibiting a nearly identical trend.
+A noticeable discrepancy can be discerned during the ini￾tial phase, which can likely be attributed to two primary fac￾tors. Firstly, the particles used in the experiments are 
+Figure 4. Particle size distribution in DEM simulation. anisotropic imperfect spherical particles with a more uneven 
+Figure 5. DEM simulation process: (a) constructed structure in DEM; (b) structure with inter particle bonds; (c) DEM simulation setup; and (d) calendering simulation 
+completed.
+494 J. PAN AND Y. ZOU
+
+[PDF PAGE 8]
+particle size distribution; this can lead to a loss in particle 
+volume. Secondly, the mechanical response between CBD in 
+the experiments is more complex than the Bonding model 
+used in the simulations, which can result in different pres￾sures being required to achieve the same porosity.
+3.2.3. Tortuosity analysis
+Figure 9 exhibits the process of quantifying tortuosity from 
+a slice, which is converted to grayscale, binarized using 
+Otsu’s method, and skeletonized.
+A breadth-first search (BFS) is utilized to find the short￾est path on the skeleton, which is distinctly highlighted in 
+red. This metric dynamically demonstrates the effect of the 
+calendering process on the battery microstructure. In this 
+work, we computed the average tortuosity factor sPoreþbinder 
+for the porous phase that includes both pores and binder 
+[19]. The tortuosity factor s can be defined by the following 
+formula [23]:
+s ¼ Le
+L0 (27) 
+where Le represents the actual path length, and L0 repre￾sents the straight-line length.
+As illustrated in Figure 10, the changes in tortuosity from 
+DEM simulations align closely with the corresponding 
+experimental results.
+Minor differences can be observed at the four distinct 
+pressure stages, which could likely be due to two main fac￾tors. Firstly, the particle size distribution in the experiments 
+is more uneven, which could lead to a larger tortuosity in 
+the experimental results. Secondly, the tortuosity calculation 
+method is constrained by the pixel size of the two-dimen￾sional cross-section, which could result in minor differences 
+in the tortuosity results.
+3.3. Electrochemical analysis
+3.3.1. Electronic conductivity
+Figure 11 presents a comparison of simulated and experi￾mental results for the electronic conductivity of the 
+electrode.
+In the simulation, the electronic conductivity of the 
+NMC111 electrode layer at diverse porosities is about 0.29 S/ 
+cm, while the experimental result is around 0.30 S/cm. 
+Moreover, this value does not change significantly either in 
+the simulation or in the experimental process. Hence, it’s 
+Figure 6. Comparison of normal displacement under different compression 
+pressures, the experimental data is from Ge et al. [19].
+Figure 7. Processing procedure of the cross-section image of the AM phase.
+Figure 8. Comparison of porosity e under different compression pressures, the 
+tomography data is from Ebner et al. [30].
+MECHANICS OF ADVANCED MATERIALS AND STRUCTURES 495
+
+[PDF PAGE 9]
+concluded that the calendaring process does not significantly 
+affect the electronic conductivity. The electronic conductivity 
+is related to the type of material, experimental conditions, 
+battery dimensions, and microstructure. The electrode mate￾rials and conditions in the simulation are consistent well 
+with the compared experimental conditions.
+3.3.2. First charge–discharge profiles
+Figure 12 compares the simulation and experimental results 
+of the first charge-discharge cycle.
+To better comprehend these disparities, the First 
+Coulombic Efficiency (FCE) was introduced, serving as a 
+vital criterion for assessing electrode quality. During electro￾chemical cycling, a high electrochemical efficiency translates 
+to reduced lithium consumption.
+Within the porosity range of 0.6-0.37, both simulation 
+and experiment yield a reversible capacity of about 
+180mAh/g, indicating that compaction does not bring about 
+noticeable changes to the reversible capacity. In the charging 
+simulation process, the half-cell with a porosity of 0.37 
+exhibits a smaller specific capacity difference, which might 
+be due to the poorer wettability between the electrode and 
+the electrolyte at a lower porosity. The diminished porosity 
+might curtail the rapid migration paths of lithium ions, lead￾ing to a reduction in specific capacity. The enhanced com￾pactness of the electrode could detrimentally affect the 
+wettability of the electrolyte. When the electrolyte doesn’t 
+sufficiently wet the electrode material, it further hinders the 
+transport of lithium ions, especially inside the active mater￾ial. Such wettability issues are likely more pronounced in 
+Figure 9. Processing procedure of the cross-section image of the AM phase.
+Figure 10. Comparison of tortuosity s under different compression pressures, 
+the tomography data is from Ge et al. [19].
+Figure 11. Comparison of electronic conductivity, (a) simulation data; (b) 
+experimental data is from Zheng et al. [31].
+496 J. PAN AND Y. ZOU
+
+[PDF PAGE 10]
+electrodes with the least porosity. Another point of consider￾ation is the utilization of the active material [32]. Electrodes 
+subjected to rigorous calendaring may present regions of the 
+active material that aren’t adequately in contact with the 
+electrolyte. Such regions might remain electrochemically 
+inactive during cycling, thereby diminishing the overall spe￾cific capacity.
+FCE ¼
+First Charge Capacity mAh
+g
+� �
+First Discharge Capacity mAh
+g
+� � (28) 
+where the FCE is defined as the ratio of the first discharge 
+capacity to the first charge capacity.
+As depicted in Figure 13, an inverse correlation is 
+observed between porosity and the FCE. This decrement in 
+FCE with increasing porosity is presumably attributed to the 
+decrease in the electrode’s specific surface area. For numer￾ous lithium storage materials, it has been established that, 
+under certain conditions, the magnitude of SEI formation 
+reactions at the electrode/electrolyte interface scales directly 
+with the electrode’s specific surface area [33]. Consequently, 
+the reduced SEI formation reactions resulting from the 
+decreased specific surface area caused by calendering explain 
+the enhancement in FCE observed at lower porosities.
+Here we see a compromise for a high-quality electrode 
+laminate, both a high specific capacity and high FCE are 
+preferable. Thus, calendering process must be accurately 
+regulated to achieve the ideal electrode porosity.
+3.3.3. Cycling performance
+Figure 14 compares the cycling performance results from 
+simulation and experiment.
+Both the experiment and simulation exhibit good cycling 
+performance, with a capacity loss of less than 5% within 
+0.37-0.6 porosities. The cycling performance is believed to 
+be related to the electrode volume changes associated with 
+lithium-ion insertion and extraction [34]. The volume 
+change of the NMC111 electrode during the charge-dis￾charge process is about 3%. The same electrode material 
+leads to similar cycling performance, resulting in similar 
+comparative results.
+3.3.4. Rate capability
+Figure 15 displays the trend of rate performance variations 
+between simulation and experiment. The rate performance 
+obtained from simulation decays faster than the experimen￾tal results at high rates beyond 1 C, which might be associ￾ated with the differences between the utilized P2D model 
+and the real experiment.
+In the P2D model, the particle size of active materials is 
+simplified to be uniform, and the tortuosity effect brought 
+about by a higher degree of calendering is smaller; under 
+high-rate operation conditions, this discrepancy is amplified 
+as lithium ions have higher transmission efficiency in media 
+with lesser tortuosity [35]. Therefore, there’s more capacity 
+decay under high rates. Additionally, the P2D model only 
+considers lithium-ion kinetics motion in the X direction, 
+this difference is also amplified at high rates, thereby contri￾buting to the variation in decay speed [36].
+Figure 12. Comparison of first charge–discharge profiles (0.1 C 303.15k), 
+(a) simulation data; (b) experimental data is from Zheng et al. [31].
+Figure 13. The first coulombic efficiency of the Li [Ni1/3Mn1/3Co1/3] O2 
+cathode at different porosities.
+MECHANICS OF ADVANCED MATERIALS AND STRUCTURES 497
+
+[PDF PAGE 11]
+3.4. Summary
+In this section, a comprehensive validation of the integrated 
+model, which combines DEM and FEA electrochemical eval￾uations, is conducted. The validation primarily focuses on 
+three main dimensions: macro-mechanical properties during 
+calendaring, microstructural details, and electrochemical 
+characteristics. Initially, a comparison is made between 
+simulated and experimental displacement and pressure 
+curves, followed by an assessment of porosity distribution 
+and pathway tortuosity. Subsequently, an in-depth analysis 
+is facilitated through electrochemical modeling to decipher 
+the changes in battery behaviors. The aim is to thoroughly 
+validate this integrated model, establishing a connection 
+between calendaring dynamics, nuances of microstructure, 
+and its electrochemical properties. Through comparing 
+experimental and simulated data, the accuracy and reliability 
+of the model in mechanical properties, microstructure, and 
+electrochemical characteristics are demonstrated, providing a 
+reliable integrated model for the mutual influence between 
+microstructure and electrochemical performance during the 
+electrode calendaring process. At the same time, this 
+comparison also reveals some discrepancies between simula￾tion and experimental results, which might be caused by 
+experimental conditions, material properties, and model 
+simplifications.
+4. Conclusions
+In this work, the DEM combined with a bonded particle 
+model was employed to investigate the microstructural evo￾lution of the NMC111 lithium-ion cathode during calendar￾ing. The results demonstrated a pronounced decline in 
+electrode porosity throughout the calendaring process. 
+Specifically, the porosity reduced from an initial value of 0.6 
+and reached 0.37 upon the application of a calendaring pres￾sure of 200 MPa, highlighting the increasing compactness of 
+the electrode structure. Moreover, as the calendaring pres￾sure was elevated from 60 MPa to 200 MPa, the tortuosity of 
+the internal pathways in the electrode distinctly rose from 
+1.45 to 1.65. Such a trend is likely associated with an aug￾mentation in inter-particle friction within the electrode, 
+especially at elevated calendaring pressures. Furthermore, 
+when comparing the idealized DEM structures devoid of the 
+Figure 14. Comparison of the cycling performance, (a) simulation data; (b) 
+experimental data is from Zheng et al. [31].
+Figure 15. Comparison of the rate capability, (a) simulation data; (b) experimental 
+data is from Zheng et al. [31].
+498 J. PAN AND Y. ZOU
+
+[PDF PAGE 12]
+CBD phase with experimental characterizations, the DEM 
+microstructure changes during calendaring matched accur￾ately, with initial discrepancies in porosity attributed to a 
+more intricate particle size distribution in real electrodes.
+Electrochemical analyses on the half-cell featuring 
+NMC111 as the cathode were conducted utilizing the FEA 
+approach. The initial charge-discharge characteristics of the 
+electrode manifested some alterations during calendaring. 
+Notably, when the electrode’s porosity stood at 0.37, its 
+reversible capacity slightly diminished compared to other 
+electrodes, but the first coulombic efficiency saw an uptick, 
+mirroring the trends observed in experimental findings. 
+Delving deeper, the diminished reversible capacity can be 
+attributed to decreased electrolyte wettability and enhanced 
+tortuosity in lithium-ion migration pathways within the elec￾trode. In terms of cycling performance, electrodes across 
+various porosities registered a capacity loss of less than 5% 
+post 25 electrochemical cycles, indicating a minor impact of 
+the calendaring process on cycling performance. Conversely, 
+in the realm of rate capability, electrodes subjected to higher 
+calendaring exhibited diminished performance at elevated 
+charge-discharge rates, emphasizing the pivotal role of 
+electrolyte wettability and internal lithium-ion transport at 
+higher rates. Such observations might also be linked to the 
+inherent simplifications of the P2D model utilized in 
+the simulations. The P2D model predominantly focuses on 
+the kinetic behavior of lithium ions in the X-direction, 
+whereas in real electrode architectures, the migration paths 
+of lithium ions might be more convoluted. Additionally, the 
+P2D model’s assumption of a uniform particle size distribu￾tion might have also impacted the migration efficiency of 
+lithium ions, particularly at higher rates.
+The analysis established a direct connection between cal￾endaring, microstructure, and electrochemical properties of 
+the electrode, providing a numerical basis for the design and 
+optimization of calendaring parameters for the NMC111 
+electrode. Foreseeable extensions of this study will focus on 
+parameters such as calendaring velocity, thermal dynamics, 
+and exerted pressures. Within the purview of this model, 
+spherical NMC entities were harnessed, given their pervasive 
+presence in the cathodes of lithium-ion batteries. For elec￾trode materials like graphite, showcasing non-spherical or 
+anomalously contoured entities, the versatility of the DEM 
+framework permits depictions through a multi-sphere con￾figuration, underscoring the model’s adaptability.
+Disclosure statement
+The authors report there are no competing interests to declare.
+Funding
+This research received no specific grant from any funding agency in 
+the public, commercial, or not-for-profit sectors.
+Notes on contributors
+Junye Pan, UNSW 2023/11 Master graduation. His research interests 
+include DEM Simulation,
+Yudong Zou is now a PhD at School of Materials Science and 
+Engineering. His research interests include DEM simulation. 
+ORCID
+Yudong Zou http://orcid.org/0000-0003-0898-4385 
+Data availability statement
+The data used to support the findings of this study are included within 
+the article.
+References
+0[1] A.C. Ngandjong, T. Lombardo, E.N. Primo, M. Chouchane, A. 
+Shodiev, O. Arcelus, and A.A. Franco, Investigating electrode 
+calendering and its impact on electrochemical performance by 
+means of a new discrete element method model: towards a 
+digital twin of Li-Ion battery manufacturing, J. Power Sources., 
+vol. 485, pp. 229320, Feb. 2021. DOI: 10.1016/j.jpowsour.2020. 
+229320.
+0[2] C.-C. Lee, T.-P. Hsiang, W.-H. Chang, and M.-T. Lee, 
+Microscopic mechanical simulation and experimental demon￾stration of deformed-induced failure for Li-ion battery package 
+in electric vehicle, Mech. Adv. Mater. Struct., vol. 30, no. 11, 
+pp. 2341–2352, Jun. 2023. DOI: 10.1080/15376494.2022. 
+2053909.
+0[3] C. Li, Y. Lu, and T. He, An investigation into size-dependent 
+dynamic mechanical-diffusion responses of multi-layered lami￾nated sandwich-like nanocomposites under shock loadings of 
+molar concentration for vibration control based on nonlocal 
+diffusion-elasticity theory, Mechanics of Advanced Materials 
+and Structures., vol. 30, no. 4, pp. 647–660, Feb. 2023. DOI: 10. 
+1080/15376494.2021.2021462.
+0[4] Q. Ma, F. Dong, X. Qin, X. Gan, and M. Cai, Parallel optimiza￾tion of design and manufacturing—carbon fiber battery pack 
+for electric vehicles, Mech. Adv. Mater. Struct., vol. 31, no. 10, 
+pp. 2289–2306, May 2024. DOI: 10.1080/15376494.2022. 
+2155273.
+0[5] G. Jayachandiran, and M. Ramamoorthy, Advancements in 
+manufacturing and vibration analysis of functionally graded 
+polymer composites: a review, Mech. Adv. Mater. Struct., vol. 0, 
+no. 0, pp. 1–20, 2023. DOI: 10.1080/15376494.2023.2289086.
+0[6] W. Xie, Y. Liang, L. Wu, W. Liu, A. Tang, and Y. Luo, Multi￾scale modeling study on fibrous network of cellulose separator 
+for lithium-ion battery, Mech. Adv. Mater. Struct., vol. 29, no. 
+25, pp. 4557–4568, Oct. 2022. DOI: 10.1080/15376494.2021. 
+1933276.
+0[7] J. Fan, and K.A. Alnowibet, Relative frequencies of perovskite 
+solar cells strengthened by composite materials: application of 
+deep neural networks for solving the vibration problem, 
+Mechanics of Advanced Materials and Structures., vol. 0, no. 0, 
+pp. 1–17, 2023. DOI: 10.1080/15376494.2023.2275170.
+0[8] Q. Huang, G. Zheng, and M. Abbas, Data-driven solution for 
+supersonic aerodynamics analysis of Perovskite solar cells con￾sidering the velocity of sound and Mach number, Mech. Adv. 
+Mater. Struct., vol. 0, no. 0, pp. 1–24, 2023. DOI: 10.1080/ 
+15376494.2023.2263445.
+0[9] R. Sliz, J. Valikangas, H.S. Santos, P. Vilmi, L. Rieppo, T. Hu, 
+U. Lassi, and T. Fabritius, Suitable cathode NMP replacement 
+for efficient sustainable printed Li-ion batteries, ACS Appl 
+Energy Mater., vol. 5, no. 4, pp. 4047–4058, 2022. Mar. DOI: 
+10.1021/acsaem.1c02923.
+[10] R. Gonc¸alves, S. Lanceros-M�endez, and C.M. Costa, Electrode 
+fabrication process and its influence in lithium-ion battery per￾formance: state of the art and future trends, Electrochem. 
+Commun., vol. 135, pp. 107210, Feb. 2022. DOI: 10.1016/j. 
+elecom.2022.107210.
+MECHANICS OF ADVANCED MATERIALS AND STRUCTURES 499
+
+[PDF PAGE 13]
+[11] Rupesh Kumar, Mahendran, Sundararajan, Natarajan, 
+Hirshikesh, ‘Stress diffusion interactions in an elastoplastic 
+medium in the presence of geometric discontinuity’, Mechanics 
+of Advanced Materials and Structures, vol. 29, no. 11, pp. 
+1570–1586, Apr. 2022, DOI: 10.1080/15376494.2020.1829759.
+[12] Y.S. Zhang, N.E. Courtier, Z. Zhang, K. Liu, J.J. Bailey, A.M. 
+Boyce, G. Richardson, P.R. Shearing, E. Kendrick, and D.J.L. 
+Brett, A review of lithium-ion battery electrode drying: mecha￾nisms and metrology, Adv. Energy Mater., vol. 12, no. 2, pp. 
+2102233, 2021. Nov. DOI: 10.1002/aenm.202102233.
+[13] M. Abdollahifar, H. Cavers, S. Scheffler, A. Diener, M. Lippke, 
+and A. Kwade, Insights into influencing electrode calendering 
+on the battery performance, Adv. Energy Mater., vol. 13, no. 
+40, pp. 2300973, 2023. DOI: 10.1002/aenm.202300973.
+[14] A. Lundkvist, P.-L. Larsson, and E. Olsson, A discrete element 
+analysis of the mechanical behaviour of a lithium-ion battery 
+electrode active layer, Powder Technol., vol. 425, pp. 118574, 
+Jul. 2023. DOI: 10.1016/j.powtec.2023.118574.
+[15] R. Ge, A.M. Boyce, Y. Shui Zhang, P.R. Shearing, D.J. 
+Cumming, and R.M. Smith, Discrete element method and elec￾trochemical modelling of lithium ion cathode structures charac￾terised by X-ray computed tomography, Chem Eng J, vol. 465, 
+pp. 142749, Jun. 2023. DOI: 10.1016/j.cej.2023.142749.
+[16] B. Stumper, J. Dhom, L. Schlosser, D. Schreiner, A. Mayr, and 
+R. Daub, Modeling of the lithium calendering process for 
+direct contact prelithiation of lithium-ion batteries, Procedia 
+CIRP., vol. 107, pp. 984–990, Jan. 2022. DOI: 10.1016/j.procir. 
+2022.05.096.
+[17] S.C. Thakur, J.P. Morrissey, J. Sun, J.F. Chen, and J.Y. Ooi, 
+Micromechanical analysis of cohesive granular materials using 
+the discrete element method with an adhesive elasto-plastic 
+contact model, Granular Matter., vol. 16, no. 3, pp. 383–400, 
+Jun. 2014. DOI: 10.1007/s10035-014-0506-4.
+[18] H. Ding, Z. Han, Y. Li, W. Xie, B. Fu, C. Li, and L. Zhao, 
+Particle breakage and its mechanical response in granular soils: 
+a review and prospect, Constr. Build. Mater., vol. 409, pp. 
+133948, Dec. 2023. DOI: 10.1016/j.conbuildmat.2023.133948.
+[19] R. Ge, D.J. Cumming, and R.M. Smith, Discrete element 
+method (DEM) analysis of lithium ion battery electrode struc￾tures from X-ray tomography-the effect of calendering condi￾tions, Powder Technol., vol. 403, pp. 117366, May 2022. DOI: 
+10.1016/j.powtec.2022.117366.
+[20] M. Lippke, T. Ohnimus, T. Heckmann, D. Ivanov, P. Scharfer, 
+W. Schabel, C. Schilde, and A. Kwade, Simulation of structure 
+formation during drying of lithium-ion battery electrodes using 
+discrete element method, Energy Tech., vol. 11, pp. 2200724, 
+2022. Sep. DOI: 10.1002/ente.202200724.
+[21] T. Lombardo, F. Lambert, R. Russo, F.M. Zanotto, C. Frayret, 
+G. Toussaint, P. Stevens, M. Becuwe, and A.A. Franco, 
+Experimentally validated three-dimensional modeling of 
+organic-based sodium-ion battery electrode manufacturing, 
+Batteries & Supercaps., vol. 5, pp. e202200116, 2022. Mar. DOI: 
+10.1002/batt.202200116.
+[22] J. Zhang, H. Huang, and J. Sun, Investigation on mechanical 
+and microstructural evolution of lithium-ion battery electrode 
+during the calendering process, Powder Technol., vol. 409, pp. 
+117828, Sep. 2022. DOI: 10.1016/j.powtec.2022.117828.
+[23] R.I. Al-Raoush, and I.T. Madhoun, TORT3D: a MATLAB code 
+to compute geometric tortuosity from 3D images of unconsoli￾dated porous media, Powder Technol., vol. 320, pp. 99–107, 
+Oct. 2017. DOI: 10.1016/j.powtec.2017.06.066.
+[24] A. Shodiev, M. Chouchane, M. Gaberscek, O. Arcelus, J. Xu, H. 
+Oularbi, J. Yu, J. Li, M. Morcrette, and A.A. Franco, 
+Deconvoluting the benefits of porosity distribution in layered 
+electrodes on the electrochemical performance of Li-ion bat￾teries, Energy Storage Mater., vol. 47, pp. 462–471, May 2022. 
+DOI: 10.1016/j.ensm.2022.01.058.
+[25] J. Gholami, and M.F. Barzoki, Electrochemical modeling and 
+parameter sensitivity of lithium-ion battery at low temperature, 
+J. Storage. Mater., vol. 43, pp. 103189, Nov. 2021. DOI: 10. 
+1016/j.est.2021.103189.
+[26] Y. Chen, L. Yang, F. Guo, D. Liu, H. Wang, J. Lu, J. Zheng, X. 
+Yu, and H. Li, Mechanical-electrochemical modeling of silicon￾graphite composite anode for lithium-ion batteries, J. Power 
+Sources., vol. 527, pp. 231178, Apr. 2022. DOI: 10.1016/j.jpows￾our.2022.231178.
+[27] C. Liu, T. Lombardo, J. Xu, A.C. Ngandjong, and A.A. Franco, 
+An experimentally-validated 3D electrochemical model reveal￾ing electrode manufacturing parameters’ effects on battery per￾formance, Energy Storage Mater., vol. 54, pp. 156–163, Jan. 
+2023. DOI: 10.1016/j.ensm.2022.10.035.
+[28] E. Kazyak, K.-H. Chen, Y. Chen, T.H. Cho, and N.P. Dasgupta, 
+Enabling 4C fast charging of lithium-ion batteries by coating 
+graphite with a solid-state electrolyte, Adv. Energy Mater., vol. 
+12, no. 1, pp. 2102618, 2022. DOI: 10.1002/aenm.202102618.
+[29] J. Klemens, D. Burger, L. Schneider, S. Spiegel, M. Muller, € N. 
+Bohn, W. Bauer, H. Ehrenberg, P. Scharfer, and W. Schabel, 
+Drying of compact and porous NCM cathode electrodes in dif￾ferent multilayer architecture—influence of layer configuration 
+and drying rate on electrode properties, Energy Tech., vol. 11, 
+pp. 202300267, 2023. Jun. DOI: 10.1002/ente.202300267.
+[30] M. Ebner, F. Geldmacher, F. Marone, M. Stampanoni, and V. 
+Wood, X-ray tomography of porous, transition metal oxide 
+based lithium ion battery electrodes, Adv. Energy Mater., vol. 3, 
+no. 7, pp. 845–850, 2013. DOI: 10.1002/aenm.201200932.
+[31] H. Zheng, L. Tan, G. Liu, X. Song, and V.S. Battaglia, 
+Calendering effects on the physical and electrochemical proper￾ties of Li[Ni1/3Mn1/3Co1/3]O2 cathode, J. Power Sources., vol. 
+208, pp. 52–57, Jun. 2012. DOI: 10.1016/j.jpowsour.2012.02.001.
+[32] Z. Yong, J. Wang, and Z. Xue, Electrode protection and 
+electrolyte optimization via surface modification strategy for 
+high-performance lithium batteries, Adv Funct Materials., 
+vol. 34, pp. 202311925, Nov. 2023. DOI: 10.1002/adfm. 
+202311925.
+[33] J. Wu, M. Ihsan-Ul-Haq, Y. Chen, and J.-K. Kim, 
+Understanding solid electrolyte interphases: Advanced charac￾terization techniques and theoretical simulations, Nano Energy., 
+vol. 89, pp. 106489, Nov. 2021. DOI: 10.1016/j.nanoen.2021. 
+106489.
+[34] J. Peng, G. Ji, and X. Wang, Cycling performance and failure 
+behavior of lithium-ion battery Silicon-Carbon composite elec￾trode, Electroanal. Chem., vol. 956, pp. 118095, Mar. 2024. 
+DOI: 10.1016/j.jelechem.2024.118095.
+[35] P. Hashemzadeh, M. D�esilets, M. Lacroix, and A. Jokar, 
+Investigation of the P2D and of the modified single-particle 
+models for predicting the nonlinear behavior of Li-ion batteries, 
+J. Storage. Mater., vol. 52, pp. 104909, Aug. 2022. DOI: 10. 
+1016/j.est.2022.104909.
+[36] L. Xu, X. Lin, Y. Xie, and X. Hu, Enabling high-fidelity electro￾chemical P2D modeling of lithium-ion batteries via fast and 
+non-destructive parameter identification, Energy Storage 
+Materials., vol. 45, pp. 952–968, Mar. 2022. DOI: 10.1016/j. 
+ensm.2021.12.044.
+500 J. PAN AND Y. ZOU

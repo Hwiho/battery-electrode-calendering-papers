@@ -1,0 +1,1919 @@
+{
+  "schema_version": "1.0",
+  "paper_id": "P025",
+  "bibliography": {
+    "title": "Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries",
+    "doi": "10.1016/j.est.2025.118172",
+    "year": 2025,
+    "source": "기존 catalog.json 서지정보"
+  },
+  "review_status": "pilot_partial",
+  "review_scope": {
+    "main_text": false,
+    "tables": false,
+    "figures": false,
+    "supplement": false,
+    "numeric_values_checked": false
+  },
+  "sources": [
+    {
+      "source_id": "P025-PDF",
+      "paper_id": "P025",
+      "kind": "pdf",
+      "file": "../pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf",
+      "sha256": "fd329df9d5af37e95a0fa63d998b93db5c8554ffcf043653dfa67366136359ee",
+      "page_count": 11,
+      "version": "출판본 또는 기관 공개 원고",
+      "url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/76b38e9e-a027-4cf3-8e3f-93127e436cc0/content"
+    }
+  ],
+  "material_systems": [
+    {
+      "material_id": "P025-M-PILOT",
+      "description": "75 wt% NMC82 포함 건식 복합 양극 / DRYtraec® 건식 분말 / DRYtraec® 건식 분말 → 필름 → 집전체 / DRYtraec® 건식 양극·분리막 / LPSCl pellet + 분말/수동필름/캘린더필름 비교군; 양극 셀은 Li–In 상대전극 / NEI LPSCl / PTFE / NEI LPSCl 99 wt% / PTFE 1 wt% calendered separator / NEI Li6PS5Cl 99 wt% / PTFE 1 wt% / NMC82/LPSCl 복합 양극 분말 및 LPSCl/PTFE 분리막 분말 / NMC82/LPSCl/PTFE 양극 및 LPSCl/PTFE 분리막 / single-crystal NMC82 / NEI Li6PS5Cl / VGCF-H / Daikin PTFE / 연속 NMC82/LPSCl/PTFE 양극 / 황화물 LPSCl 포함 양극·분리막 / 황화물 LPSCl/PTFE 분리막",
+      "composition_basis": null,
+      "parent_lot": null
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "P025-CATHODE-FORMULATION-SERIES",
+      "material_id": "P025-M-PILOT",
+      "stage": "원료·분말 배합",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-SEPARATOR-FORMULATION-BASELINE",
+      "material_id": "P025-M-PILOT",
+      "stage": "원료·분말 배합",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-POWDER-PRECONDITIONING-BASELINE",
+      "material_id": "P025-M-PILOT",
+      "stage": "사전 섬유화·해쇄·체질",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-PROCESS-ATMOSPHERE",
+      "material_id": "P025-M-PILOT",
+      "stage": "분말 준비·필름 형성",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-CONTROL-DEFINITION",
+      "material_id": "P025-M-PILOT",
+      "stage": "필름 형성",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-BATCH-PROCESS-SCREENING",
+      "material_id": "P025-M-PILOT",
+      "stage": "배치 필름 형성",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-METHODS-BASELINE-CONDITIONS",
+      "material_id": "P025-M-PILOT",
+      "stage": "필름 형성·라미네이션",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-BATCH-VS-CONTINUOUS-CONFIGURATION",
+      "material_id": "P025-M-PILOT",
+      "stage": "필름 형성·전사·라미네이션",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-SEPARATOR-DOMAIN-SCREENING",
+      "material_id": "P025-M-PILOT",
+      "stage": "분리막 필름 형성",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-CONTINUOUS-CATHODE",
+      "material_id": "P025-M-PILOT",
+      "stage": "연속 필름 형성·라미네이션",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-CONTINUOUS-CATHODE-MAPPING",
+      "material_id": "P025-M-PILOT",
+      "stage": "코팅 후 물성 측정",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-PRESSURIZED-CELL-PREPARATION-ALL-GROUPS",
+      "material_id": "P025-M-PILOT",
+      "stage": "롤프레스 후 셀 조립·일축 재압축·기계적 구속",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-PRESSURIZED-CELL-CALENDERED-SEPARATOR",
+      "material_id": "P025-M-PILOT",
+      "stage": "350 MPa·30 s 추가압축 후 EIS 평가",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    },
+    {
+      "condition_id": "P025-CONTINUOUS-SEPARATOR-EXPOSURE-INTERPRETATION",
+      "material_id": "P025-M-PILOT",
+      "stage": "연속 제조 환경 노출·전기화학 성능 해석",
+      "description": "파일럿 조건 범위. 세부 레시피와 각 실험점의 연결은 원문 전체 추출 시 확정.",
+      "parent_condition_id": null,
+      "post_processing": null,
+      "replicate_hierarchy": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "P025-E01",
+      "paper_id": "P025",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "양극 분말은 MSE의 단결정 LiNi0.82Mn0.07Co0.11O2(NMC82), NEI의 Li6PS5Cl, VGCF-H, PTFE로 구성되며 NMC 함량은 63–85 wt% 범위, PTFE는 1 wt%로 보고되었다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "section": "2.1 Powder preparation",
+        "figure_table": "본문",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-CATHODE-FORMULATION-SERIES",
+      "process_stage": "원료·분말 배합",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "wt%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E02",
+      "paper_id": "P025",
+      "field_id": "composition_fractions",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "분리막 분말의 고정 조성은 LPSCl 99 wt%와 PTFE 1 wt%이다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "section": "2.1 Powder preparation",
+        "figure_table": "본문",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-SEPARATOR-FORMULATION-BASELINE",
+      "process_stage": "원료·분말 배합",
+      "value_original": null,
+      "value_number": 1,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "wt%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E03",
+      "paper_id": "P025",
+      "field_id": "fibrillation_history",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "혼합 후 Pulverisette 2 모르타르 밀을 120°C에서 사용했으며, PTFE 1 wt% 조건에서 경도를 과도하게 높이지 않고 플레이크를 만들기 위한 섬유화 시간으로 180 s를 선택했다. 이후 약 1 s의 저강도 분쇄와 900 μm 체질을 수행했다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "section": "2.1 Powder preparation",
+        "figure_table": "본문; Fig. 1은 별도 수치 전사하지 않음",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-POWDER-PRECONDITIONING-BASELINE",
+      "process_stage": "사전 섬유화·해쇄·체질",
+      "value_original": null,
+      "value_number": 180,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "s",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E04",
+      "paper_id": "P025",
+      "field_id": "storage_atmosphere",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "모든 분말 준비와 필름 형성은 질소 글러브박스에서 이슬점 −50°C 조건으로 수행되었다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "section": "2.1 Powder preparation; 2.2 DRYtraec® film formation",
+        "figure_table": "본문",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-PROCESS-ATMOSPHERE",
+      "process_stage": "분말 준비·필름 형성",
+      "value_original": null,
+      "value_number": -50,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "°C",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E05",
+      "paper_id": "P025",
+      "field_id": "roll_speed_ratio",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "논문의 전단비 정의는 γ=100×(1−V2/VM)이다. γ=0%는 두 롤 동속, γ=100%는 제2롤 정지 상태이므로 V2/VM 단순 속도비와 값의 증가 방향이 반대이다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 4,
+        "printed_page": "4",
+        "section": "2.2 DRYtraec® film formation",
+        "figure_table": "Equation (1); 기호 정의 본문",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "verified"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-CONTROL-DEFINITION",
+      "process_stage": "필름 형성",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "%",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E06",
+      "paper_id": "P025",
+      "field_id": "factor_levels",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "방법절은 변경 변수로 전단비와 gap을 명시한다. 배치 양극은 gap 100 μm, 전단비 45–75%; 분리막은 gap 50–200 μm, 전단비 50–100%를 평가했다. 이 값은 배치/방법절 범위이며 연속 양극 결과 전체 범위와 동일하다고 간주할 수 없다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 4,
+        "printed_page": "4",
+        "section": "2.2 DRYtraec® film formation",
+        "figure_table": "본문",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-BATCH-PROCESS-SCREENING",
+      "process_stage": "배치 필름 형성",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "μm; %",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E07",
+      "paper_id": "P025",
+      "field_id": "machine_identity",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "방법절의 공통 코팅 조건은 롤 속도 1 m.min−1, 정상력 FN 20 kN, 공정 온도 110°C, 유압 230 bar이며, 롤은 평균 표면 거칠기 20 nm의 크롬 코팅 스테인리스강으로 보고되었다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 4,
+        "printed_page": "4",
+        "section": "2.2 DRYtraec® film formation",
+        "figure_table": "본문",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-METHODS-BASELINE-CONDITIONS",
+      "process_stage": "필름 형성·라미네이션",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "m.min−1; kN; °C; bar; nm",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E08",
+      "paper_id": "P025",
+      "field_id": "process_stage",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "라미네이션 gap과 필름 형성 gap은 항상 동일하게 유지했다고 명시한다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 4,
+        "printed_page": "4",
+        "section": "2.2 DRYtraec® film formation",
+        "figure_table": "본문",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-BATCH-VS-CONTINUOUS-CONFIGURATION",
+      "process_stage": "필름 형성·전사·라미네이션",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "해당 없음",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E09",
+      "paper_id": "P025",
+      "field_id": "processable_window",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "저자는 분리막 성형을 torque break, direct calendered film, free-standing film, sheared film의 네 영역으로 구분하며, 영역 경계는 특정 NEI LPSCl·PTFE·섬유화도·공정조건에 대한 근사 표현임을 명시한다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 7,
+        "printed_page": "7",
+        "section": "3.2.1 Batch separator formation",
+        "figure_table": "본문; Fig. 5(c)의 경계 수치는 이 파일럿에서 전사하지 않음",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-SEPARATOR-DOMAIN-SCREENING",
+      "process_stage": "분리막 필름 형성",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "해당 없음",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E10",
+      "paper_id": "P025",
+      "field_id": "machine_compliance",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "연속 양극 코팅에서는 평균 코팅 두께가 설정 gap보다 크게 나타났으며, 저자는 분말 공급량이 gap opening을 유발하여 두께·기공률을 변화시킬 가능성을 제시했다. 해당 원인은 아직 입증이 필요하다고 명시되어 있다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 7,
+        "printed_page": "7",
+        "section": "3.1.2 Continuous electrode coating",
+        "figure_table": "본문; Fig. 4(e,f) 수치 미전사",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-CONTINUOUS-CATHODE",
+      "process_stage": "연속 필름 형성·라미네이션",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "해당 없음",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E11",
+      "paper_id": "P025",
+      "field_id": "density_method",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "연속 NMC 필름을 여러 위치에서 타발하여 질량과 두께를 측정하고 로딩·기공률을 산출했으며, 전극 폭과 길이 방향의 두께·기공률 맵을 제시했다. 이 본문 문장에는 정확한 반복 수가 명시되어 있지 않다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 7,
+        "printed_page": "7",
+        "section": "3.1.2 Continuous electrode coating",
+        "figure_table": "본문; Fig. 4(e,f), Supplementary S6",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-CONTINUOUS-CATHODE-MAPPING",
+      "process_stage": "코팅 후 물성 측정",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "해당 없음",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E12",
+      "paper_id": "P025",
+      "field_id": "post_press",
+      "status": "reported",
+      "evidence_kind": "method",
+      "claim_ko": "양극 및 분리막 비교 시험에서 모든 조립체는 유압 프레스로 350 MPa에서 30 s 동안 추가 압축한 후 외부 강철 케이싱에 넣고 3 Nm로 나사를 체결했다. 조립은 Ar 글러브박스의 H2O·O2 각각 <0.1 ppm 조건에서 수행했다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 4,
+        "printed_page": "4",
+        "section": "2.3 Pressurized cells evaluation",
+        "figure_table": "본문",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-PRESSURIZED-CELL-PREPARATION-ALL-GROUPS",
+      "process_stage": "롤프레스 후 셀 조립·일축 재압축·기계적 구속",
+      "value_original": null,
+      "value_number": 350,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "MPa",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E13",
+      "paper_id": "P025",
+      "field_id": "ionic_transport",
+      "status": "reported",
+      "evidence_kind": "reported_value",
+      "claim_ko": "Table 4의 캘린더 분리막 이온전도도는 2.08 mS.cm−1이며 동일 행의 압축 후 두께는 58 μm이다. 비교군 이온전도도는 분말 2.94, 수동필름 2.73 mS.cm−1로 제시된다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 10,
+        "printed_page": "10",
+        "section": "3.3 Electrochemical characterization",
+        "figure_table": "Table 4, Calendered film 행 / Ionic conductivity 열",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "table_read",
+        "visual_check": "verified"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-PRESSURIZED-CELL-CALENDERED-SEPARATOR",
+      "process_stage": "350 MPa·30 s 추가압축 후 EIS 평가",
+      "value_original": null,
+      "value_number": 2.08,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "mS.cm−1",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    },
+    {
+      "observation_id": "P025-E14",
+      "paper_id": "P025",
+      "field_id": "se_degradation",
+      "status": "reported",
+      "evidence_kind": "author_interpretation",
+      "claim_ko": "저자는 연속 DRYtraec® 처리 중 약 1 h의 긴 노출이 미량 수분 오염과 황화물 분해를 유발하여 캘린더 분리막 전도도를 낮췄다고 해석한다. −50°C 이슬점에서 5 min 이내 처리 언급은 본 논문의 독립 실험 결과가 아니라 참고문헌 [40]에 근거한다.",
+      "source": {
+        "source_id": "P025-PDF",
+        "pdf_page": 9,
+        "printed_page": "9",
+        "section": "3.3 Electrochemical characterization",
+        "figure_table": "본문; 인용문헌 [40]",
+        "url": "https://doi.org/10.1016/j.est.2025.118172",
+        "extraction_method": "body_text",
+        "visual_check": "not_needed_body_text"
+      },
+      "material_id": "P025-M-PILOT",
+      "condition_id": "P025-CONTINUOUS-SEPARATOR-EXPOSURE-INTERPRETATION",
+      "process_stage": "연속 제조 환경 노출·전기화학 성능 해석",
+      "value_original": null,
+      "value_number": null,
+      "value_lower": null,
+      "value_upper": null,
+      "unit_original": "h; min; °C",
+      "value_normalized": null,
+      "unit_normalized": null,
+      "conversion_formula": null,
+      "normalization_basis": null,
+      "uncertainty_type": null,
+      "uncertainty_value": null,
+      "n_value": null,
+      "n_kind": null,
+      "control_or_comparator": null,
+      "available_at": null,
+      "review_status": "pilot_checked",
+      "review_note": "핵심 근거 파일럿. 원문 수치 표기·조건별 세분화·SI 전체 검토는 후속 작업.",
+      "extraction_scope": "pilot_partial",
+      "value_kind": "unreviewed",
+      "comparison_operator": null,
+      "approximate": null,
+      "lower_inclusive": null,
+      "upper_inclusive": null,
+      "confidence_level": null
+    }
+  ],
+  "models": [],
+  "applications": [
+    {
+      "application_id": "P025-A01",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E01"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "우리 NCM+SE 건식 양극의 비교 소재로 활용하되 NCM 결정형·SE 공급사/PSD·도전재·바인더와 조성 차이를 기록해야 한다. Si–Gr+SE 건식 음극이나 SE+바인더 습식건조막에 공정 최적값을 직접 전이하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A02",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E02"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "우리 SE+바인더 습식건조막과는 바인더 네트워크 및 제조 경로가 다르다. 건식 PTFE 분리막의 공정창을 습식건조막의 압밀창으로 간주하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A03",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E03"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "동일 설정 gap 편차를 설명하는 입력으로 혼합·섬유화·해쇄·체질 이력을 기록한다. 180 s는 해당 장비·재료에 대해 선택한 조건이며 보편적 섬유화 완료시간이나 우리 설비 기준값이 아니다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A04",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E04"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3",
+        "AX-4"
+      ],
+      "gates": [
+        "G0",
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "온도뿐 아니라 가스·이슬점·노출시간을 AX-1 입력으로 관리해야 한다. −50°C를 무열화 보장 기준으로 해석하지 않으며 전기화학 조립 시의 별도 Ar 분위기와 구분한다. 원문의 음수 부호는 렌더 이미지로도 확인했다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A05",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E05"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "전단비·속도비·전단률(s−1)을 별도 필드로 보존하고 식을 저장한다. 우리 현재 제어 구조인 설정 gap 조작과 선압·실측 gap 관측을 변경하는 근거로 쓰지 않으며, 차속 실험은 별도 장비 가용성·실험 목적 검토가 필요하다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A06",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E06"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "G2에서 조건별 제조 가능 영역을 설계하는 틀로 활용한다. 단일 전극의 동일 gap 반복 실험과 다조성·다gap 공정창 실험을 구분하며 해당 수치 범위를 우리 설비 안전범위나 권장범위로 사용하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A07",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E07"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "정상력 kN, 유압 bar, 선압 N/mm, 접촉압 MPa는 서로 다른 값으로 보존한다. 접촉 폭·장비 기하·보정 정보 없이 서로 환산하거나 현재 실험의 선압 정답값으로 넣지 않는다. 결과절의 고/저 하중 비교는 이 공통조건 문장에 덮어쓰지 않고 별도 condition_id로 추가 추출해야 한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A08",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E08"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G1",
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "성형 gap과 라미네이션 gap을 별도 필드로 저장하고 값이 같다는 제약을 기록한다. 우리 습식건조 SE막 롤프레스는 분말→필름 성형·전사와 공정 단계가 다르므로 해당 gap 조건을 직접 전이하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A09",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E09"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2",
+        "AX-4"
+      ],
+      "gates": [
+        "G1",
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "G2에서 성형 가능/불가, 롤 부착/자립, 응집/파손을 구분하는 관찰 라벨을 도입하는 데 활용한다. 본문에는 그림 번호 참조가 실제 캡션과 불일치하는 곳이 있어 숫자 경계를 추출할 때 실제 Fig. 5(c)를 재확인해야 한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A10",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E10"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-4"
+      ],
+      "gates": [
+        "G0",
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "P4 동일 설정 gap 편차에 대해 공급량·실측 gap·선압·두께를 동기화하는 검증 가설로 사용한다. 단순 설정 gap−회복후 두께 차이를 곧바로 장비 gap opening 또는 스프링백으로 확정하지 않는다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A11",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E11"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-2"
+      ],
+      "gates": [
+        "G0",
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "G0·P4에서 MD/CD 위치 좌표·타발 면적·질량·두께·측정시점·측정하중을 연결하는 구조로 가져온다. 논문에 없는 반복 수나 두께 측정하중을 추정해 채우지 말고 전체 추출 때 SI와 장비법을 추가 확인한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A12",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E12"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G1",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "350 MPa·30 s는 롤 닙 압력이나 원래 롤프레스 조건이 아니다. 이후 성능과 압축 후 두께는 재압축을 거친 결과로 태깅한다. 3 Nm는 체결토크이며 지그 기하·마찰·교정 없이는 구속압 MPa로 환산하지 않는다. 우리 G4 검증에서도 후처리·구속조건을 맞추거나 별도 요인으로 기록한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A13",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E13"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3",
+        "AX-5"
+      ],
+      "gates": [
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "Table 4를 렌더하여 열 제목·행·수치·단위를 확인했다. 2.08은 해당 재료·후압축·환경 이력에서 얻은 결과이므로 우리 롤프레스의 목표 전도도 또는 롤 직후 구조의 정답 라벨로 직접 사용하지 않는다. 분말군은 바인더가 없으므로 공정 차이만의 인과 비교도 아니다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    },
+    {
+      "application_id": "P025-A14",
+      "paper_id": "P025",
+      "evidence_ids": [
+        "P025-E14"
+      ],
+      "ax_lanes": [
+        "AX-1",
+        "AX-3",
+        "AX-4",
+        "AX-5"
+      ],
+      "gates": [
+        "G0",
+        "G2",
+        "G4"
+      ],
+      "roadmap_reference": "Rollpress AX 통합 로드맵 v3 (2026-11-26)",
+      "proposal_ko": "AX-1에 노출시간·이슬점·온도를 함께 기록하고 AX-3에서 압밀 효과와 수분 열화를 구분한다. 5 min을 우리 공정의 검증된 허용시간으로 채택하지 말고 원 인용문헌을 별도 확인한다. 약 1 h 노출과 성능 저하의 연결은 저자 해석임을 유지한다.",
+      "transfer_limit": "원문의 소재·제어방식·공정단계·후속 압축·측정기준과 우리 조건을 대조해야 함.",
+      "local_validation": "적용 제안의 구체적 실험·판정 기준은 자체 공정에서 확정 필요.",
+      "adoption_status": "proposal_only"
+    }
+  ],
+  "field_review": [
+    {
+      "field_id": "publication_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "study_type",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "research_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_scope",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "supplement_availability",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "primary_or_cited",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "funding_conflicts",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "correction_retraction",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "electrode_polarity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "battery_system",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_material",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_morphology",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_size",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "solid_electrolyte",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "binder_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "composition_fractions",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "conductive_additive",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "true_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "current_collector",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_loading",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "initial_density_porosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "material_lot",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_route",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "mixing_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "fibrillation_history",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "powder_feed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "slurry_solvent",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coating_drying",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "residual_content",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "storage_atmosphere",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "exposure_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "packaging_storage",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_identity",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "roll_geometry",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_mode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "setpoint_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "machine_compliance",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "roll_bending_crown",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sensor_identity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "actual_gap_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "force_sides",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "load_width_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sampling_frequency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "process_stage",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "set_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measured_gap",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_force",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_load",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "contact_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "hydraulic_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_temperature",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "line_speed",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "roll_speed_ratio",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "web_tension",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pass_sequence",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "compression_ratio",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dwell_contact_time",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transition_state",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_press",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "measurement_clock",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "sample_location",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_method",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "porosity_method",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "resistance_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "microscopy_preparation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "imaging_resolution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "segmentation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "measurement_uncertainty",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "normalization_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "post_thickness",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thickness_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "density_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "porosity_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "pore_size_tortuosity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "particle_cracking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "phase_distribution",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "active_se_contact",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "collector_indentation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_layer_uniformity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "springback_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "elongation_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adhesion_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cohesion_tensile",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "modulus_yield",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wrinkle_corrugation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "crack_delamination",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "processable_window",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "electronic_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ionic_transport",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "interface_resistance",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "impedance_model",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "wetting_result",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "thermal_transport",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "se_degradation",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "cell_architecture",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_loading_basis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stack_pressure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "counterelectrode",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "formation_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "rate_test",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "specific_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "areal_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_capacity",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "coulombic_efficiency",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dcir_protocol",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cycle_life",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "cell_failure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_roles",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "factor_levels",
+      "status": "partial",
+      "note": "파일럿에서 일부 근거만 추출"
+    },
+    {
+      "field_id": "experiment_design",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_controls",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "independent_batches",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "replicate_structure",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "order_blocking",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_statistics",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "failure_missing",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "interaction_effect",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_family",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_equation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_parameters",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "boundary_conditions",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "inputs_available_when",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "training_data",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "split_validation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "prediction_error",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "uncertainty_calibration",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "optimization_definition",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "baseline_ablation",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "model_domain",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "traceability_keys",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "position_alignment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "source_types",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "raw_data_version",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "throughput_setup",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scrap_energy_cost",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "scale_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "author_limitations",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "confounding",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "negative_results",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "liquid_to_solid",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "dry_wet_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "polarity_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "stage_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "control_transfer",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "ax_lane",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gate_risk",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "proposed_change",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "local_hypothesis",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "validation_experiment",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "adoption_criterion",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "transfer_class",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unresolved_question",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "gravimetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "volumetric_energy",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "power_density",
+      "status": "not_reviewed",
+      "note": ""
+    },
+    {
+      "field_id": "unmapped_finding",
+      "status": "not_reviewed",
+      "note": ""
+    }
+  ],
+  "open_questions": [
+    "보충자료·모든 표/그림·조건별 수치 전체 추출 미완료",
+    "원문 수치 표기·분모·반복 단위의 최종 대조 필요"
+  ]
+}
