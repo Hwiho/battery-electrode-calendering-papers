@@ -2,10 +2,10 @@
 
 배터리 전극 압연 공정에서 중요한 변수와 공정–구조–성능 관계를 다룬 문헌입니다.
 
-- 조사일: 2026-11-27
+- 자료 갱신일: 2026-12-01
 - 문헌 **74편**: 학술 문헌 73편, 학위논문 1편
-- 확보한 원본 **PDF 34편** (176.6 MiB)
-- PDF 미확보 문헌 40편은 DOI·원문 링크와 서지정보 수록
+- 확보한 원본 **PDF 40편** (201.7 MiB)
+- PDF 미확보 문헌 34편은 DOI·원문 링크와 서지정보 수록
 - 범위: 선압, 갭, 롤 온도·속도·직경, 장비 탄성변형, 공극률, 두께·로딩, 전극 조성, 입자 손상, 접착력, 스프링백, 다단 압연, 건식 전극 등
 
 ## 이용 방법
@@ -47,7 +47,7 @@
 | P020 | 2026 | [Temperature evolution during heated calendering process via electromagnetic induction heating of current collector for Li-ion battery electrode](https://doi.org/10.1016/j.tsep.2026.104662) | 공정·장비 | [원문 링크](https://doi.org/10.1016/j.tsep.2026.104662) |
 | P021 | 2026 | [Binder Modeling Techniques and Applications for Lithium-Ion Batteries: A Review](https://doi.org/10.1007/s42493-026-00157-1) | 리뷰 | [PDF](pdfs/2026_Binder_Modeling_Techniques_and_Applications_for_Lithium_Ion_Batteries_A_Review_s42493-026-00157-1.pdf) |
 | P022 | 2026 | [A Comparative Study of Uniaxial Flat-Plate and Roller-Based Calendering in Battery Electrode Manufacturing Using Discrete Element Modelling](https://doi.org/10.1002/batt.70302) | 모델링 | [원문 링크](https://doi.org/10.1002/batt.70302) |
-| P023 | 2026 | [Assessment of Power-Limiting Processes in LiFePO4-Based Composite Electrodes: Linking Design and Electrochemical Performance](https://doi.org/10.1149/1945-7111/ae9b72) | 재료·성능 | [원문 링크](https://doi.org/10.1149/1945-7111/ae9b72) |
+| P023 | 2026 | [Assessment of Power-Limiting Processes in LiFePO4-Based Composite Electrodes: Linking Design and Electrochemical Performance](https://doi.org/10.1149/1945-7111/ae9b72) | 재료·성능 | [PDF](pdfs/P023_2026_Assessment_of_Power_Limiting_Processes_in_LiFePO4_Based_Composite_Electrodes_Linking_Desig.pdf) |
 | P024 | 2025 | [Identification of Cause–Effect Relationships between Process Parameters and the Film Formation in the Semidry Electrode Production for Lithium-Ion Batteries](https://doi.org/10.1002/ente.202401759) | 건식·확장 | [PDF](pdfs/2025_Identification_of_Cause_Effect_Relationships_between_Process_Parameters_and_the_Film_ente_202401759.pdf) |
 | P025 | 2025 | [Scalable cathode electrode and sulfidic separator manufacturing by DRYtraec® process for solid-state batteries](https://doi.org/10.1016/j.est.2025.118172) | 건식·확장 | [PDF](pdfs/2025_Scalable_cathode_electrode_and_sulfidic_separator_manufacturing_by_DRYtraec_process_f_j_est_2025_118172.pdf) |
 | P026 | 2025 | [Analysis of wrinkles and corrugations in the electrode calendering process](https://doi.org/10.1080/10426914.2024.2419136) | 공정·장비 | [PDF](pdfs/2025_Analysis_of_wrinkles_and_corrugations_in_the_electrode_calendering_process_10426914_2024_2419136.pdf) |
@@ -59,9 +59,9 @@
 | P032 | 2024 | [10 mAh cm−2 Cathode by Roll-to-Roll Process for Low Cost and High Energy Density Li-Ion Batteries](https://doi.org/10.1002/aenm.202303455) | 건식·확장 | [원문 링크](https://doi.org/10.1002/aenm.202303455) |
 | P033 | 2024 | [Construction and verification of simulation model for multi-roll rolling of dry electrode composite powder](https://doi.org/10.1016/j.est.2024.113106) | 건식·확장 | [원문 링크](https://doi.org/10.1016/j.est.2024.113106) |
 | P034 | 2024 | [Development of a feasible and scalable manufacturing method for PTFE-based solvent-free lithium-ion battery electrodes](https://doi.org/10.1016/j.cej.2024.151957) | 건식·확장 | [원문 링크](https://doi.org/10.1016/j.cej.2024.151957) |
-| P035 | 2024 | [Dry Manufacturing of Lithium-ion Battery Cathodes by Direct Powder Compaction in a Two-roll Calender](https://doi.org/10.5445/ir/1000170189) | 건식·확장 | [원문 링크](https://doi.org/10.5445/ir/1000170189) |
+| P035 | 2024 | [Dry Manufacturing of Lithium-ion Battery Cathodes by Direct Powder Compaction in a Two-roll Calender](https://doi.org/10.5445/ir/1000170189) | 건식·확장 | [PDF](pdfs/P035_2024_Dry_Manufacturing_of_Lithium_ion_Battery_Cathodes_by_Direct_Powder_Compaction_in_a_Two_rol.pdf) |
 | P036 | 2024 | [Analysis of longitudinal wrinkle formation during calendering of NMC811 cathodes under variation of different process parameters](https://doi.org/10.1007/s11740-023-01258-8) | 공정·장비 | [PDF](pdfs/2024_Analysis_of_longitudinal_wrinkle_formation_during_calendering_of_NMC811_cathodes_unde_s11740-023-01258-8.pdf) |
-| P037 | 2024 | [Concepts for the Reduction of Longitudinal Wrinkles During Calendering of Battery Electrodes](https://doi.org/10.1016/j.procir.2024.10.114) | 공정·장비 | [원문 링크](https://doi.org/10.1016/j.procir.2024.10.114) |
+| P037 | 2024 | [Concepts for the Reduction of Longitudinal Wrinkles During Calendering of Battery Electrodes](https://doi.org/10.1016/j.procir.2024.10.114) | 공정·장비 | [PDF](pdfs/P037_2024_Concepts_for_the_Reduction_of_Longitudinal_Wrinkles_During_Calendering_of_Battery_Electrod.pdf) |
 | P038 | 2024 | [Investigation of calendaring parameters on the microstructure of graphite anodes within lithium-ion batteries: Insights from ultrasonic testing](https://doi.org/10.1016/j.jpowsour.2024.235063) | 공정·장비 | [PDF](pdfs/2024_Investigation_of_calendaring_parameters_on_the_microstructure_of_graphite_anodes_with_j_jpowsour_2024_235063.pdf) |
 | P039 | 2024 | [Mechanics and deformation behavior of lithium-ion battery electrode during calendering process](https://doi.org/10.1016/j.est.2024.111521) | 공정·장비 | [원문 링크](https://doi.org/10.1016/j.est.2024.111521) |
 | P040 | 2024 | [Deformation and fracture mechanisms in the calendering process of lithium-ion battery electrodes](https://doi.org/10.1016/j.apenergy.2024.123900) | 모델링 | [원문 링크](https://doi.org/10.1016/j.apenergy.2024.123900) |
@@ -72,7 +72,7 @@
 | P045 | 2024 | [Effects of calendering state on coupled electrochemical-mechanical performance of silicon based composite electrodes](https://doi.org/10.1016/j.geits.2024.100154) | 재료·성능 | [원문 링크](https://doi.org/10.1016/j.geits.2024.100154) |
 | P046 | 2023 | [Correlation among porosity, mechanical properties, morphology, electronic conductivity and electrochemical kinetics of dry-processed electrodes](https://doi.org/10.1016/j.jpowsour.2023.233481) | 건식·확장 | [PDF](pdfs/2023_Correlation_among_porosity_mechanical_properties_morphology_electronic_conductivity_a_j_jpowsour_2023_233481.pdf) |
 | P047 | 2023 | [Influence of Electrode Corrugation after Calendering on the Geometry of Single Electrode Sheets in Battery Cell Production](https://doi.org/10.1002/ente.202200870) | 공정·장비 | [PDF](pdfs/2023_Influence_of_Electrode_Corrugation_after_Calendering_on_the_Geometry_of_Single_Electr_ente_202200870.pdf) |
-| P048 | 2023 | [Methodology for the characterization and understanding of longitudinal wrinkling during calendering of lithium-ion and sodium-ion battery electrodes](https://doi.org/10.1016/j.procir.2023.08.056) | 공정·장비 | [원문 링크](https://doi.org/10.1016/j.procir.2023.08.056) |
+| P048 | 2023 | [Methodology for the characterization and understanding of longitudinal wrinkling during calendering of lithium-ion and sodium-ion battery electrodes](https://doi.org/10.1016/j.procir.2023.08.056) | 공정·장비 | [PDF](pdfs/P048_2023_Methodology_for_the_characterization_and_understanding_of_longitudinal_wrinkling_during_ca.pdf) |
 | P049 | 2023 | [Computational Model for Predicting Particle Fracture During Electrode Calendering](https://doi.org/10.1002/batt.202300371) | 모델링 | [PDF](pdfs/2023_Computational_Model_for_Predicting_Particle_Fracture_During_Electrode_Calendering_batt_202300371.pdf) |
 | P050 | 2023 | [Discrete element method and electrochemical modelling of lithium ion cathode structures characterised by X-ray computed tomography](https://doi.org/10.1016/j.cej.2023.142749) | 모델링 | [PDF](pdfs/2023_Discrete_element_method_and_electrochemical_modelling_of_lithium_ion_cathode_structur_j_cej_2023_142749.pdf) |
 | P051 | 2023 | [Impact of the manufacturing process on graphite blend electrodes with silicon nanoparticles for lithium-ion batteries](https://doi.org/10.1016/j.jpowsour.2023.233367) | 재료·성능 | [원문 링크](https://doi.org/10.1016/j.jpowsour.2023.233367) |
@@ -86,7 +86,7 @@
 | P059 | 2021 | [Investigation of the Mechanical Behavior of Electrodes after Calendering and Its Influence on Singulation and Cell Performance](https://doi.org/10.3390/pr9112009) | 공정·장비 | [PDF](pdfs/2021_Investigation_of_the_Mechanical_Behavior_of_Electrodes_after_Calendering_and_Its_Infl_pr9112009.pdf) |
 | P060 | 2021 | [DEM Simulations of the Calendering Process: Parameterization of the Electrode Material of Lithium-Ion Batteries](https://doi.org/10.1016/j.procir.2021.11.016) | 모델링 | [원문 링크](https://doi.org/10.1016/j.procir.2021.11.016) |
 | P061 | 2021 | [Investigating electrode calendering and its impact on electrochemical performance by means of a new discrete element method model: Towards a digital twin of Li-Ion battery manufacturing](https://doi.org/10.1016/j.jpowsour.2020.229320) | 모델링 | [원문 링크](https://doi.org/10.1016/j.jpowsour.2020.229320) |
-| P062 | 2021 | [Increased Moisture Uptake of NCM622 Cathodes after Calendering due to Particle Breakage](https://doi.org/10.1149/1945-7111/ac24bb) | 재료·성능 | [원문 링크](https://doi.org/10.1149/1945-7111/ac24bb) |
+| P062 | 2021 | [Increased Moisture Uptake of NCM622 Cathodes after Calendering due to Particle Breakage](https://doi.org/10.1149/1945-7111/ac24bb) | 재료·성능 | [PDF](pdfs/P062_2021_Increased_Moisture_Uptake_of_NCM622_Cathodes_after_Calendering_due_to_Particle_Breakage.pdf) |
 | P063 | 2021 | [Understanding the calendering processability of Li(Ni0.33Mn0.33Co0.33)O2-based cathodes](https://doi.org/10.1016/j.jpowsour.2020.229361) | 재료·성능 | [원문 링크](https://doi.org/10.1016/j.jpowsour.2020.229361) |
 | P064 | 2020 | [Classification of Calendering-Induced Electrode Defects and Their Influence on Subsequent Processes of Lithium-Ion Battery Production](https://doi.org/10.1002/ente.201900026) | 공정·장비 | [원문 링크](https://doi.org/10.1002/ente.201900026) |
 | P065 | 2020 | [Data-driven assessment of electrode calendering process by combining experimental results, in silico mesostructures generation and machine learning](https://doi.org/10.1016/j.jpowsour.2020.229103) | 모델링 | [원문 링크](https://doi.org/10.1016/j.jpowsour.2020.229103) |
@@ -94,7 +94,7 @@
 | P067 | 2019 | [Numerical simulation of the behavior of lithium-ion battery electrodes during the calendaring process via the discrete element method](https://doi.org/10.1016/j.powtec.2019.03.020) | 모델링 | [원문 링크](https://doi.org/10.1016/j.powtec.2019.03.020) |
 | P068 | 2018 | [Highly densified NCM-cathodes for high energy Li-ion batteries: Microstructural evolution during densification and its influence on the performance of the electrodes](https://doi.org/10.1016/j.est.2018.03.002) | 재료·성능 | [원문 링크](https://doi.org/10.1016/j.est.2018.03.002) |
 | P069 | 2017 | [Geometric and Electrochemical Characteristics of LiNi1/3Mn1/3Co1/3O2 Electrode with Different Calendering Conditions](https://doi.org/10.1016/j.electacta.2017.02.151) | 재료·성능 | [PDF](pdfs/2017_Geometric_and_Electrochemical_Characteristics_of_LiNi1_3Mn1_3Co1_3O2_Electrode_with_D_j_electacta_2017_02_151.pdf) |
-| P070 | 2016 | [Analyses of the Calendaring Process for Performance Optimization of Li-Ion Battery Cathode](https://doi.org/10.1155/2016/7395060) | 재료·성능 | [원문 링크](https://doi.org/10.1155/2016/7395060) |
+| P070 | 2016 | [Analyses of the Calendaring Process for Performance Optimization of Li-Ion Battery Cathode](https://doi.org/10.1155/2016/7395060) | 재료·성능 | [PDF](pdfs/P070_2016_Analyses_of_the_Calendaring_Process_for_Performance_Optimization_of_Li_Ion_Battery_Cathode.pdf) |
 | P071 | 2014 | [Effect of Calendering on Electrode Wettability in Lithium-Ion Batteries](https://doi.org/10.3389/fenrg.2014.00056) | 재료·성능 | [PDF](pdfs/2014_Effect_of_Calendering_on_Electrode_Wettability_in_Lithium_Ion_Batteries_fenrg_2014_00056.pdf) |
 | P072 | 2012 | [Calendering effects on the physical and electrochemical properties of Li[Ni1/3Mn1/3Co1/3]O2 cathode](https://doi.org/10.1016/j.jpowsour.2012.02.001) | 재료·성능 | [원문 링크](https://doi.org/10.1016/j.jpowsour.2012.02.001) |
 | P073 | 2012 | [Effect of Calendering LiFePO4 Electrodes](https://doi.org/10.1149/2.029211jes) | 재료·성능 | [PDF](pdfs/2012_Effect_of_Calendering_LiFePO4_Electrodes_2_029211jes.pdf) |

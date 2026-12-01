@@ -9,6 +9,29 @@
       {
         "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
         "result": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202300973",
+        "attempted_at": "2026-12-01T10:11:47+0900",
+        "http_status": 403,
+        "final_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202300973",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5574,
+        "result": "access_restricted_no_bypass"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/epdf/10.1002/aenm.202300973",
+        "attempted_at": "2026-12-01T10:12:28+0900",
+        "http_status": 403,
+        "final_url": "https://onlinelibrary.wiley.com/doi/epdf/10.1002/aenm.202300973",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5559,
+        "result": "access_restricted_no_bypass"
+      },
+      {
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202300973",
+        "method": "web_pdf_reader",
+        "result": "fulltext_readable_34_pages_local_download_unavailable"
       }
     ],
     "status": "링크만 저장",
@@ -67,6 +90,46 @@
       {
         "url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/60c74c73702a9b0b2f18b693/original/accelerating-battery-manufacturing-optimization-by-combining-experiments-in-silico-electrodes-generation-and-machine-learning.pdf",
         "result": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378775320313987/pdfft?md5=f410c05ea0f91ae66223fb7b08dded7c&pid=1-s2.0-S0378775320313987-main.pdf",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S0378775320313987/pdfft?md5=f410c05ea0f91ae66223fb7b08dded7c&pid=1-s2.0-S0378775320313987-main.pdf",
+        "content_type": "text/html"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229103",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378775320313987",
+        "content_type": "text/html;charset=UTF-8"
+      },
+      {
+        "url": "https://hal.science/hal-03105074/document",
+        "purpose": "official_public_source",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://hal.science/hal-03105074/document",
+        "content_type": "text/html; charset=utf-8",
+        "response_excerpt": "<!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.css?cachebuster=d"
+      },
+      {
+        "url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/60c74cb4337d6c50eae27cb5/original/accelerating-battery-manufacturing-optimization-by-combining-experiments-in-silico-electrodes-generation-and-machine-learning.pdf",
+        "purpose": "official_public_source",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/60c74cb4337d6c50eae27cb5/original/accelerating-battery-manufacturing-optimization-by-combining-experiments-in-silico-electrodes-generation-and-machine-learning.pdf",
+        "content_type": "text/html; charset=UTF-8",
+        "response_excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA"
+      },
+      {
+        "url": "https://api.figshare.com/v2/articles/12473501",
+        "method": "public_api",
+        "http_status": 404,
+        "result": "not_found"
       }
     ],
     "status": "링크만 저장",
@@ -240,6 +303,26 @@
       {
         "url": "https://hal.science/hal-04722526v1/document",
         "result": "응답이 PDF가 아님: text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0032591024005345/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0032591024005345",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://hal.science/hal-04722526v1/document",
+        "status_code": 200,
+        "final_url": "https://hal.science/hal-04722526v1/document",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12507,
+        "result": "not_pdf_response",
+        "saved_file": "work\\research\\recovery\\dry\\P041_repo0.html",
+        "candidate_links": []
       }
     ],
     "status": "링크만 저장",
@@ -264,6 +347,28 @@
       {
         "url": "https://www.sciencedirect.com/science/article/pii/S2212827121009148/pdf",
         "result": "응답이 PDF가 아님: text/html"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2212827121009148/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2212827121009148",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2212827121009148/pdf",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://mediatum.ub.tum.de/doc/1692074/1692074.pdf",
+        "status_code": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 7440,
+        "result": "not_pdf_response"
       }
     ],
     "status": "링크만 저장",
@@ -279,7 +384,16 @@
   },
   "10.1016/j.powtec.2019.03.020": {
     "doi": "10.1016/j.powtec.2019.03.020",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0032591019301871",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S0032591019301871",
+        "content_type": "text/html; charset=utf-8"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -301,6 +415,37 @@
       {
         "url": "https://hal.science/hal-03105084v1/file/Ngandjong%20Lombardo%20Primo%20Chouchane%20Shodiev%20Arcelus%20Franco%20JPS%202021.pdf",
         "result": "응답이 PDF가 아님: text/html; charset=utf-8"
+      },
+      {
+        "url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/60c74e4ebb8c1a18563db717/original/investigating-electrode-calendering-and-its-impact-on-electrochemical-performance-by-means-of-a-new-discrete-element-method-model-towards-a-digital-twin-of-li-ion-battery-manufacturing.pdf",
+        "purpose": "publisher_or_public_repository",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/60c74e4ebb8c1a18563db717/original/investigating-electrode-calendering-and-its-impact-on-electrochemical-performance-by-means-of-a-new-discrete-element-method-model-towards-a-digital-twin-of-li-ion-battery-manufacturing.pdf",
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.jpowsour.2020.229320",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378775320316086",
+        "content_type": "text/html;charset=UTF-8"
+      },
+      {
+        "url": "https://hal.science/hal-03105084v1/file/Ngandjong%20Lombardo%20Primo%20Chouchane%20Shodiev%20Arcelus%20Franco%20JPS%202021.pdf",
+        "purpose": "official_public_source",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://hal.science/hal-03105084v1/file/Ngandjong%20Lombardo%20Primo%20Chouchane%20Shodiev%20Arcelus%20Franco%20JPS%202021.pdf",
+        "content_type": "text/html; charset=utf-8",
+        "response_excerpt": "<!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.css?cachebuster=d"
+      },
+      {
+        "url": "https://api.figshare.com/v2/articles/12733064",
+        "method": "public_api",
+        "http_status": 404,
+        "result": "not_found"
       }
     ],
     "status": "링크만 저장",
@@ -336,7 +481,25 @@
   },
   "10.1016/j.powtec.2022.117828": {
     "doi": "10.1016/j.powtec.2022.117828",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0032591022007136",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S0032591022007136",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1557338/download-documents?artifactId=hu4eP_IuVpjLGYOncPpbius3tJRdiGdBlOX0JjTiVDwmGKrBJ_jWPxY",
+        "purpose": "official_public_source",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1557338/download-documents?artifactId=hu4eP_IuVpjLGYOncPpbius3tJRdiGdBlOX0JjTiVDwmGKrBJ_jWPxY",
+        "content_type": "text/html",
+        "response_excerpt": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -350,7 +513,18 @@
   },
   "10.1016/j.apenergy.2024.123900": {
     "doi": "10.1016/j.apenergy.2024.123900",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261924012832/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261924012832",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -373,6 +547,34 @@
       {
         "url": "https://www.tandfonline.com/doi/pdf/10.1080/15376494.2024.2350678?needAccess=true",
         "result": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.tandfonline.com/doi/pdf/10.1080/15376494.2024.2350678",
+        "purpose": "publisher_or_public_repository",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://www.tandfonline.com/doi/pdf/10.1080/15376494.2024.2350678",
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://www.tandfonline.com/doi/full/10.1080/15376494.2024.2350678",
+        "purpose": "publisher_or_public_repository",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://www.tandfonline.com/doi/full/10.1080/15376494.2024.2350678",
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://hdl.handle.net/1959.4/109137",
+        "method": "urllib",
+        "http_status": 200,
+        "result": "repository_metadata_page_no_pdf_link"
+      },
+      {
+        "url": "https://unsworks.unsw.edu.au/server/api/core/items/cd30855a-852a-4546-84fa-9fab437adab8/bundles",
+        "method": "public_repository_api",
+        "http_status": 200,
+        "result": "empty_public_bundles_array"
       }
     ],
     "status": "링크만 저장",
@@ -419,7 +621,33 @@
   },
   "10.1002/batt.70302": {
     "doi": "10.1002/batt.70302",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/batt.70302",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/batt.70302",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://openresearch.surrey.ac.uk/esploro/outputs/journalArticle/A-Comparative-Study-of-Uniaxial-Flat-Plate/991203943802346",
+        "status_code": 200,
+        "final_url": "https://openresearch.surrey.ac.uk/esploro/outputs/journalArticle/A-Comparative-Study-of-Uniaxial-Flat-Plate/991203943802346",
+        "content_type": "text/html",
+        "bytes": 2328,
+        "result": "not_pdf_response",
+        "saved_file": "work\\research\\recovery\\dry\\P022_repo0.html",
+        "candidate_links": []
+      },
+      {
+        "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/pdf/10.1002/batt.70302",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "hybrid",
     "is_retracted": false,
@@ -478,6 +706,24 @@
       {
         "url": "https://www.sciencedirect.com/science/article/am/pii/S0924013617302054",
         "result": "응답이 PDF가 아님: text/html"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0924013617302054/pdfft",
+        "attempted_at": "2026-12-01T10:11:47+0900",
+        "http_status": 403,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S0924013617302054/pdfft",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 832981,
+        "result": "access_restricted_no_bypass"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/am/pii/S0924013617302054",
+        "attempted_at": "2026-12-01T10:12:28+0900",
+        "http_status": 403,
+        "final_url": "https://www.sciencedirect.com/science/article/am/pii/S0924013617302054",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 832981,
+        "result": "access_restricted_no_bypass"
       }
     ],
     "status": "링크만 저장",
@@ -493,7 +739,17 @@
   },
   "10.1016/j.est.2018.05.018": {
     "doi": "10.1016/j.est.2018.05.018",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352152X1830224X/pdfft",
+        "attempted_at": "2026-12-01T10:11:47+0900",
+        "http_status": 403,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S2352152X1830224X/pdfft",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 832981,
+        "result": "access_restricted_no_bypass"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -507,7 +763,17 @@
   },
   "10.1002/ente.201900175": {
     "doi": "10.1002/ente.201900175",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ente.201900175",
+        "attempted_at": "2026-12-01T10:11:47+0900",
+        "http_status": 403,
+        "final_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ente.201900175",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5574,
+        "result": "access_restricted_no_bypass"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -537,6 +803,33 @@
       {
         "url": "https://lilloa.hal.science/hal-03150141/document",
         "result": "응답이 PDF가 아님: text/html; charset=utf-8"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/batt.202000324",
+        "attempted_at": "2026-12-01T10:11:47+0900",
+        "http_status": 403,
+        "final_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/batt.202000324",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5574,
+        "result": "access_restricted_no_bypass"
+      },
+      {
+        "url": "https://lilloa.hal.science/hal-03150141/document",
+        "attempted_at": "2026-12-01T10:12:28+0900",
+        "http_status": 200,
+        "final_url": "https://lilloa.hal.science/hal-03150141/document",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12507,
+        "result": "not_a_pdf"
+      },
+      {
+        "url": "https://lilloa.hal.science/hal-03150141/file/2021_Primo_Batteries%20and%20Supercops.pdf",
+        "attempted_at": "2026-12-01T10:13:39+0900",
+        "http_status": 200,
+        "final_url": "https://lilloa.hal.science/hal-03150141/file/2021_Primo_Batteries%20and%20Supercops.pdf",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12507,
+        "result": "not_a_pdf"
       }
     ],
     "status": "링크만 저장",
@@ -685,7 +978,18 @@
   },
   "10.1016/j.est.2024.111521": {
     "doi": "10.1016/j.est.2024.111521",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2401106X",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -699,7 +1003,23 @@
   },
   "10.1002/ente.201900026": {
     "doi": "10.1002/ente.201900026",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ente.201900026",
+        "attempted_at": "2026-12-01T10:11:51+0900",
+        "http_status": 403,
+        "final_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ente.201900026",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5574,
+        "result": "access_restricted_no_bypass"
+      },
+      {
+        "url": "https://mediatum.ub.tum.de/node?id=1506571",
+        "method": "urllib_html_and_web",
+        "http_status": 200,
+        "result": "object_not_available_or_no_access_right"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "green",
     "is_retracted": false,
@@ -793,9 +1113,18 @@
       {
         "url": "https://publikationen.bibliothek.kit.edu/1000176786/155836618",
         "result": "<urlopen error [WinError 10054] 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다>"
+      },
+      {
+        "url": "https://publikationen.bibliothek.kit.edu/1000176786/155836618",
+        "attempted_at": "2026-12-01T10:11:47+0900",
+        "http_status": 200,
+        "final_url": "https://publikationen.bibliothek.kit.edu/1000176786/155836618",
+        "content_type": "application/pdf",
+        "bytes": 796735,
+        "result": "pdf_identity_matched"
       }
     ],
-    "status": "링크만 저장",
+    "status": "PDF 저장",
     "oa_status": "diamond",
     "is_retracted": false,
     "locations": [
@@ -809,7 +1138,13 @@
         "pdf": null,
         "version": null
       }
-    ]
+    ],
+    "file": "pdfs/P037_2024_Concepts_for_the_Reduction_of_Longitudinal_Wrinkles_During_Calendering_of_Battery_Electrod.pdf",
+    "bytes": 796735,
+    "pages": 6,
+    "sha256": "0fa8b932874bed7a5810acb73e360ac5d96727b0d45e385aea43555d25c54c7a",
+    "download_url": "https://publikationen.bibliothek.kit.edu/1000176786/155836618",
+    "pdf_version": "published_version"
   },
   "10.1080/10426914.2024.2419136": {
     "doi": "10.1080/10426914.2024.2419136",
@@ -844,7 +1179,33 @@
   },
   "10.1016/j.ijmecsci.2025.110525": {
     "doi": "10.1016/j.ijmecsci.2025.110525",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0020740325006095/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0020740325006095",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://ira.lib.polyu.edu.hk/handle/10397/114260?mode=full",
+        "status_code": 200,
+        "final_url": "https://ira.lib.polyu.edu.hk/handle/10397/114260?mode=full",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 47748,
+        "result": "not_pdf_response",
+        "saved_file": "work\\research\\recovery\\dry\\P027_repo0.html",
+        "candidate_links": []
+      },
+      {
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5193847",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "green",
     "is_retracted": false,
@@ -868,7 +1229,18 @@
   },
   "10.1016/j.jmapro.2026.06.086": {
     "doi": "10.1016/j.jmapro.2026.06.086",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S1526612526006481/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S1526612526006481",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -958,9 +1330,18 @@
       {
         "url": "https://publikationen.bibliothek.kit.edu/1000169124/152396655",
         "result": "<urlopen error [WinError 10054] 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다>"
+      },
+      {
+        "url": "https://publikationen.bibliothek.kit.edu/1000169124/152396655",
+        "attempted_at": "2026-12-01T10:11:47+0900",
+        "http_status": 200,
+        "final_url": "https://publikationen.bibliothek.kit.edu/1000169124/152396655",
+        "content_type": "application/pdf",
+        "bytes": 771294,
+        "result": "pdf_identity_matched"
       }
     ],
-    "status": "링크만 저장",
+    "status": "PDF 저장",
     "oa_status": "diamond",
     "is_retracted": false,
     "locations": [
@@ -974,7 +1355,13 @@
         "pdf": null,
         "version": null
       }
-    ]
+    ],
+    "file": "pdfs/P048_2023_Methodology_for_the_characterization_and_understanding_of_longitudinal_wrinkling_during_ca.pdf",
+    "bytes": 771294,
+    "pages": 6,
+    "sha256": "8c2b22b34e40f71e5234a477b46f8c57101f238964fc153c93eee866b2d156ed",
+    "download_url": "https://publikationen.bibliothek.kit.edu/1000169124/152396655",
+    "pdf_version": "published_version"
   },
   "10.3390/pr9112009": {
     "doi": "10.3390/pr9112009",
@@ -1129,7 +1516,18 @@
   },
   "10.1016/j.cej.2026.176987": {
     "doi": "10.1016/j.cej.2026.176987",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S1385894726044487/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S1385894726044487",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "hybrid",
     "is_retracted": false,
@@ -1143,7 +1541,18 @@
   },
   "10.1016/j.xcrp.2026.103259": {
     "doi": "10.1016/j.xcrp.2026.103259",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2666386426001657/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2666386426001657",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "gold",
     "is_retracted": false,
@@ -1161,6 +1570,26 @@
       {
         "url": "https://scholarworks.unist.ac.kr/bitstream/201301/82977/2/1_s2.0_S1385894724034442_main.pdf",
         "result": "<urlopen error [WinError 10054] 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다>"
+      },
+      {
+        "url": "https://scholarworks.unist.ac.kr/bitstream/201301/82977/2/1_s2.0_S1385894724034442_main.pdf",
+        "purpose": "publisher_or_public_repository",
+        "result": "request_failed",
+        "reason": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.cej.2024.151957",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1385894724034442",
+        "content_type": "text/html;charset=UTF-8"
+      },
+      {
+        "url": "https://scholarworks.unist.ac.kr/bitstream/201301/82977/2/1_s2.0_S1385894724034442_main.pdf",
+        "purpose": "official_public_source",
+        "result": "request_failed",
+        "reason": "<urlopen error [WinError 10054] 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다>"
       }
     ],
     "status": "링크만 저장",
@@ -1189,6 +1618,30 @@
       {
         "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202303455",
         "result": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202303455?download=true",
+        "purpose": "publisher_or_public_repository",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://advanced.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202303455?download=true",
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202303455",
+        "purpose": "publisher_or_public_repository",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202303455",
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202303455",
+        "purpose": "publisher_or_public_repository",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202303455",
+        "content_type": "text/html; charset=UTF-8"
       }
     ],
     "status": "링크만 저장",
@@ -1212,6 +1665,41 @@
       {
         "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202506443",
         "result": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202506443",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.202506443",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202506443",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://mediatum.ub.tum.de/1853801",
+        "status_code": 200,
+        "final_url": "https://mediatum.ub.tum.de/1853801",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 7439,
+        "result": "not_pdf_response",
+        "saved_file": "work\\research\\recovery\\dry\\P017_repo0.html",
+        "candidate_links": []
+      },
+      {
+        "url": "https://publica.fraunhofer.de/handle/publica/504887",
+        "status_code": 200,
+        "final_url": "https://publica.fraunhofer.de/handle/publica/504887",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 7435,
+        "result": "not_pdf_response",
+        "saved_file": "work\\research\\recovery\\dry\\P017_repo1.html",
+        "candidate_links": []
       }
     ],
     "status": "링크만 저장",
@@ -1237,7 +1725,23 @@
   },
   "10.1016/j.est.2024.113106": {
     "doi": "10.1016/j.est.2024.113106",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352152X24026926/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352152X24026926",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4803486",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "green",
     "is_retracted": false,
@@ -1295,9 +1799,18 @@
       {
         "url": "https://publikationen.bibliothek.kit.edu/1000170189/152822655",
         "result": "<urlopen error [WinError 10054] 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다>"
+      },
+      {
+        "url": "https://publikationen.bibliothek.kit.edu/1000170189/152822655",
+        "attempted_at": "2026-12-01T10:11:47+0900",
+        "http_status": 200,
+        "final_url": "https://publikationen.bibliothek.kit.edu/1000170189/152822655",
+        "content_type": "application/pdf",
+        "bytes": 15468584,
+        "result": "pdf_identity_matched"
       }
     ],
-    "status": "링크만 저장",
+    "status": "PDF 저장",
     "metadata_error": "HTTP Error 404: Not Found",
     "oa_status": "green",
     "is_retracted": false,
@@ -1307,7 +1820,13 @@
         "pdf": null,
         "version": null
       }
-    ]
+    ],
+    "file": "pdfs/P035_2024_Dry_Manufacturing_of_Lithium_ion_Battery_Cathodes_by_Direct_Powder_Compaction_in_a_Two_rol.pdf",
+    "bytes": 15468584,
+    "pages": 141,
+    "sha256": "f968f65291c59acb2be276c8211ef3ff9ba7f4cd81509924888e7fe115de2af4",
+    "download_url": "https://publikationen.bibliothek.kit.edu/1000170189/152822655",
+    "pdf_version": "institutional_thesis"
   },
   "10.1016/j.jpowsour.2004.03.052": {
     "doi": "10.1016/j.jpowsour.2004.03.052",
@@ -1393,7 +1912,27 @@
   },
   "10.1016/j.jpowsour.2012.02.001": {
     "doi": "10.1016/j.jpowsour.2012.02.001",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378775312003023",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S0378775312003023",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://liulab.lbl.gov/publications/calendering-effects-physical-and",
+        "method": "web_open",
+        "result": "institutional_bibliographic_record_no_pdf_link"
+      },
+      {
+        "url": "https://liulab.lbl.gov/publications/calendering-effects-physical-and",
+        "method": "urllib",
+        "http_status": 403,
+        "result": "access_restricted"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -1442,9 +1981,36 @@
       {
         "url": "https://downloads.hindawi.com/archive/2016/7395060.pdf",
         "result": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://downloads.hindawi.com/journals/chem/2016/7395060.pdf",
+        "attempted_at": "2026-12-01T10:11:51+0900",
+        "http_status": 403,
+        "final_url": "https://downloads.hindawi.com/journals/chem/2016/7395060.pdf",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5746,
+        "result": "access_restricted_no_bypass"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1155/2016/7395060",
+        "attempted_at": "2026-12-01T10:11:52+0900",
+        "http_status": 403,
+        "final_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1155/2016/7395060",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5550,
+        "result": "access_restricted_no_bypass"
+      },
+      {
+        "url": "https://pdfs.semanticscholar.org/491f/d0d0d77d53d7830c119f1ea4e7173858448d.pdf",
+        "attempted_at": "2026-12-01T10:12:28+0900",
+        "http_status": 200,
+        "final_url": "https://pdfs.semanticscholar.org/491f/d0d0d77d53d7830c119f1ea4e7173858448d.pdf",
+        "content_type": "application/pdf",
+        "bytes": 2858038,
+        "result": "pdf_identity_matched"
       }
     ],
-    "status": "링크만 저장",
+    "status": "PDF 저장",
     "oa_status": "hybrid",
     "is_retracted": false,
     "locations": [
@@ -1453,7 +2019,13 @@
         "pdf": "https://downloads.hindawi.com/archive/2016/7395060.pdf",
         "version": "publishedVersion"
       }
-    ]
+    ],
+    "file": "pdfs/P070_2016_Analyses_of_the_Calendaring_Process_for_Performance_Optimization_of_Li_Ion_Battery_Cathode.pdf",
+    "bytes": 2858038,
+    "pages": 8,
+    "sha256": "b2bf6a48ed779c8411b49204272c0421db4751e205d8d005f898cbdb3de3985a",
+    "download_url": "https://pdfs.semanticscholar.org/491f/d0d0d77d53d7830c119f1ea4e7173858448d.pdf",
+    "pdf_version": "published_version"
   },
   "10.1016/j.electacta.2017.02.151": {
     "doi": "10.1016/j.electacta.2017.02.151",
@@ -1508,7 +2080,27 @@
   },
   "10.1016/j.est.2018.03.002": {
     "doi": "10.1016/j.est.2018.03.002",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352152X17305960/pdfft",
+        "attempted_at": "2026-12-01T10:11:51+0900",
+        "http_status": 403,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S2352152X17305960/pdfft",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 832981,
+        "result": "access_restricted_no_bypass"
+      },
+      {
+        "url": "https://publikationen.bibliothek.kit.edu/1000082240",
+        "method": "web",
+        "result": "metadata_only_no_pdf"
+      },
+      {
+        "url": "https://opus-htw-aalen.bsz-bw.de/frontdoor/index/index/docId/870",
+        "method": "urllib_html_and_web",
+        "result": "confirmation_page_no_bypass"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -1571,6 +2163,33 @@
       {
         "url": "https://www.sciencedirect.com/science/article/pii/S0378775320316487?via%3Dihub",
         "result": "응답이 PDF가 아님: text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378775320316487/pdfft",
+        "attempted_at": "2026-12-01T10:11:51+0900",
+        "http_status": 403,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S0378775320316487/pdfft",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 832981,
+        "result": "access_restricted_no_bypass"
+      },
+      {
+        "url": "https://hal.science/hal-03114731/document",
+        "attempted_at": "2026-12-01T10:12:28+0900",
+        "http_status": 200,
+        "final_url": "https://hal.science/hal-03114731/document",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12507,
+        "result": "not_a_pdf"
+      },
+      {
+        "url": "https://hal.science/hal-03114731/file/2021_Primo_Journal%20of%20Power%20Sources.pdf",
+        "attempted_at": "2026-12-01T10:13:39+0900",
+        "http_status": 200,
+        "final_url": "https://hal.science/hal-03114731/file/2021_Primo_Journal%20of%20Power%20Sources.pdf",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12507,
+        "result": "not_a_pdf"
       }
     ],
     "status": "링크만 저장",
@@ -1599,9 +2218,18 @@
       {
         "url": "https://publikationen.bibliothek.kit.edu/1000138418/128030620",
         "result": "<urlopen error [WinError 10054] 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다>"
+      },
+      {
+        "url": "https://publikationen.bibliothek.kit.edu/1000138418/128030620",
+        "attempted_at": "2026-12-01T10:11:47+0900",
+        "http_status": 200,
+        "final_url": "https://publikationen.bibliothek.kit.edu/1000138418/128030620",
+        "content_type": "application/pdf",
+        "bytes": 1943632,
+        "result": "pdf_identity_matched"
       }
     ],
-    "status": "링크만 저장",
+    "status": "PDF 저장",
     "oa_status": "hybrid",
     "is_retracted": false,
     "locations": [
@@ -1620,7 +2248,13 @@
         "pdf": null,
         "version": null
       }
-    ]
+    ],
+    "file": "pdfs/P062_2021_Increased_Moisture_Uptake_of_NCM622_Cathodes_after_Calendering_due_to_Particle_Breakage.pdf",
+    "bytes": 1943632,
+    "pages": 11,
+    "sha256": "2d9d7be7e9b4ce51e4b8ff6ab37260132792151390cf7a3099ddaca1aad1742f",
+    "download_url": "https://publikationen.bibliothek.kit.edu/1000138418/128030620",
+    "pdf_version": "published_version"
   },
   "10.3390/batteries8050046": {
     "doi": "10.3390/batteries8050046",
@@ -1746,6 +2380,32 @@
       {
         "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ente.202200865",
         "result": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ente.202200865",
+        "purpose": "publisher_or_public_repository",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ente.202200865",
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/ente.202200865",
+        "purpose": "publisher_or_public_repository",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://onlinelibrary.wiley.com/doi/10.1002/ente.202200865",
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/364223040_The_Influence_of_Calendering_on_the_Fast_Charging_Performance_and_Lithium_Plating_of_Hard_Carbon_Blend_Anodes",
+        "method": "web_open",
+        "result": "publisher_provided_full_text_detected_pdf_not_downloaded"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/journal/Energy-Technology-2194-4296/publication/364223040_The_Influence_of_Calendering_on_the_Fast_Charging_Performance_and_Lithium_Plating_of_Hard_Carbon_Blend_Anodes/links/633f9835ff870c55ce0860f6/The-Influence-of-Calendering-on-the-Fast-Charging-Performance-and-Lithium-Plating-of-Hard-Carbon-Blend-Anodes.pdf",
+        "method": "web_click",
+        "result": "fetch_failed_cache_miss"
       }
     ],
     "status": "링크만 저장",
@@ -1769,6 +2429,31 @@
       {
         "url": "https://u-picardie.hal.science/hal-04161339/document",
         "result": "응답이 PDF가 아님: text/html; charset=utf-8"
+      },
+      {
+        "url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/62a47f2cfe677dbf414c0076/original/understanding-the-processability-of-graphite-blend-electrodes-with-silicon-nanoparticles.pdf",
+        "purpose": "publisher_or_public_repository",
+        "result": "access_restricted",
+        "http_status": 403,
+        "final_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/62a47f2cfe677dbf414c0076/original/understanding-the-processability-of-graphite-blend-electrodes-with-silicon-nanoparticles.pdf",
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378775323007437",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S0378775323007437",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://u-picardie.hal.science/hal-04161339/document",
+        "purpose": "official_public_source",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://u-picardie.hal.science/hal-04161339/document",
+        "content_type": "text/html; charset=utf-8",
+        "response_excerpt": "<!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.css?cachebuster=d"
       }
     ],
     "status": "링크만 저장",
@@ -1789,7 +2474,25 @@
   },
   "10.1016/j.geits.2024.100154": {
     "doi": "10.1016/j.geits.2024.100154",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2773153724000069",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S2773153724000069",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.sciopen.com/article_pdf/10.1016/j.geits.2024.100154.pdf",
+        "purpose": "official_public_source",
+        "result": "not_a_pdf",
+        "http_status": 502,
+        "final_url": "https://www.sciopen.com/article_pdf/10.1016/j.geits.2024.100154.pdf",
+        "content_type": "text/html",
+        "response_excerpt": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\r\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<h1>502 Bad Gateway</h1>\r\n<p>The proxy server r"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "gold",
     "is_retracted": false,
@@ -1808,7 +2511,16 @@
   },
   "10.1016/j.jmapro.2024.09.076": {
     "doi": "10.1016/j.jmapro.2024.09.076",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S1526612524009927",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S1526612524009927",
+        "content_type": "text/html; charset=utf-8"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "hybrid",
     "is_retracted": false,
@@ -1822,7 +2534,22 @@
   },
   "10.1016/j.est.2024.114559": {
     "doi": "10.1016/j.est.2024.114559",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352152X24041458",
+        "purpose": "publisher_or_public_repository",
+        "result": "not_a_pdf",
+        "http_status": 200,
+        "final_url": "https://www.sciencedirect.com/science/article/pii/S2352152X24041458",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://scholars.uky.edu/en/publications/low-porosity-nmc622-and-nmc811-electrodes-made-by-severe-calender/",
+        "method": "urllib",
+        "http_status": 200,
+        "result": "institutional_metadata_no_pdf_link"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -1880,9 +2607,17 @@
       {
         "url": "https://iopscience.iop.org/article/10.1149/1945-7111/ae9b72/pdf",
         "result": "응답이 PDF가 아님: text/html;charset=ISO-8859-1"
+      },
+      {
+        "url": "https://iopscience.iop.org/article/10.1149/1945-7111/ae9b72/pdf",
+        "purpose": "publisher_or_public_repository",
+        "result": "pdf_acquired_identity_pending_review",
+        "http_status": 200,
+        "final_url": "https://iopscience.iop.org/article/10.1149/1945-7111/ae9b72/pdf",
+        "content_type": "application/pdf;charset=UTF-8"
       }
     ],
-    "status": "링크만 저장",
+    "status": "PDF 저장",
     "oa_status": "hybrid",
     "is_retracted": false,
     "locations": [
@@ -1896,7 +2631,13 @@
         "pdf": null,
         "version": "submittedVersion"
       }
-    ]
+    ],
+    "file": "pdfs/P023_2026_Assessment_of_Power_Limiting_Processes_in_LiFePO4_Based_Composite_Electrodes_Linking_Desig.pdf",
+    "bytes": 4462031,
+    "pages": 16,
+    "sha256": "1f89e0b3998b18114c610dcc480443746c3519eb3b2741e8ec7692681d0dda31",
+    "download_url": "https://iopscience.iop.org/article/10.1149/1945-7111/ae9b72/pdf",
+    "pdf_version": "publishedVersion"
   },
   "10.1149/1945-7111/ad6378": {
     "doi": "10.1149/1945-7111/ad6378",
@@ -2041,7 +2782,18 @@
   },
   "10.1016/j.est.2025.118698": {
     "doi": "10.1016/j.est.2025.118698",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352152X25034115/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352152X25034115",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "closed",
     "is_retracted": false,
@@ -2055,7 +2807,18 @@
   },
   "10.1016/j.tsep.2026.104662": {
     "doi": "10.1016/j.tsep.2026.104662",
-    "attempts": [],
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2451904926001885/pdfft?isDTMRedir=true&download=true",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2451904926001885",
+        "result": "request_error",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ],
     "status": "링크만 저장",
     "oa_status": "hybrid",
     "is_retracted": false,
