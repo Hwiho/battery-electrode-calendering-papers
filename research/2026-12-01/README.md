@@ -2,7 +2,18 @@
 
 현재 기준은 **서로 다른 롤 세트 3개를 순서대로 통과하는 구조**입니다. 같은 장비 3회 통과·롤 원통 총 3개라는 이전 해석은 폐기했습니다. 시트/연속 이송, 분말 투입, 세트별 독립 제어와 센서 설치는 현장 확인 사항입니다.
 
-## 최신 결과부터 보기
+## 회의용 자료 · v3
+
+회의 목차를 **시험·재료 / 세트별 운전 / 세트 사이 상태 / 품질·셀 평가 / 수집 방법·담당**으로 나누고, 실제 작성할 표를 함께 배치했습니다.
+
+- [회의용 PDF · 7쪽](rollpress-dx-meeting-v3/Rollpress_DX_meeting_v3.pdf)
+- [실제 입력용 엑셀 · 주요 시트 7개 + 상세 124항목 부록](rollpress-dx-meeting-v3/Rollpress_DX_meeting_record_forms_v3.xlsx)
+- [사용 안내와 미리보기](rollpress-dx-meeting-v3/README.md) · [전체 묶음 ZIP](rollpress-dx-meeting-v3/Rollpress_DX_meeting_v3_package.zip)
+- [v3 진행 기록](rollpress-dx-meeting-v3/PROGRESS_LOG.txt)
+
+설정과 실제 신호를 나눴고 실제 운전 수치·미합의 담당·주기는 빈칸입니다. 1·2·3차를 비교한 뒤 마지막 수집 결정표에서 수집 위치·방법·주기·담당을 정하세요. 아래 v2의 문헌 검토와 상세 항목 정의는 그대로 참고합니다.
+
+## 상세 검토 자료 · v2
 
 - [카드뉴스 PDF · 12장](rollpress-dx-3sets-v2/Rollpress_DX_3sets_v2.pdf)
 - [카드뉴스 전체 묶음 ZIP](rollpress-dx-3sets-v2/Rollpress_DX_3sets_v2_package.zip)
@@ -12,7 +23,7 @@
 - [독립 비판 14건의 최종 수정 판정](rollpress-dx-3sets-v2/review/devils_advocate_final.txt)
 - [진행 기록](rollpress-dx-3sets-v2/PROGRESS_LOG.txt) · [디자인 참고와 라이선스](rollpress-dx-3sets-v2/DESIGN_REFERENCES.txt)
 
-![최신 카드뉴스 미리보기](rollpress-dx-3sets-v2/preview.png)
+![상세 설명 카드뉴스 v2 미리보기](rollpress-dx-3sets-v2/preview.png)
 
 GitHub에서는 PDF·PNG·TXT·JSON으로 열람할 수 있습니다. HTML은 저장소나 ZIP을 내려받아 `rollpress-dx-3sets-v2/index.html`을 브라우저에서 여세요. 웹사이트 공개 배포는 하지 않았습니다.
 
@@ -31,7 +42,7 @@ GitHub에서는 PDF·PNG·TXT·JSON으로 열람할 수 있습니다. HTML은 �
 - [기존 분석 추출 자료](../../extraction_kit) · [당시 인계 안내](../../CLOUD_HANDOFF.txt)
 - [이전 기록 설계 v1](archive/record-design-v1) · [이전 카드뉴스 v1](archive/cardnews-v1)
 
-이전 버전과 인계 안내는 **당시 상태를 보존한 기록**입니다. 현재 3세트 구성과 변수 설계는 위 v2를 기준으로 보세요. 기존 추출 항목 사전 162개와 v2 기록 설계 124개는 목적·단위가 다른 목록이므로 단순 개수 비교로 대체 여부를 판단하지 않습니다. 과거 검증 문서의 137편·40 PDF 등의 수치도 현재 현황과 구분해야 합니다.
+이전 버전과 인계 안내는 **당시 상태를 보존한 기록**입니다. 현재 3세트 구성과 변수의 상세 정의는 v2를, 회의 안건과 실제 기록 양식은 v3를 기준으로 보세요. 기존 추출 항목 사전 162개와 v2 기록 설계 124개는 목적·단위가 다른 목록이므로 단순 개수 비교로 대체 여부를 판단하지 않습니다. 과거 검증 문서의 137편·40 PDF 등의 수치도 현재 현황과 구분해야 합니다.
 
 ## 경로·재개·무결성
 
@@ -40,3 +51,5 @@ GitHub에서는 PDF·PNG·TXT·JSON으로 열람할 수 있습니다. HTML은 �
 이번 업로드는 로컬 결과를 비공개 GitHub 저장소에 저장한 것입니다. 실제 Cloud 실행 환경에서 저장소·PDF를 열 수 있는지는 별도로 확인해야 합니다. 원본 논문 PDF 74편은 기존 `pdfs/`를 사용하며 중복 복사하지 않았습니다. 브라우저 프로필·인증 정보·큰 임시 렌더링 파일은 포함하지 않았습니다.
 
 `UPLOAD_CONTENTS.json`은 이번에 복사한 결과물의 SHA-256 목록입니다. 최신 v2의 `MANIFEST.json`과 ZIP 내부 결과도 원본과 대조했습니다. 파일 해시를 보존하기 위해 이 날짜의 연구 결과와 기존 분석 인계 자료는 Git 줄바꿈 변환 대상에서 제외했습니다.
+
+v3 회의 자료는 별도 폴더에 추가했습니다. `rollpress-dx-meeting-v3/MANIFEST.json`은 v3 결과물의 SHA-256 목록입니다. 기존 `UPLOAD_CONTENTS.json`은 앞선 v2·인계 자료 업로드 당시의 목록으로 보존합니다.

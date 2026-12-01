@@ -10,13 +10,14 @@
 
 ## 최신 Rollpress AX / DX 연구 결과
 
-**서로 다른 롤 세트 3개**를 기준으로 한 카드뉴스 12장, 기록 설계 124개 항목, 보유 논문 74편의 변수 중심 검토, 독립 비판 14건의 수정 기록을 추가했습니다. 전체 도표·수치 전수 검증 및 실제 설비 검증과는 구분합니다.
+**서로 다른 롤 세트 3개**를 기준으로, 회의에서 주제를 잡고 실제 기록 항목을 정할 수 있도록 **큰 목차 5개 + 기록표 중심의 회의 자료 7쪽 + 입력용 엑셀**로 정리했습니다.
 
-- [최신 결과와 연구 재개 안내](research/2026-12-01/README.md)
-- [카드뉴스 PDF](research/2026-12-01/rollpress-dx-3sets-v2/Rollpress_DX_3sets_v2.pdf) · [전체 묶음 ZIP](research/2026-12-01/rollpress-dx-3sets-v2/Rollpress_DX_3sets_v2_package.zip)
-- [기록 항목과 공변량](research/2026-12-01/rollpress-dx-3sets-v2/RECORD_PLAN_v2.txt) · [논문별 근거와 적용 한계](research/2026-12-01/rollpress-dx-3sets-v2/review/ALL_PAPERS_REVIEW.txt)
+- [회의 자료 v3 안내](research/2026-12-01/rollpress-dx-meeting-v3/README.md)
+- [회의용 PDF](research/2026-12-01/rollpress-dx-meeting-v3/Rollpress_DX_meeting_v3.pdf) · [실제 입력용 엑셀](research/2026-12-01/rollpress-dx-meeting-v3/Rollpress_DX_meeting_record_forms_v3.xlsx)
+- [전체 연구 기록과 재개 안내](research/2026-12-01/README.md)
+- [세부 기록 항목과 공변량 · v2](research/2026-12-01/rollpress-dx-3sets-v2/RECORD_PLAN_v2.txt) · [논문별 근거와 적용 한계](research/2026-12-01/rollpress-dx-3sets-v2/review/ALL_PAPERS_REVIEW.txt)
 
-기존 분석 인계 자료도 `extraction_kit/`와 루트 분석 파일에 수록했습니다. 과거 인계·v1 문서는 당시 상태를 보존한 기록이며, 현재 설계는 위 최신 결과를 기준으로 확인하세요.
+v3는 기존 논문 검토와 124개 기록 설계를 회의용 양식으로 편집한 자료입니다. 보유 논문 74편은 변수 중심으로 검토했으며, 전체 도표·수치 전수 검증 및 실제 설비 검증과는 구분합니다. 과거 카드뉴스·인계·v1 문서는 당시 상태를 보존했습니다.
 
 ## 이용 방법
 

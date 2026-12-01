@@ -1,0 +1,1209 @@
+{
+  "version": "v3_meeting_forms",
+  "date": "2026-12-01",
+  "configuration": "서로 다른 롤 세트 3개 순차 통과",
+  "purpose": "회의 안건별 실제 입력표 협의",
+  "scope": "회의용 핵심 양식; 장비 연결·자동수집 구현 완료 아님",
+  "source_record_plan": "D:\\Codex\\2026-12-01\\rollpress-dx-cardnews-v2\\outputs\\RECORD_PLAN_v2.json",
+  "sheets": [
+    {
+      "sheet": "00_회의목차",
+      "topic": "회의 목차",
+      "title": "롤프레스 DX 기록 항목 협의",
+      "subtitle": "서로 다른 롤 세트 3개 · 오늘은 기록 범위와 수집 방법을 정합니다.",
+      "context": [],
+      "tables": [
+        {
+          "id": "agenda",
+          "title": "논의할 안건",
+          "row_unit": "안건 1개",
+          "columns": [
+            {
+              "key": "no",
+              "label": "번호",
+              "width": 8,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "topic",
+              "label": "안건",
+              "width": 24,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "form",
+              "label": "확인할 기록표",
+              "width": 40,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "decision",
+              "label": "회의에서 정할 것",
+              "width": 48,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {
+              "no": "01",
+              "topic": "시험·재료 정보",
+              "form": "시험 번호, 배합, 앞 공정, 처음 상태",
+              "decision": "비교할 재료와 시험을 어떻게 구분할지"
+            },
+            {
+              "no": "02",
+              "topic": "세트별 운전 조건",
+              "form": "1·2·3차 설정표와 실제 신호 기록",
+              "decision": "세트마다 조절·저장할 수 있는 값"
+            },
+            {
+              "no": "03",
+              "topic": "세트 사이 상태",
+              "form": "같은 재료의 이동 시간과 중간 상태",
+              "decision": "어디에서 무엇을 측정할지"
+            },
+            {
+              "no": "04",
+              "topic": "품질·셀 평가",
+              "form": "단계 전후 두께, 결함, 셀 평가 기록",
+              "decision": "매번 확인할 것과 대표 샘플 측정"
+            },
+            {
+              "no": "05",
+              "topic": "수집 방법·담당",
+              "form": "수집 방식, 주기, 담당, 미확정 사항",
+              "decision": "자동으로 남길 것과 사람이 남길 것"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "decision": "각 표를 보면서 채택할 항목, 기록 주기, 담당을 정합니다.",
+      "notes": [
+        "본문은 실제 입력 형태를 보여주는 회의안입니다. 124개 상세 항목과 문헌 근거는 부록에 보존했습니다.",
+        "설비의 독립 제어·센서·투입 방식은 아직 확인할 사항입니다. 임의의 운전값은 넣지 않았습니다."
+      ]
+    },
+    {
+      "sheet": "01_시험재료",
+      "topic": "01 시험·재료 정보",
+      "title": "시험과 투입 재료 기록표",
+      "subtitle": "한 장의 기준: 시험 1회. 서로 다른 제조 묶음과 원래 시트·롤은 구분합니다.",
+      "context": [],
+      "tables": [
+        {
+          "id": "trial",
+          "title": "시험 기본 정보",
+          "row_unit": "시험 1회",
+          "columns": [
+            {
+              "key": "item",
+              "label": "항목",
+              "width": 27,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "value",
+              "label": "기록",
+              "width": 40,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "guide",
+              "label": "작성 기준",
+              "width": 57,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {
+              "item": "시험 번호",
+              "value": null,
+              "guide": "시험을 구분하는 번호"
+            },
+            {
+              "item": "시험 날짜",
+              "value": null,
+              "guide": "YYYY-MM-DD"
+            },
+            {
+              "item": "제조 묶음 번호",
+              "value": null,
+              "guide": "실제로 함께 섞고 만든 재료 묶음"
+            },
+            {
+              "item": "원래 시트·롤 번호",
+              "value": null,
+              "guide": "잘라낸 샘플의 원래 재료"
+            },
+            {
+              "item": "투입 방식",
+              "value": null,
+              "guide": "시트 / 연속 이송 / 분말 투입 여부"
+            },
+            {
+              "item": "대상 재료",
+              "value": null,
+              "guide": "양극 / 음극 / 고체전해질막"
+            },
+            {
+              "item": "앞 공정 기록",
+              "value": null,
+              "guide": "혼합·막 만들기·건조·이전 압연 기록 파일"
+            },
+            {
+              "item": "보관·노출 기록",
+              "value": null,
+              "guide": "개봉·보관·공기 노출 시간과 환경 기록"
+            },
+            {
+              "item": "작업 기준 버전",
+              "value": null,
+              "guide": "배합·작업 방법의 당시 버전"
+            },
+            {
+              "item": "기록 담당",
+              "value": null,
+              "guide": "실제 작성 또는 확인한 담당"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": "materials",
+          "title": "실제로 넣은 재료",
+          "row_unit": "재료 구성품 1개",
+          "columns": [
+            {
+              "key": "material",
+              "label": "재료명",
+              "width": 22,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "lot",
+              "label": "재료 생산번호",
+              "width": 26,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "mass",
+              "label": "실제 넣은 무게 (g)",
+              "width": 23,
+              "type": "number",
+              "unit": "g"
+            },
+            {
+              "key": "source",
+              "label": "배합·성적서 파일",
+              "width": 48,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {},
+            {},
+            {},
+            {}
+          ],
+          "notes": []
+        }
+      ],
+      "decision": "재료 묶음과 시트·롤 번호를 어디서 가져올지 정합니다.",
+      "notes": [
+        "원재료 정보와 앞 공정 기록은 기존 파일을 연결합니다. 매번 다시 쓰지 않습니다.",
+        "처음 두께·폭·전극 무게는 품질표에 투입 전 측정으로 남깁니다. 분말 투입에는 막 두께를 강제하지 않습니다."
+      ]
+    },
+    {
+      "sheet": "02_세트설정",
+      "topic": "02 세트별 운전 조건",
+      "title": "1·2·3차 설정 기록표",
+      "subtitle": "한 장의 기준: 같은 조건이 적용되는 재료 구간. 조건이 바뀌면 새 기록을 만듭니다.",
+      "context": [
+        "시험 번호",
+        "원래 시트·롤 번호",
+        "재료 구간·위치",
+        "조건 버전",
+        "적용 시작·종료 시각",
+        "적용 위치 범위"
+      ],
+      "tables": [
+        {
+          "id": "settings",
+          "title": "세트별 설정",
+          "row_unit": "설정 항목 1개",
+          "columns": [
+            {
+              "key": "item",
+              "label": "항목",
+              "width": 33,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "unit",
+              "label": "단위",
+              "width": 12,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "s1",
+              "label": "1차",
+              "width": 18,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "s2",
+              "label": "2차",
+              "width": 18,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "s3",
+              "label": "3차",
+              "width": 18,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "guide",
+              "label": "적용 기준",
+              "width": 45,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {
+              "item": "제어 방식",
+              "unit": "-",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "간격 / 힘 / 기타; 실제 지원 방식"
+            },
+            {
+              "item": "왼쪽 롤 간격",
+              "unit": "µm",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "설정값"
+            },
+            {
+              "item": "오른쪽 롤 간격",
+              "unit": "µm",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "설정값"
+            },
+            {
+              "item": "위 롤 온도",
+              "unit": "°C",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "설정값"
+            },
+            {
+              "item": "아래 롤 온도",
+              "unit": "°C",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "설정값"
+            },
+            {
+              "item": "위 롤 회전수",
+              "unit": "rpm",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "회전수로 설정하는 경우"
+            },
+            {
+              "item": "아래 롤 회전수",
+              "unit": "rpm",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "회전수로 설정하는 경우"
+            },
+            {
+              "item": "위 롤 표면 속도",
+              "unit": "m/min",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "표면 속도로 설정하는 경우"
+            },
+            {
+              "item": "아래 롤 표면 속도",
+              "unit": "m/min",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "표면 속도로 설정하는 경우"
+            },
+            {
+              "item": "누르는 힘 목표 또는 한도",
+              "unit": "kN",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "지원하는 경우만; 목표/한도 구분"
+            },
+            {
+              "item": "힘 값의 의미",
+              "unit": "-",
+              "s1": null,
+              "s2": null,
+              "s3": null,
+              "guide": "목표 / 한도 / 해당 없음"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "decision": "세트별 독립 조절 여부와 실제 설정 단위를 확인합니다.",
+      "notes": [
+        "설정과 실제 측정은 다른 표에 남깁니다. 제어값을 공유하면 공유 관계를 표시합니다.",
+        "회전수와 표면 속도는 별도 항목입니다. 장비 단위가 다르면 단위 정의부터 수정합니다.",
+        "변경 이유: ____________________  /  공용 제어 또는 미지원 항목: ____________________"
+      ]
+    },
+    {
+      "sheet": "03_실제신호",
+      "topic": "02 세트별 운전 조건",
+      "title": "실제 신호 연결표",
+      "subtitle": "한 행의 기준: 같은 재료 구간을 지난 센서 신호 1개. 장비 원본 파일을 우선 연결합니다.",
+      "context": [
+        "시험 번호",
+        "원래 시트·롤 번호",
+        "재료 구간·위치",
+        "조건 버전"
+      ],
+      "tables": [
+        {
+          "id": "signals",
+          "title": "실제 측정 기록",
+          "row_unit": "시각 × 세트 × 재료 위치 × 측정 항목",
+          "columns": [
+            {
+              "key": "stage",
+              "label": "세트",
+              "width": 10,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "time",
+              "label": "측정 시각",
+              "width": 23,
+              "type": "datetime",
+              "unit": null
+            },
+            {
+              "key": "position",
+              "label": "재료 구간·위치",
+              "width": 25,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "item",
+              "label": "측정 항목",
+              "width": 29,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "unit",
+              "label": "단위",
+              "width": 11,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "value",
+              "label": "측정값",
+              "width": 17,
+              "type": "number",
+              "unit": null
+            },
+            {
+              "key": "status",
+              "label": "측정 상태",
+              "width": 20,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "source",
+              "label": "원본 파일·신호명",
+              "width": 38,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {
+              "stage": "1차",
+              "time": null,
+              "position": null,
+              "item": "왼쪽 실제 롤 간격",
+              "unit": "µm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "1차",
+              "time": null,
+              "position": null,
+              "item": "오른쪽 실제 롤 간격",
+              "unit": "µm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "1차",
+              "time": null,
+              "position": null,
+              "item": "누르는 힘",
+              "unit": "kN",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "1차",
+              "time": null,
+              "position": null,
+              "item": "위 롤 표면 온도",
+              "unit": "°C",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "1차",
+              "time": null,
+              "position": null,
+              "item": "아래 롤 표면 온도",
+              "unit": "°C",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "1차",
+              "time": null,
+              "position": null,
+              "item": "위 롤 회전수",
+              "unit": "rpm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "1차",
+              "time": null,
+              "position": null,
+              "item": "아래 롤 회전수",
+              "unit": "rpm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "1차",
+              "time": null,
+              "position": null,
+              "item": "재료 이동 속도",
+              "unit": "m/min",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "2차",
+              "time": null,
+              "position": null,
+              "item": "왼쪽 실제 롤 간격",
+              "unit": "µm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "2차",
+              "time": null,
+              "position": null,
+              "item": "오른쪽 실제 롤 간격",
+              "unit": "µm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "2차",
+              "time": null,
+              "position": null,
+              "item": "누르는 힘",
+              "unit": "kN",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "2차",
+              "time": null,
+              "position": null,
+              "item": "위 롤 표면 온도",
+              "unit": "°C",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "2차",
+              "time": null,
+              "position": null,
+              "item": "아래 롤 표면 온도",
+              "unit": "°C",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "2차",
+              "time": null,
+              "position": null,
+              "item": "위 롤 회전수",
+              "unit": "rpm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "2차",
+              "time": null,
+              "position": null,
+              "item": "아래 롤 회전수",
+              "unit": "rpm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "2차",
+              "time": null,
+              "position": null,
+              "item": "재료 이동 속도",
+              "unit": "m/min",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "3차",
+              "time": null,
+              "position": null,
+              "item": "왼쪽 실제 롤 간격",
+              "unit": "µm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "3차",
+              "time": null,
+              "position": null,
+              "item": "오른쪽 실제 롤 간격",
+              "unit": "µm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "3차",
+              "time": null,
+              "position": null,
+              "item": "누르는 힘",
+              "unit": "kN",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "3차",
+              "time": null,
+              "position": null,
+              "item": "위 롤 표면 온도",
+              "unit": "°C",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "3차",
+              "time": null,
+              "position": null,
+              "item": "아래 롤 표면 온도",
+              "unit": "°C",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "3차",
+              "time": null,
+              "position": null,
+              "item": "위 롤 회전수",
+              "unit": "rpm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "3차",
+              "time": null,
+              "position": null,
+              "item": "아래 롤 회전수",
+              "unit": "rpm",
+              "value": null,
+              "status": null,
+              "source": null
+            },
+            {
+              "stage": "3차",
+              "time": null,
+              "position": null,
+              "item": "재료 이동 속도",
+              "unit": "m/min",
+              "value": null,
+              "status": null,
+              "source": null
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "decision": "자동 저장할 신호와 센서가 없어 남길 수 없는 값을 구분합니다.",
+      "notes": [
+        "PDF에는 기록 모양을 보여주는 일부 행을 표시했습니다. 엑셀에는 세트별 8개 항목의 빈 행이 있습니다.",
+        "상태는 측정 / 미측정 / 측정 실패 / 해당 없음으로 구분합니다. 입력 전 빈칸은 0이 아닙니다.",
+        "위치 센서 변위나 환산 간격을 실제 간격으로 쓰지 않습니다. 공용 힘 센서 하나를 세 세트에 복사하지 않습니다.",
+        "원래 장비 로그를 손으로 옮겨 적을 필요는 없습니다. 센서 정의·시간 지연·좌표 연결은 수집 결정표에서 정합니다."
+      ]
+    },
+    {
+      "sheet": "04_세트사이",
+      "topic": "03 세트 사이 상태",
+      "title": "이동 시간과 중간 상태 기록표",
+      "subtitle": "한 장의 기준: 같은 재료 구간의 이동. 같은 시각만으로 재료를 연결하지 않습니다.",
+      "context": [
+        "시험 번호",
+        "원래 시트·롤 번호",
+        "재료 구간·위치",
+        "조건 버전"
+      ],
+      "tables": [
+        {
+          "id": "transfer",
+          "title": "세트 사이 이동",
+          "row_unit": "같은 재료의 이동 1건",
+          "columns": [
+            {
+              "key": "between",
+              "label": "이동 구간",
+              "width": 16,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "exit",
+              "label": "앞 세트 이탈 시각",
+              "width": 27,
+              "type": "datetime",
+              "unit": null
+            },
+            {
+              "key": "entry",
+              "label": "다음 세트 진입 시각",
+              "width": 27,
+              "type": "datetime",
+              "unit": null
+            },
+            {
+              "key": "stop",
+              "label": "정지 여부",
+              "width": 17,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "reason",
+              "label": "정지·대기 이유",
+              "width": 33,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "source",
+              "label": "원본 기록",
+              "width": 31,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {
+              "between": "1차 → 2차"
+            },
+            {
+              "between": "2차 → 3차"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": "interstate",
+          "title": "다음 세트에 들어가기 전 상태",
+          "row_unit": "이동 구간 × 측정 항목",
+          "columns": [
+            {
+              "key": "between",
+              "label": "이동 구간",
+              "width": 16,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "time",
+              "label": "측정 시각",
+              "width": 25,
+              "type": "datetime",
+              "unit": null
+            },
+            {
+              "key": "item",
+              "label": "측정 항목",
+              "width": 30,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "unit",
+              "label": "단위",
+              "width": 12,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "value",
+              "label": "측정값",
+              "width": 18,
+              "type": "number",
+              "unit": null
+            },
+            {
+              "key": "status",
+              "label": "측정 상태",
+              "width": 22,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "source",
+              "label": "방법·원본 기록",
+              "width": 32,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {
+              "between": "1차 → 2차",
+              "item": "재료 온도",
+              "unit": "°C"
+            },
+            {
+              "between": "1차 → 2차",
+              "item": "당기는 힘",
+              "unit": "N"
+            },
+            {
+              "between": "2차 → 3차",
+              "item": "재료 온도",
+              "unit": "°C"
+            },
+            {
+              "between": "2차 → 3차",
+              "item": "당기는 힘",
+              "unit": "N"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "decision": "중간 측정 위치와 멈추지 않고 측정할 수 있는 항목을 정합니다.",
+      "notes": [
+        "당기는 힘은 연속 이송 등 해당하는 경우에만 기록합니다. 센서가 없으면 실측은 미측정입니다.",
+        "이송 방향·앞뒷면·좌우 치우침·공기 노출 기록: __________________________________________",
+        "앞 세트 직후 두께를 다음 세트 직전 두께로 대신하지 않습니다. 중간 측정 때문에 멈춘 시험은 별도 표시합니다."
+      ]
+    },
+    {
+      "sheet": "05_품질평가",
+      "topic": "04 품질·셀 평가",
+      "title": "단계별 품질과 셀 평가 기록표",
+      "subtitle": "한 장의 기준: 샘플 1개. 채취 위치와 측정 시점을 함께 남깁니다.",
+      "context": [
+        "시험 번호",
+        "원래 시트·롤 번호",
+        "재료 구간·위치",
+        "조건 버전",
+        "샘플 번호·채취 위치",
+        "평가 대상으로 고른 이유"
+      ],
+      "tables": [
+        {
+          "id": "quality",
+          "title": "단계 전후 측정",
+          "row_unit": "샘플 × 단계 전후 × 측정 항목",
+          "columns": [
+            {
+              "key": "phase",
+              "label": "측정 단계",
+              "width": 22,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "item",
+              "label": "항목",
+              "width": 20,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "value",
+              "label": "측정값",
+              "width": 16,
+              "type": "number",
+              "unit": null
+            },
+            {
+              "key": "unit",
+              "label": "단위",
+              "width": 11,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "time",
+              "label": "측정 시각",
+              "width": 25,
+              "type": "datetime",
+              "unit": null
+            },
+            {
+              "key": "elapsed",
+              "label": "압연 후 경과 (s)",
+              "width": 24,
+              "type": "number",
+              "unit": "s"
+            },
+            {
+              "key": "method",
+              "label": "방법·층 구성",
+              "width": 28,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "status",
+              "label": "측정 상태",
+              "width": 20,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {
+              "phase": "1차 투입 전",
+              "item": "두께",
+              "unit": "µm"
+            },
+            {
+              "phase": "1차 직후",
+              "item": "두께",
+              "unit": "µm"
+            },
+            {
+              "phase": "2차 투입 전",
+              "item": "두께",
+              "unit": "µm"
+            },
+            {
+              "phase": "2차 직후",
+              "item": "두께",
+              "unit": "µm"
+            },
+            {
+              "phase": "3차 투입 전",
+              "item": "두께",
+              "unit": "µm"
+            },
+            {
+              "phase": "3차 직후",
+              "item": "두께",
+              "unit": "µm"
+            },
+            {
+              "phase": "측정 단계 지정",
+              "item": "폭",
+              "unit": "mm"
+            },
+            {
+              "phase": "측정 단계 지정",
+              "item": "전극 무게",
+              "unit": "mg"
+            },
+            {
+              "phase": "측정 단계 지정",
+              "item": "측정 넓이",
+              "unit": "cm²"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": "cell",
+          "title": "셀 평가 연결",
+          "row_unit": "샘플에서 만든 셀 1개",
+          "columns": [
+            {
+              "key": "cell",
+              "label": "셀 번호",
+              "width": 20,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "sample",
+              "label": "샘플 번호",
+              "width": 20,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "protocol",
+              "label": "조립·평가 조건 파일",
+              "width": 37,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "raw",
+              "label": "원본 결과·곡선 파일",
+              "width": 39,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {}
+          ],
+          "notes": []
+        }
+      ],
+      "decision": "매번 확인할 품질과 대표 샘플에서 볼 항목을 정합니다.",
+      "notes": [
+        "압연 후 경과 기준: 1차 직후·2차 투입 전은 1차 이탈부터, 2차 직후·3차 투입 전은 2차 이탈부터, 3차 직후는 3차 이탈부터. 1차 투입 전은 해당 없음.",
+        "결함 사진·판정 / 제외·실패 이유 / 정밀 측정 원자료: __________________________________________",
+        "셀 조건 파일에는 조립·추가 가압·시험 중 힘 또는 압력·온도·충방전 방법과 결과 정규화 기준을 함께 남깁니다.",
+        "같은 재료 묶음·원래 시트/롤의 반복 샘플과 셀은 연결을 유지합니다. 중간 측정으로 멈춘 경우도 표시합니다."
+      ]
+    },
+    {
+      "sheet": "06_수집결정",
+      "topic": "05 수집 방법·담당",
+      "title": "수집 방법과 담당 결정표",
+      "subtitle": "회의에서 결정할 칸입니다. 제안한 수집 경로와 실제 확정 내용을 구분합니다.",
+      "context": [
+        "회의 날짜",
+        "참석자"
+      ],
+      "tables": [
+        {
+          "id": "collection",
+          "title": "항목별 수집 계획",
+          "row_unit": "수집 항목·신호 1개",
+          "columns": [
+            {
+              "key": "group",
+              "label": "기록 범위",
+              "width": 26,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "proposal",
+              "label": "수집 경로 제안",
+              "width": 32,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "actual",
+              "label": "확정한 위치·방법",
+              "width": 35,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "frequency",
+              "label": "주기",
+              "width": 20,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "owner",
+              "label": "담당",
+              "width": 18,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "status",
+              "label": "확인 상태",
+              "width": 21,
+              "type": "text",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {
+              "group": "시험·재료",
+              "proposal": "기존 제조 기록 연결"
+            },
+            {
+              "group": "1·2·3차 설정",
+              "proposal": "장비 설정 이력"
+            },
+            {
+              "group": "세트별 실제 신호",
+              "proposal": "기존 장비 로그 우선"
+            },
+            {
+              "group": "세트 사이 상태",
+              "proposal": "센서 또는 대표 샘플"
+            },
+            {
+              "group": "두께·결함·정밀 평가",
+              "proposal": "측정 계획에 따라"
+            },
+            {
+              "group": "셀 평가",
+              "proposal": "기존 시험 파일 연결"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": "decisions",
+          "title": "미확정 사항과 다음 조치",
+          "row_unit": "확인 과제 1개",
+          "columns": [
+            {
+              "key": "item",
+              "label": "확인할 내용",
+              "width": 43,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "decision",
+              "label": "결정·다음 조치",
+              "width": 48,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "owner",
+              "label": "담당",
+              "width": 22,
+              "type": "text",
+              "unit": null
+            },
+            {
+              "key": "due",
+              "label": "완료 예정일",
+              "width": 24,
+              "type": "date",
+              "unit": null
+            }
+          ],
+          "rows": [
+            {
+              "item": "세트별 제어·공유 센서·실제 단위"
+            },
+            {
+              "item": "시트/연속 이송 및 중간 계측 위치"
+            },
+            {
+              "item": "재료 위치와 장비 시간 연결"
+            },
+            {
+              "item": "첫 시험에서 볼 항목·샘플 선정 기준"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "decision": "첫 시험에 적용할 항목과 담당·기한까지 정하면 회의를 마칩니다.",
+      "notes": [
+        "확인 상태: 미정 / 확인 중 / 확정 / 해당 없음. 아직 정하지 않은 주기와 담당은 빈칸으로 남겼습니다.",
+        "상세 정의·조건부 항목은 별첨 124개 기록 설계와 논문별 근거에서 확인합니다."
+      ]
+    }
+  ],
+  "states": [
+    "측정",
+    "미측정",
+    "측정 실패",
+    "해당 없음"
+  ],
+  "decision_states": [
+    "미정",
+    "확인 중",
+    "확정",
+    "해당 없음"
+  ],
+  "workbook_notes": [
+    "시험·재료의 기본 번호는 한 곳에서 입력하고 가능한 경우 나머지 양식에서 참조.",
+    "이 양식은 같은 시험/재료구간의 기록을 검토하기 위한 시작 양식이다. 조건 변경·다른 샘플은 새 기록을 만들고 원래 번호 연결을 유지한다.",
+    "숫자 칸의 미측정은 빈칸+측정 상태로 남긴다. 0과 구분한다.",
+    "엑셀에 원시 시계열 전체를 수기로 옮기지 않고 원본 파일과 신호를 연결한다."
+  ]
+}
