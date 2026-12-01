@@ -10,14 +10,14 @@
 
 ## 최신 Rollpress AX / DX 연구 결과
 
-**서로 다른 롤 세트 3개**를 기준으로, 회의에서 주제를 잡고 실제 기록 항목을 정할 수 있도록 **큰 목차 5개 + 기록표 중심의 회의 자료 7쪽 + 입력용 엑셀**로 정리했습니다.
+**서로 다른 롤 세트 3개**를 기준으로, 기존 124개 기록 항목의 문헌 사용·실험 기록 가능성·분석 활용을 다시 검토하고 **Swiss + Carbon 형식의 목차·실제 기록표**로 정리했습니다.
 
-- [회의 자료 v3 안내](research/2026-12-01/rollpress-dx-meeting-v3/README.md)
-- [회의용 PDF](research/2026-12-01/rollpress-dx-meeting-v3/Rollpress_DX_meeting_v3.pdf) · [실제 입력용 엑셀](research/2026-12-01/rollpress-dx-meeting-v3/Rollpress_DX_meeting_record_forms_v3.xlsx)
-- [전체 연구 기록과 재개 안내](research/2026-12-01/README.md)
-- [세부 기록 항목과 공변량 · v2](research/2026-12-01/rollpress-dx-3sets-v2/RECORD_PLAN_v2.txt) · [논문별 근거와 적용 한계](research/2026-12-01/rollpress-dx-3sets-v2/review/ALL_PAPERS_REVIEW.txt)
+- [최신 v4 검토 결과와 사용 안내](research/2026-12-01/rollpress-dx-swiss-carbon-v4/README.md)
+- [회의용 PDF · 10쪽](research/2026-12-01/rollpress-dx-swiss-carbon-v4/Rollpress_DX_SwissCarbon_v4.pdf) · [실제 입력용 엑셀](research/2026-12-01/rollpress-dx-swiss-carbon-v4/Rollpress_DX_SwissCarbon_v4.xlsx)
+- [124항목별 근거·기록 방법·실제 쓰임](research/2026-12-01/rollpress-dx-swiss-carbon-v4/PARAMETER_AUDIT_v4.txt)
+- [전체 연구 기록과 이전 버전](research/2026-12-01/README.md)
 
-v3는 기존 논문 검토와 124개 기록 설계를 회의용 양식으로 편집한 자료입니다. 보유 논문 74편은 변수 중심으로 검토했으며, 전체 도표·수치 전수 검증 및 실제 설비 검증과는 구분합니다. 과거 카드뉴스·인계·v1 문서는 당시 상태를 보존했습니다.
+직접 근거 35 / 전이 근거 40 / 기록 설계 37 / 이번 미확인 12개입니다. 문헌에서 사용한 사실과 현재 장비에서 기록 가능·사용 중인지는 구분합니다. 실제 신호·실험 데이터가 없어 현장 사용 여부와 변수 중요도는 아직 미확인입니다. 보유 74편의 기존 변수 중심 검토를 재사용하고 관련 원문을 재대조했으며, 모든 도표·수치 전수 검증을 뜻하지 않습니다. 이전 v2·v3와 원본 PDF는 보존했습니다.
 
 ## 이용 방법
 

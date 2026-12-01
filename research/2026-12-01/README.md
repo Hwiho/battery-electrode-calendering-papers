@@ -2,7 +2,18 @@
 
 현재 기준은 **서로 다른 롤 세트 3개를 순서대로 통과하는 구조**입니다. 같은 장비 3회 통과·롤 원통 총 3개라는 이전 해석은 폐기했습니다. 시트/연속 이송, 분말 투입, 세트별 독립 제어와 센서 설치는 현장 확인 사항입니다.
 
-## 회의용 자료 · v3
+## 최신 검토·회의 양식 · v4 Swiss Carbon
+
+기존 124항목을 문헌 사용·측정 가능 조건·분석 활용으로 개별 재판정했습니다. 기본 41 / 조건부 46 / 최초·변경 시 19 / 계산 10 / 별도 연구 6 / 초기 보류 2개로 나눴으며 매 시험 수기 칸 수가 아닙니다.
+
+- [검토 결과와 실제 기록 방식](rollpress-dx-swiss-carbon-v4/README.md)
+- [회의용 PDF · 10쪽](rollpress-dx-swiss-carbon-v4/Rollpress_DX_SwissCarbon_v4.pdf) · [입력용 엑셀](rollpress-dx-swiss-carbon-v4/Rollpress_DX_SwissCarbon_v4.xlsx)
+- [124항목 개별 근거](rollpress-dx-swiss-carbon-v4/PARAMETER_AUDIT_v4.txt) · [활용 검증 계획](rollpress-dx-swiss-carbon-v4/USAGE_VALIDATION_PLAN.txt)
+- [전체 묶음 ZIP](rollpress-dx-swiss-carbon-v4/Rollpress_DX_SwissCarbon_v4_package.zip) · [진행 기록](rollpress-dx-swiss-carbon-v4/PROGRESS_LOG.txt)
+
+문헌 직접 사용 35 / 다른 소재·정의 근거 40 / 기록 설계 37 / 이번 사용 미확인 12개입니다. 실제 설비 신호와 실험 로그 없이 현장 사용·변수 중요도는 확정하지 않았습니다. 상세 정의의 출발점은 v2이고, **현재 채택 구분과 양식은 v4를 기준으로** 보세요.
+
+## 이전 회의용 자료 · v3
 
 회의 목차를 **시험·재료 / 세트별 운전 / 세트 사이 상태 / 품질·셀 평가 / 수집 방법·담당**으로 나누고, 실제 작성할 표를 함께 배치했습니다.
 
@@ -42,7 +53,7 @@ GitHub에서는 PDF·PNG·TXT·JSON으로 열람할 수 있습니다. HTML은 �
 - [기존 분석 추출 자료](../../extraction_kit) · [당시 인계 안내](../../CLOUD_HANDOFF.txt)
 - [이전 기록 설계 v1](archive/record-design-v1) · [이전 카드뉴스 v1](archive/cardnews-v1)
 
-이전 버전과 인계 안내는 **당시 상태를 보존한 기록**입니다. 현재 3세트 구성과 변수의 상세 정의는 v2를, 회의 안건과 실제 기록 양식은 v3를 기준으로 보세요. 기존 추출 항목 사전 162개와 v2 기록 설계 124개는 목적·단위가 다른 목록이므로 단순 개수 비교로 대체 여부를 판단하지 않습니다. 과거 검증 문서의 137편·40 PDF 등의 수치도 현재 현황과 구분해야 합니다.
+이전 버전과 인계 안내는 **당시 상태를 보존한 기록**입니다. 현재 3세트 구성·상세 정의의 출발점은 v2이며, 채택 구분·근거 재판정과 실제 기록 양식은 v4를 기준으로 보세요. 기존 추출 항목 사전 162개와 v2 기록 설계 124개는 목적·단위가 다른 목록이므로 단순 개수 비교로 대체 여부를 판단하지 않습니다. 과거 검증 문서의 137편·40 PDF 등의 수치도 현재 현황과 구분해야 합니다.
 
 ## 경로·재개·무결성
 
@@ -53,3 +64,5 @@ GitHub에서는 PDF·PNG·TXT·JSON으로 열람할 수 있습니다. HTML은 �
 `UPLOAD_CONTENTS.json`은 이번에 복사한 결과물의 SHA-256 목록입니다. 최신 v2의 `MANIFEST.json`과 ZIP 내부 결과도 원본과 대조했습니다. 파일 해시를 보존하기 위해 이 날짜의 연구 결과와 기존 분석 인계 자료는 Git 줄바꿈 변환 대상에서 제외했습니다.
 
 v3 회의 자료는 별도 폴더에 추가했습니다. `rollpress-dx-meeting-v3/MANIFEST.json`은 v3 결과물의 SHA-256 목록입니다. 기존 `UPLOAD_CONTENTS.json`은 앞선 v2·인계 자료 업로드 당시의 목록으로 보존합니다.
+
+v4 결과물은 `rollpress-dx-swiss-carbon-v4/MANIFEST.json`에 SHA-256으로 기록했습니다. 이전 업로드 목록·검토 기록은 변경하지 않았습니다.

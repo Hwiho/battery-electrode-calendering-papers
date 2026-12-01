@@ -1,0 +1,97 @@
+{
+  "output": "D:/Codex/2026-12-01/rollpress-dx-swiss-carbon-v4/outputs/Rollpress_DX_SwissCarbon_v4.xlsx",
+  "source_schema_sha256": "34518b7c6b10f4fd42989b77a8bf177efb17141cc12b099b1f1f00df198d341f",
+  "source_audit_sha256": "327207f4f9b2dcb1e4c72201c89070dec3f9791cde9558e1ff7fc59dc7004bed",
+  "sheet_count": 9,
+  "table_count": 12,
+  "blank_input_cells_verified": 177,
+  "reference_checks": [
+    {
+      "sheet": "02_세트설정",
+      "addr": "B6",
+      "source": "B8",
+      "label": "시험 번호"
+    },
+    {
+      "sheet": "03_신호연결",
+      "addr": "B6",
+      "source": "B8",
+      "label": "시험 번호"
+    },
+    {
+      "sheet": "04_기본품질",
+      "addr": "B6",
+      "source": "B8",
+      "label": "시험 번호"
+    },
+    {
+      "sheet": "02_세트설정",
+      "addr": "B7",
+      "source": "B10",
+      "label": "원래 시트·롤 번호"
+    },
+    {
+      "sheet": "03_신호연결",
+      "addr": "B7",
+      "source": "B10",
+      "label": "원래 시트·롤 번호"
+    },
+    {
+      "sheet": "04_기본품질",
+      "addr": "B8",
+      "source": "B10",
+      "label": "원래 시트·롤 번호"
+    }
+  ],
+  "measurement_values_fabricated": false,
+  "formula_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "visual_review": "complete: all sheets reviewed; final conditional and calculated-value sheets checked after last changes",
+  "engine": "Artifact Tool recalculation and all-sheet rendering; native Excel not opened",
+  "audit_records_verified": 124,
+  "saved_xlsx_verified": true,
+  "all_filter_tables": true,
+  "formula_errors": false,
+  "formulas": [
+    {
+      "sheet": "02_세트설정",
+      "cell": "B6",
+      "formula": "IF('01_시험재료'!B8=\"\",\"\",'01_시험재료'!B8)",
+      "cached_value": null
+    },
+    {
+      "sheet": "02_세트설정",
+      "cell": "B7",
+      "formula": "IF('01_시험재료'!B10=\"\",\"\",'01_시험재료'!B10)",
+      "cached_value": null
+    },
+    {
+      "sheet": "03_신호연결",
+      "cell": "B6",
+      "formula": "IF('01_시험재료'!B8=\"\",\"\",'01_시험재료'!B8)",
+      "cached_value": null
+    },
+    {
+      "sheet": "03_신호연결",
+      "cell": "B7",
+      "formula": "IF('01_시험재료'!B10=\"\",\"\",'01_시험재료'!B10)",
+      "cached_value": null
+    },
+    {
+      "sheet": "04_기본품질",
+      "cell": "B6",
+      "formula": "IF('01_시험재료'!B8=\"\",\"\",'01_시험재료'!B8)",
+      "cached_value": null
+    },
+    {
+      "sheet": "04_기본품질",
+      "cell": "B8",
+      "formula": "IF('01_시험재료'!B10=\"\",\"\",'01_시험재료'!B10)",
+      "cached_value": null
+    }
+  ],
+  "header_freeze_record_sheets": true,
+  "native_excel_opened": false,
+  "file_bytes": 86157,
+  "audit_display_cells_compared_with_latest_json": 1488,
+  "output_sha256": "1ccee4f7caffb0e025886c22f2e8faaac9ee3db2e56fda82bc0f73d315422f93"
+}
