@@ -1,6 +1,6 @@
 {
   "searched_on": "2026-12-01",
-  "scope": "배터리 전극 롤프레스/캘린더링 공정 변수; 습식 중심, 건식·반건식 확장",
+  "scope": "배터리 전극 롤프레스/캘린더링과 연결 공정·DX/AX; OA·구독 여부를 필터로 사용하지 않음",
   "records": [
     {
       "title": "Insights into Influencing Electrode Calendering on the Battery Performance",
@@ -2308,6 +2308,4195 @@
       "type": "연구논문·학술대회논문",
       "acquisition_note": "",
       "priority": ""
+    },
+    {
+      "doi": "10.7232/jkiie.2026.52.3.257",
+      "year": 2026,
+      "title": "Research of a Multi-Output Regression Model for Roll Gap Prediction in Roll-to-Roll Calendering of Dry Battery Electrodes",
+      "source_url": "https://www.jkiie.org/_common/do.php?a=current&aidx=49741&b=22&bidx=4466",
+      "variables": "라인 속도; 롤 온도; 롤 압력; 웹 장력; OS/DS 갭; 다중 출력 회귀",
+      "finding": "건식 다단 캘린더의 공정 로그로 여러 롤 갭을 동시에 예측하는 회귀모델을 비교한다.",
+      "why_useful": "실측 갭의 가상센서와 공정 로그 항목을 설계할 때 우선 참고. 예측 성능을 폐루프 제어 성능으로 간주하지 않는다.",
+      "relationship": "직접",
+      "evidence_scope": "출판사 초록 및 본문 일부 확인",
+      "oa_status": "closed",
+      "priority": "먼저 읽기",
+      "journal": "Journal of the Korean Institute of Industrial Engineers",
+      "authors": [
+        "Janghyun Mun",
+        "Hongseok Yoo",
+        "Jaeseok Jang"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://www.jkiie.org/_common/do.php?a=current&aidx=49741&b=22&bidx=4466"
+      ],
+      "pdf_urls": [],
+      "id": "P075",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "공개 본문 확인",
+      "access_label": "공개 본문 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.7232/jkiie.2026.52.3.257",
+        "https://api.openalex.org/works/https://doi.org/10.7232/jkiie.2026.52.3.257"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록 및 본문 일부 확인",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.jkiie.org/_common/do.php?a=current&aidx=49741&b=22&bidx=4466",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              15
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1002/advs.78248",
+      "variables": "압출·배치 혼합; NCM-SE 접촉; PTFE 네트워크; 롤 갭 시계열; 표면 결함; 인장강도; 이온·전자전도",
+      "finding": "황화물 건식 양극에서 압출 혼합과 고전단 배치 혼합을 비교하고 후속 비대칭 압연 필름의 결함·갭 변화·전도 특성과 성능을 연결한다. 이 연구 조건에서는 압출 혼합 시 더 균질한 필름과 향상된 성능을 보고한다.",
+      "source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78248",
+      "evidence_urls": [
+        "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78248",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658891/",
+        "https://api.crossref.org/works/10.1002/advs.78248"
+      ],
+      "pdf_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658891/pdf/"
+      ],
+      "evidence_scope": "출판사 초록·전극 제조·갭 시계열 설명·결론 확인; 전체 데이터 검수 미실시",
+      "relationship": "직접",
+      "why_useful": "AX1 갭 시계열과 AX2 표면 결함을 같은 혼합·압연 샘플에 연결하는 매우 가까운 사례. 자체 NCM+SE 양극 실험 설계 우선 참고.",
+      "priority": "먼저 읽기",
+      "title": "Microstructure Evolution in Dry‑Coated Sulfidic All‐Solid‐State Battery Cathodes: Investigating Core–Shell Particle Morphology",
+      "authors": [
+        "Michael Wolf",
+        "Aaron Stoeckle",
+        "Rebecca Wilhelm",
+        "Maximilian A. Plass",
+        "Milad Hosseini",
+        "Johannes Kriegler",
+        "Korbinian Huber",
+        "Simon Lux"
+      ],
+      "journal": "Advanced Science",
+      "year": 2026,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "oa_status": "gold",
+      "checked_on": "2026-12-01",
+      "id": "P076",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/advs.78248",
+        "https://api.openalex.org/works/https://doi.org/10.1002/advs.78248"
+      ],
+      "evidence": "출판사 초록·전극 제조·갭 시계열 설명·결론 확인; 전체 데이터 검수 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78248",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/advs.78248",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              12
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2025.237925",
+      "variables": "PTFE 섬유화 정도; 캘린더링 반복 횟수; 기계적 강도; 전극 균일도; 전고체 양극 성능",
+      "finding": "전고체 건식 양극에서 PTFE 섬유화 정도를 제어하고 기계적·전기화학적 특성을 비교한다. 소수의 캘린더링 단계로 제조 가능한 공정의 확장성을 평가한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0378775325017616",
+      "evidence_scope": "출판사 초록·하이라이트·서지 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "건식 NCM+SE 양극에서 섬유화와 압연 횟수를 함께 기록할 근거. 원문에서 공정별 조건과 샘플 정의를 추가 추출할 우선 후보.",
+      "priority": "먼저 읽기",
+      "title": "Optimization of PTFE fibrillation in dry electrode process for scalable all-solid-state battery manufacturing",
+      "authors": [
+        "Jieun Hong",
+        "Jihee Yoon",
+        "Jun-Woo Park",
+        "Yoon-Cheol Ha",
+        "Jaegeun Lee",
+        "Insung Hwang"
+      ],
+      "journal": "Journal of Power Sources",
+      "year": 2025,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0378775325017616",
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2025.237925"
+      ],
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P077",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2025.237925",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.jpowsour.2025.237925"
+      ],
+      "evidence": "출판사 초록·하이라이트·서지 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S0378775325017616",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              11
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Understanding solvent-free electrode viscoelastic behaviour and its effect on springback in Li-ion battery manufacture",
+      "doi": "10.1016/j.ensm.2026.105482",
+      "year": 2026,
+      "journal": "Energy Storage Materials",
+      "authors": [
+        "Benjamin G. Meyer",
+        "Wenjia Du",
+        "Enzo Liotti",
+        "Ed Darnbrough",
+        "Jacob Lewis-Fell",
+        "Paul R. Shearing",
+        "Patrick S. Grant",
+        "Guillaume Matthews"
+      ],
+      "category": "공정·장비",
+      "variables": "건식 PTFE 전극; 조성; 압연 온도; 속도; 시간 의존 스프링백; 점탄성",
+      "finding": "흑연계 PTFE 건식 전극의 압축과 시간 의존 회복을 조사하고 온도·속도·조성 영향을 분석한다. 압축에는 foam 모델, 회복에는 Maxwell 모델을 적용한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S2405829726006148",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S2405829726006148"
+      ],
+      "evidence_scope": "출판사 초록·서지 확인; 본문 미검토",
+      "relationship": "직접",
+      "why_useful": "사용자 건식 롤프레스에서 출구 즉시 두께와 안정화 후 두께를 구분하고 측정 지연시간을 기록할 근거. 황화물 SE 혼합계에 그대로 적용되는 결과는 아니다.",
+      "priority": "먼저 읽기",
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "document_type": "연구논문",
+      "type": "연구논문",
+      "id": "P078",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "OA(출판사 표시)",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.ensm.2026.105482",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.ensm.2026.105482"
+      ],
+      "evidence": "출판사 초록·서지 확인; 본문 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/abs/pii/S2405829726006148",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.ensm.2026.105482",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "In-line Sensor-based Process Control of the Calendering Process for Lithium-Ion Batteries",
+      "doi": "10.1016/j.procir.2022.04.048",
+      "year": 2022,
+      "journal": "Procedia CIRP",
+      "authors": [
+        "Andreas Mayr",
+        "David Schreiner",
+        "Benedikt Stumper",
+        "Rüdiger Daub"
+      ],
+      "category": "모델링·제어",
+      "variables": "인라인 두께; 표면 형상; 공초점 센서; 레이저 삼각측량; 공정 피드백",
+      "finding": "두께와 표면 결함을 함께 측정하는 센서 구성을 제안하고 캘린더링 제어에 활용할 가능성과 한계를 실험적으로 논의한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2212827122002645",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2212827122002645",
+        "https://portal.fis.tum.de/en/publications/in-line-sensor-based-process-control-of-the-calendering-process-f/"
+      ],
+      "evidence_scope": "출판사 및 저자기관 초록·서지 확인; 본문 미검토",
+      "relationship": "직접",
+      "why_useful": "AX1 두께 계측과 AX2 결함 검출을 같은 공정 구간에 연결하는 센서 설계 참고. 기존 P006 제어 논문의 앞선 연구.",
+      "priority": "먼저 읽기",
+      "oa_status": "diamond",
+      "pdf_urls": [],
+      "document_type": "학술대회 논문",
+      "type": "학술대회 논문",
+      "id": "P079",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "OA(출판사 표시)",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.procir.2022.04.048",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.procir.2022.04.048"
+      ],
+      "evidence": "출판사 및 저자기관 초록·서지 확인; 본문 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2212827122002645",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.procir.2022.04.048",
+      "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2212827122002645/pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2022
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.dib.2023.109798",
+      "year": 2024,
+      "title": "Data of physical and electrochemical characteristics of calendered NMC622 electrodes and lithium-ion cells at pilot-plant battery manufacturing",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10708988/",
+      "variables": "롤온도; 목표 기공률; 로딩; 두께; 인장특성; 용량; 임피던스",
+      "finding": "파일럿 라인의 압연 실험 조건과 전극 물성·셀 성능 측정값을 제공하는 데이터 논문이다.",
+      "why_useful": "기존 P004/P053과 연결되는 데이터 문헌. 새 독립 실험군으로 중복 집계하지 말고 데이터 구조와 측정항목을 참고한다.",
+      "relationship": "직접",
+      "evidence_scope": "출판사 발행 PDF의 초록·데이터 설명 확인",
+      "oa_status": "gold",
+      "priority": "먼저 읽기",
+      "journal": "Data in Brief",
+      "authors": [
+        "Mona Faraji-Niri",
+        "Marc Fransic V. Hidalgo",
+        "Geanina Apachitei",
+        "Daniela Dogaru",
+        "Michael Lain",
+        "Mark Copley",
+        "James Marco"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10708988/"
+      ],
+      "pdf_urls": [
+        "https://wrap.warwick.ac.uk/id/eprint/181218/2/WRAP-data-physical-electrochemical-characteristics-calendered-NMC622-electrodes-lithium-ion-cells-pilot-plant-battery-manufacturing-2023.pdf"
+      ],
+      "id": "P080",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "Open access 표시 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.dib.2023.109798",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.dib.2023.109798"
+      ],
+      "type": "데이터 논문",
+      "evidence": "출판사 발행 PDF의 초록·데이터 설명 확인",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10708988/",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.dib.2023.109798",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.ensm.2022.12.040",
+      "year": 2023,
+      "title": "Machine learning-assisted multi-objective optimization of battery manufacturing from synthetic data generated by physics-based simulations",
+      "source_url": "https://doi.org/10.1016/j.ensm.2022.12.040",
+      "variables": "압연도; 조성; 공극구조; 굴곡도; 전도도; 다목적 최적화",
+      "finding": "제조 물리모델의 합성 데이터와 머신러닝을 연결해 전극 특성과 제조 조건을 다목적으로 최적화한다.",
+      "why_useful": "물리모델과 실험을 연결하는 AX 최적화 흐름 참고. 합성 데이터를 실측 데이터와 구분한다.",
+      "relationship": "직접",
+      "evidence_scope": "출판사 초록 및 결론 일부 확인",
+      "oa_status": "hybrid",
+      "priority": "먼저 읽기",
+      "journal": "Energy Storage Materials",
+      "authors": [
+        "Marc Duquesnoy",
+        "Chaoyue Liu",
+        "Diana Zapata Dominguez",
+        "Vishank Kumar",
+        "Elixabete Ayerbe",
+        "Alejandro A. Franco"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://doi.org/10.1016/j.ensm.2022.12.040"
+      ],
+      "pdf_urls": [],
+      "id": "P081",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "Open access 표시 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.ensm.2022.12.040",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.ensm.2022.12.040"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록 및 결론 일부 확인",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1016/j.ensm.2022.12.040",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.ensm.2022.12.040",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2023,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Microstructural Evolution of Battery Electrodes During Calendering",
+      "doi": "10.1016/j.joule.2020.10.010",
+      "year": 2020,
+      "journal": "Joule",
+      "authors": [
+        "Xuekun Lu",
+        "Sohrab R. Daemi",
+        "Antonio Bertei",
+        "Matthew D.R. Kok",
+        "Kieran B. O’Regan",
+        "Lara Rasha",
+        "Juyeon Park",
+        "Gareth Hinds",
+        "Emma Kendrick",
+        "Dan J.L. Brett",
+        "Paul R. Shearing"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "NMC 입도·입도분포; 압연률; 전극 두께; 기공률; 굴곡도; 공극 연결성; 반응 불균일; 율특성",
+      "finding": "입자 크기와 분포가 다른 NMC 양극에서 압연에 따른 구조 재배열과 성능 민감도가 달랐으며, 두께와 기공률을 함께 고려해야 함을 보인다.",
+      "source_url": "https://doi.org/10.1016/j.joule.2020.10.010",
+      "evidence_urls": [
+        "https://doi.org/10.1016/j.joule.2020.10.010",
+        "https://discovery.ucl.ac.uk/id/eprint/10119124/"
+      ],
+      "evidence_scope": "출판사 본문 일부·결론, UCL 서지·초록 확인; 전편 수치 추출 미실시",
+      "relationship": "직접",
+      "why_useful": "AX2 영상 특징에 입도 분포·공극 연결성을 추가하고 AX3에서 두께와 기공률의 상호작용을 검토하는 근거.",
+      "priority": "먼저 읽기",
+      "oa_status": "bronze",
+      "pdf_urls": [
+        "https://discovery.ucl.ac.uk/id/eprint/10119124/3/Lu_Microstructural%20Evolution%20of%20Battery%20Electrodes%20During%20Calendering_AAM.pdf"
+      ],
+      "searched_on": "2026-12-01",
+      "id": "P082",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "기관 공개 원고 확인",
+      "access_label": "기관 공개 원고 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.joule.2020.10.010",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.joule.2020.10.010"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 본문 일부·결론, UCL 서지·초록 확인; 전편 수치 추출 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1016/j.joule.2020.10.010",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.joule.2020.10.010",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2020,
+              12
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.powtec.2026.122401",
+      "variables": "스크루 구성; 혼련 강도·기계에너지; 과립 크기; 벌크 밀도; 유동성; 롤 전단비; 접착력; 전기저항",
+      "finding": "LFP 건식 혼합 과립의 성질이 후속 한 단계 캘린더링 공정 창과 전극 특성에 미치는 영향을 조사한다. 강한 혼련은 성형 가능성을 넓힐 수 있지만 저항·입자 손상·율특성과의 상충도 보고한다.",
+      "source_url": "https://doi.org/10.1016/j.powtec.2026.122401",
+      "evidence_urls": [
+        "https://doi.org/10.1016/j.powtec.2026.122401",
+        "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/4bb165bd-f12d-4ab1-b649-4f1a48ff5bd3/content",
+        "https://api.crossref.org/works/10.1016/j.powtec.2026.122401"
+      ],
+      "pdf_urls": [
+        "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/4bb165bd-f12d-4ab1-b649-4f1a48ff5bd3/content"
+      ],
+      "evidence_scope": "기관 공개 PDF 초록·서론·방법·분말 유동성 일부 확인; 전체 수치 추출 미실시",
+      "relationship": "직접",
+      "why_useful": "혼합 배치 특성과 롤프레스 설정을 연결하는 AX1 계보 및 AX4 입력 설계에 적합. LFP 결과를 NCM+SE로 직접 일반화하지 않음.",
+      "priority": "먼저 읽기",
+      "title": "Process-property relationships in dry powder extrusion and dry electrode coating of lithium-iron-phosphate cathodes",
+      "authors": [
+        "Milena Lux",
+        "Christian Hänsel",
+        "Arthur Dupuy",
+        "Christian Girsule",
+        "Benjamin Schumm",
+        "Stefan Kaskel",
+        "Christoph Leyens"
+      ],
+      "journal": "Powder Technology",
+      "year": 2026,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "oa_status": "hybrid",
+      "checked_on": "2026-12-01",
+      "id": "P083",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.powtec.2026.122401",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.powtec.2026.122401"
+      ],
+      "evidence": "기관 공개 PDF 초록·서론·방법·분말 유동성 일부 확인; 전체 수치 추출 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1016/j.powtec.2026.122401",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.powtec.2026.122401",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              6
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1149/1945-7111/ae8f78",
+      "year": 2026,
+      "title": "Improving Continuous Dry Coating of Lithium-Iron-Phosphate Cathodes through Quality Assurance and Process Monitoring with AI",
+      "source_url": "https://iopscience.iop.org/article/10.1149/1945-7111/ae8f78",
+      "variables": "건식 LFP; 혼합 품질; SEM; 이미지 품질 회귀; 공정 모니터링",
+      "finding": "연속 건식 LFP 제조에서 품질 보증·AI 모니터링을 다루며 저자 코드 저장소는 SEM 기반 혼합물 품질 회귀를 제공한다.",
+      "why_useful": "AX2의 이미지 기반 품질 지표와 압연 전 분말 상태 연결 참고. 논문 전문의 실제 모니터링 구성은 추가 확인 필요.",
+      "relationship": "인접",
+      "evidence_scope": "연구기관 발행목록 및 저자 공개 코드 설명 확인; 논문 전문 미검토",
+      "oa_status": "hybrid",
+      "priority": "",
+      "journal": "Journal of The Electrochemical Society",
+      "authors": [
+        "Philipp Heugel",
+        "Frank Sehnke",
+        "Ingo Bardenhagen",
+        "Christian Girsule",
+        "Nico Klar",
+        "Florian Hoffmann",
+        "Benjamin Schumm",
+        "Franziska Klein",
+        "Jens Tübke"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://iopscience.iop.org/article/10.1149/1945-7111/ae8f78",
+        "https://www.drytraec.de/de/publikationen.html",
+        "https://github.com/os-simopt/KontElPro"
+      ],
+      "pdf_urls": [],
+      "id": "P084",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1149/1945-7111/ae8f78",
+        "https://api.openalex.org/works/https://doi.org/10.1149/1945-7111/ae8f78"
+      ],
+      "type": "연구논문",
+      "evidence": "연구기관 발행목록 및 저자 공개 코드 설명 확인; 논문 전문 미검토",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://iopscience.iop.org/article/10.1149/1945-7111/ae8f78",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1149/1945-7111/ae8f78",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              14
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              6
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.240416",
+      "year": 2026,
+      "title": "A physics-induced surrogate modeling framework for lithium-ion battery electrode manufacturing",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0378775326011663",
+      "variables": "슬러리; 건조; 압연; 입자 변위; 물리 특징; SHAP",
+      "finding": "제조 단계별 입자 환경의 물리 특징을 이용해 입자 변위를 예측하고 공정 간 미세구조를 연결하는 모델을 제시한다.",
+      "why_useful": "전공정 이력과 압연 입력 상태를 연결하는 하이브리드 모델 구조에 참고한다.",
+      "relationship": "직접",
+      "evidence_scope": "출판사 초록 확인",
+      "oa_status": "hybrid",
+      "priority": "먼저 읽기",
+      "journal": "Journal of Power Sources",
+      "authors": [
+        "Utkarsh Vijay",
+        "Francisco Fernandez",
+        "Diego E. Galvez-Aranda",
+        "Mark Asch",
+        "Alejandro A. Franco"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0378775326011663"
+      ],
+      "pdf_urls": [],
+      "id": "P085",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "Open access 표시 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2026.240416",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.jpowsour.2026.240416"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록 확인",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S0378775326011663",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.jpowsour.2026.240416",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.dib.2025.112433",
+      "year": 2026,
+      "title": "Dataset of ultrasonic frequency-domain signals and machine-learning outputs for parameterising lithium-ion battery electrodes’ coating and calendering processes",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819013/",
+      "variables": "초음파 주파수; 압연조건; 두께; 밀도; 기공률; ML",
+      "finding": "흑연 및 NMC 전극의 도포·압연 조건과 초음파 신호 및 학습 결과를 함께 제공하는 데이터 논문이다.",
+      "why_useful": "비파괴 센서 신호와 공정·품질 데이터를 연결하는 데이터셋 구조 참고. 기존 초음파 연구와 데이터 중복 여부를 대조한다.",
+      "relationship": "직접",
+      "evidence_scope": "기관 저장소 초록 및 공개 논문 데이터 설명 확인",
+      "oa_status": "gold",
+      "priority": "먼저 읽기",
+      "journal": "Data in Brief",
+      "authors": [
+        "Erdogan Guk",
+        "Mona Faraji Niri",
+        "Hamidreza Farhadi Tolie",
+        "James Marco"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819013/"
+      ],
+      "pdf_urls": [
+        "https://wrap.warwick.ac.uk/id/eprint/195676/1/1-s2.0-S2352340925011461-main.pdf"
+      ],
+      "id": "P086",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "Open access 표시 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.dib.2025.112433",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.dib.2025.112433"
+      ],
+      "type": "데이터 논문",
+      "evidence": "기관 저장소 초록 및 공개 논문 데이터 설명 확인",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819013/",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.dib.2025.112433",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.241149",
+      "year": 2026,
+      "title": "Process–microstructure–property optimization of bimodal particle size distributions in battery electrode calendering",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0378775326018999",
+      "variables": "이봉 입도분포; 압밀; 입자연결성; 비표면적; 굴곡도; 대리모델",
+      "finding": "활물질 입자만 포함한 압밀 모델에서 이봉 입도와 구조 지표의 관계를 대리모델로 최적화한다.",
+      "why_useful": "입도 변수 확장에 참고하되 바인더·전해질을 포함한 실제 복합전극과의 차이를 기록한다.",
+      "relationship": "직접",
+      "evidence_scope": "출판사 초록 및 모델 범위 확인",
+      "oa_status": "closed",
+      "priority": "먼저 읽기",
+      "journal": "Journal of Power Sources",
+      "authors": [
+        "Hyung-Jun Park",
+        "Hyoseok Byun",
+        "Hyo-Jin Kim",
+        "Jaekwang Kim"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0378775326018999"
+      ],
+      "pdf_urls": [],
+      "id": "P087",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2026.241149",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.jpowsour.2026.241149"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록 및 모델 범위 확인",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/abs/pii/S0378775326018999",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              11
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.cej.2025.170784",
+      "year": 2025,
+      "title": "Particle-scale design of lithium-ion battery cathodes for manufacture by coupling physics-based modelling with machine learning interpretation",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S138589472511629X",
+      "variables": "압연조건; 입도분포; CBD 미세구조; 전극두께; 설명가능 ML",
+      "finding": "입자 수준 물리모델과 머신러닝을 연결해 압연 조건과 입도·탄소바인더 구조가 전극 성능에 미치는 영향을 분석한다.",
+      "why_useful": "소재 조건과 운전 조건의 상호작용을 모델 입력으로 설계할 때 참고한다.",
+      "relationship": "직접",
+      "evidence_scope": "출판사 초록·하이라이트·결론 일부 확인",
+      "oa_status": "green",
+      "priority": "먼저 읽기",
+      "journal": "Chemical Engineering Journal",
+      "authors": [
+        "Ruihuan Ge",
+        "Mona Faraji Niri",
+        "Adam M. Boyce",
+        "Robert Heymer",
+        "James Marco",
+        "Paul R. Shearing",
+        "Denis J. Cumming",
+        "Rachel M. Smith"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S138589472511629X"
+      ],
+      "pdf_urls": [],
+      "id": "P088",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "기관 접근/Purchase PDF 표시 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.cej.2025.170784",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.cej.2025.170784"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록·하이라이트·결론 일부 확인",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/abs/pii/S138589472511629X",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://eprints.whiterose.ac.uk/id/eprint/246267/",
+      "oa_pdf_url": "https://eprints.whiterose.ac.uk/id/eprint/246267/1/WRAP-particle-scale-design-lithium-ion-battery-cathodes-2025.pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              12
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1002/aenm.202400376",
+      "year": 2024,
+      "title": "Time-Dependent Deep Learning Manufacturing Process Model for Battery Electrode Microstructure Prediction",
+      "source_url": "https://doi.org/10.1002/aenm.202400376",
+      "variables": "압연도; 미세구조 시계열; 스프링백; DEM; 딥러닝",
+      "finding": "DEM 압밀 시계열을 학습해 전극 미세구조 변화와 탄성복원을 예측하는 모델을 제안한다.",
+      "why_useful": "스프링백의 시간 정의와 압연 중/압연 후 상태 분리에 참고. 모델의 평판 압축 근사를 확인한다.",
+      "relationship": "직접",
+      "evidence_scope": "출판사 초록 및 본문 일부 확인",
+      "oa_status": "hybrid",
+      "priority": "먼저 읽기",
+      "journal": "Advanced Energy Materials",
+      "authors": [
+        "Diego E. Galvez‐Aranda",
+        "Tan Le Dinh",
+        "Utkarsh Vijay",
+        "Franco M. Zanotto",
+        "Alejandro A. Franco"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://doi.org/10.1002/aenm.202400376"
+      ],
+      "pdf_urls": [],
+      "id": "P089",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "공개 본문 확인",
+      "access_label": "공개 본문 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/aenm.202400376",
+        "https://api.openalex.org/works/https://doi.org/10.1002/aenm.202400376"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록 및 본문 일부 확인",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1002/aenm.202400376",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/aenm.202400376",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              3,
+              5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2023.233674",
+      "year": 2024,
+      "title": "Toward high-performance energy and power battery cells with machine learning-based optimization of electrode manufacturing",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0378775323010509",
+      "variables": "압연도; 활물질 함량; 고형분; 에너지밀도; 출력밀도",
+      "finding": "제조 시뮬레이션과 전기화학 모델에서 생성한 데이터로 에너지·출력 목적에 맞는 제조조건을 역설계한다.",
+      "why_useful": "같은 압연 조건도 목적함수에 따라 선택이 달라지는 점과 AX3-AX4 연결을 참고한다.",
+      "relationship": "직접",
+      "evidence_scope": "출판사 초록 확인",
+      "oa_status": "hybrid",
+      "priority": "먼저 읽기",
+      "journal": "Journal of Power Sources",
+      "authors": [
+        "Marc Duquesnoy",
+        "Chaoyue Liu",
+        "Vishank Kumar",
+        "Elixabete Ayerbe",
+        "Alejandro A. Franco"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0378775323010509"
+      ],
+      "pdf_urls": [],
+      "id": "P090",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "Open access 표시 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2023.233674",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.jpowsour.2023.233674"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록 확인",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S0378775323010509",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.jpowsour.2023.233674",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1002/adfm.202518517",
+      "variables": "PTFE 함량; 섬유화·접기 반복 이력; SE 막 제조 방식; Si/Li 음극 전위; 전자·이온전도; 계면 열화",
+      "finding": "황화물 SE 건식막의 제조 조건이 PTFE 구조와 낮은 음극 전위에서의 열화에 영향을 줄 수 있음을 조사한다. 기계적 필름 품질과 전기화학적 안정성을 함께 검토해야 함을 보여준다.",
+      "source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202518517",
+      "evidence_urls": [
+        "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202518517",
+        "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/dd88bc62-c4ce-45ac-aab0-aa6c693ea105/content",
+        "https://api.crossref.org/works/10.1002/adfm.202518517"
+      ],
+      "pdf_urls": [
+        "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/dd88bc62-c4ce-45ac-aab0-aa6c693ea105/content"
+      ],
+      "evidence_scope": "출판사·기관 PDF 초록·일부 결과·결론 확인; 전체 실험 수치 검수 미실시",
+      "relationship": "인접",
+      "why_useful": "Si계 음극과 SE막 조합에서 압연 후 강도만으로 합격을 판단하지 않고 계면 안정성·전자 누설 지표를 AX3 성능 결과와 연결할 근거.",
+      "priority": "먼저 읽기",
+      "year": 2026,
+      "publication_note": "온라인 최초 공개 2025-10-08; 권호는 Advanced Functional Materials 36(17), 2026. 기관 저장소의 공개본 표지는 Early View 2025.",
+      "title": "Analysis of the Electrochemical Stability of Sulfide Solid Electrolyte Dry Films for Improved Dry‐Processed Solid‐State Batteries",
+      "authors": [
+        "Maria Rosner",
+        "Sahin Cangaz",
+        "Felix Hippauf",
+        "Susanne Dörfler",
+        "Burak Aktekin",
+        "Thomas Meyer",
+        "Anja Henss",
+        "Thomas Abendroth",
+        "Holger Althues",
+        "Jürgen Janek",
+        "Stefan Kaskel"
+      ],
+      "journal": "Advanced Functional Materials",
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "oa_status": "hybrid",
+      "checked_on": "2026-12-01",
+      "id": "P091",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/adfm.202518517",
+        "https://api.openalex.org/works/https://doi.org/10.1002/adfm.202518517"
+      ],
+      "evidence": "출판사·기관 PDF 초록·일부 결과·결론 확인; 전체 실험 수치 검수 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202518517",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/adfm.202518517",
+      "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adfm.202518517",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              2
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              10,
+              8
+            ]
+          ]
+        }
+      },
+      "year_note": "온라인 공개 2025; 목록 연도 2026는 확인한 권호·최종본 기준"
+    },
+    {
+      "doi": "10.1002/ente.70661",
+      "variables": "닥터블레이드 코팅; 대류 건조; SE 막 두께; 미세구조 균일도; 전기화학 특성",
+      "finding": "황화물 SE 분리막의 연속 코팅·건조 조건과 구조·전기화학 특성 사이의 관계를 조사한다. 압연 전 유입 막의 품질을 이해하는 상류 공정 연구다.",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/ente.70661",
+      "evidence_scope": "출판사 초록·서지와 도입부 확인; 원문 전체 미검토",
+      "relationship": "인접",
+      "why_useful": "사용자의 습식 제조 후 건조한 SE+binder막에서 압연 전 코팅·건조 이력을 교란변수로 관리하는 AX1 항목 설계에 활용.",
+      "priority": "먼저 읽기",
+      "title": "Continuous Roll‐To‐Roll Coating and Drying of Sulfide‐Based Solid Electrolyte Separators for Scalable Manufacturing",
+      "authors": [
+        "Elena Jaimez Farnham",
+        "Andreas Mayr",
+        "Lovis Wach",
+        "Rüdiger Daub"
+      ],
+      "journal": "Energy Technology",
+      "year": 2026,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "evidence_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/ente.70661",
+        "https://api.crossref.org/works/10.1002/ente.70661"
+      ],
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P092",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/ente.70661",
+        "https://api.openalex.org/works/https://doi.org/10.1002/ente.70661"
+      ],
+      "evidence": "출판사 초록·서지와 도입부 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://onlinelibrary.wiley.com/doi/10.1002/ente.70661",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/ente.70661",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              9
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1007/s11814-026-00864-3",
+      "variables": "혼련 시간; 혼합 속도; PTFE 섬유화; 고로딩 음극; 율특성",
+      "finding": "건식 고로딩 음극에서 혼련 시간과 혼합 속도를 바꾸어 PTFE 섬유화와 성능을 비교한다. 초록은 중간 수준의 섬유화 조건에서 가장 유리한 성능을 보고한다.",
+      "source_url": "https://link.springer.com/article/10.1007/s11814-026-00864-3",
+      "evidence_scope": "출판사 초록·서지 확인; 유료 원문 미확보",
+      "relationship": "인접",
+      "why_useful": "건식 음극 투입물의 혼합 상태를 롤프레스 데이터와 함께 관리하는 최신 비교 자료. 정확한 활물질·압연 조건은 원문 확인 후 추출.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "title": "Controlling PTFE Fibrillation for Optimized Solvent-Free Dry Processing of High-Mass-Loading Lithium-Ion Battery Anodes",
+      "authors": [
+        "Jeseon Lee",
+        "Juyeon Lee",
+        "Jaemin Baek",
+        "Haejin Eun",
+        "Eunho Lim"
+      ],
+      "journal": "Korean Journal of Chemical Engineering",
+      "year": 2026,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "evidence_urls": [
+        "https://link.springer.com/article/10.1007/s11814-026-00864-3"
+      ],
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P093",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "closed",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1007/s11814-026-00864-3",
+        "https://api.openalex.org/works/https://doi.org/10.1007/s11814-026-00864-3"
+      ],
+      "evidence": "출판사 초록·서지 확인; 유료 원문 미확보",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://link.springer.com/article/10.1007/s11814-026-00864-3",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              29
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1007/s40684-026-00885-7",
+      "variables": "혼합·혼련·분쇄·압연; 전단; 압축; PTFE 네트워크; 입자 파손; 마찰·마모",
+      "finding": "건식 전극의 롤투롤 제조를 기계적 관점에서 검토한 리뷰다. 전단에 의한 섬유화와 압축에 의한 치밀화가 전극 구조를 형성하는 과정을 정리한다.",
+      "source_url": "https://link.springer.com/article/10.1007/s40684-026-00885-7",
+      "evidence_scope": "출판사 리뷰 초록·서론·공정 개요 확인; 개별 인용논문의 결과는 별도 검증 필요",
+      "relationship": "직접",
+      "why_useful": "롤프레스 변수 사전의 구조를 설계하고 혼합-필름 성형-라미네이션을 별도 공정으로 구분하는 참고 리뷰.",
+      "priority": "먼저 읽기",
+      "type": "리뷰",
+      "title": "Dry Process for Green Manufacturing of Battery Electrodes: Structural Evolution of Freestanding Film During Roll-to-Roll Processing",
+      "authors": [
+        "Younghwan Jeong",
+        "Deok Ryu",
+        "Dalyu Kim",
+        "Giwoo Nam",
+        "Hyeonggeun Cho",
+        "Gakyung Kwon",
+        "Seungeun Paik",
+        "Changhyun Lim",
+        "Eugene Choi",
+        "Hanseul Choi",
+        "Hee-Dong Kwak",
+        "Mingi Moon",
+        "Namjae Huh",
+        "Yun Seog Lee"
+      ],
+      "journal": "International Journal of Precision Engineering and Manufacturing-Green Technology",
+      "year": 2026,
+      "category": "건식·전고체",
+      "evidence_urls": [
+        "https://link.springer.com/article/10.1007/s40684-026-00885-7",
+        "https://api.crossref.org/works/10.1007/s40684-026-00885-7"
+      ],
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P094",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1007/s40684-026-00885-7",
+        "https://api.openalex.org/works/https://doi.org/10.1007/s40684-026-00885-7"
+      ],
+      "evidence": "출판사 리뷰 초록·서론·공정 개요 확인; 개별 인용논문의 결과는 별도 검증 필요",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://link.springer.com/article/10.1007/s40684-026-00885-7",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1007/s40684-026-00885-7",
+      "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40684-026-00885-7.pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              14
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.xcrp.2026.103150",
+      "variables": "연속 압출 혼합; PTFE 섬유화; 카본블랙 분산; 압출물·압연 필름 미세구조; 결함; 수송 특성",
+      "finding": "NMC 건식 전극에서 압출물 구조와 압연 후 전극 구조의 연관성을 분석한다. 혼합 단계가 최종 전극 균일도와 전기화학 성능을 좌우하는 중요한 단계임을 보고한다.",
+      "source_url": "https://doi.org/10.1016/j.xcrp.2026.103150",
+      "evidence_urls": [
+        "https://doi.org/10.1016/j.xcrp.2026.103150",
+        "https://www.research-collection.ethz.ch/entities/publication/328a1978-f95e-4664-adf8-bc5af7635eb6",
+        "https://www.drytraec.de/en/publications.html",
+        "https://api.crossref.org/works/10.1016/j.xcrp.2026.103150"
+      ],
+      "evidence_scope": "ETH 기관 저장소 출판본 서지·초록 확인; 초기 원고 일부도 확인했으나 최종판 전체 대조 미실시",
+      "relationship": "직접",
+      "why_useful": "혼합-압연 사이의 공정 계보, 중간재 측정, 전도·굴곡도 지표를 AX1·AX4에 연결하는 참고.",
+      "priority": "먼저 읽기",
+      "oa_status": "gold",
+      "publication_note": "동일 연구 ChemRxiv DOI 10.26434/chemrxiv-2025-46z12는 별도 논문으로 세지 않고 출판본 DOI에 통합.",
+      "title": "Industrial dry coating of NMC battery electrodes enabled by continuous extrusion mixing",
+      "authors": [
+        "Edouard Quérel",
+        "Valentin Dolder",
+        "Christian Hänsel",
+        "Philipp R. Stoessel",
+        "Christian Girsule",
+        "Sebastian Tschöcke",
+        "Paweł P. Ziemiański",
+        "Benjamin Schumm",
+        "Corsin Battaglia"
+      ],
+      "journal": "Cell Reports Physical Science",
+      "year": 2026,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P095",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.xcrp.2026.103150",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.xcrp.2026.103150"
+      ],
+      "evidence": "ETH 기관 저장소 출판본 서지·초록 확인; 초기 원고 일부도 확인했으나 최종판 전체 대조 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1016/j.xcrp.2026.103150",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.xcrp.2026.103150",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              3
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1002/aenm.71661",
+      "variables": "집전체 접착층; 인듐 침투; 라미네이션; PTFE 섬유와 기계적 맞물림; 박리; 고로딩 흑연",
+      "finding": "건식 흑연 필름과 집전체 사이의 접착을 개선하기 위해 금속 접착층을 도입한다. 라미네이션 과정에서 기공 침투와 PTFE 섬유의 기계적 결합을 통해 계면 안정성을 높이는 접근을 보고한다.",
+      "source_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71661",
+      "evidence_urls": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71661",
+        "https://tlo.korea.ac.kr/en/news/1604",
+        "https://api.crossref.org/works/10.1002/aenm.71661"
+      ],
+      "pdf_urls": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71661"
+      ],
+      "evidence_scope": "출판사 초록 및 라미네이션 기구 본문 일부·대학 연구성과 페이지 확인; 전체 원문 검수 미실시",
+      "relationship": "직접",
+      "why_useful": "건식 음극에서 필름 자체 응집력과 집전체 접착력을 별도 응답으로 기록해야 하는 근거. 접착층 변경 효과를 압연 조건 효과와 분리해 평가.",
+      "priority": "먼저 읽기",
+      "title": "Infiltrating Metal Adhesive Layer for Mechanically Integrated Dry Electrodes",
+      "authors": [
+        "Young‐Hoon Lee",
+        "Eunbin Park",
+        "Hosung Choi",
+        "Sang‐Hwan Oh",
+        "Seungyeon Kim",
+        "Yoon Jeong Choi",
+        "Jin‐Hee Kim",
+        "Yung‐Eun Sung",
+        "Seung‐Ho Yu"
+      ],
+      "journal": "Advanced Energy Materials",
+      "year": 2026,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "oa_status": "bronze",
+      "checked_on": "2026-12-01",
+      "id": "P096",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/aenm.71661",
+        "https://api.openalex.org/works/https://doi.org/10.1002/aenm.71661"
+      ],
+      "evidence": "출판사 초록 및 라미네이션 기구 본문 일부·대학 연구성과 페이지 확인; 전체 원문 검수 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71661",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/aenm.71661",
+      "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71661",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              3
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1038/s43246-025-01046-0",
+      "variables": "입도 조합; 입자에 가해지는 압력; PTFE 섬유화; FEM; 가우시안 프로세스; 베이지안 최적화",
+      "finding": "입자 수준의 전단 전달과 PTFE 섬유화를 모델링하고 가우시안 프로세스·베이지안 최적화로 설계를 탐색한 뒤 건식 전극 실험으로 확인한다.",
+      "source_url": "https://www.nature.com/articles/s43246-025-01046-0",
+      "evidence_scope": "출판사 초록·서론·실험 검증 일부 확인; 원문 전체 검수 미실시",
+      "relationship": "인접",
+      "why_useful": "AX4의 물리 모델과 데이터 기반 최적화를 결합하는 구현 사례. 모델의 particle-loaded pressure를 설비 선하중이나 롤 갭으로 직접 치환하면 안 됨.",
+      "priority": "먼저 읽기",
+      "year": 2026,
+      "publication_note": "온라인 최초 공개 2025-12-25; 출판사 권호 인용은 Communications Materials 7, 34 (2026).",
+      "title": "Multiscale insights enable rational design of solvent-free dry electrode processing for advanced battery electrode fabrication",
+      "authors": [
+        "Jun Hyuk Kang",
+        "Woojin Jeong",
+        "Min Sung Kang",
+        "Hyeon Woo Kim",
+        "Dong Won Jeon",
+        "Han Uk Lee",
+        "Ji Hoon Hong",
+        "Seungmin Han",
+        "Minseok Kim",
+        "Subi Yang",
+        "Dongsoo Lee",
+        "Patrick Joohyun Kim",
+        "Taeseup Song",
+        "Moonsu Yoon",
+        "Laisuo Su",
+        "Junghyun Choi",
+        "Sung Beom Cho"
+      ],
+      "journal": "Communications Materials",
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s43246-025-01046-0",
+        "https://api.crossref.org/works/10.1038/s43246-025-01046-0"
+      ],
+      "oa_status": "gold",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P097",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1038/s43246-025-01046-0",
+        "https://api.openalex.org/works/https://doi.org/10.1038/s43246-025-01046-0"
+      ],
+      "evidence": "출판사 초록·서론·실험 검증 일부 확인; 원문 전체 검수 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.nature.com/articles/s43246-025-01046-0",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1038/s43246-025-01046-0",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              25
+            ]
+          ]
+        }
+      },
+      "year_note": "온라인 2025-12-25; 출판사 최종본 2026-01-29, Communications Materials 7, 34 (2026)"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2025.239147",
+      "variables": "전단 속도; 일정 전단 시간; PTFE 섬유화; 탄성계수; 구조 안정성; 전기화학-역학 연성",
+      "finding": "전단 속도를 변화시킨 건식 필름에서 섬유화와 기계적 특성·전기화학 성능의 관계를 조사한다. 기계적 물성 측정과 연성 모델을 연결하는 접근을 제안한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0378775325029842",
+      "evidence_scope": "출판사 서지·서론 검색 색인 확인; 원문 전체 미검토",
+      "relationship": "인접",
+      "why_useful": "압연 전 분말·필름의 전단 이력을 기록하고 AX4 모델에서 PTFE 네트워크 물성을 다룰 근거 후보. 롤 속도 실험으로 혼동하지 않도록 구분.",
+      "priority": "먼저 읽기",
+      "publication_note": "DOI에 2025가 들어가지만 권호 출판연도는 2026.",
+      "title": "Revealing the impact of shearing speed-regulated PTFE fibrillation degree on performance of dry processed electrodes",
+      "authors": [
+        "Zihan Zhou",
+        "Kunjie Lu",
+        "Fei Chen",
+        "Yuedong Sun",
+        "Xuyang Liu",
+        "Yue Niu",
+        "Yu Fan",
+        "Xuebing Han",
+        "Yuejiu Zheng"
+      ],
+      "journal": "Journal of Power Sources",
+      "year": 2026,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0378775325029842",
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2025.239147"
+      ],
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P098",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2025.239147",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.jpowsour.2025.239147"
+      ],
+      "evidence": "출판사 서지·서론 검색 색인 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/abs/pii/S0378775325029842",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.est.2025.116850",
+      "variables": "이축 압출기; 온도; 스크루 구성; PTFE 섬유화; 분말 성상; 전극 구조; 전지 성능",
+      "finding": "이축 압출기를 이용한 연속 건식 혼합에서 PTFE의 구조 반응과 공정 조건을 조사하고, 제조한 양극을 습식 기준 전극과 비교한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2352152X25015634",
+      "evidence_scope": "출판사 초록·하이라이트·결론·서지 확인; 원문 전체 미검토",
+      "relationship": "인접",
+      "why_useful": "압연 투입물의 섬유화 상태와 열·기계 이력을 AX1 입력으로 관리하는 데 참고. 상류 압출 온도와 롤온도는 다른 변수로 유지.",
+      "priority": "먼저 읽기",
+      "title": "Dry battery electrode production enabled by a scalable, continuous powder mixing",
+      "authors": [
+        "Korbinian Huber",
+        "Stefan Stojcevic",
+        "Yi-Chen Hsieh",
+        "Ezgi Basak Müftügil",
+        "Junpei Terada",
+        "Charlotte Schriever",
+        "Arno Kwade"
+      ],
+      "journal": "Journal of Energy Storage",
+      "year": 2025,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2352152X25015634",
+        "https://api.crossref.org/works/10.1016/j.est.2025.116850"
+      ],
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P099",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.est.2025.116850",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.est.2025.116850"
+      ],
+      "evidence": "출판사 초록·하이라이트·결론·서지 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2352152X25015634",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              7
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1002/smll.202507279",
+      "variables": "전처리 밀링 에너지; SE 입도; NCM-SE 접촉; 롤 속도비; 롤온도; 압연력",
+      "finding": "황화물 복합양극의 밀링 조건이 입도와 이종 입자 접촉을 바꾸며, 과도한 에너지 투입은 성능에 불리할 수 있다고 보고한다. 후속 건식 필름 압연의 전단 작용이 일부 전처리 차이를 완화할 수 있다.",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smll.202507279",
+      "evidence_urls": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/smll.202507279",
+        "https://juser.fz-juelich.de/record/1047020/files/Small%20-%202025%20-%20Frankenberg%20-%20Tailoring%20Composite%20Microstructure%20Through%20Milling%20for%20Dry%E2%80%90Processed%20Sulfide%E2%80%90Based%20Solid%E2%80%90State.pdf",
+        "https://api.crossref.org/works/10.1002/smll.202507279"
+      ],
+      "pdf_urls": [
+        "https://juser.fz-juelich.de/record/1047020/files/Small%20-%202025%20-%20Frankenberg%20-%20Tailoring%20Composite%20Microstructure%20Through%20Milling%20for%20Dry%E2%80%90Processed%20Sulfide%E2%80%90Based%20Solid%E2%80%90State.pdf"
+      ],
+      "evidence_scope": "출판사 초록과 건식 필름 제조 방법 부분 확인; 전체 수치 추출 미실시",
+      "relationship": "직접",
+      "why_useful": "AX1에서 분말 배치의 밀링 이력과 압연 결과를 연결하고 AX4 접촉·파손 모델의 입력 후보로 사용.",
+      "priority": "먼저 읽기",
+      "title": "Tailoring Composite Microstructure Through Milling for Dry‐Processed Sulfide‐Based Solid‐State Battery Cathodes",
+      "authors": [
+        "Finn Frankenberg",
+        "Carina A. Heck",
+        "Maximilian Kissel",
+        "Martin A. Lange",
+        "Vasiliki Faka",
+        "Alexander Diener",
+        "Philipp Haase",
+        "Peter Michalowski",
+        "Wolfgang G. Zeier",
+        "Jürgen Janek",
+        "Arno Kwade"
+      ],
+      "journal": "Small",
+      "year": 2025,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "oa_status": "hybrid",
+      "checked_on": "2026-12-01",
+      "id": "P100",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/smll.202507279",
+        "https://api.openalex.org/works/https://doi.org/10.1002/smll.202507279"
+      ],
+      "evidence": "출판사 초록과 건식 필름 제조 방법 부분 확인; 전체 수치 추출 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smll.202507279",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/smll.202507279",
+      "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.202507279",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              10
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              9,
+              5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1002/aenm.202404790",
+      "variables": "SE 막 두께; 롤 속도차; 분말 공급; PTFE 함량; 부직포 지지체; 라미네이션; 두께·로딩 균일도",
+      "finding": "황화물 고체전해질을 건식 롤투롤 성형한 뒤 부직포에 라미네이션해 얇고 취급 가능한 막을 만든다. 지지체를 통한 기계적 안정성과 이온전도 특성을 함께 평가한다.",
+      "source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202404790",
+      "evidence_scope": "출판사 초록과 SE 막 제조·균일도 평가 본문 부분 확인; 전체 수치 검수 미실시",
+      "relationship": "직접",
+      "why_useful": "SE+binder 분리막의 폭·길이 방향 두께·로딩 추적, 지지체의 역할, 성형과 후속 치밀화 구분을 설계할 때 참고. 사용자의 습식 SE막과 공정 차이는 별도 표시.",
+      "priority": "먼저 읽기",
+      "title": "Toward Higher Energy Density All‐Solid‐State Batteries by Production of Freestanding Thin Solid Sulfidic Electrolyte Membranes in a Roll‐to‐Roll Process",
+      "authors": [
+        "Maria Rosner",
+        "Sahin Cangaz",
+        "Arthur Dupuy",
+        "Felix Hippauf",
+        "Susanne Dörfler",
+        "Thomas Abendroth",
+        "Benjamin Schumm",
+        "Holger Althues",
+        "Stefan Kaskel"
+      ],
+      "journal": "Advanced Energy Materials",
+      "year": 2025,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "evidence_urls": [
+        "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202404790",
+        "https://api.crossref.org/works/10.1002/aenm.202404790"
+      ],
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P101",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/aenm.202404790",
+        "https://api.openalex.org/works/https://doi.org/10.1002/aenm.202404790"
+      ],
+      "evidence": "출판사 초록과 SE 막 제조·균일도 평가 본문 부분 확인; 전체 수치 검수 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202404790",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/aenm.202404790",
+      "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202404790",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              5
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2023.233379",
+      "variables": "건식 혼합 시간; PTFE 섬유화; 성분 균일도; 기계적 강도; 전기화학 성능",
+      "finding": "혼합 시간을 변화시켜 건식 전극의 균일도·섬유화·강도·성능을 비교하고, 부족하거나 과도한 혼합보다 적절한 혼합 수준이 유리하다고 보고한다.",
+      "source_url": "https://doi.org/10.1016/j.jpowsour.2023.233379",
+      "evidence_urls": [
+        "https://doi.org/10.1016/j.jpowsour.2023.233379",
+        "https://impact.ornl.gov/en/publications/unraveling-the-impact-of-the-degree-of-dry-mixing-on-dry-processe/",
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2023.233379"
+      ],
+      "evidence_scope": "ORNL 공식 연구성과 초록·서지 확인; 원문 미검토",
+      "relationship": "인접",
+      "why_useful": "압연 결과의 원인 분석에 혼합 시간과 분말 상태를 반드시 연결할 필요를 뒷받침. 믹서마다 같은 시간의 전단 이력이 다름에 유의.",
+      "priority": "먼저 읽기",
+      "title": "Unraveling the impact of the degree of dry mixing on dry-processed lithium-ion battery electrodes",
+      "authors": [
+        "Runming Tao",
+        "Bryan Steinhoff",
+        "Conrad H. Sawicki",
+        "Jaswinder Sharma",
+        "Kahla Sardo",
+        "Amer Bishtawi",
+        "Tillman Gibbs",
+        "Jianlin Li"
+      ],
+      "journal": "Journal of Power Sources",
+      "year": 2023,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "oa_status": "bronze",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P102",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2023.233379",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.jpowsour.2023.233379"
+      ],
+      "evidence": "ORNL 공식 연구성과 초록·서지 확인; 원문 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1016/j.jpowsour.2023.233379",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.jpowsour.2023.233379",
+      "oa_pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0378775323007553",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2023,
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.3390/batteries8060057",
+      "variables": "라미네이션 온도; 프라이머; 접착력; 흑연·경질탄소·연질탄소; PTFE 환원; 수명",
+      "finding": "여러 탄소계 건식 음극을 제조하고 PTFE 환원과 전극 안정성을 비교한다. 흑연 필름의 라미네이션 온도와 접착력도 평가해 기계적 접착과 전기화학 안정성을 함께 다룬다.",
+      "source_url": "https://www.mdpi.com/2313-0105/8/6/57",
+      "evidence_urls": [
+        "https://www.mdpi.com/2313-0105/8/6/57",
+        "https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/3051994/batteries-08-00057.pdf?sequence=1",
+        "https://api.crossref.org/works/10.3390/batteries8060057"
+      ],
+      "pdf_urls": [
+        "https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/3051994/batteries-08-00057.pdf?sequence=1"
+      ],
+      "evidence_scope": "출판사 초록·전극 제조·라미네이션 온도 결과·음극 열화 논의 확인; 전체 수치 검수 미실시",
+      "relationship": "직접",
+      "why_useful": "건식 Si-Gr 개발 시 흑연/PTFE 대조 자료. 온도·접착력만으로 전극 품질을 판단하지 않도록 전기화학 안정성 항목 추가.",
+      "priority": "먼저 읽기",
+      "title": "Revisiting Polytetrafluorethylene Binder for Solvent-Free Lithium-Ion Battery Anode Fabrication",
+      "authors": [
+        "Yang Zhang",
+        "Frederik Huld",
+        "Song Lu",
+        "Camilla Jektvik",
+        "Fengliu Lou",
+        "Zhixin Yu"
+      ],
+      "journal": "Batteries",
+      "year": 2022,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "oa_status": "gold",
+      "checked_on": "2026-12-01",
+      "id": "P103",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.3390/batteries8060057",
+        "https://api.openalex.org/works/https://doi.org/10.3390/batteries8060057"
+      ],
+      "evidence": "출판사 초록·전극 제조·라미네이션 온도 결과·음극 열화 논의 확인; 전체 수치 검수 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.mdpi.com/2313-0105/8/6/57",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.3390/batteries8060057",
+      "oa_pdf_url": "https://www.mdpi.com/2313-0105/8/6/57/pdf?version=1655355972",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-online": {
+          "date-parts": [
+            [
+              2022,
+              6,
+              16
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1016/j.ensm.2019.05.033",
+      "variables": "PTFE 함량; 건식 시트 성형; 황화물 SE; NCM 함량; 후속 냉간 압축; 계면 임피던스",
+      "finding": "황화물 전고체 양극의 건식 시트 제조에서 낮은 바인더 함량을 사용하는 접근을 제시하고 성능을 평가한다. 필름 성형과 후속 냉간 압축을 구별해 읽어야 하는 기초 연구다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2405829719302715",
+      "evidence_scope": "출판사 초록·서론·서지 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "건식 NCM+SE 양극의 바인더·SE 비율과 성형/치밀화 단계를 이해하는 기초 문헌. 롤프레스 변수별 독립 최적화 연구로 과대해석하지 않음.",
+      "priority": "먼저 읽기",
+      "title": "Overcoming binder limitations of sheet-type solid-state cathodes using a solvent-free dry-film approach",
+      "authors": [
+        "Felix Hippauf",
+        "Benjamin Schumm",
+        "Susanne Doerfler",
+        "Holger Althues",
+        "Satoshi Fujiki",
+        "Tomoyuki Shiratsuchi",
+        "Tomoyuki Tsujimura",
+        "Yuichi Aihara",
+        "Stefan Kaskel"
+      ],
+      "journal": "Energy Storage Materials",
+      "year": 2019,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2405829719302715",
+        "https://api.crossref.org/works/10.1016/j.ensm.2019.05.033"
+      ],
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "checked_on": "2026-12-01",
+      "id": "P104",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.ensm.2019.05.033",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.ensm.2019.05.033"
+      ],
+      "evidence": "출판사 초록·서론·서지 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2405829719302715",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2019,
+              9
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Structural evolution and mechanical response of lithium-ion battery electrodes during calendering process",
+      "doi": "10.1557/s43578-026-01905-7",
+      "year": 2026,
+      "journal": "Journal of Materials Research",
+      "authors": [
+        "Xiao Zhang",
+        "Tengteng Gao",
+        "Yiming Zhang",
+        "Yanhuai Ding"
+      ],
+      "category": "공정·장비",
+      "variables": "압연 응력; 집전체 두께; 박리강도; 연성; 표면 요철; 압입",
+      "finding": "박리 시험과 형상 분석 및 DEM으로 압연에 따른 계면 결합과 집전체 기계적 성능의 변화를 조사한다. 접착력 증가와 포일 연성 저하의 상충 관계를 다룬다.",
+      "source_url": "https://link.springer.com/article/10.1557/s43578-026-01905-7",
+      "evidence_urls": [
+        "https://link.springer.com/article/10.1557/s43578-026-01905-7"
+      ],
+      "evidence_scope": "출판사 초록·서지 확인; 본문 미검토",
+      "relationship": "직접",
+      "why_useful": "AX2 결함 및 품질 목표에 집전체 손상과 접착력을 함께 넣고 초기 포일 두께를 입력 변수로 보존할 근거.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "document_type": "연구논문",
+      "type": "연구논문",
+      "id": "P105",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "구독·기관접속(출판사 표시)",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1557/s43578-026-01905-7",
+        "https://api.openalex.org/works/https://doi.org/10.1557/s43578-026-01905-7"
+      ],
+      "evidence": "출판사 초록·서지 확인; 본문 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://link.springer.com/article/10.1557/s43578-026-01905-7",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              28
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              16
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Elimination of Lithium-Ion Battery Electrode Corrugation and Wrinkles Based on Pre-extension During Calendering Process",
+      "doi": "10.1007/978-3-031-84744-8_5",
+      "year": 2025,
+      "journal": "Lecture Notes in Production Engineering",
+      "authors": [
+        "Zhilin Deng",
+        "Huanyang Lv",
+        "Zejun Fu",
+        "Ziyang Ding",
+        "Haitong Luo",
+        "Tianyu Zhang",
+        "Zhutian Xu",
+        "Linfa Peng"
+      ],
+      "category": "공정·장비",
+      "variables": "사전 압연·신장; 속도; 압력; 전후 장력; 연신율; 휨·주름",
+      "finding": "집전체 영역을 먼저 신장하는 공정으로 코팅부와의 길이 불일치를 줄이는 방법을 제안하고 속도·압력·장력의 영향을 실험한다. 과도한 선행 신장도 형상을 악화시킬 수 있다고 보고한다.",
+      "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-84744-8_5",
+      "evidence_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-84744-8_5"
+      ],
+      "evidence_scope": "출판사 초록·서지 확인; 본문 미검토",
+      "relationship": "직접",
+      "why_useful": "AX2 주름 저감 변수 확장 및 단계별 압연 설계 참고. 기존 P027과 연구 계열의 중복 여부를 확인할 필요가 있다.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "document_type": "학술대회 논문·책 챕터",
+      "type": "학술대회 논문집 챕터",
+      "id": "P106",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "구독·기관접속(출판사 표시)",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1007/978-3-031-84744-8_5",
+        "https://api.openalex.org/works/https://doi.org/10.1007/978-3-031-84744-8_5"
+      ],
+      "evidence": "출판사 초록·서지 확인; 본문 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://link.springer.com/chapter/10.1007/978-3-031-84744-8_5",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              11
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Modification of Edge Zone Properties of the Current Collector Foil During Calendering of Lithium-Ion Battery Electrodes Using Induction",
+      "doi": "10.1007/978-3-031-93891-7_48",
+      "year": 2025,
+      "journal": "Lecture Notes in Mechanical Engineering",
+      "authors": [
+        "Andreas Mayr",
+        "Julian Link",
+        "Rüdiger Daub"
+      ],
+      "category": "공정·장비",
+      "variables": "국부 유도가열; 집전체 가장자리; 열입력; 장력; 주름 지표; 포일 압입",
+      "finding": "비코팅 가장자리를 국부 유도가열해 집전체 변형 특성을 조정하고 주름 감소 가능성을 평가한 기술 타당성 연구이다.",
+      "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-93891-7_48",
+      "evidence_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-93891-7_48",
+        "https://doi.org/10.1007/978-3-031-93891-7_48"
+      ],
+      "evidence_scope": "출판사 본문 중 도입·실험방법·형상 평가 부분 확인; 전체 정밀 검토 아님",
+      "relationship": "직접",
+      "why_useful": "AX2에서 결함 원인을 코팅 압밀과 포일 변형 불일치로 분해하는 참고. 장비 개조는 타당성 검토 단계의 아이디어로 취급한다.",
+      "priority": "먼저 읽기",
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "document_type": "학술대회 논문·책 챕터",
+      "type": "학술대회 논문집 챕터",
+      "id": "P107",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1007/978-3-031-93891-7_48",
+        "https://api.openalex.org/works/https://doi.org/10.1007/978-3-031-93891-7_48"
+      ],
+      "evidence": "출판사 본문 중 도입·실험방법·형상 평가 부분 확인; 전체 정밀 검토 아님",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://link.springer.com/chapter/10.1007/978-3-031-93891-7_48",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1007/978-3-031-93891-7_48",
+      "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-93891-7_48.pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              27
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "The effect of web tension on calendering wrinkles and corrugations of coated foils",
+      "doi": "10.21741/9781644903254-33",
+      "year": 2024,
+      "journal": "Materials Research Proceedings",
+      "authors": [
+        "Zejun FU"
+      ],
+      "category": "공정·장비",
+      "variables": "입출구 장력; 장력차; 비코팅 폭; 주름; 물결; 3D 레이저 형상",
+      "finding": "전후 장력 조건을 달리한 양극 압연 실험과 해석 모델로 코팅부 물결 및 비코팅부 주름을 평가하고 형상 지표를 제안한다.",
+      "source_url": "https://doi.org/10.21741/9781644903254-33",
+      "evidence_urls": [
+        "https://mrforum.com/wp-content/uploads/open_access/9781644903254/33.pdf"
+      ],
+      "evidence_scope": "출판사 PDF 표제·초록·방법 및 결론 일부 확인; 전체 정밀 검토 아님",
+      "relationship": "직접",
+      "why_useful": "AX1에 입구·출구 장력을 별도 기록하고 AX2에서 주름과 물결을 구분하는 측정 설계 참고. 기존 P026과 저자·주제·결과가 겹쳐 같은 실험 계열일 가능성이 크므로 독립 실험으로 합산하지 않는다.",
+      "priority": "먼저 읽기",
+      "oa_status": "hybrid",
+      "pdf_urls": [
+        "https://mrforum.com/wp-content/uploads/open_access/9781644903254/33.pdf"
+      ],
+      "document_type": "학술대회 논문",
+      "type": "학술대회 논문",
+      "id": "P108",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "OA(CC BY 3.0)",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.21741/9781644903254-33",
+        "https://api.openalex.org/works/https://doi.org/10.21741/9781644903254-33"
+      ],
+      "evidence": "출판사 PDF 표제·초록·방법 및 결론 일부 확인; 전체 정밀 검토 아님",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.21741/9781644903254-33",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.21741/9781644903254-33",
+      "oa_pdf_url": "https://mrforum.com/wp-content/uploads/open_access/9781644903254/33.pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              15
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              15
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "A Single-Particle Layer Approach for Micromechanical Characterization: Nanoindentation and Fracture Analysis of Cathode Secondary Particles",
+      "doi": "10.1016/j.procir.2026.02.108",
+      "year": 2026,
+      "journal": "Procedia CIRP",
+      "authors": [
+        "Andreas Mayr",
+        "Filip A. Dorau",
+        "Johannes Lindenblatt",
+        "Rüdiger Daub"
+      ],
+      "category": "모델링·제어",
+      "variables": "NMC622 이차입자; 파괴 하중; 포일 압입; 하중–변위; 입자층 형상",
+      "finding": "단일 입자층을 제작해 나노압입 하중–변위 곡선과 입자 파괴 및 집전체 압입을 연결하는 실험 방법을 제시한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2212827126003835",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2212827126003835",
+        "https://portal.fis.tum.de/en/publications/a-single-particle-layer-approach-for-micromechanical-characteriza/"
+      ],
+      "evidence_scope": "저자기관 초록·서지 및 출판사 PDF 일부 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "AX4 파괴 임계값·접촉모델 보정용 별도 실험 설계를 세울 때 활용. 전체 전극 압연 실험과 단일층 시험은 분리해 저장한다.",
+      "priority": "먼저 읽기",
+      "oa_status": "diamond",
+      "pdf_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2212827126003835/pdf"
+      ],
+      "document_type": "학술대회 논문",
+      "type": "학술대회 논문",
+      "id": "P109",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.procir.2026.02.108",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.procir.2026.02.108"
+      ],
+      "evidence": "저자기관 초록·서지 및 출판사 PDF 일부 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2212827126003835",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.procir.2026.02.108",
+      "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2212827126003835/pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Disturbance Estimation for the Control of Web Tension in Electrode Calendering",
+      "doi": "10.1109/icmre69538.2026.11533924",
+      "year": 2026,
+      "journal": "2026 12th International Conference on Mechatronics and Robotics Engineering (ICMRE)",
+      "authors": [
+        "Lisa Wünderlich",
+        "Andreas Rauh"
+      ],
+      "category": "모델링·제어",
+      "variables": "웹 장력; 롤·닙롤 속도; 압연력 외란; 상태 관측기; 외란 추정",
+      "finding": "캘린더링 힘에 의한 장력 외란을 추정하는 상태·외란 관측기와 선형화 제어 모델을 제안한다. 전후 장력 목표를 롤 속도 입력과 연결한다.",
+      "source_url": "https://doi.org/10.1109/ICMRE69538.2026.11533924",
+      "evidence_urls": [
+        "https://zenodo.org/records/20689263"
+      ],
+      "evidence_scope": "저자 프로젝트 공개 저장소 초록·서지 확인; 본문 미검토; 실제 생산라인 성능 검증 여부는 추가 확인 필요",
+      "relationship": "직접",
+      "why_useful": "AX4 장력 제어에서 직접 측정되지 않는 상태와 압연력 외란을 어떻게 모델링할지 참고.",
+      "priority": "먼저 읽기",
+      "oa_status": "green",
+      "pdf_urls": [
+        "https://zenodo.org/records/20689263/files/ICMRE_2026-224.pdf"
+      ],
+      "document_type": "학술대회 논문",
+      "type": "학술대회 논문",
+      "id": "P110",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "공개 저장소 원고",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1109/icmre69538.2026.11533924",
+        "https://api.openalex.org/works/https://doi.org/10.1109/icmre69538.2026.11533924"
+      ],
+      "evidence": "저자 프로젝트 공개 저장소 초록·서지 확인; 본문 미검토; 실제 생산라인 성능 검증 여부는 추가 확인 필요",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1109/ICMRE69538.2026.11533924",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://hal.science/hal-05656599",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "A numerical model for the electrode calendering process considering the cohesive behavior between damageable particles and metal foil",
+      "doi": "10.1007/s40571-025-01011-1",
+      "year": 2025,
+      "journal": "Computational Particle Mechanics",
+      "authors": [
+        "Chuanqi Liu",
+        "Min Ru",
+        "Zonghan Li",
+        "Jinding Liang"
+      ],
+      "category": "모델링·제어",
+      "variables": "롤 압축량; 곡률; 입자 손상; 바인더 결합; 입자–포일 계면",
+      "finding": "연속체 포일의 FEM과 입자의 DEM을 결합하고 바인더의 계면 결합 및 입자 손상을 모델링한다. 물성 보정과 롤 압축량·곡률 분석 예제를 제시한다.",
+      "source_url": "https://link.springer.com/article/10.1007/s40571-025-01011-1",
+      "evidence_urls": [
+        "https://link.springer.com/article/10.1007/s40571-025-01011-1",
+        "https://www.sciencedirect.com/science/article/pii/S2196438626000410"
+      ],
+      "evidence_scope": "출판사 초록·서지 확인; 본문 미검토. Springer는 구독 미리보기, ScienceDirect는 OA 표시로 접근 상태가 상충함.",
+      "relationship": "직접",
+      "why_useful": "AX4에서 입자 미세구조와 집전체 변형을 함께 다룰 때의 모델 결합 후보.",
+      "priority": "먼저 읽기",
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "document_type": "연구논문",
+      "type": "연구논문",
+      "id": "P111",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1007/s40571-025-01011-1",
+        "https://api.openalex.org/works/https://doi.org/10.1007/s40571-025-01011-1"
+      ],
+      "evidence": "출판사 초록·서지 확인; 본문 미검토. Springer는 구독 미리보기, ScienceDirect는 OA 표시로 접근 상태가 상충함.",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://link.springer.com/article/10.1007/s40571-025-01011-1",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1007/s40571-025-01011-1",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Electrode crack evolution and failure mechanism during calendering: Insights from discrete element method-based mesoscopic simulation",
+      "doi": "10.1016/j.engfracmech.2025.111120",
+      "year": 2025,
+      "journal": "Engineering Fracture Mechanics",
+      "authors": [
+        "Yuhang Lyu",
+        "Shaohai Dong",
+        "Tao Zhang",
+        "Zhan-Sheng Guo"
+      ],
+      "category": "모델링·제어",
+      "variables": "CBD 파괴; 입자 크기·분포; 전극 두께; 균열 발생·전파; 초기 구조",
+      "finding": "활물질·CBD·기공을 포함한 2D DEM으로 캘린더링 중 결합 파괴와 균열 전파를 분석하고 입도분포 및 두께 영향을 조사한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0013794425003212",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0013794425003212"
+      ],
+      "evidence_scope": "출판사 초록·서지 및 도입 일부 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "AX2 균열 라벨과 AX4 결합 파괴 상태를 연결하고 두꺼운 전극에서의 기계적 제약을 검토할 문헌.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "document_type": "연구논문",
+      "type": "연구논문",
+      "id": "P112",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "구독·기관접속(출판사 표시)",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.engfracmech.2025.111120",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.engfracmech.2025.111120"
+      ],
+      "evidence": "출판사 초록·서지 및 도입 일부 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S0013794425003212",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Insights into cathode densification of calendering process by the combination of in-situ CT and DEM",
+      "doi": "10.1016/j.powtec.2025.120667",
+      "year": 2025,
+      "journal": "Powder Technology",
+      "authors": [
+        "Yanjie Song",
+        "Li Tan",
+        "Kai Gao",
+        "Chunwang He",
+        "Yikun Wu",
+        "Na Li",
+        "Le Yang",
+        "Yiqi Mao",
+        "Wei-Li Song",
+        "Hao-Sen Chen"
+      ],
+      "category": "모델링·제어",
+      "variables": "압축 단계; 입자 접촉; 하중 전달; 공극 변화; 과압축; 입자 파괴",
+      "finding": "압축 중 CT와 DEM을 결합해 입자 접촉 및 공극 변화와 하중 전달을 추적한다. 조사 범위에서 불균일 압밀에서 균일 압밀로의 전환과 과압축 손상 위험을 논의한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0032591025000622",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0032591025000622"
+      ],
+      "evidence_scope": "출판사 초록·서지 및 방법 일부 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "AX4 모델 검증용 내부 상태 측정 설계와 AX2 손상 발생 단계 해석 참고. 단축 실험과 실제 롤 통과 조건은 분리해야 한다.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "document_type": "연구논문",
+      "type": "연구논문",
+      "id": "P113",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "구독·기관접속(출판사 표시)",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.powtec.2025.120667",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.powtec.2025.120667"
+      ],
+      "evidence": "출판사 초록·서지 및 방법 일부 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S0032591025000622",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              3
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Mechanical Characterization and Simulation of the Calendering Process for Lithium-ion Battery Electrodes",
+      "doi": "10.1088/1742-6596/3104/1/012029",
+      "year": 2025,
+      "journal": "Journal of Physics: Conference Series",
+      "authors": [
+        "Biao Ge",
+        "Bo Chen",
+        "Weisong Hu",
+        "Simon Vitzthum",
+        "Yong Hou",
+        "Junying Min"
+      ],
+      "category": "모델링·제어",
+      "variables": "단축 압축; 압축 응력–변형률; 구성모델; 압연력; 응력 분포",
+      "finding": "양극 압축 시험과 von Mises, Drucker–Prager, Crushable Foam 모델 비교를 수행하고 캘린더링 유한요소 모델의 보정 근거를 제시한다.",
+      "source_url": "https://doi.org/10.1088/1742-6596/3104/1/012029",
+      "evidence_urls": [
+        "https://doi.org/10.1088/1742-6596/3104/1/012029"
+      ],
+      "evidence_scope": "IOP 출판사 초록·서지 확인; 본문 미검토",
+      "relationship": "직접",
+      "why_useful": "AX4 물성 식별 시험과 연속체 모델 선택에 활용. 다른 재료에도 동일 모델이 최선이라고 일반화하지 않는다.",
+      "priority": "먼저 읽기",
+      "oa_status": "diamond",
+      "pdf_urls": [],
+      "document_type": "학술대회 논문",
+      "type": "학술대회 논문",
+      "id": "P114",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "OA(CC BY 4.0)",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1088/1742-6596/3104/1/012029",
+        "https://api.openalex.org/works/https://doi.org/10.1088/1742-6596/3104/1/012029"
+      ],
+      "evidence": "IOP 출판사 초록·서지 확인; 본문 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1088/1742-6596/3104/1/012029",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1088/1742-6596/3104/1/012029",
+      "oa_pdf_url": "https://iopscience.iop.org/article/10.1088/1742-6596/3104/1/012029/pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              9,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Calendering-Dependent Electrochemical and Cost-Energy Tradeoffs in Layered – Olivine Blend Cathodes",
+      "doi": "10.1002/aenm.71694",
+      "year": 2026,
+      "journal": "Advanced Energy Materials",
+      "authors": [
+        "Huyen T. K. Nguyen",
+        "Arumugam Manthiram"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "NMC/LMFP 혼합비; 압연 밀도; 공극 접근성; SOC별 율특성; 수명; 비용·에너지",
+      "finding": "고니켈 NMC와 NMC/LMFP 혼합 양극을 비교해 조성에 따라 유효한 압연 범위가 달랐으며, LMFP 혼합 양극의 과도한 압밀이 수송 경로와 고율 이점을 제한했다고 보고한다.",
+      "source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71694",
+      "evidence_urls": [
+        "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71694",
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71694"
+      ],
+      "evidence_scope": "출판사 초록·결론 및 PDF 첫 페이지 서지 확인; 전편 수치 추출 미실시",
+      "relationship": "직접",
+      "why_useful": "소재 혼합비별 별도 공정창을 두고 압연밀도·성능·비용을 함께 평가하는 확장 사례.",
+      "priority": "먼저 읽기",
+      "oa_status": "hybrid",
+      "pdf_urls": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71694"
+      ],
+      "searched_on": "2026-12-01",
+      "id": "P115",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "Open Access 표시 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/aenm.71694",
+        "https://api.openalex.org/works/https://doi.org/10.1002/aenm.71694"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록·결론 및 PDF 첫 페이지 서지 확인; 전편 수치 추출 미실시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71694",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/aenm.71694",
+      "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71694",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              11
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              9
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Investigating the influence of the calendering process on the 3D microstructure of single-layer and two-layer cathodes in lithium-ion batteries using synchrotron tomography",
+      "doi": "10.1016/j.jpowsour.2022.231960",
+      "year": 2022,
+      "journal": "Journal of Power Sources",
+      "authors": [
+        "Marten Ademmer",
+        "Benedikt Prifling",
+        "Manuel Weller",
+        "André Hilger",
+        "Markus Osenberg",
+        "Ingo Manke",
+        "Volker Knoblauch",
+        "Volker Schmidt"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "단층·2층 양극; 압밀 하중; 전극 두께; 기공률 구배; 굴곡도; constrictivity; 입자 연결성; 층간 계면",
+      "finding": "싱크로트론 CT로 압밀 정도가 다른 얇은·두꺼운 단층 및 기공률 구배 2층 양극을 비교하여 공극과 입자 연결성, 층간 경계의 구조 변화 지표를 분석한다.",
+      "source_url": "https://doi.org/10.1016/j.jpowsour.2022.231960",
+      "evidence_urls": [
+        "https://www.mathematik.uni-ulm.de/stochastik/personal/schmidt/publications/two_layer.pdf",
+        "https://www.hs-aalen.de/uploads/mediapool/media/file/35193/230407_Publikationen_peer-reviewed.pdf"
+      ],
+      "evidence_scope": "Ulm 저자 원고 초록·서지 및 Aalen 공식 논문 목록 DOI 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "AX2 지표를 평균 공극률에서 두께 방향 구배·계면·연결성으로 확장.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "pdf_urls": [
+        "https://www.mathematik.uni-ulm.de/stochastik/personal/schmidt/publications/two_layer.pdf"
+      ],
+      "searched_on": "2026-12-01",
+      "id": "P116",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "기관 공개 원고 확인",
+      "access_label": "기관 공개 원고 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2022.231960",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.jpowsour.2022.231960"
+      ],
+      "type": "연구논문",
+      "evidence": "Ulm 저자 원고 초록·서지 및 Aalen 공식 논문 목록 DOI 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1016/j.jpowsour.2022.231960",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2022,
+              11
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Influence of Calendering on the Electrochemical Performance of LiNi0.9Mn0.05Al0.05O2 Cathodes in Lithium-Ion Cells",
+      "doi": "10.1021/acsami.1c12543",
+      "year": 2021,
+      "journal": "ACS Applied Materials & Interfaces",
+      "authors": [
+        "Richard Sim",
+        "Steven Lee",
+        "Wangda Li",
+        "Arumugam Manthiram"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "Co-free NMA90; 압연 강도; 입자 분쇄·융합; 비표면적; 접촉 유지; 수명; 펄스 출력",
+      "finding": "NMA90 양극에서는 압연으로 입자 분쇄·융합이 나타나면서도, 연구한 전극·전지 조건에서 압연 전극의 장기 수명과 펄스 성능이 개선되었다.",
+      "source_url": "https://pubs.acs.org/doi/10.1021/acsami.1c12543",
+      "evidence_urls": [
+        "https://pubs.acs.org/doi/10.1021/acsami.1c12543"
+      ],
+      "evidence_scope": "출판사 초록·저자·서지 확인; 본문은 접근권한 필요 표시",
+      "relationship": "직접",
+      "why_useful": "AX2 균열을 무조건 불량으로 판정하지 않고 AX3의 실제 수명·접촉 유지와 함께 해석할 사례.",
+      "priority": "먼저 읽기",
+      "oa_status": "green",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P117",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1021/acsami.1c12543",
+        "https://api.openalex.org/works/https://doi.org/10.1021/acsami.1c12543"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록·저자·서지 확인; 본문은 접근권한 필요 표시",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://pubs.acs.org/doi/10.1021/acsami.1c12543",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://www.osti.gov/biblio/1972444",
+      "oa_pdf_url": "https://www.osti.gov/servlets/purl/1972444",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2021,
+              9,
+              15
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2021,
+              8,
+              30
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Influence of dispersing by extrusion and calendering on the performance of lithium-ion battery electrodes",
+      "doi": "10.1016/j.est.2018.11.028",
+      "year": 2019,
+      "journal": "Journal of Energy Storage",
+      "authors": [
+        "Henning Dreger",
+        "Wolfgang Haselrieder",
+        "Arno Kwade"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "분산·압출; 카본블랙 응집체 크기; 바인더/표면비; 압연; 접착력; 저항; 공극; 율특성·수명",
+      "finding": "동일 조성에서도 분산으로 바뀐 카본블랙 응집 상태가 후속 압연과 전극 성능에 영향을 주며, 양극과 음극의 반응 차이를 분석한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2352152X18306017",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2352152X18306017"
+      ],
+      "evidence_scope": "출판사 초록·서론·결론 발췌 및 Crossref 서지 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "AX1에서 압연 입력값에 투입 전극의 분산·CBD 상태를 포함하고 소재별 모델을 분리할 근거.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P118",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.est.2018.11.028",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.est.2018.11.028"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록·서론·결론 발췌 및 Crossref 서지 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2352152X18306017",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2019,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Influence of high intensive dry mixing and calendering on relative electrode resistivity determined via an advanced two point approach",
+      "doi": "10.1016/j.est.2017.02.001",
+      "year": 2017,
+      "journal": "Journal of Energy Storage",
+      "authors": [
+        "Bastian Georg Westphal",
+        "Nils Mainusch",
+        "Chris Meyer",
+        "Wolfgang Haselrieder",
+        "Maira Indrikova",
+        "Paul Titscher",
+        "Henrike Bockholt",
+        "Wolfgang Viöl",
+        "Arno Kwade"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "압연 밀도; 상대 전기저항; 측정 접촉응력; 측정 전류; 건식 예혼합 강도; CBD 연결성",
+      "finding": "전극 두께 방향의 상대 저항을 측정하는 두 점 방법을 제시하고, 약한 압연에서 전도 경로 손상 후 더 큰 압밀에서 다시 연결되는 비단조 거동을 보고한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2352152X16301955",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2352152X16301955"
+      ],
+      "evidence_scope": "출판사 초록·Highlights·서지 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "AX1 전기저항 측정의 접촉응력·전류 조건을 기록하고 압연량과 전도도의 비선형 관계를 검토.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P119",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.est.2017.02.001",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.est.2017.02.001"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록·Highlights·서지 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2352152X16301955",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2017,
+              6
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Quantification of preferred orientation in graphite electrodes for Li-ion batteries with a novel X-ray-diffraction-based method",
+      "doi": "10.1016/j.jpowsour.2017.01.065",
+      "year": 2017,
+      "journal": "Journal of Power Sources",
+      "authors": [
+        "Simon Malifarge",
+        "Bruno Delobel",
+        "Charles Delacourt"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "흑연 배향; 압연 조건; XRD; 배향분포; 이방성; 이온 수송",
+      "finding": "서로 다른 압연 조건의 흑연 전극에 XRD 기반 배향 정량화 방법을 적용한다. 배향은 두께·기공률만으로 설명하기 어려운 이온 수송 차이를 분석하는 지표다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0378775317300654",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0378775317300654",
+        "https://esploro.umontpellier.fr/esploro/outputs/journalArticle/Quantification-of-preferred-orientation-in-graphite/99153416809311"
+      ],
+      "evidence_scope": "출판사 검색 색인 및 Montpellier 공식 저장소 초록·서지 확인; 원문 미검토",
+      "relationship": "직접",
+      "why_useful": "AX2 영상·XRD 배향 지표를 AX3 수송 및 급속충전 모델의 설명변수로 연결.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P120",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2017.01.065",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.jpowsour.2017.01.065"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 검색 색인 및 Montpellier 공식 저장소 초록·서지 확인; 원문 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S0378775317300654",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2017,
+              3
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "The interaction of consecutive process steps in the manufacturing of lithium-ion battery electrodes with regard to structural and electrochemical properties",
+      "doi": "10.1016/j.jpowsour.2016.05.127",
+      "year": 2016,
+      "journal": "Journal of Power Sources",
+      "authors": [
+        "Henrike Bockholt",
+        "Maira Indrikova",
+        "Andreas Netz",
+        "Frederik Golks",
+        "Arno Kwade"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "혼합 강도; 도전성 흑연·카본블랙; CBD 구조; 공극률; 압연; 전자 경로; 율특성",
+      "finding": "NCM 양극의 혼합 방식과 도전재 조합에 따라 전도 경로가 달라져 압연 효과도 달라졌으며, 앞선 공정 상태를 제외하고 압연 조건만 평가하기 어렵다고 설명한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0378775316306917",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0378775316306917"
+      ],
+      "evidence_scope": "출판사 초록·서론 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "AX1에 원료·배합·혼합 이력을 연결하고 AX3에서 상류 공정과 압연의 상호작용을 다룰 근거.",
+      "priority": "먼저 읽기",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P121",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.jpowsour.2016.05.127",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.jpowsour.2016.05.127"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록·서론 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/abs/pii/S0378775316306917",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2016,
+              9
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "High Energy Density Calendered Si Alloy/Graphite Anodes",
+      "doi": "10.1149/2.0941410jes",
+      "year": 2014,
+      "journal": "Journal of The Electrochemical Society",
+      "authors": [
+        "Zhijia Du",
+        "R. A. Dunlap",
+        "M. N. Obrovac"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "Si 합금/흑연 조성; 흑연 입도; 압연; 전극 체적 팽창; 에너지밀도; 수명",
+      "finding": "Si 합금에 흑연을 혼합한 전극의 압연과 입도 영향을 조사했으며, 연구 조건에서 순수 합금 코팅보다 체적 팽창과 수명 특성이 개선되었다.",
+      "source_url": "https://doi.org/10.1149/2.0941410jes",
+      "evidence_urls": [
+        "https://impact.ornl.gov/en/publications/high-energy-density-calendered-si-alloygraphite-anodes/",
+        "https://www.dal.ca/sites/obrovac/publications.html"
+      ],
+      "evidence_scope": "ORNL 공식 연구성과의 초록·서지와 저자 소속기관 논문 목록 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "Si-Gr 음극에서 압연 후 밀도뿐 아니라 충방전 팽창과 흑연 입도도 함께 기록할 근거.",
+      "priority": "먼저 읽기",
+      "oa_status": "bronze",
+      "pdf_urls": [
+        "https://iopscience.iop.org/article/10.1149/2.0941410jes/pdf"
+      ],
+      "searched_on": "2026-12-01",
+      "id": "P122",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1149/2.0941410jes",
+        "https://api.openalex.org/works/https://doi.org/10.1149/2.0941410jes"
+      ],
+      "type": "연구논문",
+      "evidence": "ORNL 공식 연구성과의 초록·서지와 저자 소속기관 논문 목록 확인; 원문 전체 미검토",
+      "priority_label": "높음",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://doi.org/10.1149/2.0941410jes",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1149/2.0941410jes",
+      "oa_pdf_url": "https://iopscience.iop.org/article/10.1149/2.0941410jes/pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2014
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2014,
+              7,
+              26
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1002/batt.202500433",
+      "year": 2025,
+      "title": "Surrogate Modeling of Lithium-Ion Battery Electrode Manufacturing by Combining Physics-Based Simulation and Deep Learning",
+      "source_url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.202500433",
+      "variables": "조성; 슬러리·건조 이력; 미세구조; 압연도; 전기화학 모델",
+      "finding": "슬러리·건조를 딥러닝과 물리모델로 연결하고 이후 압연·성능 계산으로 예측 구조를 비교한다.",
+      "why_useful": "주요 학습 대상은 전단계 미세구조이므로 압연 제어모델과 구분해 AX4의 공정 연결에 참고한다.",
+      "relationship": "인접",
+      "evidence_scope": "출판사 초록 및 제조 체인 설명 일부 확인",
+      "oa_status": "hybrid",
+      "priority": "",
+      "journal": "Batteries & Supercaps",
+      "authors": [
+        "Utkarsh Vijay",
+        "Francisco Fernandez",
+        "Siwar Ben Hadj Ali",
+        "Mark Asch",
+        "Alejandro A. Franco"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.202500433"
+      ],
+      "pdf_urls": [],
+      "id": "P123",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "공개 본문 확인",
+      "access_label": "공개 본문 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/batt.202500433",
+        "https://api.openalex.org/works/https://doi.org/10.1002/batt.202500433"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록 및 제조 체인 설명 일부 확인",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.202500433",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/batt.202500433",
+      "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/batt.202500433",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              12
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              9,
+              8
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.1002/aenm.202102696",
+      "year": 2022,
+      "title": "Digitalization of Battery Manufacturing: Current Status, Challenges, and Opportunities",
+      "source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202102696",
+      "variables": "데이터 수집; 추적성; 센서; 정보모델; 디지털 트윈; 공정모델",
+      "finding": "배터리 제조 디지털화의 데이터 수집·모델·정보 연계 요구를 정리한 리뷰다.",
+      "why_useful": "AX1의 데이터 기반과 공정/장비 모델 분리에 참고하는 배경 리뷰. 특정 롤프레스 최적값의 근거는 아니다.",
+      "relationship": "인접",
+      "evidence_scope": "출판사 초록 및 데이터·모델링 절 일부 확인",
+      "oa_status": "hybrid",
+      "priority": "",
+      "journal": "Advanced Energy Materials",
+      "authors": [
+        "Elixabete Ayerbe",
+        "Maitane Berecibar",
+        "Simon Clark",
+        "Alejandro A. Franco",
+        "Janna Ruhland"
+      ],
+      "category": "AX·데이터·최적화",
+      "evidence_urls": [
+        "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202102696"
+      ],
+      "pdf_urls": [
+        "https://publikationen.bibliothek.kit.edu/1000141493/137616187"
+      ],
+      "id": "P124",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "Open access 표시 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/aenm.202102696",
+        "https://api.openalex.org/works/https://doi.org/10.1002/aenm.202102696"
+      ],
+      "type": "리뷰",
+      "evidence": "출판사 초록 및 데이터·모델링 절 일부 확인",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202102696",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/aenm.202102696",
+      "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202102696",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2022,
+              5
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2021,
+              12,
+              9
+            ]
+          ]
+        }
+      },
+      "year_note": "온라인 공개 2021; 목록 연도 2022는 확인한 권호·최종본 기준"
+    },
+    {
+      "doi": "10.1002/smll.202502996",
+      "variables": "다공성 지지체; 지지체 기공률; SE 막 두께; 인장강도; 이온 컨덕턴스; 연속 제조",
+      "finding": "다공성 지지체를 이용한 황화물 SE 분리막을 테이프 캐스팅 및 롤투롤 제조로 구현한다. 얇은 막의 기계적 취급성과 이온수송을 함께 평가한다.",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smll.202502996",
+      "evidence_urls": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/smll.202502996",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12462554/",
+        "https://api.crossref.org/works/10.1002/smll.202502996"
+      ],
+      "pdf_urls": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.202502996"
+      ],
+      "evidence_scope": "출판사·PMC 초록과 제조 방법 일부 확인; 원문 전체 수치 추출 미실시",
+      "relationship": "인접",
+      "why_useful": "분리막의 두께 감소와 취급 강도 간 평가 지표를 정하는 참고. 롤투롤 제조를 롤압연 변수 최적화 실험과 구별해야 함.",
+      "priority": "",
+      "title": "High‐Performance, Roll‐to‐Roll Fabricated Scaffold‐Supported Solid Electrolyte Separator for Practical All‐Solid‐State Batteries",
+      "authors": [
+        "Seok Hun Kang",
+        "Hyobin Lee",
+        "Young‐Jin Hong",
+        "Seokhan Myoung",
+        "Hyewon Seo",
+        "Jaecheol Choi",
+        "Seokyoon Yoon",
+        "Ju Young Kim",
+        "Dong Ok Shin",
+        "Myeong Ju Lee",
+        "Young‐Sam Park",
+        "Young‐Gi Lee",
+        "Yong Min Lee"
+      ],
+      "journal": "Small",
+      "year": 2025,
+      "category": "건식·전고체",
+      "type": "연구논문",
+      "oa_status": "hybrid",
+      "checked_on": "2026-12-01",
+      "id": "P125",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "open",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/smll.202502996",
+        "https://api.openalex.org/works/https://doi.org/10.1002/smll.202502996"
+      ],
+      "evidence": "출판사·PMC 초록과 제조 방법 일부 확인; 원문 전체 수치 추출 미실시",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smll.202502996",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/smll.202502996",
+      "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.202502996",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              9
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Calendering behavior of two-layer electrodes: A coupled DEM–FEM framework",
+      "doi": "10.1016/j.ijmecsci.2026.111716",
+      "year": 2026,
+      "journal": "International Journal of Mechanical Sciences",
+      "authors": [
+        "Yuhang Lyu",
+        "Shaohai Dong",
+        "Zhan-Sheng Guo"
+      ],
+      "category": "모델링·제어",
+      "variables": "2층 전극; 입도 구배; 공극률 구배; 2단계 압연; 구조–전기화학 연계",
+      "finding": "DEM–FEM 연계 모델로 2층 구배 전극의 압밀과 방전을 연결하고 입도 배치 및 두 단계 압연으로 공극률 구배를 제어하는 접근을 연구한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0020740326005709",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0020740326005709",
+        "https://www.imechanica.org/calendering-behavior-two-layer-electrodes-coupled-dem-fem-framework"
+      ],
+      "evidence_scope": "출판사 초록·서지 및 저자 공개 초록 확인; 본문 미검토",
+      "relationship": "직접",
+      "why_useful": "다단 압연을 최종 평균 두께만으로 평가하지 않고 두께방향 구조와 성능에 연결하는 AX3·AX4 참고.",
+      "priority": "",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "document_type": "연구논문",
+      "type": "연구논문",
+      "id": "P126",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.ijmecsci.2026.111716",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.ijmecsci.2026.111716"
+      ],
+      "evidence": "출판사 초록·서지 및 저자 공개 초록 확인; 본문 미검토",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S0020740326005709",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              7
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Finite Element Simulation of NMC Particle Fracture During Calendering: A Route to Optimize Electrode Microstructures",
+      "doi": "10.1002/batt.202500749",
+      "year": 2026,
+      "journal": "Batteries & Supercaps",
+      "authors": [
+        "Pierrick Guichard",
+        "Benoit Mathieu",
+        "Eric Woillez"
+      ],
+      "category": "모델링·제어",
+      "variables": "압축 수준; 이차입자 파괴; 파괴 후 거동; 나노압입 보정; 응력–변형률",
+      "finding": "NMC 이차입자의 파괴 후 거동을 포함하는 FEM으로 압축에 따른 입자 재배열·파괴·분쇄를 분석한다.",
+      "source_url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/batt.202500749",
+      "evidence_urls": [
+        "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/batt.202500749",
+        "https://arxiv.org/abs/2601.02879"
+      ],
+      "evidence_scope": "출판사 초록·서지 확인; 본문 미검토. arXiv:2601.02879와 제목·저자·초록이 일치하는 2026-02-08 정식 출판본을 대표 DOI로 사용.",
+      "relationship": "직접",
+      "why_useful": "AX4에서 입자 파괴 이후의 압축 응답까지 다루는 모델 후보. 공개 프리프린트와 정식 출판본을 한 연구로 연결하여 중복 집계하지 않는다.",
+      "priority": "",
+      "oa_status": "green",
+      "pdf_urls": [
+        "https://arxiv.org/pdf/2601.02879"
+      ],
+      "document_type": "연구논문",
+      "type": "연구논문",
+      "alternate_dois": [
+        "10.48550/arxiv.2601.02879"
+      ],
+      "preprint_url": "https://arxiv.org/abs/2601.02879",
+      "id": "P127",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인(공개 프리프린트 있음)",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/batt.202500749",
+        "https://api.openalex.org/works/https://doi.org/10.1002/batt.202500749"
+      ],
+      "evidence": "출판사 초록·서지 확인; 본문 미검토. arXiv:2601.02879와 제목·저자·초록이 일치하는 2026-02-08 정식 출판본을 대표 DOI로 사용.",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/batt.202500749",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "http://arxiv.org/abs/2601.02879",
+      "oa_pdf_url": "https://arxiv.org/pdf/2601.02879",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              2
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              8
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Influence of calendering process on the structural mechanics and heat transfer characteristics of lithium-ion battery electrodes via DEM simulations",
+      "doi": "10.1016/j.partic.2023.06.015",
+      "year": 2024,
+      "journal": "Particuology",
+      "authors": [
+        "Junpeng Zhang",
+        "Jingna Sun",
+        "Huagui Huang",
+        "Zhenge Yuan"
+      ],
+      "category": "모델링·제어",
+      "variables": "압밀 조건; 접촉력; 응력 이방성; 공극률; 열전도도; 계면 열저항",
+      "finding": "DEM 접촉망을 통해 압밀에 따른 구조 이방성과 열전달 특성의 관계를 분석하고 입자–집전체 접촉이 계면 열저항에 미치는 영향을 다룬다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S167420012300158X",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S167420012300158X",
+        "https://particuology.org.cn/qkwz/gkll/2024/v_85/202401/t20240126_204160.html"
+      ],
+      "evidence_scope": "출판사 및 학술지 공식 초록·서지 확인; 본문 미검토. 온라인 2023, 권호 2024.",
+      "relationship": "직접",
+      "why_useful": "롤 온도 자체 외에 압밀 후 접촉·열전달 변화를 AX4 상태 변수 후보로 검토할 때 참고.",
+      "priority": "",
+      "oa_status": "bronze",
+      "pdf_urls": [],
+      "document_type": "연구논문",
+      "type": "연구논문",
+      "id": "P128",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.partic.2023.06.015",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.partic.2023.06.015"
+      ],
+      "evidence": "출판사 및 학술지 공식 초록·서지 확인; 본문 미검토. 온라인 2023, 권호 2024.",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S167420012300158X",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.partic.2023.06.015",
+      "oa_pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S167420012300158X",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Concept for modelling the influence of electrode corrugation after calendering on stacking accuracy in battery cell production",
+      "doi": "10.1016/j.procir.2021.11.125",
+      "year": 2021,
+      "journal": "Procedia CIRP",
+      "authors": [
+        "Dominik Mayer",
+        "Jürgen Fleischer"
+      ],
+      "category": "모델링·제어",
+      "variables": "압연 후 물결; 절단 후 시트 형상; 적층 정밀도; FEM",
+      "finding": "캘린더링에서 생긴 형상 변형을 절단과 단일 시트 적층 단계로 전달해 평가하는 실험·FEM 연계 개념을 제안한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2212827121010234",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2212827121010234",
+        "https://publikationen.bibliothek.kit.edu/1000142088"
+      ],
+      "evidence_scope": "출판사 및 KIT 저장소 초록·서지 확인; 본문 미검토",
+      "relationship": "직접",
+      "why_useful": "AX2 결함 목표를 롤프레스 출구 외관에서 후속 적층 정밀도까지 확장할 근거. 기존 P047 연구와 관계 확인 필요.",
+      "priority": "",
+      "oa_status": "diamond",
+      "pdf_urls": [
+        "https://publikationen.bibliothek.kit.edu/1000142088/141290252"
+      ],
+      "document_type": "학술대회 논문",
+      "type": "학술대회 논문",
+      "id": "P129",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "OA(기관 공개본)",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.procir.2021.11.125",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.procir.2021.11.125"
+      ],
+      "evidence": "출판사 및 KIT 저장소 초록·서지 확인; 본문 미검토",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2212827121010234",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.procir.2021.11.125",
+      "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2212827121010234/pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2021
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Modeling of the Calendering Process for Lithium-Ion Batteries with DEM Simulation",
+      "doi": "10.1016/j.procir.2020.05.158",
+      "year": 2020,
+      "journal": "Procedia CIRP",
+      "authors": [
+        "David Schreiner",
+        "André Klinger",
+        "Gunther Reinhart"
+      ],
+      "category": "모델링·제어",
+      "variables": "전극 조성; 두께; 입자 특성; 설비 거동; DEM 보정",
+      "finding": "전극 특성과 설비 조건을 모델에 반영해 목표 전극 특성을 위한 캘린더링 조건을 제안하는 모듈형 접근을 설명한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2212827120306570",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2212827120306570",
+        "https://portal.fis.tum.de/de/publications/modeling-of-the-calendering-process-for-lithium-ion-batteries-wit/"
+      ],
+      "evidence_scope": "출판사 및 저자기관 초록·서지 확인; 본문 미검토",
+      "relationship": "직접",
+      "why_useful": "AX4에서 재료 입력, 모델 보정, 조건 추천을 나누는 구조 참고. 기존 P060/P056과 연구 계보를 연결하되 독립 데이터로 중복 집계하지 않는다.",
+      "priority": "",
+      "oa_status": "diamond",
+      "pdf_urls": [],
+      "document_type": "학술대회 논문",
+      "type": "학술대회 논문",
+      "id": "P130",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "OA(출판사 표시)",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.procir.2020.05.158",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.procir.2020.05.158"
+      ],
+      "evidence": "출판사 및 저자기관 초록·서지 확인; 본문 미검토",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2212827120306570",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.procir.2020.05.158",
+      "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2212827120306570/pdf",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2020
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Structural and mechanical characterization of lithium-ion battery electrodes via DEM simulations",
+      "doi": "10.1016/j.apt.2018.05.014",
+      "year": 2018,
+      "journal": "Advanced Powder Technology",
+      "authors": [
+        "Clara Sangrós Giménez",
+        "Benedikt Finke",
+        "Christine Nowak",
+        "Carsten Schilde",
+        "Arno Kwade"
+      ],
+      "category": "모델링·제어",
+      "variables": "전극 미세구조; 입자·바인더 접촉; 나노압입; 접촉 모델 보정",
+      "finding": "입자와 바인더 상호작용을 포함한 DEM 접촉 모델을 개발하고 여러 전극의 나노압입 시험으로 보정·검증한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0921883118302061",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0921883118302061"
+      ],
+      "evidence_scope": "출판사 초록·서지 및 도입 일부 확인; 원문 전체 미검토",
+      "relationship": "인접",
+      "why_useful": "캘린더링의 최적조건 자체보다 AX4 전극 기계모델을 구축하는 기초 문헌. 기존 P067의 전단계 모델 계보 참고.",
+      "priority": "",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "document_type": "연구논문",
+      "type": "연구논문",
+      "id": "P131",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.apt.2018.05.014",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.apt.2018.05.014"
+      ],
+      "evidence": "출판사 초록·서지 및 도입 일부 확인; 원문 전체 미검토",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S0921883118302061",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2018,
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Evaluation of Microstrain Generation in NMC622 Cathodes after the Hydraulic Pressure Compaction Process",
+      "doi": "10.1021/acsaenm.6c00533",
+      "year": 2026,
+      "journal": "ACS Applied Engineering Materials",
+      "authors": [
+        "Paweł Stępnicki",
+        "Dominika A. Buchberger",
+        "Magdalena Winkowska-Struzik",
+        "Radosław Przeniosło",
+        "Michał Struzik",
+        "Andrzej Czerwiński"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "NMC622; 유압 평판 압축; 미세변형률; XRD; 결함·균열; 기공률; 임피던스; 성능",
+      "finding": "유압 프레스로 압밀한 NMC622 전극의 구조·미세변형률·균열과 전기화학 특성을 연결한다. 압축 단계에서 발생한 손상을 충방전 이후 손상과 구분하는 연구다.",
+      "source_url": "https://pubs.acs.org/aaemdr/article/doi/10.1021/acsaenm.6c00533/5278450/Evaluation-of-Microstrain-Generation-in-NMC622",
+      "evidence_urls": [
+        "https://pubs.acs.org/aaemdr/article/doi/10.1021/acsaenm.6c00533/5278450/Evaluation-of-Microstrain-Generation-in-NMC622"
+      ],
+      "evidence_scope": "출판사 본문 서론·결과 일부와 Crossref 서지 확인; 전편 수치 추출 미실시",
+      "relationship": "인접",
+      "why_useful": "AX2에서 초기 재료·압연 유발 손상·사이클 유발 손상을 분리하는 비교실험 참고. 평판 하중을 롤 선압으로 직접 전환하지 않음.",
+      "priority": "",
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P132",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1021/acsaenm.6c00533",
+        "https://api.openalex.org/works/https://doi.org/10.1021/acsaenm.6c00533"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 본문 서론·결과 일부와 Crossref 서지 확인; 전편 수치 추출 미실시",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://pubs.acs.org/aaemdr/article/doi/10.1021/acsaenm.6c00533/5278450/Evaluation-of-Microstrain-Generation-in-NMC622",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1021/acsaenm.6c00533",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              25
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "The Influence of Calendering on the Fast Charging Performance of a Graphite Anode Structured by Liquid Injection",
+      "doi": "10.1002/ente.70491",
+      "year": 2026,
+      "journal": "Energy Technology",
+      "authors": [
+        "Michael Bredekamp",
+        "Mark Lippke",
+        "Alexander Diener",
+        "Peter Michalowski",
+        "Arno Kwade"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "흑연 액체분사 구조화; 갭; 압밀도; 1차·2차 공극; 구멍 깊이; 접착력; 이온저항; 급속충전",
+      "finding": "액체분사로 형성한 흑연 전극의 큰 공극과 입자 사이 공극이 압연에 따라 함께 바뀌는 과정을 분석한다. 구조화 효과를 압연 이후 형상·수송·충전 성능으로 평가한다.",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/ente.70491",
+      "evidence_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/ente.70491"
+      ],
+      "evidence_scope": "출판사 공개 본문의 초록·방법·결과 일부 확인; 전편 수치 추출 미실시",
+      "relationship": "직접",
+      "why_useful": "AX2에서 표면 구멍뿐 아니라 깊이·잔존 공극을 기록하고 후공정 압연 효과와 연결.",
+      "priority": "",
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P133",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "Open Access 표시 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1002/ente.70491",
+        "https://api.openalex.org/works/https://doi.org/10.1002/ente.70491"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 공개 본문의 초록·방법·결과 일부 확인; 전편 수치 추출 미실시",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://onlinelibrary.wiley.com/doi/10.1002/ente.70491",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1002/ente.70491",
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              4
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              25
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Pore-scale modeling and investigation on the effect of calendering on lithium-ion battery cathodes",
+      "doi": "10.1016/j.est.2023.109939",
+      "year": 2024,
+      "journal": "Journal of Energy Storage",
+      "authors": [
+        "Jie Xu",
+        "Hao Hu",
+        "Lijun Zhu",
+        "Xiang Li",
+        "Liusheng Xiao",
+        "Joey Chung-Yen Jung",
+        "Ruiming Zhang",
+        "Pang-Chieh Sui"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "압연률; 기공 구조; 유효 리튬이온 확산계수; 전기전도도; 충전율",
+      "finding": "기공 스케일 계산의 유효 수송 물성을 거시 전지 모델에 연결하여, 압연 강화가 충전 성능을 계속 개선하지는 않으며 강한 압연에서 고율 충전 성능이 저하될 수 있음을 분석한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2352152X23033388",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2352152X23033388"
+      ],
+      "evidence_scope": "출판사 초록·검색 색인 및 Crossref 서지 확인; 권호 2024, DOI에 2023 포함; 원문 미검토",
+      "relationship": "직접",
+      "why_useful": "AX4에서 압연률→미세구조→유효 수송계수→셀 성능으로 연결하는 모델 구조 참고.",
+      "priority": "",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P134",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.est.2023.109939",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.est.2023.109939"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록·검색 색인 및 Crossref 서지 확인; 권호 2024, DOI에 2023 포함; 원문 미검토",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2352152X23033388",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "4D visualisation of in situ nano-compression of Li-ion cathode materials to mimic early stage calendering",
+      "doi": "10.1039/c8mh01533c",
+      "year": 2019,
+      "journal": "Materials Horizons",
+      "authors": [
+        "S. R. Daemi",
+        "X. Lu",
+        "D. Sykes",
+        "J. Behnsen",
+        "C. Tan",
+        "A. Palacios-Padros",
+        "J. Cookson",
+        "E. Petrucco",
+        "P. J. Withers",
+        "D. J. L. Brett",
+        "P. R. Shearing"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "단축 압축; in situ nano-XCT; 전극 변형률; 입자 균열 시작·전파; 3D 미세구조",
+      "finding": "초기 압연을 모사하는 단축 압축 중 전극의 3D 영상을 획득하고 변형을 추적하는 방법을 제시한다. 실제 연속 롤압연 실험과는 구분해야 한다.",
+      "source_url": "https://pubs.rsc.org/en/content/articlehtml/2019/mh/c8mh01533c",
+      "evidence_urls": [
+        "https://pubs.rsc.org/en/content/articlehtml/2019/mh/c8mh01533c",
+        "https://discovery.ucl.ac.uk/id/eprint/10070752/"
+      ],
+      "evidence_scope": "출판사 검색 색인 및 UCL 초록·서지 확인; 원문 미검토",
+      "relationship": "인접",
+      "why_useful": "AX2 균열·변형 영상의 시간 변화와 AX4 압축 모델 검증 방법 참고.",
+      "priority": "",
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P135",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "기관 공개 출판본 확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1039/c8mh01533c",
+        "https://api.openalex.org/works/https://doi.org/10.1039/c8mh01533c"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 검색 색인 및 UCL 초록·서지 확인; 원문 미검토",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://pubs.rsc.org/en/content/articlehtml/2019/mh/c8mh01533c",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1039/c8mh01533c",
+      "oa_pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2019/mh/c8mh01533c",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-online": {
+          "date-parts": [
+            [
+              2019
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Effect of calendering and temperature on electrolyte wetting in lithium-ion battery electrodes",
+      "doi": "10.1016/j.est.2019.101034",
+      "year": 2019,
+      "journal": "Journal of Energy Storage",
+      "authors": [
+        "Ali Davoodabadi",
+        "Jianlin Li",
+        "Hui Zhou",
+        "David L. Wood",
+        "Timothy J. Singler",
+        "Congrui Jin"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "압연 정도; 습윤 온도; 수계/NMP 공정; 전해액 염농도; 접촉각; 함침계수; 공극 구조",
+      "finding": "연구한 전극에서 압연 증가가 전해액 습윤을 느리게 하는 경향을 보였으며, 온도와 수계·유기계 공정에 따른 차이도 분석한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2352152X19310643",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2352152X19310643"
+      ],
+      "evidence_scope": "출판사 초록·서론·방법 발췌 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "액체전해액 LIB 비교에서 압연 목표를 함침시간과 연결. 황화물 전고체의 함침 현상에 직접 적용하지 않음.",
+      "priority": "",
+      "oa_status": "hybrid",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P136",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 경로 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.est.2019.101034",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.est.2019.101034"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록·서론·방법 발췌 확인; 원문 전체 미검토",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/pii/S2352152X19310643",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": "https://doi.org/10.1016/j.est.2019.101034",
+      "oa_pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S2352152X19310643?via%3Dihub",
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2019,
+              12
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "title": "Abnormal phase-separated state of LixNi0.8Co0.15Al0.05O2 in the first charge: Effect of electrode compaction",
+      "doi": "10.1016/j.electacta.2018.01.200",
+      "year": 2018,
+      "journal": "Electrochimica Acta",
+      "authors": [
+        "I.A. Bobrikov",
+        "N.Yu. Samoylova",
+        "O.Yu. Ivanshina",
+        "R.N. Vasin",
+        "S.V. Sumnikov",
+        "K.A. Kornieieva",
+        "A.M. Balagurov"
+      ],
+      "category": "소재·구조·성능",
+      "variables": "NCA 압밀도; 초기 충전; SOC; 상분리; 입자 형태; operando 중성자 회절",
+      "finding": "서로 다른 압밀도의 NCA 전극에서 첫 충전의 두 상 공존 거동이 달라졌으며, 더 강한 압밀이 해당 연구의 상분리를 일부 억제했다고 보고한다.",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0013468618302561",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0013468618302561"
+      ],
+      "evidence_scope": "출판사 초록·서론·방법 발췌 확인; 원문 전체 미검토",
+      "relationship": "직접",
+      "why_useful": "압연 이력이 초기 형성 단계 구조 변화와 연계될 수 있으므로 AX1에서 formation 데이터까지 시편 계보를 유지할 근거.",
+      "priority": "",
+      "oa_status": "closed",
+      "pdf_urls": [],
+      "searched_on": "2026-12-01",
+      "id": "P137",
+      "batch": "2026-12-01-expansion",
+      "added_on": "2026-12-01",
+      "status": "링크만 저장",
+      "publisher_access_note": "미확인",
+      "access_label": "공개본 미확인 · 기관 접근 확인",
+      "access_source": "OpenAlex 및 출판사·기관 페이지, 2026-12-01 확인",
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.electacta.2018.01.200",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.electacta.2018.01.200"
+      ],
+      "type": "연구논문",
+      "evidence": "출판사 초록·서론·방법 발췌 확인; 원문 전체 미검토",
+      "priority_label": "보통",
+      "acquisition_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "manual_url": "https://www.sciencedirect.com/science/article/abs/pii/S0013468618302561",
+      "recovery_note": "추가 검색으로 서지·관련성 확인. 로컬 PDF는 아직 받지 않음.",
+      "oa_landing_url": null,
+      "oa_pdf_url": null,
+      "metadata_verification": {
+        "crossref_confirmed": true,
+        "openalex_confirmed": true,
+        "is_retracted": false
+      },
+      "bibliographic_dates": {
+        "published-print": {
+          "date-parts": [
+            [
+              2018,
+              3
+            ]
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "expansion": {
+    "date": "2026-12-01",
+    "previous_count": 74,
+    "new_count": 63,
+    "access_policy": "OA 여부와 무관하게 출판사·기관·DOI로 관련성 선별. PDF 확보와 OA 여부는 별개."
+  }
 }
