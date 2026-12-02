@@ -1,0 +1,317 @@
+{
+  "version": "v9",
+  "source_sha256": "a95dc04b0c568985e0a159ecd18fd93da79c0dfff21e4ed0d78d9487ab54d84f",
+  "source_slide_count": 12,
+  "source_opinion_count": 20,
+  "source_status": {
+    "v5": "README/PDF 직접 확인",
+    "v6": "원본 미확보, 사용자 요약 참고",
+    "v7": "원본 미확보, 사용자 요약 참고",
+    "v8": "PDF7쪽 및 사용자 편집 PPTX12장 직접 확인"
+  },
+  "decisions": [
+    {
+      "source_slide": 5,
+      "source_item": "F1",
+      "original_opinion": "ㅇㅇ",
+      "status": "유지·측정 기준 변경",
+      "action": "새45×75mm시편의 전후 실제 전체 길이로 시편 길이 기준 연신율 계산. 측정 방향/투입 방향 등록, 명목치 대입 금지. 이전 표점 방식과 분리",
+      "v9_slides": [
+        5
+      ]
+    },
+    {
+      "source_slide": 5,
+      "source_item": "F2",
+      "original_opinion": "ㅇㅇ",
+      "status": "후속 선택 확정",
+      "action": "전체 시편으로 밀도 우선 평가. 전체 무게·실제 면적·대표 두께 연결. 반제품 전극층은 동일 영역의 집전체 무게·두께 차감. 6점 대표성 초기 확인",
+      "v9_slides": [
+        5
+      ]
+    },
+    {
+      "source_slide": 5,
+      "source_item": "F3",
+      "original_opinion": "오차범위 이내라서 건식음극은 어떤지 확인해봐야할듯.",
+      "status": "반영",
+      "action": "초기 시간 경과 회복 확인으로 분리. 건식 음극은 미확인으로 유지",
+      "v9_slides": [
+        4,
+        5,
+        6,
+        9
+      ]
+    },
+    {
+      "source_slide": 5,
+      "source_item": "F4",
+      "original_opinion": "밀도재면서 나오는 부산물.",
+      "status": "반영",
+      "action": "준비한 전체 시편의 압연 전후 무게를 비교. 차이는 추가 입력 없이 계산하고 저울 산포와 함께 판단",
+      "v9_slides": [
+        4,
+        5,
+        6,
+        11
+      ]
+    },
+    {
+      "source_slide": 5,
+      "source_item": "추가 텍스트",
+      "original_opinion": "표점간 거리는 이거 5cm 기준으로 하고 있음",
+      "status": "후속 답변으로 대체",
+      "action": "사용자가 5cm 기준 없음을 확인. 새 전체 시편45×75mm 반영. 실제 전체 길이 기준의 v9운영안, 측정 방향과 끝단 기준은 등록",
+      "v9_slides": [
+        5,
+        6,
+        9
+      ]
+    },
+    {
+      "source_slide": 5,
+      "source_item": "발표자 메모",
+      "original_opinion": "4.5 x 7.5 mm 타발 다 도급 맡기면 안되나?",
+      "status": "단위·용도 확정",
+      "action": "4.5×7.5 cm = 45×75 mm 전체 시편 준비로 확정. 밀도도 전체 시편으로 평가하며 추가 타발 칸 제거. 도급 담당·반환 절차는 회의 결정",
+      "v9_slides": [
+        1,
+        6,
+        9
+      ]
+    },
+    {
+      "source_slide": 6,
+      "source_item": "M1",
+      "original_opinion": "ㅇㅇ",
+      "status": "유지",
+      "action": "원 롤 MD 표시, A타입 층별 연결 유지",
+      "v9_slides": [
+        6
+      ]
+    },
+    {
+      "source_slide": 6,
+      "source_item": "M2",
+      "original_opinion": "5cm 기준 시트로 잘라서 하는중.",
+      "status": "후속 답변으로 대체",
+      "action": "5cm 기준 삭제. 45×75mm로 준비한 시편의 실제 전체 길이·폭을 압연 전후 기록",
+      "v9_slides": [
+        5,
+        6,
+        9
+      ]
+    },
+    {
+      "source_slide": 6,
+      "source_item": "M3",
+      "original_opinion": "3350 기준 6포인트 하면 좋을듯.",
+      "status": "치수 확정·새 규격 반영",
+      "action": "3350=33×50mm6점 기존규격. 앞으로45×75mm사용. 새규격P1~P6위치도는회의결정",
+      "v9_slides": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        11
+      ]
+    },
+    {
+      "source_slide": 6,
+      "source_item": "M4",
+      "original_opinion": "ㅇㅇ",
+      "status": "초기 검증에서 유지",
+      "action": "직후 같은 점과 경과시간 측정은 초기 대표 조건 검증에만 포함",
+      "v9_slides": [
+        6
+      ]
+    },
+    {
+      "source_slide": 6,
+      "source_item": "M5",
+      "original_opinion": "초반에만 스프링백 유무확인용으로 필요함.",
+      "status": "반영",
+      "action": "초기 확인 결과로 일상 측정 시점 통일. 직후 두께를 일상 표에서 제외",
+      "v9_slides": [
+        4,
+        6,
+        11
+      ]
+    },
+    {
+      "source_slide": 6,
+      "source_item": "M6",
+      "original_opinion": "ㅇㅇ",
+      "status": "유지·순서 명확화",
+      "action": "45×75 mm 준비 후 같은 시편·저울로 압연 전후 전체 무게 측정. 전체 시편 밀도 계산에 재사용",
+      "v9_slides": [
+        4,
+        6,
+        11
+      ]
+    },
+    {
+      "source_slide": 6,
+      "source_item": "M7",
+      "original_opinion": "도급에 부탁하면 해줌.",
+      "status": "반영·용도 구분",
+      "action": "45×75 mm 전체 시편 준비의 도급 기록 연결. 전체 시편 밀도 평가로 추가 타발 칸 제거. 실제 의뢰 완료로 표시하지 않음",
+      "v9_slides": [
+        6,
+        9
+      ]
+    },
+    {
+      "source_slide": 7,
+      "source_item": "N1",
+      "original_opinion": "통일 기준만 하면됨.",
+      "status": "반영",
+      "action": "팀 기준 통일, 날짜-순번은 가능한 형식으로 제시",
+      "v9_slides": [
+        7
+      ]
+    },
+    {
+      "source_slide": 7,
+      "source_item": "N2",
+      "original_opinion": "반제품/바이셀, 전극 조성비 적기, 롤 제조일, ㅇㅇ",
+      "status": "반영",
+      "action": "전극 조성비 추가, 재료 구분·제조일·배치/롤 연결",
+      "v9_slides": [
+        3,
+        7
+      ]
+    },
+    {
+      "source_slide": 7,
+      "source_item": "N3",
+      "original_opinion": "A type만 하고, 재료등록에서 반제품 다 관리하면 될것 같음.",
+      "status": "반영",
+      "action": "A타입 고정. 적층 구성 번호로 층 순서·반제품·MD를 재료 등록표에서 연결",
+      "v9_slides": [
+        1,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "source_slide": 7,
+      "source_item": "N5",
+      "original_opinion": "ㅇㅇ",
+      "status": "유지",
+      "action": "MD/TD·윗면·통과 횟수 유지",
+      "v9_slides": [
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "source_slide": 7,
+      "source_item": "N6",
+      "original_opinion": "샘플을 몇 개 넣으면 최적화 가능할 것으로 예상. 주행속도, 정압역압, 롤온도, 롤 간격,",
+      "status": "후속 설명 반영·장비 확인",
+      "action": "정압=붙이는 쪽 유압, 역압=떼는 쪽 유압이라는 현장 의미 반영. 각각 원 단위로 기록, 실제 롤 힘과 구분. 장비 매뉴얼·독립/고정/연동은 미확인. 2변수 초기12,2회차추가18~22 예산 가안 유지",
+      "v9_slides": [
+        1,
+        3,
+        7,
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "source_slide": 7,
+      "source_item": "N7",
+      "original_opinion": "선압을 로드셀로 측정할 예정.",
+      "status": "반영·정의 보완",
+      "action": "설치 예정으로 유지. 힘 원값÷해당 세트 유효 폭, 폭 미확인 시 선압 계산 보류",
+      "v9_slides": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "source_slide": 7,
+      "source_item": "N8",
+      "original_opinion": "사진을 찍자.",
+      "status": "반영",
+      "action": "시험 번호를 파일명과 연결한 위쪽 사진1장. 이상 사진 추가",
+      "v9_slides": [
+        4,
+        7,
+        11
+      ]
+    }
+  ],
+  "pending_questions": [
+    "45×75 mm의 6점 위치·대표성, 길이 측정 방향, 끝단·휨 처리 기준",
+    "압연 후 실제 면적 확인 방법과 외형 불규칙 시 처리",
+    "정압·역압의 우리 장비 매뉴얼 정의, 단위, 고정·연동·독립 제어 여부",
+    "로드셀 합산·영점·유효 폭, 초기 회복 검증과 A타입 평가 지표"
+  ],
+  "independent_scientific_corrections": [
+    "국부 타발 밀도와6점 평균 구분",
+    "집전체 무게·두께 동시 차감",
+    "시간 경과 두께 변화와즉시 스프링백 구분",
+    "같은 물리량 설정/실제만 비교",
+    "유효 압연 폭 미확인 시 선압 환산 보류",
+    "6점은1시편,독립반복6건아님",
+    "누락/불량/정지의목표별판정",
+    "조건에따른필요시험수미확정,예산가안만제시"
+  ],
+  "deliverable_scope": "12쪽 의견 반영 상세 회의안의 보관본. 엑셀 자동 계산·BO·장비 자동 기록은 구현하지 않음. 현재 업로드 묶음은 최신 6쪽 회의용 자료를 우선 안내함.",
+  "followup_clarifications": [
+    {
+      "topic": "3350",
+      "user_answer": "33×50 mm 시편에6점측정",
+      "application": "기존규격으로보존,새45×75mm의6점배치로전환"
+    },
+    {
+      "topic": "전체시편",
+      "user_answer": "5cm기준은없고4.5×7.5cm로타발해서앞으로시편전체길이로사용",
+      "application": "45×75mm전체시편준비확정.5cm규칙삭제.전후실제전체길이/폭기록,내부표점결과와분리"
+    },
+    {
+      "topic": "정압·역압",
+      "user_answer": "정압은롤붙이는쪽유압,역압은롤떼는쪽유압.장비회사별정의차이가있어우리장비매뉴얼확인필요",
+      "application": "각각유압설정값/단위로보존.실제로드셀힘·선압별도.고정/연동/독립여부확인"
+    },
+    {
+      "topic": "인용특허",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12580172",
+      "verification": "US12580172B2 원본PDF17쪽(열5–6),20쪽(열11–12)직접확인.프리로드개념부합,우리장비구조입증아님"
+    },
+    {
+      "topic": "밀도 평가 방식",
+      "user_answer": "전체 시편으로 우선 평가",
+      "application": "전체 시편 무게·실제 면적·대표 두께로 추정 밀도 계산. 일상 기록지 추가 타발 칸 제거. 21칸 유지"
+    }
+  ],
+  "routine_field_count": {
+    "count": 21,
+    "breakdown": "시험번호1+전후두께12+전후길이폭전체무게6+상태2",
+    "excluded": "공통 머리말·사진·로드셀 힘 3칸·초기 검증·필요한 실제 면적 확인·A타입 단락 평가"
+  },
+  "design_proposals_not_measured_facts": [
+    "실제전체길이의시편길이기준연신율을v9운영안으로사용",
+    "전체시편6점평균은면적대표성확인전추정지표",
+    "시편수12/18~22는2변수탐색예산가안이며최적화보장건수아님"
+  ],
+  "density_choice": "전체 시편으로 우선 평가. 반제품 전극층 추정 밀도와 A타입 전체 겉보기 밀도는 구분",
+  "source_file": "Rollpress_DX_Meeting_v8.pptx",
+  "archive_status": "12쪽 상세 v9 작성 당시 기록. 최신 회의용은 상위 폴더의 6쪽 자료와 RECORDING_DECISIONS.md를 사용.",
+  "superseded_scope_notes": [
+    "v9_slides는 12쪽 보관본의 위치이며 6쪽 회의 자료 쪽 번호가 아님.",
+    "N6의 12개 / 총 18~22개는 이전 예산 예시이며 현재 승인된 시험 예산이 아님.",
+    "M5의 일상 표 제외는 당시 양식 구성. 초기 검증 후 일상 회복 추가 측정 여부를 회의에서 정함.",
+    "21칸은 기본 기록 예시. 필수 범위와 작성 부담은 회의와 시험 작성으로 확정."
+  ]
+}

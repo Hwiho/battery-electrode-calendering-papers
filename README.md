@@ -10,16 +10,18 @@
 
 ## 최신 Rollpress AX / DX 연구 결과
 
-**자동화가 없는 현재 상황**에 맞춰 섹션별 우선순위와 수기 시작 양식을 v5로 개정했습니다. 장비는 서로 다른 롤 세트 3개를 순서대로 통과합니다.
+**기록할 항목과 측정 기준을 결정하는 6쪽 회의 자료**를 추가했습니다. 서로 다른 롤 세트 3개, 반제품과 A타입 바이셀, 45×75 mm 전체 시편을 기준으로 실제 조건표·시편 기록표·회의 결정표를 검토합니다.
 
-- [최신 v5 · 수기 기록과 우선순위](research/2026-12-01/rollpress-dx-manual-v5/README.md)
-- [회의용 PDF · 6쪽](research/2026-12-01/rollpress-dx-manual-v5/Rollpress_DX_Manual_v5.pdf) · [수기 입력 엑셀 · 5시트](research/2026-12-01/rollpress-dx-manual-v5/Rollpress_DX_Manual_v5.xlsx)
-- [보존된 v4 · 124항목별 문헌 근거](research/2026-12-01/rollpress-dx-swiss-carbon-v4/PARAMETER_AUDIT_v4.txt)
-- [전체 연구 기록과 이전 버전](research/2026-12-01/README.md)
+- [최신 회의 자료 · 기록 항목 결정](research/2026-12-02/rollpress-dx-recording-meeting/README.md)
+- [편집용 PPTX · 6장](research/2026-12-02/rollpress-dx-recording-meeting/Rollpress_DX_Recording_Meeting.pptx) · [회의용 PDF · 6쪽](research/2026-12-02/rollpress-dx-recording-meeting/Rollpress_DX_Recording_Meeting.pdf)
+- [확정사항과 회의 결정 항목](research/2026-12-02/rollpress-dx-recording-meeting/RECORDING_DECISIONS.md) · [진행 기록](research/2026-12-02/rollpress-dx-recording-meeting/PROGRESS.md)
+- [상세 v9 · 12쪽 보관본](research/2026-12-02/rollpress-dx-recording-meeting/archive/v9-detailed/README.md)
+- [이전 v5 · 수기 시작안과 엑셀](research/2026-12-01/rollpress-dx-manual-v5/README.md) · [v4 · 124항목별 문헌 근거](research/2026-12-01/rollpress-dx-swiss-carbon-v4/PARAMETER_AUDIT_v4.txt)
+- 연구 기록: [2026-12-02](research/2026-12-02/README.md) · [2026-12-01](research/2026-12-01/README.md)
 
-재료·조건·측정법은 최초/변경 시 한 번 등록하고, 같은 조건의 정상 시험은 시편 번호·두께 3점·외관/진행 상태의 반복 입력 6칸으로 시작합니다. 사전 등록과 이상 메모는 별도입니다. 3점과 우선순위는 수기 운영 제안이며 검증된 필수 표준·통계적 변수 중요도가 아닙니다. 기존 5쪽의 자동 신호/파일 표는 최초 장비 확인으로 옮겼습니다.
+재료·장비·측정법은 최초/변경 시 등록하고, 조건 변경 기록과 시편별 기록을 나누는 제안입니다. 매 시험 21칸은 반제품 기준 예시이며 공통 머리말·사진·로드셀·초기 검증·A타입 평가는 별도입니다. 필수 범위·측정 위치·시점·작성 부담은 회의와 시험 작성으로 확정합니다. 현재 자료는 회의안이며 신규 엑셀 자동 계산이나 GP+BO 모델을 구현한 결과는 아닙니다.
 
-기존 74편의 변수 중심 검토와 v4의 124항목 근거는 보존했습니다. 이번 개정은 수기 운영 범위 조정이며 새 원문 전수 검토가 아닙니다. 실제 센서·표시값·작성시간·예측 중요도는 아직 확인이 필요합니다.
+기존 74편의 검토와 v4 근거는 보존했습니다. 이번 보완은 v8 첨부 의견·후속 답변과 주요 원문의 재확인을 바탕으로 했으며, 74편 전체를 새로 검토한 것은 아닙니다. v6·v7 원본은 미확보여서 사용자 요약만 참고했습니다.
 
 ## 이용 방법
 
